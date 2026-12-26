@@ -87,12 +87,17 @@ GROUPS = {
     "interchange": (
         "DataFrame interchange",
         "Column protocol",
-        "Check DataFrame, column and buffer objects together. A validity or offsets buffer may be absent. Capture the warning on the protocol entry point.",
+        "Follow [`DataFrame.__dataframe__`](../reference/frame.md#dataframe-dataframe) through a column to its buffers. Compare the column dtype with the physical data, validity and offset dtypes. A validity or offsets buffer may be absent. Check the [text and categorical example](../examples/README.md) and capture the warning on the protocol entry point.",
     ),
     "plotting": (
         "Plot settings and grouped plots",
         "Plotting",
         "Inspect each plotting backend with distinct group labels and verify that the temporary settings are restored.",
+    ),
+    "deferred": (
+        "Deferred column expressions",
+        "Deferred members",
+        "Build an expression with [`pandas.col`](../reference/general_functions.md#col) and evaluate it with [`select`](../reference/frame.md#dataframe-select), [`assign`](../reference/frame.md#dataframe-assign), [`filter`](../reference/frame.md#dataframe-filter) or [`loc`](indexing.md#dataframe-loc-key). [`Expression.__getattr__`](../objects/api.typing/Expression.md#api-typing-expression-getattr) defers attribute access until evaluation. A unique column label selects a Series. A repeated label can select a DataFrame. Follow the provider links to check the receiver and dtype. [`case_when`](../objects/api.typing/Expression.md#api-typing-expression-case-when) has its own expression method.",
     ),
     "extensions": (
         "Extension contracts",
@@ -335,6 +340,9 @@ def target_pages(c):
         extra = []
         if t.target:
             extra.append(item_link(path, c[t.target], code(t.target)))
+        if t.group == "deferred":
+            for provider in c.info["deferred_alternatives"].get(t.contract, ()):
+                extra.append(item_link(path, c[provider], code(provider)))
         if t.group == "modes":
             extra.append(t.evidence)
         if t.contract in c.info.get("trials", ()):

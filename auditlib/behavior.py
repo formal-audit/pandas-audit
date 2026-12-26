@@ -6,7 +6,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from .questions import question
-from .routes import DF, SER, T
+from .routes import CHUNK_READERS, DF, ITERABLE_READERS, SAS_READERS, SER, T
 
 
 def modes(c):
@@ -217,6 +217,23 @@ def fields(c):
                 evidence="tuple contract",
             )
             rows.append((name, key, "Returns", i, label, "", param))
+    for attr, fields in c.info.pop("xport_fields").items():
+        name = SAS_READERS["xport"] + "." + attr
+        item = name + "[key]" if attr == "fields" else name
+        for field in fields:
+            key = f"{item}[{field!r}]"
+            c.target(
+                key,
+                name,
+                "mapping field",
+                "results",
+                name,
+                f"Compare the XPORT metadata field `{field}` with the input record. Check padding, decoding and missing values.",
+                value=field,
+                scope="observed",
+                evidence="XPORT metadata",
+            )
+            rows.append((name, key, "Mapping", "", field, "", "xport"))
     c.csv(
         "interfaces/results.csv",
         "symbol contract category position field declaration condition",
@@ -269,22 +286,29 @@ def fields(c):
 
 def dependent(c):
     conditions = [
-        ("read_csv", "chunksize=...", "io.parsers.TextFileReader"),
-        ("read_table", "chunksize=...", "io.parsers.TextFileReader"),
-        ("read_fwf", "chunksize=...", "io.parsers.TextFileReader"),
-        ("read_json", "chunksize=...", "api.typing.JsonReader"),
-        ("read_stata", "chunksize=...", "io.stata.StataReader"),
-        ("read_sas", "chunksize=...", "api.typing.SASReader"),
-        ("read_sql_query", "chunksize=...", "DataFrame"),
-        ("read_sql_table", "chunksize=...", "DataFrame"),
-        ("read_sql", "chunksize=...", "DataFrame"),
         ("read_excel", "sheet_name=None", "DataFrame"),
-        ("Series.str.split", "expand=True", "DataFrame"),
-        ("Series.str.extract", "expand=True", "DataFrame"),
-        ("Series.str.partition", "expand=True", "DataFrame"),
+        *(
+            (
+                f"{kind}.str.{operation}",
+                "expand=True",
+                "DataFrame"
+                if kind == "Series" or operation == "extract"
+                else "MultiIndex",
+            )
+            for kind in ("Series", "Index", "CategoricalIndex")
+            for operation in ("split", "rsplit", "extract", "partition", "rpartition")
+        ),
         ("DataFrame.rolling", "win_type=...", "api.typing.Window"),
         ("Series.rolling", "win_type=...", "api.typing.Window"),
     ]
+    for form, readers in (
+        ("chunksize=...", CHUNK_READERS),
+        ("iterator=True", ITERABLE_READERS),
+    ):
+        conditions.extend(
+            (name.removeprefix("pandas."), form, provider.removeprefix("pandas."))
+            for name, provider in readers.items()
+        )
     rows = []
     for owner, form, result in conditions:
         name = "pandas." + owner
@@ -301,6 +325,10 @@ def dependent(c):
         text = (
             f"Check the {relation} type and the return on omission. " + c[name].question
         )
+        if result == "MultiIndex" and owner.endswith("partition"):
+            text = "Compare the levels with Python string partitioning in each direction, including a missing separator and a missing input."
+        elif result == "MultiIndex" and form == "expand=True":
+            text = "Compare splitting into several levels with a single output field. Check the index type, missing values and padding for unequal lengths."
         if key in c.targets:
             t = c.targets[key]
             t.target = target
@@ -319,6 +347,23 @@ def dependent(c):
                 evidence="conditional result",
             )
         rows.append((name, key, relation, target))
+    name = "pandas.read_sas"
+    for fmt, target in SAS_READERS.items():
+        for behavior in ("iterator=True", "chunksize=..."):
+            key = f"{name}(format={fmt!r}, {behavior})"
+            c.target(
+                key,
+                name,
+                "conditional return",
+                "results",
+                name,
+                "Compare the reader returned by an explicit format with filename inference. Check chunk boundaries, the final partial read and closure on early exit.",
+                parameter="format",
+                value=repr(fmt),
+                target=target,
+                evidence="format and iteration",
+            )
+            rows.append((name, key, "result", target))
     c.csv("interfaces/conditions.csv", "symbol contract relation target", rows)
 
 

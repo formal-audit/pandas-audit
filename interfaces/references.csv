@@ -42018,6 +42018,7 @@ pandas.Index.nlevels,test,inferred receiver,pandas/tests/indexing/test_scalar.py
 pandas.Index.nlevels,test,inferred receiver,pandas/tests/indexing/test_scalar.py#L261,test_at_with_tuple_index_set,access
 pandas.Index.nlevels,test,inferred receiver,pandas/tests/indexing/test_scalar.py#L277,TestMultiIndexScalar.test_multiindex_at_get,access
 pandas.Index.nlevels,test,inferred receiver,pandas/tests/indexing/test_scalar.py#L291,TestMultiIndexScalar.test_multiindex_at_set,access
+pandas.Index.nlevels,test,inferred receiver,pandas/tests/strings/test_split_partition.py#L717,test_partition_index_with_name_expand_false,access
 pandas.Index.notna,package,inferred receiver,pandas/core/algorithms.py#L1060,value_counts_internal,access
 pandas.Index.notna,package,inferred receiver,pandas/core/algorithms.py#L1992,map_array,access
 pandas.Index.notna,test,attribute spelling,pandas/tests/indexes/test_common.py#L443,test_sort_values_with_missing,attribute
@@ -53868,6 +53869,14 @@ pandas.MultiIndex.nlevels,test,attribute spelling,pandas/tests/indexes/test_seto
 pandas.MultiIndex.nlevels,test,attribute spelling,pandas/tests/indexes/test_setops.py#L468,TestSetOps.test_difference_name_retention_equals,attribute
 pandas.MultiIndex.nlevels,test,inferred receiver,pandas/tests/indexes/multi/test_analytics.py#L102,test_append_mixed_dtypes,access
 pandas.MultiIndex.nlevels,test,inferred receiver,pandas/tests/indexes/multi/test_get_level_values.py#L99,test_get_level_values_when_periods,access
+pandas.MultiIndex.nlevels,test,inferred receiver,pandas/tests/strings/test_split_partition.py#L279,test_split_to_multiindex_expand_no_splits,access
+pandas.MultiIndex.nlevels,test,inferred receiver,pandas/tests/strings/test_split_partition.py#L294,test_split_to_multiindex_expand,access
+pandas.MultiIndex.nlevels,test,inferred receiver,pandas/tests/strings/test_split_partition.py#L309,test_split_to_multiindex_expand_unequal_splits,access
+pandas.MultiIndex.nlevels,test,inferred receiver,pandas/tests/strings/test_split_partition.py#L412,test_rsplit_to_multiindex_expand_no_split,access
+pandas.MultiIndex.nlevels,test,inferred receiver,pandas/tests/strings/test_split_partition.py#L422,test_rsplit_to_multiindex_expand,access
+pandas.MultiIndex.nlevels,test,inferred receiver,pandas/tests/strings/test_split_partition.py#L430,test_rsplit_to_multiindex_expand_n,access
+pandas.MultiIndex.nlevels,test,inferred receiver,pandas/tests/strings/test_split_partition.py#L470,test_split_with_name_index,access
+pandas.MultiIndex.nlevels,test,inferred receiver,pandas/tests/strings/test_split_partition.py#L708,test_partition_index_with_name,access
 pandas.MultiIndex.nlevels,test,test name,pandas/tests/indexes/multi/test_integrity.py#L284,test_nlevels,name
 pandas.MultiIndex.notna,test,attribute spelling,pandas/tests/indexes/test_common.py#L443,test_sort_values_with_missing,attribute
 pandas.MultiIndex.putmask,test,inferred receiver,pandas/tests/indexes/multi/test_indexing.py#L173,TestPutmask.test_putmask_multiindex_other,access
@@ -89236,6 +89245,7 @@ pandas.api.interchange.DataFrame.get_column_by_name,test,inferred receiver,panda
 pandas.api.interchange.DataFrame.get_column_by_name,test,inferred receiver,pandas/tests/interchange/test_impl.py#L275,test_datetime,access
 pandas.api.interchange.DataFrame.get_column_by_name,test,inferred receiver,pandas/tests/interchange/test_impl.py#L290,test_categorical_to_numpy_dlpack,access
 pandas.api.interchange.DataFrame.get_column_by_name,test,inferred receiver,pandas/tests/interchange/test_impl.py#L34,test_categorical_dtype,access
+pandas.api.interchange.DataFrame.get_column_by_name,test,inferred receiver,pandas/tests/interchange/test_impl.py#L420,test_interchange_from_corrected_buffer_dtypes,access
 pandas.api.interchange.DataFrame.get_column_by_name,test,inferred receiver,pandas/tests/interchange/test_impl.py#L623,test_string_validity_buffer,access
 pandas.api.interchange.DataFrame.get_column_by_name,test,inferred receiver,pandas/tests/interchange/test_impl.py#L632,test_string_validity_buffer_no_missing,access
 pandas.api.interchange.DataFrame.get_column_by_name,test,inferred receiver,pandas/tests/interchange/test_impl.py#L691,test_buffer_dtype_categorical,access
@@ -101258,10 +101268,6 @@ pandas.api.typing.RollingGroupBy.window,test,test name,pandas/tests/window/test_
 pandas.api.typing.RollingGroupBy.window,test,test name,pandas/tests/window/test_win_type.py#L565,test_cmov_window_special,name
 pandas.api.typing.RollingGroupBy.window,test,test name,pandas/tests/window/test_win_type.py#L637,test_cmov_window_special_linear_range,name
 pandas.api.typing.RollingGroupBy.window,test,test name,pandas/tests/window/test_win_type.py#L661,test_weighted_var_big_window_no_segfault,name
-pandas.api.typing.SASReader.handles,test,inferred receiver,pandas/tests/io/sas/test_sas7bdat.py#L916,test_chunked_read_closes_the_file_it_rejects,access
-pandas.api.typing.SASReader.handles,test,inferred receiver,pandas/tests/io/sas/test_sas7bdat.py#L924,test_dropped_reader_closes_the_file,access
-pandas.api.typing.SASReader.read,test,inferred receiver,pandas/tests/io/sas/test_sas7bdat.py#L854,test_mix_page_row_count_larger_than_page_raises,access
-pandas.api.typing.SASReader.read,test,inferred receiver,pandas/tests/io/sas/test_sas7bdat.py#L914,test_chunked_read_closes_the_file_it_rejects,access
 pandas.api.typing.SeriesGroupBy,package,provider,pandas/core/groupby/groupby.py#L5873,get_groupby,call
 pandas.api.typing.SeriesGroupBy,package,provider,pandas/core/series.py#L2343,Series.groupby,call
 pandas.api.typing.SeriesGroupBy,test,test name,pandas/tests/groupby/methods/test_value_counts.py#L264,test_against_frame_and_seriesgroupby,name
@@ -127016,6 +127022,10 @@ pandas.io.clipboards.to_clipboard,package,imported,pandas/core/generic.py#L3259,
 pandas.io.common.IOHandles,package,imported,pandas/io/excel/_base.py#L1337,ExcelWriter.__init__,call
 pandas.io.common.IOHandles,package,imported,pandas/io/excel/_base.py#L572,BaseExcelReader.__init__,call
 pandas.io.common.IOHandles,package,imported,pandas/io/parquet.py#L185,_get_path_or_handle,call
+pandas.io.common.IOHandles.handle,package,inferred receiver,pandas/io/parquet.py#L168,_get_path_or_handle,access
+pandas.io.common.IOHandles.handle,test,inferred receiver,pandas/tests/io/json/test_readlines.py#L251,test_readjson_chunks_closes,access
+pandas.io.common.IOHandles.handle,test,inferred receiver,pandas/tests/io/sas/test_sas7bdat.py#L916,test_chunked_read_closes_the_file_it_rejects,access
+pandas.io.common.IOHandles.handle,test,inferred receiver,pandas/tests/io/sas/test_sas7bdat.py#L924,test_dropped_reader_closes_the_file,access
 pandas.io.common.check_parent_directory,package,imported,pandas/io/formats/format.py#L1077,_get_buffer,call
 pandas.io.common.check_parent_directory,package,imported,pandas/io/parquet.py#L177,_get_path_or_handle,call
 pandas.io.common.dedup_names,package,imported,pandas/io/json/_json.py#L1821,FrameParser._parse,call
@@ -128850,6 +128860,8 @@ pandas.io.sas.sas7bdat.SAS7BDATReader,test,imported,pandas/tests/io/sas/test_sas
 pandas.io.sas.sas7bdat.SAS7BDATReader,test,imported,pandas/tests/io/sas/test_sas7bdat.py#L158,test_encoding_default_deprecated_sas7bdatreader,call
 pandas.io.sas.sas7bdat.SAS7BDATReader,test,imported,pandas/tests/io/sas/test_sas7bdat.py#L176,test_encoding_default_deprecated_header_text_only,call
 pandas.io.sas.sas7bdat.SAS7BDATReader,test,imported,pandas/tests/io/sas/test_sas7bdat.py#L998,test_string_fast_path_matches_object_path,call
+pandas.io.sas.sas7bdat.SAS7BDATReader.handles,test,inferred receiver,pandas/tests/io/sas/test_sas7bdat.py#L916,test_chunked_read_closes_the_file_it_rejects,access
+pandas.io.sas.sas7bdat.SAS7BDATReader.handles,test,inferred receiver,pandas/tests/io/sas/test_sas7bdat.py#L924,test_dropped_reader_closes_the_file,access
 pandas.io.sas.sas7bdat.SAS7BDATReader.index,test,attribute spelling,pandas/tests/indexes/datetimes/methods/test_unique.py#L72,test_is_unique_monotonic,attribute
 pandas.io.sas.sas7bdat.SAS7BDATReader.index,test,attribute spelling,pandas/tests/indexes/interval/test_interval.py#L531,TestIntervalIndex.test_comparison,attribute
 pandas.io.sas.sas7bdat.SAS7BDATReader.index,test,attribute spelling,pandas/tests/indexes/multi/test_analytics.py#L273,test_categorical_multiindex_preserved_after_arithmetic,attribute
@@ -129012,6 +129024,8 @@ pandas.io.sas.sas7bdat.SAS7BDATReader.index,test,test name,pandas/tests/indexes/
 pandas.io.sas.sas7bdat.SAS7BDATReader.index,test,test name,pandas/tests/indexes/test_subclass.py#L24,test_insert_fallback_to_base_index,name
 pandas.io.sas.sas7bdat.SAS7BDATReader.index,test,test name,pandas/tests/indexes/timedeltas/test_setops.py#L151,TestTimedeltaIndex.test_zero_length_input_index,name
 pandas.io.sas.sas7bdat.SAS7BDATReader.read,package,inferred receiver,pandas/io/sas/sasreader.py#L214,read_sas,access
+pandas.io.sas.sas7bdat.SAS7BDATReader.read,test,inferred receiver,pandas/tests/io/sas/test_sas7bdat.py#L854,test_mix_page_row_count_larger_than_page_raises,access
+pandas.io.sas.sas7bdat.SAS7BDATReader.read,test,inferred receiver,pandas/tests/io/sas/test_sas7bdat.py#L914,test_chunked_read_closes_the_file_it_rejects,access
 pandas.io.sas.sas_constants.align_1_checker_value,package,qualified,pandas/io/sas/sas7bdat.py#L450,SAS7BDATReader._get_properties,access
 pandas.io.sas.sas_constants.align_1_length,package,qualified,pandas/io/sas/sas7bdat.py#L438,SAS7BDATReader._get_properties,access
 pandas.io.sas.sas_constants.align_1_offset,package,qualified,pandas/io/sas/sas7bdat.py#L438,SAS7BDATReader._get_properties,access

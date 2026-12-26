@@ -10,8 +10,8 @@ The map follows the [pandas 3.1 reference](https://pandas.pydata.org/pandas-docs
 
 | Topic | What to check |
 | --- | --- |
-| [Input and output](reference/io.md) | [CSV parsing](reference/io.md#read-csv), [missing tokens](interfaces/missing.md), [compression](interfaces/compression.md), spreadsheets, databases and columnar formats |
-| [General functions](reference/general_functions.md) | [Merges](reference/general_functions.md#merge), concatenation, reshaping, binning, conversions and hashing |
+| [Input and output](reference/io.md) | [CSV parsing](reference/io.md#read-csv), [missing tokens](interfaces/missing.md), [compression](interfaces/compression.md), [SAS readers](interfaces/results.md#section-pandas-read-sas), spreadsheets, databases and columnar formats |
+| [General functions](reference/general_functions.md) | [Merges](reference/general_functions.md#merge), [deferred columns](interfaces/deferred.md), concatenation, reshaping, binning, conversions and hashing |
 | [Series](reference/series.md) | Alignment, arithmetic, statistics, [string methods](objects/pandas/Series.str.md), categorical, temporal and nested data |
 | [DataFrame](reference/frame.md) | Construction, [selection and assignment](interfaces/indexing.md), reduction, reshaping, copying and serialization |
 | [Arrays, scalars and data types](reference/arrays.md) | [Dtype spellings](interfaces/dtypes.md), masks, storage, precision, [timestamps](reference/arrays.md#timestamp) and interval bounds |
@@ -41,6 +41,8 @@ python3 audit.py --signature 'df.groupby("k")["v"].sum()'
 python3 audit.py --choices pd.merge --parameter validate
 python3 audit.py 'pd.cut(values, 3, retbins=True)[1]'
 python3 audit.py --members Series.str
+python3 audit.py 'pd.col("name").str.title()'
+python3 audit.py --members 'pd.read_sas("items.xpt", iterator=True)'
 python3 audit.py --protocols pd.api.extensions.ExtensionArray
 python3 audit.py --tests pandas.tests.extension.base.BaseDtypeTests.test_name
 python3 audit.py 's.ewm(alpha=0.5).online().mean(update=batch)'

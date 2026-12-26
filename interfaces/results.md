@@ -4,7 +4,7 @@
 
 Check the return type before indexing it. Use the indicated options to obtain tuple fields and check yielded values separately from a final return.
 
-[DataFrame.align](#section-pandas-dataframe-align) · [DataFrame.items](#section-pandas-dataframe-items) · [DataFrame.iterrows](#section-pandas-dataframe-iterrows) · [DataFrame.rolling](#section-pandas-dataframe-rolling) · [HDFStore.walk](#section-pandas-hdfstore-walk) · [Index.factorize](#section-pandas-index-factorize) · [Index.get_indexer_non_unique](#section-pandas-index-get-indexer-non-unique) · [Index.join](#section-pandas-index-join) · [Index.reindex](#section-pandas-index-reindex) · [Index.sort_values](#section-pandas-index-sort-values) · [MultiIndex.get_loc_level](#section-pandas-multiindex-get-loc-level) · [MultiIndex.sortlevel](#section-pandas-multiindex-sortlevel) · [Series.align](#section-pandas-series-align) · [Series.divmod](#section-pandas-series-divmod) · [Series.dt.components](#section-pandas-series-dt-components) · [Series.dt.isocalendar](#section-pandas-series-dt-isocalendar) · [Series.factorize](#section-pandas-series-factorize) · [Series.rdivmod](#section-pandas-series-rdivmod) · [Series.rolling](#section-pandas-series-rolling) · [Series.sparse.to_coo](#section-pandas-series-sparse-to-coo) · [Timedelta.components](#section-pandas-timedelta-components) · [TimedeltaIndex.components](#section-pandas-timedeltaindex-components) · [Timestamp.isocalendar](#section-pandas-timestamp-isocalendar) · [api.extensions.ExtensionArray._explode](#section-pandas-api-extensions-extensionarray-explode) · [api.extensions.ExtensionArray._values_for_factorize](#section-pandas-api-extensions-extensionarray-values-for-factorize) · [api.extensions.ExtensionArray.factorize](#section-pandas-api-extensions-extensionarray-factorize) · [cut](#section-pandas-cut) · [factorize](#section-pandas-factorize) · [qcut](#section-pandas-qcut) · [read_csv](#section-pandas-read-csv) · [read_excel](#section-pandas-read-excel) · [read_fwf](#section-pandas-read-fwf) · [read_json](#section-pandas-read-json) · [read_sas](#section-pandas-read-sas) · [read_sql](#section-pandas-read-sql) · [read_sql_query](#section-pandas-read-sql-query) · [read_sql_table](#section-pandas-read-sql-table) · [read_stata](#section-pandas-read-stata) · [read_table](#section-pandas-read-table)
+[DataFrame.align](#section-pandas-dataframe-align) · [DataFrame.items](#section-pandas-dataframe-items) · [DataFrame.iterrows](#section-pandas-dataframe-iterrows) · [DataFrame.rolling](#section-pandas-dataframe-rolling) · [HDFStore.select](#section-pandas-hdfstore-select) · [HDFStore.select_as_multiple](#section-pandas-hdfstore-select-as-multiple) · [HDFStore.walk](#section-pandas-hdfstore-walk) · [Index.factorize](#section-pandas-index-factorize) · [Index.get_indexer_non_unique](#section-pandas-index-get-indexer-non-unique) · [Index.join](#section-pandas-index-join) · [Index.reindex](#section-pandas-index-reindex) · [Index.sort_values](#section-pandas-index-sort-values) · [MultiIndex.get_loc_level](#section-pandas-multiindex-get-loc-level) · [MultiIndex.sortlevel](#section-pandas-multiindex-sortlevel) · [Series.align](#section-pandas-series-align) · [Series.divmod](#section-pandas-series-divmod) · [Series.dt.components](#section-pandas-series-dt-components) · [Series.dt.isocalendar](#section-pandas-series-dt-isocalendar) · [Series.factorize](#section-pandas-series-factorize) · [Series.rdivmod](#section-pandas-series-rdivmod) · [Series.rolling](#section-pandas-series-rolling) · [Series.sparse.to_coo](#section-pandas-series-sparse-to-coo) · [Timedelta.components](#section-pandas-timedelta-components) · [TimedeltaIndex.components](#section-pandas-timedeltaindex-components) · [Timestamp.isocalendar](#section-pandas-timestamp-isocalendar) · [api.extensions.ExtensionArray._explode](#section-pandas-api-extensions-extensionarray-explode) · [api.extensions.ExtensionArray._values_for_factorize](#section-pandas-api-extensions-extensionarray-values-for-factorize) · [api.extensions.ExtensionArray.factorize](#section-pandas-api-extensions-extensionarray-factorize) · [cut](#section-pandas-cut) · [factorize](#section-pandas-factorize) · [io.sas.sas_xport.XportReader.fields](#section-pandas-io-sas-sas-xport-xportreader-fields) · [io.sas.sas_xport.XportReader.file_info](#section-pandas-io-sas-sas-xport-xportreader-file-info) · [io.sas.sas_xport.XportReader.member_info](#section-pandas-io-sas-sas-xport-xportreader-member-info) · [qcut](#section-pandas-qcut) · [read_csv](#section-pandas-read-csv) · [read_excel](#section-pandas-read-excel) · [read_fwf](#section-pandas-read-fwf) · [read_hdf](#section-pandas-read-hdf) · [read_json](#section-pandas-read-json) · [read_sas](#section-pandas-read-sas) · [read_sql](#section-pandas-read-sql) · [read_sql_query](#section-pandas-read-sql-query) · [read_sql_table](#section-pandas-read-sql-table) · [read_stata](#section-pandas-read-stata) · [read_table](#section-pandas-read-table)
 
 <a id="section-pandas-dataframe-align"></a>
 
@@ -32,6 +32,18 @@ Check the return type before indexing it. Use the indicated options to obtain tu
 ## [`pandas.DataFrame.rolling`](../reference/frame.md#dataframe-rolling)
 
 - [ ] <a id="dataframe-rolling-win-type"></a>`pandas.DataFrame.rolling(win_type=...)` Check the result type and the return on omission. Enumerate each window from its bounds. Check closure, centering, step, minimum observations and irregular timestamps. [`pandas.api.typing.Window`](../modules/pandas.api.typing.md#api-typing-window)
+
+<a id="section-pandas-hdfstore-select"></a>
+
+## [`pandas.HDFStore.select`](../reference/io.md#hdfstore-select)
+
+- [ ] <a id="hdfstore-select-chunksize"></a>`pandas.HDFStore.select(chunksize=...)` Check the result type and the return on omission. Apply the predicate to an in-memory copy and compare row coordinates, order, projected fields and missing entries. [`pandas.io.pytables.TableIterator`](../modules/pandas.io.pytables.md#io-pytables-tableiterator)
+
+<a id="section-pandas-hdfstore-select-as-multiple"></a>
+
+## [`pandas.HDFStore.select_as_multiple`](../reference/io.md#hdfstore-select-as-multiple)
+
+- [ ] <a id="hdfstore-select-as-multiple-chunksize"></a>`pandas.HDFStore.select_as_multiple(chunksize=...)` Check the result type and the return on omission. Apply the predicate to an in-memory copy and compare row coordinates, order, projected fields and missing entries. [`pandas.io.pytables.TableIterator`](../modules/pandas.io.pytables.md#io-pytables-tableiterator)
 
 <a id="section-pandas-hdfstore-walk"></a>
 
@@ -220,6 +232,50 @@ Check the return type before indexing it. Use the indicated options to obtain tu
 - [ ] <a id="factorize-0"></a>`pandas.factorize()[0]` Check `codes` against the input and the companion fields. Rebuild nonmissing values by taking the returned uniques at their codes. Verify the missing sentinel and ordering.
 - [ ] <a id="factorize-1"></a>`pandas.factorize()[1]` Check `uniques` against the input and the companion fields. Rebuild nonmissing values by taking the returned uniques at their codes. Verify the missing sentinel and ordering.
 
+<a id="section-pandas-io-sas-sas-xport-xportreader-fields"></a>
+
+## [`pandas.io.sas.sas_xport.XportReader.fields`](../objects/io.sas.sas_xport/XportReader.md#io-sas-sas-xport-xportreader-fields)
+
+- [ ] <a id="io-sas-sas-xport-xportreader-fields-key-ntype"></a>`pandas.io.sas.sas_xport.XportReader.fields[key]['ntype']` Compare the XPORT metadata field `ntype` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-fields-key-nhfun"></a>`pandas.io.sas.sas_xport.XportReader.fields[key]['nhfun']` Compare the XPORT metadata field `nhfun` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-fields-key-field-length"></a>`pandas.io.sas.sas_xport.XportReader.fields[key]['field_length']` Compare the XPORT metadata field `field_length` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-fields-key-nvar0"></a>`pandas.io.sas.sas_xport.XportReader.fields[key]['nvar0']` Compare the XPORT metadata field `nvar0` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-fields-key-name"></a>`pandas.io.sas.sas_xport.XportReader.fields[key]['name']` Compare the XPORT metadata field `name` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-fields-key-label"></a>`pandas.io.sas.sas_xport.XportReader.fields[key]['label']` Compare the XPORT metadata field `label` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-fields-key-nform"></a>`pandas.io.sas.sas_xport.XportReader.fields[key]['nform']` Compare the XPORT metadata field `nform` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-fields-key-nfl"></a>`pandas.io.sas.sas_xport.XportReader.fields[key]['nfl']` Compare the XPORT metadata field `nfl` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-fields-key-num-decimals"></a>`pandas.io.sas.sas_xport.XportReader.fields[key]['num_decimals']` Compare the XPORT metadata field `num_decimals` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-fields-key-nfj"></a>`pandas.io.sas.sas_xport.XportReader.fields[key]['nfj']` Compare the XPORT metadata field `nfj` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-fields-key-nfill"></a>`pandas.io.sas.sas_xport.XportReader.fields[key]['nfill']` Compare the XPORT metadata field `nfill` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-fields-key-niform"></a>`pandas.io.sas.sas_xport.XportReader.fields[key]['niform']` Compare the XPORT metadata field `niform` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-fields-key-nifl"></a>`pandas.io.sas.sas_xport.XportReader.fields[key]['nifl']` Compare the XPORT metadata field `nifl` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-fields-key-nifd"></a>`pandas.io.sas.sas_xport.XportReader.fields[key]['nifd']` Compare the XPORT metadata field `nifd` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-fields-key-npos"></a>`pandas.io.sas.sas_xport.XportReader.fields[key]['npos']` Compare the XPORT metadata field `npos` with the input record. Check padding, decoding and missing values.
+
+<a id="section-pandas-io-sas-sas-xport-xportreader-file-info"></a>
+
+## [`pandas.io.sas.sas_xport.XportReader.file_info`](../objects/io.sas.sas_xport/XportReader.md#io-sas-sas-xport-xportreader-file-info)
+
+- [ ] <a id="io-sas-sas-xport-xportreader-file-info-prefix"></a>`pandas.io.sas.sas_xport.XportReader.file_info['prefix']` Compare the XPORT metadata field `prefix` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-file-info-version"></a>`pandas.io.sas.sas_xport.XportReader.file_info['version']` Compare the XPORT metadata field `version` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-file-info-os"></a>`pandas.io.sas.sas_xport.XportReader.file_info['OS']` Compare the XPORT metadata field `OS` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-file-info-created"></a>`pandas.io.sas.sas_xport.XportReader.file_info['created']` Compare the XPORT metadata field `created` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-file-info-modified"></a>`pandas.io.sas.sas_xport.XportReader.file_info['modified']` Compare the XPORT metadata field `modified` with the input record. Check padding, decoding and missing values.
+
+<a id="section-pandas-io-sas-sas-xport-xportreader-member-info"></a>
+
+## [`pandas.io.sas.sas_xport.XportReader.member_info`](../objects/io.sas.sas_xport/XportReader.md#io-sas-sas-xport-xportreader-member-info)
+
+- [ ] <a id="io-sas-sas-xport-xportreader-member-info-prefix"></a>`pandas.io.sas.sas_xport.XportReader.member_info['prefix']` Compare the XPORT metadata field `prefix` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-member-info-set-name"></a>`pandas.io.sas.sas_xport.XportReader.member_info['set_name']` Compare the XPORT metadata field `set_name` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-member-info-sasdata"></a>`pandas.io.sas.sas_xport.XportReader.member_info['sasdata']` Compare the XPORT metadata field `sasdata` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-member-info-version"></a>`pandas.io.sas.sas_xport.XportReader.member_info['version']` Compare the XPORT metadata field `version` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-member-info-os"></a>`pandas.io.sas.sas_xport.XportReader.member_info['OS']` Compare the XPORT metadata field `OS` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-member-info-created"></a>`pandas.io.sas.sas_xport.XportReader.member_info['created']` Compare the XPORT metadata field `created` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-member-info-modified"></a>`pandas.io.sas.sas_xport.XportReader.member_info['modified']` Compare the XPORT metadata field `modified` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-member-info-label"></a>`pandas.io.sas.sas_xport.XportReader.member_info['label']` Compare the XPORT metadata field `label` with the input record. Check padding, decoding and missing values.
+- [ ] <a id="io-sas-sas-xport-xportreader-member-info-type"></a>`pandas.io.sas.sas_xport.XportReader.member_info['type']` Compare the XPORT metadata field `type` with the input record. Check padding, decoding and missing values.
+
 <a id="section-pandas-qcut"></a>
 
 ## [`pandas.qcut`](../reference/general_functions.md#qcut)
@@ -245,6 +301,12 @@ Check the return type before indexing it. Use the indicated options to obtain tu
 
 - [ ] <a id="read-fwf-chunksize"></a>`pandas.read_fwf(chunksize=...)` Check the result type and the return on omission. Place adjacent fields at their exact character boundaries. Compare explicit widths, inferred columns and short final rows. [`pandas.io.parsers.TextFileReader`](../reference/io.md#io-parsers-textfilereader)
 
+<a id="section-pandas-read-hdf"></a>
+
+## [`pandas.read_hdf`](../reference/io.md#read-hdf)
+
+- [ ] <a id="read-hdf-chunksize"></a>`pandas.read_hdf(chunksize=...)` Check the result type and the return on omission. Compare fixed and table layouts, key selection, filters, compression and index metadata on a local store. [`pandas.io.pytables.TableIterator`](../modules/pandas.io.pytables.md#io-pytables-tableiterator)
+
 <a id="section-pandas-read-json"></a>
 
 ## [`pandas.read_json`](../reference/io.md#read-json)
@@ -256,6 +318,10 @@ Check the return type before indexing it. Use the indicated options to obtain tu
 ## [`pandas.read_sas`](../reference/io.md#read-sas)
 
 - [ ] <a id="read-sas-chunksize"></a>`pandas.read_sas(chunksize=...)` Check the result type and the return on omission. Compare character decoding, date offsets, user-defined missing values and chunk offsets with the source records. [`pandas.api.typing.SASReader`](../modules/pandas.api.typing.md#api-typing-sasreader)
+- [ ] <a id="read-sas-format-sas7bdat-iterator-true"></a>`pandas.read_sas(format='sas7bdat', iterator=True)` Compare the reader returned by an explicit format with filename inference. Check chunk boundaries, the final partial read and closure on early exit. [`pandas.io.sas.sas7bdat.SAS7BDATReader`](../modules/pandas.io.sas.sas7bdat.md#io-sas-sas7bdat-sas7bdatreader)
+- [ ] <a id="read-sas-format-sas7bdat-chunksize"></a>`pandas.read_sas(format='sas7bdat', chunksize=...)` Compare the reader returned by an explicit format with filename inference. Check chunk boundaries, the final partial read and closure on early exit. [`pandas.io.sas.sas7bdat.SAS7BDATReader`](../modules/pandas.io.sas.sas7bdat.md#io-sas-sas7bdat-sas7bdatreader)
+- [ ] <a id="read-sas-format-xport-iterator-true"></a>`pandas.read_sas(format='xport', iterator=True)` Compare the reader returned by an explicit format with filename inference. Check chunk boundaries, the final partial read and closure on early exit. [`pandas.io.sas.sas_xport.XportReader`](../modules/pandas.io.sas.sas_xport.md#io-sas-sas-xport-xportreader)
+- [ ] <a id="read-sas-format-xport-chunksize"></a>`pandas.read_sas(format='xport', chunksize=...)` Compare the reader returned by an explicit format with filename inference. Check chunk boundaries, the final partial read and closure on early exit. [`pandas.io.sas.sas_xport.XportReader`](../modules/pandas.io.sas.sas_xport.md#io-sas-sas-xport-xportreader)
 
 <a id="section-pandas-read-sql"></a>
 

@@ -10247,6 +10247,8 @@ pandas.io.pytables.TableIterator,auto_close,True,"annotation, boolean default",p
 pandas.io.pytables.TableIterator,chunksize,None,annotation,
 pandas.io.pytables.TableIterator,iterator,False,"annotation, boolean default",pandas.io.pytables.TableIterator(iterator=False)
 pandas.io.pytables.TableIterator,iterator,True,"annotation, boolean default",pandas.io.pytables.TableIterator(iterator=True)
+pandas.io.pytables.TableIterator.get_result,coordinates,False,"annotation, boolean default",pandas.io.pytables.TableIterator.get_result(coordinates=False)
+pandas.io.pytables.TableIterator.get_result,coordinates,True,"annotation, boolean default",pandas.io.pytables.TableIterator.get_result(coordinates=True)
 pandas.io.pytables.Term,queryables,None,annotation,
 pandas.io.pytables.TimedeltaIndex,copy,False,annotation,pandas.io.pytables.TimedeltaIndex(copy=False)
 pandas.io.pytables.TimedeltaIndex,copy,None,annotation,pandas.io.pytables.TimedeltaIndex(copy=None)

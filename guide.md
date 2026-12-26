@@ -22,11 +22,18 @@ python3 audit.py --returns pd.merge
 python3 audit.py --source pd.merge
 python3 audit.py --examples pd.merge
 python3 audit.py --definitions _MergeOperation --limit 8
+python3 audit.py --signature 'pd.col("value").sum()'
+python3 audit.py --members 'pd.col("name").str'
+python3 audit.py --members 'pd.read_json(source, lines=True, chunksize=32)'
+python3 audit.py 'pd.read_sas("items.sas7bdat", iterator=True).columns[0].label'
+python3 audit.py "df.__dataframe__().get_column(0).get_buffers()['data'][1][0].name"
 ```
 
 The lookup parses syntax without executing it. It recognizes `pd`, `df`, `s`, `idx`, `mi`, `ts`, `gb`, `styler` and `store`. A short ambiguous name needs an owner such as `Series.mean`. Result inference uses [producer hints](interfaces/producers.csv). For example, a scalar selection on a frame usually produces a Series, but duplicate columns can change the result. Specify the full receiver when a hint does not match the input.
 
-A call with several options opens a matching individual selector, usually the first matching literal. Inspect `--contracts` on the owner for the other branches. For calls that take `**kwargs`, the [provider table](interfaces/forwarded.csv) distinguishes accepted arguments by branch, including time-based grouping and the default plotting backend. The spelling `(...)` in the [result checklist](interfaces/results.md) omits unrelated arguments. A value displayed as `...` denotes a callable or an argument supplied by the caller. Check [trials](interfaces/trials.csv) for the fixture and observed output.
+For [deferred columns](interfaces/deferred.md), compare the provider signatures with the object that the column label selects. The same expression can use `Series.sum` for a unique label and `DataFrame.sum` for a repeated one. The [provider table](interfaces/deferred.csv) links each expression to its binding and receiver.
+
+A reader call with `iterator=True` or a chunk size opens its [streaming contract](interfaces/conditions.csv). For SAS, an explicit format takes priority over the file name. When the format cannot be inferred, `--members` includes XPORT and SAS7BDAT members. Other calls usually open the first matching argument value. Inspect `--contracts` on the owner for the other branches. For calls that take `**kwargs`, the [provider table](interfaces/forwarded.csv) distinguishes accepted arguments by branch, including time-based grouping and the default plotting backend. The spelling `(...)` in the [result checklist](interfaces/results.md) omits unrelated arguments. A value displayed as `...` denotes a callable or an argument supplied by the caller. Check [trials](interfaces/trials.csv) for the fixture and observed output.
 
 | Lookup | Evidence |
 | --- | --- |

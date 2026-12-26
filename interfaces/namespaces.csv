@@ -464,7 +464,7 @@ pandas.io.common,Hashable,class,exposed,dir,collections.abc.Hashable
 pandas.io.common,IO,class,exposed,dir,typing.IO
 pandas.io.common,IOArgs,class,exposed,dir,pandas.io.common.IOArgs
 pandas.io.common,IOBase,class,exposed,dir,io.IOBase
-pandas.io.common,IOHandles,class,exposed,dir,pandas.io.common.IOHandles
+pandas.io.common,IOHandles,class,observed,dir,pandas.io.common.IOHandles
 pandas.io.common,Literal,data,exposed,dir,typing._TypedCacheSpecialForm
 pandas.io.common,Mapping,class,exposed,dir,collections.abc.Mapping
 pandas.io.common,Path,class,exposed,dir,pathlib.Path
@@ -1166,7 +1166,7 @@ pandas.io.pytables,Series,class,exposed,dir,pandas.Series
 pandas.io.pytables,SeriesFixed,class,exposed,dir,pandas.io.pytables.SeriesFixed
 pandas.io.pytables,StringDtype,class,exposed,dir,pandas.StringDtype
 pandas.io.pytables,Table,class,exposed,dir,pandas.io.pytables.Table
-pandas.io.pytables,TableIterator,class,exposed,dir,pandas.io.pytables.TableIterator
+pandas.io.pytables,TableIterator,class,observed,dir,pandas.io.pytables.TableIterator
 pandas.io.pytables,Term,class,exposed,dir,pandas.core.computation.pytables.PyTablesExpr
 pandas.io.pytables,TimedeltaIndex,class,exposed,dir,pandas.TimedeltaIndex
 pandas.io.pytables,TypeAlias,data,exposed,dir,typing._SpecialForm

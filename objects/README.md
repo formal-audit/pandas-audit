@@ -4,7 +4,7 @@
 
 Use the class or accessor page to review inherited members, special methods and extension hooks. See [constructed instances](../interfaces/instances.csv) and [member resolution](../interfaces/members.csv) for the discovery evidence.
 
-[pandas](#section-pandas) · [api.executors](#section-pandas-api-executors) · [api.extensions](#section-pandas-api-extensions) · [api.indexers](#section-pandas-api-indexers) · [api.interchange](#section-pandas-api-interchange) · [api.types](#section-pandas-api-types) · [api.typing](#section-pandas-api-typing) · [Compatibility](#section-compatibility) · [api.typing.aliases](#section-pandas-api-typing-aliases) · [arrays](#section-pandas-arrays) · [errors](#section-pandas-errors) · [io.api](#section-pandas-io-api) · [io.excel](#section-pandas-io-excel) · [io.formats.style](#section-pandas-io-formats-style) · [io.parsers](#section-pandas-io-parsers) · [io.parsers.readers](#section-pandas-io-parsers-readers) · [io.sas.sas7bdat](#section-pandas-io-sas-sas7bdat) · [io.sas.sas_xport](#section-pandas-io-sas-sas-xport) · [io.sql](#section-pandas-io-sql) · [io.stata](#section-pandas-io-stata) · [offsets](#section-pandas-offsets) · [plotting](#section-pandas-plotting) · [tests.extension.base](#section-pandas-tests-extension-base) · [tseries.api.offsets](#section-pandas-tseries-api-offsets) · [tseries.frequencies](#section-pandas-tseries-frequencies) · [tseries.holiday](#section-pandas-tseries-holiday) · [tseries.offsets](#section-pandas-tseries-offsets) · [util.version](#section-pandas-util-version)
+[pandas](#section-pandas) · [api.executors](#section-pandas-api-executors) · [api.extensions](#section-pandas-api-extensions) · [api.indexers](#section-pandas-api-indexers) · [api.interchange](#section-pandas-api-interchange) · [api.types](#section-pandas-api-types) · [api.typing](#section-pandas-api-typing) · [Compatibility](#section-compatibility) · [api.typing.aliases](#section-pandas-api-typing-aliases) · [arrays](#section-pandas-arrays) · [errors](#section-pandas-errors) · [io.api](#section-pandas-io-api) · [io.common](#section-pandas-io-common) · [io.excel](#section-pandas-io-excel) · [io.formats.style](#section-pandas-io-formats-style) · [io.parsers](#section-pandas-io-parsers) · [io.parsers.readers](#section-pandas-io-parsers-readers) · [io.pytables](#section-pandas-io-pytables) · [io.sas.sas7bdat](#section-pandas-io-sas-sas7bdat) · [io.sas.sas_xport](#section-pandas-io-sas-sas-xport) · [io.sql](#section-pandas-io-sql) · [io.stata](#section-pandas-io-stata) · [offsets](#section-pandas-offsets) · [plotting](#section-pandas-plotting) · [tests.extension.base](#section-pandas-tests-extension-base) · [tseries.api.offsets](#section-pandas-tseries-api-offsets) · [tseries.frequencies](#section-pandas-tseries-frequencies) · [tseries.holiday](#section-pandas-tseries-holiday) · [tseries.offsets](#section-pandas-tseries-offsets) · [util.version](#section-pandas-util-version)
 
 <a id="section-pandas"></a>
 
@@ -229,6 +229,12 @@ Use the class or accessor page to review inherited members, special methods and 
 - [`pandas.io.api.ExcelWriter`](io.api/ExcelWriter.md) · [Owner](../modules/pandas.io.api.md#io-api-excelwriter)
 - [`pandas.io.api.HDFStore`](io.api/HDFStore.md) · [Owner](../modules/pandas.io.api.md#io-api-hdfstore)
 
+<a id="section-pandas-io-common"></a>
+
+## pandas.io.common
+
+- [`pandas.io.common.IOHandles`](io.common/IOHandles.md) · [Owner](../modules/pandas.io.common.md#io-common-iohandles)
+
 <a id="section-pandas-io-excel"></a>
 
 ## pandas.io.excel
@@ -253,6 +259,12 @@ Use the class or accessor page to review inherited members, special methods and 
 ## pandas.io.parsers.readers
 
 - [`pandas.io.parsers.readers.TextFileReader`](io.parsers.readers/TextFileReader.md) · [Owner](../modules/pandas.io.parsers.readers.md#io-parsers-readers-textfilereader)
+
+<a id="section-pandas-io-pytables"></a>
+
+## pandas.io.pytables
+
+- [`pandas.io.pytables.TableIterator`](io.pytables/TableIterator.md) · [Owner](../modules/pandas.io.pytables.md#io-pytables-tableiterator)
 
 <a id="section-pandas-io-sas-sas7bdat"></a>
 

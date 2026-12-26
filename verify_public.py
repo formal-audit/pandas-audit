@@ -26,6 +26,65 @@ def discover():
         yield name, file
 
 
+def interchange_paths():
+    """Follow the column and buffer results independently of protocol declarations."""
+    from enum import Enum
+
+    import pandas as pd
+
+    df = pd.DataFrame(
+        {
+            "text": pd.Series(["a", None, "é"], dtype="string[python]"),
+            "label": pd.Categorical(["a", "b", None]),
+            "number": pd.Series([1, None, 3], dtype="Int64"),
+        }
+    )
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", pd.errors.Pandas4Warning)
+        frame = df.__dataframe__()
+
+    def fields(name, values):
+        for i, value in enumerate(values):
+            field = f"{name}[{i}]"
+            yield field
+            if isinstance(value, Enum):
+                yield field + ".name"
+                yield field + ".value"
+
+    prefix = "pandas.api.interchange.DataFrame"
+    column = prefix + ".get_column()"
+    for key in frame.metadata:
+        yield f"{prefix}.metadata[{key!r}]"
+    for obj in frame.get_columns():
+        for attr in dir(obj):
+            if not attr.startswith("_"):
+                yield column + "." + attr
+        for key in obj.metadata:
+            yield f"{column}.metadata[{key!r}]"
+        yield from fields(column + ".dtype", obj.dtype)
+        yield from fields(column + ".describe_null", obj.describe_null)
+        if obj.dtype[0].name == "CATEGORICAL":
+            for key in obj.describe_categorical:
+                yield f"{column}.describe_categorical[{key!r}]"
+        for key, pair in obj.get_buffers().items():
+            base = f"{column}.get_buffers()[{key!r}]"
+            yield base
+            if pair is None:
+                continue
+            yield from fields(base, pair)
+            buffer, dtype = pair
+            yield from fields(base + "[1]", dtype)
+            for attr in dir(buffer):
+                if not attr.startswith("_") or attr in {
+                    "__dlpack__",
+                    "__dlpack_device__",
+                }:
+                    yield base + "[0]." + attr
+            yield from fields(
+                base + "[0].__dlpack_device__()", buffer.__dlpack_device__()
+            )
+
+
 def check_public(root=ROOT, minimal=False):
     import pandas as pd
 
@@ -200,6 +259,46 @@ def check_public(root=ROOT, minimal=False):
         ("pandas.plotting.plot_params", pd.plotting.plot_params),
     ]:
         owners[name] = type(obj)
+    conditions = {
+        row["contract"]: row["target"]
+        for row in read(root / "interfaces/conditions.csv")
+    }
+    for owner, obj, prefix in (
+        ("pandas", pd, "read_"),
+        ("pandas.HDFStore", pd.HDFStore, "select"),
+    ):
+        for name in dir(obj):
+            if not name.startswith(prefix):
+                continue
+            method = getattr(obj, name)
+            if not callable(method):
+                continue
+            parameters = inspect.signature(method).parameters
+            for param, value in (("chunksize", "..."), ("iterator", "True")):
+                if param in parameters:
+                    path = f"{owner}.{name}({param}={value})"
+                    require(path)
+                    if path not in conditions:
+                        failures.add("missing reader type " + path)
+                    else:
+                        require(conditions[path])
+    interchange = set(interchange_paths())
+    for path in interchange:
+        require(path)
+    equal(
+        "interchange fields",
+        interchange,
+        (row["contract"] for row in read(root / "interfaces/interchange.csv")),
+    )
+    expression = pd.col("column")
+    if expression.case_when.__func__ is not pd.api.typing.Expression.case_when:
+        failures.add("expression case_when binding")
+    require("pandas.qcut(x=Expression)")
+    if not isinstance(pd.qcut(expression, 2), pd.api.typing.Expression):
+        failures.add("deferred qcut")
+    deferred = {
+        (r["contract"], r["provider"]) for r in read(root / "interfaces/deferred.csv")
+    }
     excluded_accessors = set()
     for name, cls in owners.items():
         if inspect.getattr_static(cls, "__hash__", True) is None and any(
@@ -224,6 +323,20 @@ def check_public(root=ROOT, minimal=False):
                 and cls not in {pd.Index, pd.CategoricalIndex}
             )
             require(name + "." + leaf, strict)
+            if name.split(".")[1] in {"Series", "DataFrame"}:
+                path = (name + "." + leaf).split(".", 2)[2]
+                expr = expression
+                for token in path.split("."):
+                    expr = getattr(expr, token)
+                full = "pandas.api.typing.Expression." + path
+                require(full)
+                if (full, name + "." + leaf) not in deferred:
+                    failures.add("missing column provider " + name + "." + leaf)
+                if (
+                    not isinstance(expr, pd.api.typing.Expression)
+                    and leaf != "case_when"
+                ):
+                    failures.add("column lookup " + full)
             if (
                 not strict
                 and index.api.get(name + "." + leaf, {}).get("scope") not in PUBLIC
@@ -280,6 +393,28 @@ def check_public(root=ROOT, minimal=False):
         from examples.results import results
 
         with instances() as samples:
+            for fmt, cls in (
+                ("sas7bdat", "pandas.io.sas.sas7bdat.SAS7BDATReader"),
+                ("xport", "pandas.io.sas.sas_xport.XportReader"),
+            ):
+                reader = type(samples[cls])
+                for form in ("iterator=True", "chunksize=..."):
+                    path = f"pandas.read_sas(format={fmt!r}, {form})"
+                    require(path)
+                    if (
+                        conditions.get(path)
+                        != reader.__module__ + "." + reader.__name__
+                    ):
+                        failures.add("SAS reader type " + path)
+            name = "pandas.io.sas.sas_xport.XportReader"
+            reader = samples[name]
+            for prop, value in (
+                ("fields[key]", reader.fields[0]),
+                ("file_info", reader.file_info),
+                ("member_info", reader.member_info),
+            ):
+                for field in value:
+                    require(f"{name}.{prop}[{field!r}]")
             for name, leaf in sorted(excluded_accessors):
                 obj = samples.get(name)
                 if obj is None or not len(obj):

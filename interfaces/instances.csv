@@ -87,8 +87,11 @@ pandas.arrays.PeriodArray,pandas.arrays.PeriodArray,instance,examples/objects.py
 pandas.arrays.SparseArray,pandas.arrays.SparseArray,instance,examples/objects.py
 pandas.arrays.StringArray,pandas.arrays.StringArray,instance,examples/objects.py
 pandas.arrays.TimedeltaArray,pandas.arrays.TimedeltaArray,instance,examples/objects.py
+pandas.io.common.IOHandles,pandas.io.common.IOHandles,instance,examples/objects.py
 pandas.io.formats.style.Styler,pandas.io.formats.style.Styler,instance,examples/objects.py
 pandas.io.parsers.TextFileReader,pandas.io.parsers.readers.TextFileReader,instance,examples/objects.py
+pandas.io.pytables.TableIterator,pandas.io.pytables.TableIterator,instance,examples/objects.py
+pandas.io.sas.sas7bdat.SAS7BDATReader,pandas.io.sas.sas7bdat.SAS7BDATReader,instance,examples/objects.py
 pandas.io.sas.sas_xport.XportReader,pandas.io.sas.sas_xport.XportReader,instance,examples/objects.py
 pandas.io.sql.SQLTable,pandas.io.sql.SQLiteTable,instance,examples/objects.py
 pandas.io.stata.StataWriter,pandas.io.stata.StataWriter,instance,examples/objects.py

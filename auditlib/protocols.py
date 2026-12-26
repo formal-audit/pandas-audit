@@ -2,9 +2,11 @@
 
 from __future__ import annotations
 
+import enum
+import inspect
 import warnings
 
-from .model import DOCS
+from .model import DOCS, clean
 from .routes import T
 from .surface import qualified
 
@@ -18,7 +20,12 @@ def interchange(c):
     column = owner + "()"
     with warnings.catch_warnings(record=True) as notices:
         warnings.simplefilter("always")
-        df = pd.DataFrame({"v": [2, 3], "c": pd.Categorical(["a", "b"])})
+        df = pd.DataFrame(
+            {
+                "v": pd.Series(["text", None], dtype="string[python]"),
+                "c": pd.Categorical(["a", "b"]),
+            }
+        )
         actual = df.__dataframe__()
         sample = actual.get_column(0)
         buffers = sample.get_buffers()
@@ -43,60 +50,217 @@ def interchange(c):
     }
 
     def register(cls, obj, leaf, expr, section):
-        name = qualified(cls) + "." + leaf
-        target = qualified(type(obj)) + "." + leaf
-        src = c.info["index"].defs.get(target) or c.info["index"].defs[name]
-        rows.append((owner, expr, name, target, notes, src))
-        c.target(
+        descriptor = inspect.getattr_static(type(obj), leaf)
+        signature = (
+            clean(inspect.signature(descriptor))
+            if inspect.isroutine(descriptor)
+            else ""
+        )
+        emit(
+            cls,
+            obj,
+            leaf,
             expr,
-            owner,
             "protocol member",
-            "interchange",
             section,
             fields[leaf],
+            signature=signature,
+        )
+
+    def emit(
+        cls,
+        obj,
+        leaf,
+        expr,
+        kind,
+        section,
+        question,
+        *,
+        value="",
+        signature="",
+        target="",
+    ):
+        name = qualified(cls) + "." + leaf
+        provider = qualified(type(obj)) + "." + leaf
+        src = c.info["index"].defs.get(provider) or c.info["index"].defs[name]
+        origin = prefix + ".metadata" if cls is protocol.DataFrame else owner
+        rows.append((origin, expr, name, provider, signature, notes, src))
+        c.target(
+            expr,
+            origin,
+            kind,
+            "interchange",
+            section,
+            question,
             scope="protocol",
             source=src,
             evidence="interchange protocol",
+            value=value,
+            target=target,
         )
 
+    def positions(cls, obj, leaf, expr, values, section, labels):
+        for i, (value, (label, question)) in enumerate(
+            zip(values, labels, strict=True)
+        ):
+            field = f"{expr}[{i}]"
+            emit(cls, obj, leaf, field, "tuple field", section, question, value=label)
+            if isinstance(value, enum.IntEnum):
+                for attr in ("name", "value"):
+                    emit(
+                        cls,
+                        obj,
+                        leaf,
+                        field + "." + attr,
+                        "enum field",
+                        section,
+                        f"Compare the {attr} of the {label} with its protocol definition and the observed storage.",
+                        value=attr,
+                    )
+
+    dtype_fields = [
+        (
+            "kind",
+            "Compare the logical kind with the physical buffer kind. Check whether a categorical or text column uses integer codes or bytes.",
+        ),
+        (
+            "bit width",
+            "Check the bit width against element storage and the byte length of the buffer. Include nullable and packed data.",
+        ),
+        (
+            "format",
+            "Compare the format string with the dtype and any time unit or timezone information.",
+        ),
+        (
+            "byte order",
+            "Check the byte order against the underlying array. Distinguish native order from a format without endianness.",
+        ),
+    ]
     for leaf in sorted(protocol.Column.__abstractmethods__):
         register(protocol.Column, sample, leaf, column + "." + leaf, "Columns")
-    for key in sorted(buffers):
-        expr = f"{column}.get_buffers()[{key!r}]"
-        c.target(
-            expr,
-            owner,
-            "buffer",
-            "interchange",
+    for cls, obj, path in [
+        (protocol.DataFrame, actual, prefix),
+        (protocol.Column, sample, column),
+    ]:
+        for key in sorted(obj.metadata):
+            emit(
+                cls,
+                obj,
+                "metadata",
+                f"{path}.metadata[{key!r}]",
+                "metadata field",
+                "Index metadata",
+                "Compare the index with the input labels and names. Repeat after slicing, column selection and chunking.",
+                value=key,
+                target="pandas.Index"
+                if isinstance(obj.metadata[key], pd.Index)
+                else "",
+            )
+    positions(
+        protocol.Column,
+        sample,
+        "dtype",
+        column + ".dtype",
+        sample.dtype,
+        "Column dtype",
+        dtype_fields,
+    )
+    positions(
+        protocol.Column,
+        sample,
+        "describe_null",
+        column + ".describe_null",
+        sample.describe_null,
+        "Null representation",
+        [
+            (
+                "null convention",
+                "Identify the mask or sentinel convention before interpreting any validity buffer.",
+            ),
+            (
+                "null value",
+                "Compare the marker with the mask polarity or sentinel. Check the value when the column cannot contain missing entries.",
+            ),
+        ],
+    )
+
+    def buffer_field(path, kind, question, value):
+        emit(
+            protocol.Column,
+            sample,
+            "get_buffers",
+            path,
+            kind,
             "Column buffers",
+            question,
+            value=value,
+        )
+
+    for key, (buffer, dtype) in sorted(buffers.items()):
+        expr = f"{column}.get_buffers()[{key!r}]"
+        buffer_field(
+            expr,
+            "buffer",
             "Check when the buffer can be absent. Compare dtype, alignment, byte order and length against the column metadata.",
-            scope="protocol",
-            value=key,
-            evidence="buffer mapping",
+            key,
+        )
+        buffer_field(
+            expr + "[0]",
+            "tuple field",
+            "Check the storage object and its lifetime when the buffer is present. Compare its size with the dtype and row count.",
+            "buffer",
+        )
+        buffer_field(
+            expr + "[1]",
+            "tuple field",
+            "Compare the physical dtype with the declared column dtype. Include nullable text and dictionary codes.",
+            "dtype",
+        )
+        positions(
+            protocol.Column,
+            sample,
+            "get_buffers",
+            expr + "[1]",
+            dtype,
+            "Buffer dtype",
+            dtype_fields,
         )
         for leaf in sorted(protocol.Buffer.__abstractmethods__):
             register(
-                protocol.Buffer,
-                buffers["data"][0],
-                leaf,
-                expr + "[0]." + leaf,
-                "Buffer methods",
+                protocol.Buffer, buffer, leaf, expr + "[0]." + leaf, "Buffer methods"
             )
+        positions(
+            protocol.Buffer,
+            buffer,
+            "__dlpack_device__",
+            expr + "[0].__dlpack_device__()",
+            buffer.__dlpack_device__(),
+            "Buffer device",
+            [
+                (
+                    "device type",
+                    "Compare device enumeration and actual buffer location with a consumer's device support.",
+                ),
+                (
+                    "device identifier",
+                    "Check the device identifier against the producer, including an absent identifier for host memory.",
+                ),
+            ],
+        )
     for key in sorted(categorical):
-        c.target(
+        emit(
+            protocol.Column,
+            sample,
+            "describe_categorical",
             f"{column}.describe_categorical[{key!r}]",
-            owner,
             "categorical field",
-            "interchange",
             "Categorical metadata",
             fields["describe_categorical"],
-            scope="protocol",
             value=key,
-            evidence="categorical mapping",
         )
     c.csv(
         "interfaces/interchange.csv",
-        "symbol contract protocol provider warning source",
+        "symbol contract protocol provider signature warning source",
         rows,
     )
 

@@ -1115,6 +1115,12 @@ Test a deterministic callable with recorded inputs, then a callable that raises.
 - [ ] <a id="io-parsers-read-table-skiprows"></a>`pandas.io.parsers.read_table(skiprows=...)` Record whether the callback sees labels, positions or values. Check repeated keys, missing input and alignment.
 - [ ] <a id="io-parsers-read-table-usecols"></a>`pandas.io.parsers.read_table(usecols=...)` Record whether the callback sees labels, positions or values. Check repeated keys, missing input and alignment.
 
+<a id="section-pandas-io-pytables-tableiterator"></a>
+
+## [`pandas.io.pytables.TableIterator`](../modules/pandas.io.pytables.md#io-pytables-tableiterator)
+
+- [ ] <a id="io-pytables-tableiterator-func"></a>`pandas.io.pytables.TableIterator(func=...)` Trace the objects passed to the callback. Check scalar, labeled and ragged returns and exception propagation.
+
 <a id="section-pandas-io-sql-sqltable-insert"></a>
 
 ## [`pandas.io.sql.SQLTable.insert`](../objects/io.sql/SQLTable.md#io-sql-sqltable-insert)

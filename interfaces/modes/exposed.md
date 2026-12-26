@@ -50,13 +50,6 @@ Each item isolates a parameter. Evidence can come from the manual, a type declar
 - [ ] <a id="io-common-ioargs-should-close-false"></a>`pandas.io.common.IOArgs(should_close=False)` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. annotation, boolean default
 - [ ] <a id="io-common-ioargs-should-close-true"></a>`pandas.io.common.IOArgs(should_close=True)` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. annotation, boolean default
 
-<a id="section-pandas-io-common-iohandles"></a>
-
-## [`pandas.io.common.IOHandles`](../../modules/pandas.io.common.md#io-common-iohandles)
-
-- [ ] <a id="io-common-iohandles-is-wrapped-false"></a>`pandas.io.common.IOHandles(is_wrapped=False)` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. annotation, boolean default
-- [ ] <a id="io-common-iohandles-is-wrapped-true"></a>`pandas.io.common.IOHandles(is_wrapped=True)` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. annotation, boolean default
-
 <a id="section-pandas-io-common-textiowrapper"></a>
 
 ## [`pandas.io.common.TextIOWrapper`](../../modules/pandas.io.common.md#io-common-textiowrapper)
@@ -1845,15 +1838,6 @@ Each item isolates a parameter. Evidence can come from the manual, a type declar
 - [ ] <a id="io-pytables-series-copy-false"></a>`pandas.io.pytables.Series(copy=False)` Mutate each result and source separately. Check shared buffers, nested objects, write permissions and warnings. annotation
 - [ ] <a id="io-pytables-series-copy-none"></a>`pandas.io.pytables.Series(copy=None)` Mutate each result and source separately. Check shared buffers, nested objects, write permissions and warnings. annotation
 - [ ] <a id="io-pytables-series-copy-true"></a>`pandas.io.pytables.Series(copy=True)` Mutate each result and source separately. Check shared buffers, nested objects, write permissions and warnings. annotation
-
-<a id="section-pandas-io-pytables-tableiterator"></a>
-
-## [`pandas.io.pytables.TableIterator`](../../modules/pandas.io.pytables.md#io-pytables-tableiterator)
-
-- [ ] <a id="io-pytables-tableiterator-auto-close-false"></a>`pandas.io.pytables.TableIterator(auto_close=False)` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. annotation, boolean default
-- [ ] <a id="io-pytables-tableiterator-auto-close-true"></a>`pandas.io.pytables.TableIterator(auto_close=True)` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. annotation, boolean default
-- [ ] <a id="io-pytables-tableiterator-iterator-false"></a>`pandas.io.pytables.TableIterator(iterator=False)` Reassemble consecutive chunks including the final short chunk. Check inference, exhaustion and file ownership. annotation, boolean default
-- [ ] <a id="io-pytables-tableiterator-iterator-true"></a>`pandas.io.pytables.TableIterator(iterator=True)` Reassemble consecutive chunks including the final short chunk. Check inference, exhaustion and file ownership. annotation, boolean default
 
 <a id="section-pandas-io-pytables-timedeltaindex"></a>
 

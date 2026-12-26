@@ -58,6 +58,58 @@ def xport():
     )
 
 
+def sas7bdat():
+    """An uncompressed little-endian SAS table with a numeric field named x."""
+    from pandas.io.sas import sas_constants as fmt
+
+    header, meta, data = bytearray(1024), bytearray(4096), bytearray(4096)
+    header[: len(fmt.magic)] = fmt.magic
+    header[fmt.endianness_offset] = 1
+    header[fmt.encoding_offset] = 28  # ASCII
+    struct.pack_into("<III", header, fmt.header_size_offset, len(header), len(meta), 2)
+
+    # The metadata page describes the row layout, column name and numeric format.
+    signatures = {
+        kind: token
+        for token, kind in reversed(fmt.subheader_signature_to_index.items())
+        if len(token) == 4
+    }
+    blocks = []
+
+    def block(kind, size):
+        record = bytearray(size)
+        record[:4] = signatures[kind]
+        blocks.append(record)
+        return record
+
+    rows = block(fmt.SASIndex.row_size_index, 480)
+    struct.pack_into("<II", rows, 4 * fmt.row_length_offset_multiplier, 8, 3)
+    struct.pack_into("<I", rows, 4 * fmt.col_count_p1_multiplier, 1)
+    struct.pack_into("<I", block(fmt.SASIndex.column_size_index, 12), 4, 1)
+    text = block(fmt.SASIndex.column_text_index, 64)
+    struct.pack_into("<H", text, 4, 52)
+    text[36:42] = b"xValue"
+    names = block(fmt.SASIndex.column_name_index, 28)
+    struct.pack_into("<HHH", names, 12, 0, 32, 1)
+    attrs = block(fmt.SASIndex.column_attributes_index, 32)
+    struct.pack_into("<II2xB", attrs, 12, 0, 8, 1)
+    label = block(fmt.SASIndex.format_and_label_index, 52)
+    struct.pack_into("<HHH", label, 40, 0, 33, 5)
+
+    page = fmt.page_bit_offset_x86
+    payload = page + fmt.subheader_pointers_offset
+    struct.pack_into("<HHH", meta, page, fmt.page_meta_type, len(blocks), len(blocks))
+    pos = len(meta)
+    for i, record in enumerate(blocks):
+        pos -= len(record)
+        meta[pos : pos + len(record)] = record
+        pointer = payload + i * fmt.subheader_pointer_length_x86
+        struct.pack_into("<II", meta, pointer, pos, len(record))
+    struct.pack_into("<HHH", data, page, fmt.page_data_type, 3, 0)
+    struct.pack_into("<ddd", data, payload, 5.0, 7.0, 9.0)
+    return BytesIO(header + meta + data)
+
+
 @contextmanager
 def instances():
     """Keep readers alive during inspection and close them on exit."""
@@ -83,20 +135,31 @@ def instances():
             pd.read_json(StringIO('{"v":1}\n'), lines=True, chunksize=1)
         )
         work = stack.enter_context(TemporaryDirectory())
-        hdf = stack.enter_context(
-            pd.HDFStore(
-                Path(work) / "sample.h5",
-                mode="w",
-                driver="H5FD_CORE",
-                driver_core_backing_store=0,
+
+        def memory_store(name):
+            return stack.enter_context(
+                pd.HDFStore(
+                    Path(work) / name,
+                    mode="w",
+                    driver="H5FD_CORE",
+                    driver_core_backing_store=0,
+                )
             )
-        )
+
+        hdf = memory_store("sample.h5")
+        streamed = memory_store("reader.h5")
+        streamed.put("stream", df[["value"]], format="table", track_times=False)
+        iterator = streamed.select("stream", iterator=True, chunksize=2)
+        stack.callback(iterator.close)
         stata = BytesIO()
         df.to_stata(stata, write_index=False)
         stata.seek(0)
         stata_reader = stack.enter_context(pd.read_stata(stata, iterator=True))
         sas = stack.enter_context(
             pd.read_sas(xport(), format="xport", encoding="ascii", iterator=True)
+        )
+        dataset = stack.enter_context(
+            pd.read_sas(sas7bdat(), format="sas7bdat", encoding="ascii", chunksize=2)
         )
         excel = stack.enter_context(pd.ExcelWriter(BytesIO(), engine="xlsxwriter"))
         df.to_excel(excel, index=False)
@@ -115,6 +178,8 @@ def instances():
         return_objects = {
             "ExcelWriter": excel,
             "HDFStore": hdf,
+            "io.pytables.TableIterator": iterator,
+            "io.common.IOHandles": text.handles,
             "io.sql.SQLTable": tables[0],
             "io.stata.StataWriter": pd.io.stata.StataWriter(
                 BytesIO(), df, write_index=False
@@ -122,6 +187,7 @@ def instances():
             "api.typing.StataReader": stata_reader,
             "api.typing.SASReader": sas,
             "io.sas.sas_xport.XportReader": sas,
+            "io.sas.sas7bdat.SAS7BDATReader": dataset,
             "api.typing.TimeGrouper": pd.Grouper(freq="D"),
             "api.typing.PeriodIndexResamplerGroupBy": period.groupby(
                 [0, 0, 1]

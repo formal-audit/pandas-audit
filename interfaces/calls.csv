@@ -5965,6 +5965,12 @@ pandas.io.common.IO,runtime,(),pandas/io/common.py#L35
 pandas.io.common.IOArgs,runtime,"(filepath_or_buffer: 'str | BaseBuffer', encoding: 'str', mode: 'str', compression: 'CompressionDict', should_close: 'bool' = False, close_handles: 'list[Any]' = <factory>) -> None",pandas/io/common.py#L94
 pandas.io.common.IOBase,runtime,(),pandas/io/common.py#L22
 pandas.io.common.IOHandles,runtime,"(handle: 'IO[AnyStr]', compression: 'CompressionDict', created_handles: 'list[IO[bytes] | IO[str]]' = <factory>, is_wrapped: 'bool' = False) -> None",pandas/io/common.py#L108
+pandas.io.common.IOHandles.__enter__,runtime,(self) -> 'IOHandles[AnyStr]',pandas/io/common.py#L145
+pandas.io.common.IOHandles.__eq__,runtime,"(self, other)",pandas/io/common.py#L108
+pandas.io.common.IOHandles.__exit__,runtime,"(self, exc_type: 'type[BaseException] | None', exc_value: 'BaseException | None', traceback: 'TracebackType | None') -> 'None'",pandas/io/common.py#L148
+pandas.io.common.IOHandles.__replace__,runtime,"(self, /, **changes)",pandas/io/common.py#L108
+pandas.io.common.IOHandles.__repr__,runtime,(self),pandas/io/common.py#L108
+pandas.io.common.IOHandles.close,runtime,(self) -> 'None',pandas/io/common.py#L128
 pandas.io.common.Mapping,runtime,(),pandas/io/common.py#L13
 pandas.io.common.Path,runtime,"(*args, **kwargs)",pandas/io/common.py#L31
 pandas.io.common.RawIOBase,runtime,(),pandas/io/common.py#L23
@@ -6555,6 +6561,10 @@ pandas.io.pytables.SeriesFixed,runtime,"(parent: 'HDFStore', group: 'Node', enco
 pandas.io.pytables.StringDtype,runtime,"(storage: 'str | None' = None, na_value: 'libmissing.NAType | float' = <NA>) -> 'None'",pandas/core/arrays/string_.py#L102
 pandas.io.pytables.Table,runtime,"(parent: 'HDFStore', group: 'Node', encoding: 'str | None' = None, errors: 'str' = 'strict', index_axes: 'list[IndexCol] | None' = None, non_index_axes: 'list[tuple[AxisInt, Any]] | None' = None, values_axes: 'list[DataCol] | None' = None, data_columns: 'list | None' = None, info: 'dict | None' = None, nan_rep=None) -> 'None'",pandas/io/pytables.py#L4221
 pandas.io.pytables.TableIterator,runtime,"(store: 'HDFStore', s: 'GenericFixed | Table', func, where, nrows, start=None, stop=None, iterator: 'bool' = False, chunksize: 'int | None' = None, auto_close: 'bool' = False) -> 'None'",pandas/io/pytables.py#L2498
+pandas.io.pytables.TableIterator.__iter__,runtime,(self) -> 'Iterator',pandas/io/pytables.py#L2561
+pandas.io.pytables.TableIterator.close,runtime,(self) -> 'None',pandas/io/pytables.py#L2583
+pandas.io.pytables.TableIterator.func,runtime,"(_start, _stop, _where)",pandas/io/pytables.py#L2537
+pandas.io.pytables.TableIterator.get_result,runtime,"(self, coordinates: 'bool' = False)",pandas/io/pytables.py#L2587
 pandas.io.pytables.Term,runtime,"(where, queryables: 'dict[str, Any] | None' = None, encoding=None, scope_level: 'int' = 0) -> 'None'",pandas/core/computation/pytables.py#L604
 pandas.io.pytables.TimedeltaIndex,runtime,"(data=None, freq=<no_default>, dtype=None, copy: 'bool | None' = None, name=None)",pandas/core/indexes/timedeltas.py#L95
 pandas.io.pytables.WORMTable,runtime,"(parent: 'HDFStore', group: 'Node', encoding: 'str | None' = None, errors: 'str' = 'strict', index_axes: 'list[IndexCol] | None' = None, non_index_axes: 'list[tuple[AxisInt, Any]] | None' = None, values_axes: 'list[DataCol] | None' = None, data_columns: 'list | None' = None, info: 'dict | None' = None, nan_rep=None) -> 'None'",pandas/io/pytables.py#L5429

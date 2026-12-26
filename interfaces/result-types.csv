@@ -3985,6 +3985,9 @@ pandas.io.clipboards.set_module,annotation,"Callable[[F], F]",pandas/util/_decor
 pandas.io.clipboards.to_clipboard,annotation,None,pandas/io/clipboards.py#L134
 pandas.io.common.IOArgs,annotation,None,pandas/io/common.py#L94
 pandas.io.common.IOHandles,annotation,None,pandas/io/common.py#L108
+pandas.io.common.IOHandles.__enter__,annotation,IOHandles[AnyStr],pandas/io/common.py#L145
+pandas.io.common.IOHandles.__exit__,annotation,None,pandas/io/common.py#L148
+pandas.io.common.IOHandles.close,annotation,None,pandas/io/common.py#L128
 pandas.io.common.check_parent_directory,annotation,None,pandas/io/common.py#L651
 pandas.io.common.dedup_names,annotation,Sequence[Hashable],pandas/io/common.py#L1359
 pandas.io.common.file_exists,annotation,bool,pandas/io/common.py#L1267
@@ -4403,6 +4406,8 @@ pandas.io.pytables.SeriesFixed,annotation,None,pandas/io/pytables.py#L4053
 pandas.io.pytables.StringDtype,annotation,None,pandas/core/arrays/string_.py#L102
 pandas.io.pytables.Table,annotation,None,pandas/io/pytables.py#L4221
 pandas.io.pytables.TableIterator,annotation,None,pandas/io/pytables.py#L2498
+pandas.io.pytables.TableIterator.__iter__,annotation,Iterator,pandas/io/pytables.py#L2561
+pandas.io.pytables.TableIterator.close,annotation,None,pandas/io/pytables.py#L2583
 pandas.io.pytables.Term,annotation,None,pandas/core/computation/pytables.py#L604
 pandas.io.pytables.WORMTable,annotation,None,pandas/io/pytables.py#L5429
 pandas.io.pytables.adjoin,annotation,str,pandas/io/formats/printing.py#L46

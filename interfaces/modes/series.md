@@ -1489,14 +1489,14 @@ Each item isolates a parameter. Evidence can come from the manual, a type declar
 ## [`pandas.Series.str.rpartition`](../../reference/series.md#series-str-rpartition)
 
 - [ ] <a id="series-str-rpartition-expand-false"></a>`pandas.Series.str.rpartition(expand=False)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default, manual
-- [ ] <a id="series-str-rpartition-expand-true"></a>`pandas.Series.str.rpartition(expand=True)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default, manual
+- [ ] <a id="series-str-rpartition-expand-true"></a>`pandas.Series.str.rpartition(expand=True)` Check the result type and the return on omission. Compare field order and width at repeated delimiters and absent separators. Check expansion, limits, regex handling and padding. [`pandas.DataFrame`](../../reference/frame.md#dataframe) · annotation, boolean default, manual
 
 <a id="section-pandas-series-str-rsplit"></a>
 
 ## [`pandas.Series.str.rsplit`](../../reference/series.md#series-str-rsplit)
 
 - [ ] <a id="series-str-rsplit-expand-false"></a>`pandas.Series.str.rsplit(expand=False)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default, manual
-- [ ] <a id="series-str-rsplit-expand-true"></a>`pandas.Series.str.rsplit(expand=True)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default, manual
+- [ ] <a id="series-str-rsplit-expand-true"></a>`pandas.Series.str.rsplit(expand=True)` Check the result type and the return on omission. Compare field order and width at repeated delimiters and absent separators. Check expansion, limits, regex handling and padding. [`pandas.DataFrame`](../../reference/frame.md#dataframe) · annotation, boolean default, manual
 
 <a id="section-pandas-series-str-split"></a>
 

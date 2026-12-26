@@ -407,6 +407,8 @@ def namespaces(c):
             }:
                 scope = "documented"
             elif name in {
+                "pandas.io.common.IOHandles",
+                "pandas.io.pytables.TableIterator",
                 "pandas.io.sas.sas7bdat.SAS7BDATReader",
                 "pandas.io.sas.sas_xport.XportReader",
             } or (module == "pandas.tseries.holiday" and isinstance(obj, mod.Holiday)):

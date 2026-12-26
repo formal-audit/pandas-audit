@@ -17539,6 +17539,24 @@ pandas.api.typing.Window.aggregate,1,self,POSITIONAL_OR_KEYWORD,,
 pandas.api.typing.Window.aggregate,2,func,POSITIONAL_OR_KEYWORD,None,
 pandas.api.typing.Window.aggregate,3,args,VAR_POSITIONAL,,
 pandas.api.typing.Window.aggregate,4,kwargs,VAR_KEYWORD,,
+pandas.io.common.IOHandles.__enter__,1,self,POSITIONAL_OR_KEYWORD,,
+pandas.io.common.IOHandles.__eq__,1,self,POSITIONAL_OR_KEYWORD,,
+pandas.io.common.IOHandles.__eq__,2,other,POSITIONAL_OR_KEYWORD,,
+pandas.io.common.IOHandles.__exit__,1,self,POSITIONAL_OR_KEYWORD,,
+pandas.io.common.IOHandles.__exit__,2,exc_type,POSITIONAL_OR_KEYWORD,,type[BaseException] | None
+pandas.io.common.IOHandles.__exit__,3,exc_value,POSITIONAL_OR_KEYWORD,,BaseException | None
+pandas.io.common.IOHandles.__exit__,4,traceback,POSITIONAL_OR_KEYWORD,,TracebackType | None
+pandas.io.common.IOHandles.__replace__,1,self,POSITIONAL_ONLY,,
+pandas.io.common.IOHandles.__replace__,2,changes,VAR_KEYWORD,,
+pandas.io.common.IOHandles.__repr__,1,self,POSITIONAL_OR_KEYWORD,,
+pandas.io.common.IOHandles.close,1,self,POSITIONAL_OR_KEYWORD,,
+pandas.io.pytables.TableIterator.__iter__,1,self,POSITIONAL_OR_KEYWORD,,
+pandas.io.pytables.TableIterator.close,1,self,POSITIONAL_OR_KEYWORD,,
+pandas.io.pytables.TableIterator.func,1,_start,POSITIONAL_OR_KEYWORD,,
+pandas.io.pytables.TableIterator.func,2,_stop,POSITIONAL_OR_KEYWORD,,
+pandas.io.pytables.TableIterator.func,3,_where,POSITIONAL_OR_KEYWORD,,
+pandas.io.pytables.TableIterator.get_result,1,self,POSITIONAL_OR_KEYWORD,,
+pandas.io.pytables.TableIterator.get_result,2,coordinates,POSITIONAL_OR_KEYWORD,False,bool
 pandas.io.sas.sas7bdat.SAS7BDATReader.__enter__,1,self,POSITIONAL_OR_KEYWORD,,
 pandas.io.sas.sas7bdat.SAS7BDATReader.__exit__,1,self,POSITIONAL_OR_KEYWORD,,
 pandas.io.sas.sas7bdat.SAS7BDATReader.__exit__,2,exc_type,POSITIONAL_OR_KEYWORD,,type[BaseException] | None

@@ -140,6 +140,10 @@ def question(e):
         return "Check key aliases and plotting state before and after a nested context, including exception handling and restoration."
     if name == "pandas.api.internals.create_dataframe_from_blocks":
         return "Construct a frame from valid placements and transposed numeric blocks. Check column order, dtype and sharing against a standard constructor."
+    if name == "pandas.io.common.IOHandles" or parent == "IOHandles":
+        return "Compare caller-owned streams with handles opened by pandas. Inspect compression, wrapper detachment, repeated closure and cleanup on exceptions."
+    if name == "pandas.io.pytables.TableIterator" or parent == "TableIterator":
+        return "Read past a short final chunk and compare with eager selection. Check early closure and the lifetime of an externally opened store."
     if name == "pandas.io.sql.SQLTable":
         return "Inspect table name, schema, key order and value conversion in the callable passed to a SQL writer."
     if name == "pandas.array":

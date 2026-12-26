@@ -4,7 +4,7 @@
 
 Use these tables to trace a name from its discovery source to a review. The columns come from the release evidence and the Markdown locations in [api.csv](../api.csv) and [targets.csv](targets.csv). A destination means that a review is available. Its checkbox records the decision.
 
-[Discovery sources](#sources) · [Reference topics](#reference) · [Namespaces](#namespaces) · [Classes and accessors](#objects)
+[Discovery sources](#sources) · [Behavior checklists](#behavior) · [Reference topics](#reference) · [Namespaces](#namespaces) · [Classes and accessors](#objects)
 
 <a id="sources"></a>
 
@@ -19,23 +19,62 @@ Each row uses distinct spellings within that source. Indexed names include relat
 | [Class tables](class-tables.csv) | 1017 | 1017 | 1017 | 1017 |
 | [API test expectations](../release/api-tests.csv) | 284 | 284 | 284 | 284 |
 | [Explicit exports](exports.csv) | 533 | 533 | 533 | 533 |
-| [Class directories and bases](class-scan.csv) | 7287 | 7287 | 7281 | 4759 |
-| [Concrete fields and members](instance-members.csv) | 4493 | 4493 | 4493 | 4363 |
-| [Field assignments and annotations](assignments.csv) | 460 | 460 | 460 | 399 |
+| [Class directories and bases](class-scan.csv) | 7291 | 7291 | 7285 | 4763 |
+| [Constructed objects](instances.csv) | 147 | 147 | 147 | 147 |
+| [Concrete fields and members](instance-members.csv) | 4542 | 4542 | 4542 | 4412 |
+| [Field assignments and annotations](assignments.csv) | 474 | 474 | 474 | 413 |
 | [Exported object members](singletons.csv) | 284 | 284 | 284 | 200 |
 | [Extension contracts](extensions.csv) | 7 | 7 | 7 | 7 |
 | [Extension tests and fixtures](extension-tests.csv) | 718 | 718 | 718 | 370 |
 | [Protocol hooks](hooks.csv) | 2811 | 2811 | 2811 | 2811 |
-| [Intermediate results](intermediates.csv) | 510 | 510 | 510 | 510 |
-| [Interchange objects](interchange.csv) | 22 | 22 | 22 | 22 |
+| [GroupBy registries](groupby.csv) | 122 | 122 | 122 | 122 |
+| [Plot settings and grouped plots](plotting.csv) | 24 | 24 | 24 | 24 |
+| [Conditional results](conditions.csv) | 42 | 42 | 42 | 42 |
+| [Return fields](results.csv) | 76 | 76 | 76 | 76 |
+| [Intermediate results](intermediates.csv) | 547 | 547 | 547 | 547 |
+| [Interchange objects](interchange.csv) | 76 | 76 | 76 | 76 |
 | [Settings](options.csv) | 75 | 75 | 75 | 75 |
 | [Dtype spellings](dtypes.csv) | 29 | 29 | 29 | 29 |
 | [Frequency forms](frequencies.csv) | 420 | 420 | 420 | 420 |
 | [Expression forms](expressions.csv) | 67 | 67 | 67 | 67 |
+| [Deferred column expressions](deferred.csv) | 384 | 384 | 384 | 384 |
 | [CSV missing tokens](missing.csv) | 19 | 19 | 19 | 19 |
-| [Parameter choices](choices.csv) | 9924 | 9924 | 8682 | 9924 |
+| [Parameter choices](choices.csv) | 9926 | 9926 | 8690 | 9926 |
+| [Selector trials](trials.csv) | 61 | 61 | 61 | 61 |
 
-The Sphinx row uses resolved targets. The class scan includes inherited accessors that can reject the receiver. The instance row covers named nonprivate attributes with a static binding. Data labels and user registrations use the [selection](indexing.md) and [extension](../reference/extensions.md) contracts. The choice row uses explicit review targets. Blank choice links mark a nullable annotation without another finite alternative.
+The Sphinx row uses resolved targets. The instance row covers named nonprivate attributes with a static binding. Data labels and user registrations use the [selection](indexing.md) and [extension](../reference/extensions.md) contracts. The choice row uses explicit review targets. Blank choice links mark a nullable annotation without another finite alternative.
+
+The [wheel check](../verify_public.py) tests inherited text accessors on populated and empty indexes. Use `--all` to inspect [`DatetimeIndex.str`](../objects/pandas/DatetimeIndex.md#datetimeindex-str), [`IntervalIndex.str`](../objects/pandas/IntervalIndex.md#intervalindex-str), [`MultiIndex.str`](../objects/pandas/MultiIndex.md#multiindex-str), [`PeriodIndex.str`](../objects/pandas/PeriodIndex.md#periodindex-str), [`RangeIndex.str`](../objects/pandas/RangeIndex.md#rangeindex-str), [`TimedeltaIndex.str`](../objects/pandas/TimedeltaIndex.md#timedeltaindex-str). These accessors raise `AttributeError` on their receivers.
+
+<a id="behavior"></a>
+
+## Behavior checklists
+
+Each row groups entries in [targets.csv](targets.csv). A discovery source can also point to an API review, such as [`Expression.case_when`](../objects/api.typing/Expression.md#api-typing-expression-case-when). Use `python3 audit.py --public --group results --names` to list the public contracts in a group. Other contracts cover compatibility paths, visible implementation details and native interfaces.
+
+| Checklist | Group | Public | Other |
+| --- | --- | ---: | ---: |
+| [Callable parameters](callbacks.md) | `callbacks` | 220 | 9 |
+| [Parser and datetime C capsules](../native/capsules.md) | `capsules` | 0 | 39 |
+| [File suffixes and compression](compression.md) | `compression` | 9 | 0 |
+| [Cython capsule exports](../native/cython.md) | `cython` | 0 | 220 |
+| [Deferred column expressions](deferred.md) | `deferred` | 383 | 0 |
+| [Group, window and join kernels](../kernels/dispatch.md) | `dispatch` | 142 | 0 |
+| [Extension dtype spellings](dtypes.md) | `dtypes` | 29 | 0 |
+| [Process, build and plugin settings](environment.md) | `environment` | 13 | 0 |
+| [Expression syntax and name resolution](expressions.md) | `expressions` | 67 | 0 |
+| [Extension contracts](extensions.md) | `extensions` | 4 | 0 |
+| [Frequency spellings](frequencies.md) | `frequencies` | 420 | 0 |
+| [GroupBy string operations](groupby.md) | `groupby` | 110 | 0 |
+| [Selection and assignment](indexing.md) | `indexing` | 39 | 0 |
+| [DataFrame interchange](interchange.md) | `interchange` | 76 | 0 |
+| [Members of intermediate results](intermediates.md) | `intermediates` | 296 | 0 |
+| [Cython fused specializations](../kernels/loops.md) | `loops` | 0 | 477 |
+| [CSV missing tokens](missing.md) | `missing` | 19 | 0 |
+| [Parameter choices](modes/README.md) | `modes` | 8690 | 1236 |
+| [Registered options](options.md) | `options` | 99 | 0 |
+| [Plot settings and grouped plots](plotting.md) | `plotting` | 24 | 0 |
+| [Result fields and conditions](results.md) | `results` | 122 | 0 |
 
 <a id="reference"></a>
 
@@ -88,7 +127,7 @@ Visible combines the [namespace walk](namespaces.csv), declared exports and sele
 | [`pandas.io.api`](../modules/pandas.io.api.md) | 24 | 24 | 24 | 24 |
 | [`pandas.io.clipboard`](../modules/pandas.io.clipboard.md) | 44 | 6 | 44 | 6 |
 | [`pandas.io.clipboards`](../modules/pandas.io.clipboards.md) | 11 | 0 | 11 | 0 |
-| [`pandas.io.common`](../modules/pandas.io.common.md) | 65 | 0 | 65 | 0 |
+| [`pandas.io.common`](../modules/pandas.io.common.md) | 65 | 0 | 65 | 1 |
 | [`pandas.io.excel`](../modules/pandas.io.excel.md) | 4 | 3 | 4 | 3 |
 | [`pandas.io.feather_format`](../modules/pandas.io.feather_format.md) | 12 | 0 | 12 | 0 |
 | [`pandas.io.formats`](../modules/pandas.io.formats.md) | 4 | 0 | 4 | 0 |
@@ -116,7 +155,7 @@ Visible combines the [namespace walk](namespaces.csv), declared exports and sele
 | [`pandas.io.parsers.python_parser`](../modules/pandas.io.parsers.python_parser.md) | 42 | 0 | 42 | 0 |
 | [`pandas.io.parsers.readers`](../modules/pandas.io.parsers.readers.md) | 70 | 0 | 70 | 1 |
 | [`pandas.io.pickle`](../modules/pandas.io.pickle.md) | 8 | 0 | 8 | 0 |
-| [`pandas.io.pytables`](../modules/pandas.io.pytables.md) | 102 | 0 | 102 | 0 |
+| [`pandas.io.pytables`](../modules/pandas.io.pytables.md) | 102 | 0 | 102 | 1 |
 | [`pandas.io.sas`](../modules/pandas.io.sas.md) | 2 | 1 | 2 | 1 |
 | [`pandas.io.sas.sas7bdat`](../modules/pandas.io.sas.sas7bdat.md) | 30 | 0 | 30 | 1 |
 | [`pandas.io.sas.sas_constants`](../modules/pandas.io.sas.sas_constants.md) | 105 | 0 | 105 | 0 |
@@ -307,11 +346,13 @@ The directory column combines nonprivate class and base names. The public column
 | [`pandas.io.api.ExcelFile`](../objects/io.api/ExcelFile.md) | 9 | 9 | 14 | 14 |
 | [`pandas.io.api.ExcelWriter`](../objects/io.api/ExcelWriter.md) | 9 | 9 | 12 | 12 |
 | [`pandas.io.api.HDFStore`](../objects/io.api/HDFStore.md) | 24 | 24 | 35 | 35 |
+| [`pandas.io.common.IOHandles`](../objects/io.common/IOHandles.md) | 2 | 2 | 12 | 12 |
 | [`pandas.io.excel.ExcelFile`](../objects/io.excel/ExcelFile.md) | 9 | 9 | 14 | 14 |
 | [`pandas.io.excel.ExcelWriter`](../objects/io.excel/ExcelWriter.md) | 9 | 9 | 12 | 12 |
 | [`pandas.io.formats.style.Styler`](../objects/io.formats.style/Styler.md) | 46 | 46 | 75 | 75 |
 | [`pandas.io.parsers.TextFileReader`](../objects/io.parsers/TextFileReader.md) | 3 | 3 | 13 | 13 |
 | [`pandas.io.parsers.readers.TextFileReader`](../objects/io.parsers.readers/TextFileReader.md) | 3 | 3 | 13 | 13 |
+| [`pandas.io.pytables.TableIterator`](../objects/io.pytables/TableIterator.md) | 2 | 2 | 13 | 13 |
 | [`pandas.io.sas.sas7bdat.SAS7BDATReader`](../objects/io.sas.sas7bdat/SAS7BDATReader.md) | 5 | 5 | 36 | 36 |
 | [`pandas.io.sas.sas_xport.XportReader`](../objects/io.sas.sas_xport/XportReader.md) | 3 | 3 | 16 | 16 |
 | [`pandas.io.sql.SQLTable`](../objects/io.sql/SQLTable.md) | 6 | 6 | 21 | 21 |

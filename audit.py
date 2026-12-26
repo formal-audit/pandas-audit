@@ -118,6 +118,7 @@ def output(value, structured):
             ("value", "Value"),
             ("parameter", "Parameter"),
             ("target", "Target"),
+            ("providers", "Providers"),
             ("base_class", "Declared by"),
             ("variants", "Inputs"),
             ("origin", "Origin"),
@@ -129,6 +130,8 @@ def output(value, structured):
             ("groups", "Checklists"),
         ]:
             v = value.get(field)
+            if field == "target" and value.get("providers"):
+                continue
             if v and not (field == "progress" and v == value["name"]):
                 print(f"{label:14}" + (", ".join(v) if isinstance(v, list) else v))
 

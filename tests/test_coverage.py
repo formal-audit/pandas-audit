@@ -46,6 +46,36 @@ class CoverageTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Missing extension contract"):
             check_coverage(ROOT, self.index.api, targets)
 
+    def test_missing_deferred_attribute(self):
+        targets = dict(self.index.targets)
+        del targets["pandas.api.typing.Expression.str.title"]
+        with self.assertRaisesRegex(ValueError, "Missing deferred binding"):
+            check_coverage(ROOT, self.index.api, targets)
+
+    def test_missing_interchange_dtype(self):
+        targets = dict(self.index.targets)
+        del targets[
+            "pandas.api.interchange.DataFrame.get_column().get_buffers()['offsets'][1][0]"
+        ]
+        with self.assertRaisesRegex(ValueError, "Interchange fields"):
+            check_coverage(ROOT, self.index.api, targets)
+
+    def test_missing_callback_database_method(self):
+        targets = dict(self.index.targets)
+        del targets["pandas.io.sql.SQLTable.pd_sql.run_transaction"]
+        with self.assertRaisesRegex(ValueError, "Missing result member"):
+            check_coverage(ROOT, self.index.api, targets)
+
+    def test_reader_provider(self):
+        targets = dict(self.index.targets)
+        name = "pandas.read_sas(format='sas7bdat', iterator=True)"
+        targets[name] = {
+            **targets[name],
+            "target": "pandas.io.sas.sas_xport.XportReader",
+        }
+        with self.assertRaisesRegex(ValueError, "Conditional provider"):
+            check_coverage(ROOT, self.index.api, targets)
+
     def test_missing_extension_test(self):
         api = dict(self.index.api)
         del api["pandas.tests.extension.base.BaseDtypeTests.test_name"]

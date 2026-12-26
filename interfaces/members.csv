@@ -6469,6 +6469,18 @@ pandas.io.api.HDFStore,select_as_coordinates,method,exported,member,pandas.HDFSt
 pandas.io.api.HDFStore,select_as_multiple,method,exported,member,pandas.HDFStore,descriptor
 pandas.io.api.HDFStore,select_column,method,exported,member,pandas.HDFStore,descriptor
 pandas.io.api.HDFStore,walk,method,exported,member,pandas.HDFStore,descriptor
+pandas.io.common.IOHandles,__enter__,method,observed,member,pandas.io.common.IOHandles,descriptor
+pandas.io.common.IOHandles,__eq__,method,observed,member,pandas.io.common.IOHandles,descriptor
+pandas.io.common.IOHandles,__exit__,method,observed,member,pandas.io.common.IOHandles,descriptor
+pandas.io.common.IOHandles,__hash__,attribute,observed,member,pandas.io.common.IOHandles,disabled
+pandas.io.common.IOHandles,__match_args__,attribute,observed,member,pandas.io.common.IOHandles,descriptor
+pandas.io.common.IOHandles,__replace__,method,observed,member,pandas.io.common.IOHandles,descriptor
+pandas.io.common.IOHandles,__repr__,method,observed,member,pandas.io.common.IOHandles,descriptor
+pandas.io.common.IOHandles,close,method,observed,member,pandas.io.common.IOHandles,descriptor
+pandas.io.common.IOHandles,compression,attribute,observed,assignment instance,pandas.io.common.IOHandles,instance
+pandas.io.common.IOHandles,created_handles,attribute,observed,assignment instance,pandas.io.common.IOHandles,instance
+pandas.io.common.IOHandles,handle,attribute,observed,assignment instance,pandas.io.common.IOHandles,instance
+pandas.io.common.IOHandles,is_wrapped,attribute,observed,member,pandas.io.common.IOHandles,descriptor
 pandas.io.excel.ExcelFile,CalamineReader,attribute,exported,member,pandas.ExcelFile,descriptor
 pandas.io.excel.ExcelFile,ODFReader,attribute,exported,member,pandas.ExcelFile,descriptor
 pandas.io.excel.ExcelFile,OpenpyxlReader,attribute,exported,member,pandas.ExcelFile,descriptor
@@ -6596,42 +6608,55 @@ pandas.io.parsers.readers.TextFileReader,nrows,attribute,observed,assignment,pan
 pandas.io.parsers.readers.TextFileReader,options,attribute,observed,assignment,pandas.io.parsers.readers.TextFileReader,conditional
 pandas.io.parsers.readers.TextFileReader,orig_options,attribute,observed,assignment,pandas.io.parsers.readers.TextFileReader,conditional
 pandas.io.parsers.readers.TextFileReader,read,method,public,member,pandas.io.parsers.readers.TextFileReader,descriptor
-pandas.io.sas.sas7bdat.SAS7BDATReader,U64,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
+pandas.io.pytables.TableIterator,__iter__,method,observed,member,pandas.io.pytables.TableIterator,descriptor
+pandas.io.pytables.TableIterator,auto_close,attribute,observed,assignment instance,pandas.io.pytables.TableIterator,instance
+pandas.io.pytables.TableIterator,chunksize,attribute,observed,assignment instance,pandas.io.pytables.TableIterator,instance
+pandas.io.pytables.TableIterator,close,method,observed,member,pandas.io.pytables.TableIterator,descriptor
+pandas.io.pytables.TableIterator,coordinates,attribute,observed,assignment instance,pandas.io.pytables.TableIterator,instance
+pandas.io.pytables.TableIterator,func,method,observed,assignment instance,pandas.io.pytables.TableIterator,instance
+pandas.io.pytables.TableIterator,get_result,method,observed,member,pandas.io.pytables.TableIterator,descriptor
+pandas.io.pytables.TableIterator,nrows,attribute,observed,assignment instance,pandas.io.pytables.TableIterator,instance
+pandas.io.pytables.TableIterator,s,attribute,observed,assignment instance,pandas.io.pytables.TableIterator,instance
+pandas.io.pytables.TableIterator,start,attribute,observed,assignment instance,pandas.io.pytables.TableIterator,instance
+pandas.io.pytables.TableIterator,stop,attribute,observed,assignment instance,pandas.io.pytables.TableIterator,instance
+pandas.io.pytables.TableIterator,store,attribute,observed,assignment instance,pandas.io.pytables.TableIterator,instance
+pandas.io.pytables.TableIterator,where,attribute,observed,assignment instance,pandas.io.pytables.TableIterator,instance
+pandas.io.sas.sas7bdat.SAS7BDATReader,U64,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
 pandas.io.sas.sas7bdat.SAS7BDATReader,__enter__,method,observed,member,pandas.api.typing.SASReader,descriptor
 pandas.io.sas.sas7bdat.SAS7BDATReader,__exit__,method,observed,member,pandas.api.typing.SASReader,descriptor
 pandas.io.sas.sas7bdat.SAS7BDATReader,__iter__,method,observed,member,collections.abc.Iterator,descriptor
 pandas.io.sas.sas7bdat.SAS7BDATReader,__next__,method,observed,member,pandas.io.sas.sas7bdat.SAS7BDATReader,descriptor
-pandas.io.sas.sas7bdat.SAS7BDATReader,blank_missing,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
-pandas.io.sas.sas7bdat.SAS7BDATReader,byte_order,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
-pandas.io.sas.sas7bdat.SAS7BDATReader,chunksize,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
+pandas.io.sas.sas7bdat.SAS7BDATReader,blank_missing,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
+pandas.io.sas.sas7bdat.SAS7BDATReader,byte_order,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
+pandas.io.sas.sas7bdat.SAS7BDATReader,chunksize,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
 pandas.io.sas.sas7bdat.SAS7BDATReader,close,method,observed,member,pandas.io.sas.sas7bdat.SAS7BDATReader,descriptor
-pandas.io.sas.sas7bdat.SAS7BDATReader,col_count_p1,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
-pandas.io.sas.sas7bdat.SAS7BDATReader,col_count_p2,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
-pandas.io.sas.sas7bdat.SAS7BDATReader,column_count,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
+pandas.io.sas.sas7bdat.SAS7BDATReader,col_count_p1,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
+pandas.io.sas.sas7bdat.SAS7BDATReader,col_count_p2,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
+pandas.io.sas.sas7bdat.SAS7BDATReader,column_count,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
 pandas.io.sas.sas7bdat.SAS7BDATReader,column_data_lengths,method,observed,member,pandas.io.sas.sas7bdat.SAS7BDATReader,descriptor
 pandas.io.sas.sas7bdat.SAS7BDATReader,column_data_offsets,method,observed,member,pandas.io.sas.sas7bdat.SAS7BDATReader,descriptor
-pandas.io.sas.sas7bdat.SAS7BDATReader,column_formats,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
-pandas.io.sas.sas7bdat.SAS7BDATReader,column_names,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
-pandas.io.sas.sas7bdat.SAS7BDATReader,column_names_raw,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
+pandas.io.sas.sas7bdat.SAS7BDATReader,column_formats,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
+pandas.io.sas.sas7bdat.SAS7BDATReader,column_names,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
+pandas.io.sas.sas7bdat.SAS7BDATReader,column_names_raw,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
 pandas.io.sas.sas7bdat.SAS7BDATReader,column_types,method,observed,member,pandas.io.sas.sas7bdat.SAS7BDATReader,descriptor
-pandas.io.sas.sas7bdat.SAS7BDATReader,columns,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
-pandas.io.sas.sas7bdat.SAS7BDATReader,compression,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
-pandas.io.sas.sas7bdat.SAS7BDATReader,convert_dates,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
-pandas.io.sas.sas7bdat.SAS7BDATReader,convert_header_text,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
-pandas.io.sas.sas7bdat.SAS7BDATReader,convert_text,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
-pandas.io.sas.sas7bdat.SAS7BDATReader,creator_proc,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
-pandas.io.sas.sas7bdat.SAS7BDATReader,date_created,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
-pandas.io.sas.sas7bdat.SAS7BDATReader,date_modified,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
-pandas.io.sas.sas7bdat.SAS7BDATReader,default_encoding,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
-pandas.io.sas.sas7bdat.SAS7BDATReader,encoding,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
-pandas.io.sas.sas7bdat.SAS7BDATReader,handles,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
-pandas.io.sas.sas7bdat.SAS7BDATReader,header_length,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
-pandas.io.sas.sas7bdat.SAS7BDATReader,index,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
-pandas.io.sas.sas7bdat.SAS7BDATReader,inferred_encoding,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
-pandas.io.sas.sas7bdat.SAS7BDATReader,need_byteswap,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
+pandas.io.sas.sas7bdat.SAS7BDATReader,columns,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
+pandas.io.sas.sas7bdat.SAS7BDATReader,compression,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
+pandas.io.sas.sas7bdat.SAS7BDATReader,convert_dates,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
+pandas.io.sas.sas7bdat.SAS7BDATReader,convert_header_text,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
+pandas.io.sas.sas7bdat.SAS7BDATReader,convert_text,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
+pandas.io.sas.sas7bdat.SAS7BDATReader,creator_proc,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
+pandas.io.sas.sas7bdat.SAS7BDATReader,date_created,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
+pandas.io.sas.sas7bdat.SAS7BDATReader,date_modified,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
+pandas.io.sas.sas7bdat.SAS7BDATReader,default_encoding,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
+pandas.io.sas.sas7bdat.SAS7BDATReader,encoding,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
+pandas.io.sas.sas7bdat.SAS7BDATReader,handles,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
+pandas.io.sas.sas7bdat.SAS7BDATReader,header_length,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
+pandas.io.sas.sas7bdat.SAS7BDATReader,index,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
+pandas.io.sas.sas7bdat.SAS7BDATReader,inferred_encoding,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
+pandas.io.sas.sas7bdat.SAS7BDATReader,need_byteswap,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
 pandas.io.sas.sas7bdat.SAS7BDATReader,read,method,observed,member,pandas.io.sas.sas7bdat.SAS7BDATReader,descriptor
-pandas.io.sas.sas7bdat.SAS7BDATReader,row_count,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
-pandas.io.sas.sas7bdat.SAS7BDATReader,row_length,attribute,observed,assignment,pandas.io.sas.sas7bdat.SAS7BDATReader,conditional
+pandas.io.sas.sas7bdat.SAS7BDATReader,row_count,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
+pandas.io.sas.sas7bdat.SAS7BDATReader,row_length,attribute,observed,assignment instance,pandas.io.sas.sas7bdat.SAS7BDATReader,instance
 pandas.io.sas.sas_xport.XportReader,__enter__,method,observed,member,pandas.api.typing.SASReader,descriptor
 pandas.io.sas.sas_xport.XportReader,__exit__,method,observed,member,pandas.api.typing.SASReader,descriptor
 pandas.io.sas.sas_xport.XportReader,__iter__,method,observed,member,collections.abc.Iterator,descriptor

@@ -47,9 +47,27 @@ def observe(c, samples):
                 (owner, expression, variant, concrete, provider, name, signature(raw))
             )
     c.info["intermediates"] = observations
+    xport = samples["pandas.io.sas.sas_xport.XportReader"]
+    c.info["xport_fields"] = {
+        "file_info": tuple(xport.file_info),
+        "member_info": tuple(xport.member_info),
+        "fields": tuple(xport.fields[0]),
+    }
 
 
 def prompt(owner, member):
+    if owner.endswith(".set_eng_float_format"):
+        return "Inspect display.float_format within an option context after selecting engineering notation. Check precision, SI prefixes, powers of ten and restoration on exit."
+    if owner.endswith("IOHandles.handle"):
+        return "Read a text source through the byte wrapper. Split a multibyte character across reads and compare the concatenated bytes with the requested encoding."
+    if owner.endswith("SAS7BDATReader.columns"):
+        return "Match this column descriptor to the source field and its position. Compare decoded and raw header text and check the byte length against the declared storage type."
+    if owner.endswith(".pd_sql"):
+        if member in {"run_transaction", "execute", "__enter__", "__exit__"}:
+            return "Use a temporary database and a writer callback. Check connection identity, transaction boundaries, rollback on exceptions and who closes the connection."
+        return "Compare the SQLite and SQLAlchemy objects supplied through a writer callback. Inspect schema, query results and backend-specific operations using an in-memory database."
+    if owner.endswith(".dtype_backend"):
+        return "Distinguish an omitted backend from explicit string selections. Check the default sentinel against pandas.api.extensions.no_default and the inferred column storage."
     if owner.endswith(".online"):
         if member == "mean":
             return "Prime the online mean, then supply updates in unequal batches. Compare each output with the matching suffix of a single exponentially weighted calculation. Check missing observations and the engine requirement."

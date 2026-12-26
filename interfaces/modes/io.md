@@ -357,7 +357,7 @@ Each item isolates a parameter. Evidence can come from the manual, a type declar
 - [ ] <a id="hdfstore-select-auto-close-false"></a>`pandas.HDFStore.select(auto_close=False)` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. annotation, boolean default, manual
 - [ ] <a id="hdfstore-select-auto-close-true"></a>`pandas.HDFStore.select(auto_close=True)` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. annotation, boolean default, manual
 - [ ] <a id="hdfstore-select-iterator-false"></a>`pandas.HDFStore.select(iterator=False)` Reassemble consecutive chunks including the final short chunk. Check inference, exhaustion and file ownership. annotation, boolean default, manual
-- [ ] <a id="hdfstore-select-iterator-true"></a>`pandas.HDFStore.select(iterator=True)` Reassemble consecutive chunks including the final short chunk. Check inference, exhaustion and file ownership. annotation, boolean default, manual
+- [ ] <a id="hdfstore-select-iterator-true"></a>`pandas.HDFStore.select(iterator=True)` Check the result type and the return on omission. Apply the predicate to an in-memory copy and compare row coordinates, order, projected fields and missing entries. [`pandas.io.pytables.TableIterator`](../../modules/pandas.io.pytables.md#io-pytables-tableiterator) · annotation, boolean default, manual
 
 <a id="section-pandas-hdfstore-select-as-multiple"></a>
 
@@ -366,7 +366,7 @@ Each item isolates a parameter. Evidence can come from the manual, a type declar
 - [ ] <a id="hdfstore-select-as-multiple-auto-close-false"></a>`pandas.HDFStore.select_as_multiple(auto_close=False)` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. annotation, boolean default, manual
 - [ ] <a id="hdfstore-select-as-multiple-auto-close-true"></a>`pandas.HDFStore.select_as_multiple(auto_close=True)` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. annotation, boolean default, manual
 - [ ] <a id="hdfstore-select-as-multiple-iterator-false"></a>`pandas.HDFStore.select_as_multiple(iterator=False)` Reassemble consecutive chunks including the final short chunk. Check inference, exhaustion and file ownership. annotation, boolean default, manual
-- [ ] <a id="hdfstore-select-as-multiple-iterator-true"></a>`pandas.HDFStore.select_as_multiple(iterator=True)` Reassemble consecutive chunks including the final short chunk. Check inference, exhaustion and file ownership. annotation, boolean default, manual
+- [ ] <a id="hdfstore-select-as-multiple-iterator-true"></a>`pandas.HDFStore.select_as_multiple(iterator=True)` Check the result type and the return on omission. Apply the predicate to an in-memory copy and compare row coordinates, order, projected fields and missing entries. [`pandas.io.pytables.TableIterator`](../../modules/pandas.io.pytables.md#io-pytables-tableiterator) · annotation, boolean default, manual
 
 <a id="section-pandas-api-typing-jsonreader"></a>
 
@@ -535,7 +535,7 @@ Each item isolates a parameter. Evidence can come from the manual, a type declar
 - [ ] <a id="read-csv-index-col-false"></a>`pandas.read_csv(index_col=False)` Compare identifiers and positions with duplicate labels, blank names, a hierarchical axis and missing fields. annotation
 - [ ] <a id="read-csv-index-col-none"></a>`pandas.read_csv(index_col=None)` Compare identifiers and positions with duplicate labels, blank names, a hierarchical axis and missing fields. annotation
 - [ ] <a id="read-csv-iterator-false"></a>`pandas.read_csv(iterator=False)` Reassemble consecutive chunks including the final short chunk. Check inference, exhaustion and file ownership. annotation, boolean default, declaration, manual
-- [ ] <a id="read-csv-iterator-true"></a>`pandas.read_csv(iterator=True)` Reassemble consecutive chunks including the final short chunk. Check inference, exhaustion and file ownership. annotation, boolean default, declaration, manual
+- [ ] <a id="read-csv-iterator-true"></a>`pandas.read_csv(iterator=True)` Check the result type and the return on omission. Vary quoting, delimiters, embedded newlines and missing tokens. Compare engines and concatenate chunks before checking values, dtypes and row numbers. [`pandas.io.parsers.TextFileReader`](../../reference/io.md#io-parsers-textfilereader) · annotation, boolean default, declaration, manual
 - [ ] <a id="read-csv-keep-default-na-false"></a>`pandas.read_csv(keep_default_na=False)` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. annotation, boolean default, manual
 - [ ] <a id="read-csv-keep-default-na-true"></a>`pandas.read_csv(keep_default_na=True)` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. annotation, boolean default, manual
 - [ ] <a id="read-csv-low-memory-false"></a>`pandas.read_csv(low_memory=False)` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. annotation, boolean default, manual
@@ -595,14 +595,14 @@ Each item isolates a parameter. Evidence can come from the manual, a type declar
 
 - [ ] <a id="read-fwf-colspecs-infer"></a>`pandas.read_fwf(colspecs='infer')` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. docstring, manual
 - [ ] <a id="read-fwf-iterator-false"></a>`pandas.read_fwf(iterator=False)` Reassemble consecutive chunks including the final short chunk. Check inference, exhaustion and file ownership. annotation, boolean default, declaration, manual
-- [ ] <a id="read-fwf-iterator-true"></a>`pandas.read_fwf(iterator=True)` Reassemble consecutive chunks including the final short chunk. Check inference, exhaustion and file ownership. annotation, boolean default, declaration, manual
+- [ ] <a id="read-fwf-iterator-true"></a>`pandas.read_fwf(iterator=True)` Check the result type and the return on omission. Place adjacent fields at their exact character boundaries. Compare explicit widths, inferred columns and short final rows. [`pandas.io.parsers.TextFileReader`](../../reference/io.md#io-parsers-textfilereader) · annotation, boolean default, declaration, manual
 
 <a id="section-pandas-read-hdf"></a>
 
 ## [`pandas.read_hdf`](../../reference/io.md#read-hdf)
 
 - [ ] <a id="read-hdf-iterator-false"></a>`pandas.read_hdf(iterator=False)` Reassemble consecutive chunks including the final short chunk. Check inference, exhaustion and file ownership. annotation, boolean default, manual
-- [ ] <a id="read-hdf-iterator-true"></a>`pandas.read_hdf(iterator=True)` Reassemble consecutive chunks including the final short chunk. Check inference, exhaustion and file ownership. annotation, boolean default, manual
+- [ ] <a id="read-hdf-iterator-true"></a>`pandas.read_hdf(iterator=True)` Check the result type and the return on omission. Compare fixed and table layouts, key selection, filters, compression and index metadata on a local store. [`pandas.io.pytables.TableIterator`](../../modules/pandas.io.pytables.md#io-pytables-tableiterator) · annotation, boolean default, manual
 - [ ] <a id="read-hdf-mode-a"></a>`pandas.read_hdf(mode='a')` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. docstring, manual
 - [ ] <a id="read-hdf-mode-r"></a>`pandas.read_hdf(mode='r')` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. docstring, manual
 - [ ] <a id="read-hdf-mode-r-2"></a>`pandas.read_hdf(mode='r+')` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. docstring, manual
@@ -720,7 +720,7 @@ Each item isolates a parameter. Evidence can come from the manual, a type declar
 - [ ] <a id="read-sas-format-xport"></a>`pandas.read_sas(format='xport')` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. docstring, manual
 - [ ] <a id="read-sas-format-none"></a>`pandas.read_sas(format=None)` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. annotation
 - [ ] <a id="read-sas-iterator-false"></a>`pandas.read_sas(iterator=False)` Reassemble consecutive chunks including the final short chunk. Check inference, exhaustion and file ownership. annotation, boolean default, declaration, manual
-- [ ] <a id="read-sas-iterator-true"></a>`pandas.read_sas(iterator=True)` Reassemble consecutive chunks including the final short chunk. Check inference, exhaustion and file ownership. annotation, boolean default, declaration, manual
+- [ ] <a id="read-sas-iterator-true"></a>`pandas.read_sas(iterator=True)` Check the result type and the return on omission. Compare character decoding, date offsets, user-defined missing values and chunk offsets with the source records. [`pandas.api.typing.SASReader`](../../modules/pandas.api.typing.md#api-typing-sasreader) · annotation, boolean default, declaration, manual
 
 <a id="section-pandas-read-spss"></a>
 
@@ -776,7 +776,7 @@ Each item isolates a parameter. Evidence can come from the manual, a type declar
 - [ ] <a id="read-stata-convert-missing-false"></a>`pandas.read_stata(convert_missing=False)` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. annotation, boolean default, manual
 - [ ] <a id="read-stata-convert-missing-true"></a>`pandas.read_stata(convert_missing=True)` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. annotation, boolean default, manual
 - [ ] <a id="read-stata-iterator-false"></a>`pandas.read_stata(iterator=False)` Reassemble consecutive chunks including the final short chunk. Check inference, exhaustion and file ownership. annotation, boolean default, manual
-- [ ] <a id="read-stata-iterator-true"></a>`pandas.read_stata(iterator=True)` Reassemble consecutive chunks including the final short chunk. Check inference, exhaustion and file ownership. annotation, boolean default, manual
+- [ ] <a id="read-stata-iterator-true"></a>`pandas.read_stata(iterator=True)` Check the result type and the return on omission. Round trip labels, extended missing codes, time units and strings across supported Stata formats. [`pandas.io.stata.StataReader`](../../modules/pandas.io.stata.md#io-stata-statareader) · annotation, boolean default, manual
 - [ ] <a id="read-stata-order-categoricals-false"></a>`pandas.read_stata(order_categoricals=False)` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. annotation, boolean default, manual
 - [ ] <a id="read-stata-order-categoricals-true"></a>`pandas.read_stata(order_categoricals=True)` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. annotation, boolean default, manual
 - [ ] <a id="read-stata-preserve-dtypes-false"></a>`pandas.read_stata(preserve_dtypes=False)` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. annotation, boolean default, manual
@@ -817,7 +817,7 @@ Each item isolates a parameter. Evidence can come from the manual, a type declar
 - [ ] <a id="read-table-index-col-false"></a>`pandas.read_table(index_col=False)` Compare identifiers and positions with duplicate labels, blank names, a hierarchical axis and missing fields. annotation
 - [ ] <a id="read-table-index-col-none"></a>`pandas.read_table(index_col=None)` Compare identifiers and positions with duplicate labels, blank names, a hierarchical axis and missing fields. annotation
 - [ ] <a id="read-table-iterator-false"></a>`pandas.read_table(iterator=False)` Reassemble consecutive chunks including the final short chunk. Check inference, exhaustion and file ownership. annotation, boolean default, declaration, manual
-- [ ] <a id="read-table-iterator-true"></a>`pandas.read_table(iterator=True)` Reassemble consecutive chunks including the final short chunk. Check inference, exhaustion and file ownership. annotation, boolean default, declaration, manual
+- [ ] <a id="read-table-iterator-true"></a>`pandas.read_table(iterator=True)` Check the result type and the return on omission. Vary quoting, delimiters, embedded newlines and missing tokens. Compare engines and concatenate chunks before checking values, dtypes and row numbers. [`pandas.io.parsers.TextFileReader`](../../reference/io.md#io-parsers-textfilereader) · annotation, boolean default, declaration, manual
 - [ ] <a id="read-table-keep-default-na-false"></a>`pandas.read_table(keep_default_na=False)` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. annotation, boolean default, manual
 - [ ] <a id="read-table-keep-default-na-true"></a>`pandas.read_table(keep_default_na=True)` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. annotation, boolean default, manual
 - [ ] <a id="read-table-low-memory-false"></a>`pandas.read_table(low_memory=False)` Compare this value with omission. Check dispatch, result labels and dtype, warnings and unsupported combinations. annotation, boolean default, manual

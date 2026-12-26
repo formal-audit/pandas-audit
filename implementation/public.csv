@@ -6867,6 +6867,18 @@ pandas.io.common.IO,pandas/io/common.py#L35,binding,typing.IO,file,implementatio
 pandas.io.common.IOArgs,pandas/io/common.py#L94,class,pandas.io.common.IOArgs,definition,implementation/pandas.io.md,common-py-ioargs-l94
 pandas.io.common.IOBase,pandas/io/common.py#L22,binding,io.IOBase,file,implementation/pandas.io.md,file-pandas-io-common-py
 pandas.io.common.IOHandles,pandas/io/common.py#L108,class,pandas.io.common.IOHandles,definition,implementation/pandas.io.md,common-py-iohandles-l108
+pandas.io.common.IOHandles.__enter__,pandas/io/common.py#L145,callable,pandas.io.common.IOHandles.__enter__,definition,implementation/pandas.io.md,common-py-iohandles-enter-l145
+pandas.io.common.IOHandles.__eq__,pandas/io/common.py#L108,provider class,pandas.io.common.IOHandles.__eq__,definition,implementation/pandas.io.md,common-py-iohandles-l108
+pandas.io.common.IOHandles.__exit__,pandas/io/common.py#L148,callable,pandas.io.common.IOHandles.__exit__,definition,implementation/pandas.io.md,common-py-iohandles-exit-l148
+pandas.io.common.IOHandles.__hash__,pandas/io/common.py#L108,provider class,pandas.io.common.IOHandles.__hash__,definition,implementation/pandas.io.md,common-py-iohandles-l108
+pandas.io.common.IOHandles.__match_args__,pandas/io/common.py#L108,provider class,pandas.io.common.IOHandles.__match_args__,definition,implementation/pandas.io.md,common-py-iohandles-l108
+pandas.io.common.IOHandles.__replace__,pandas/io/common.py#L108,provider class,pandas.io.common.IOHandles.__replace__,definition,implementation/pandas.io.md,common-py-iohandles-l108
+pandas.io.common.IOHandles.__repr__,pandas/io/common.py#L108,provider class,pandas.io.common.IOHandles.__repr__,definition,implementation/pandas.io.md,common-py-iohandles-l108
+pandas.io.common.IOHandles.close,pandas/io/common.py#L128,callable,pandas.io.common.IOHandles.close,definition,implementation/pandas.io.md,common-py-iohandles-close-l128
+pandas.io.common.IOHandles.compression,pandas/io/common.py#L124,assignment,pandas.io.common.IOHandles.compression,file,implementation/pandas.io.md,file-pandas-io-common-py
+pandas.io.common.IOHandles.created_handles,pandas/io/common.py#L125,assignment,pandas.io.common.IOHandles.created_handles,file,implementation/pandas.io.md,file-pandas-io-common-py
+pandas.io.common.IOHandles.handle,pandas/io/common.py#L123,assignment,pandas.io.common.IOHandles.handle,file,implementation/pandas.io.md,file-pandas-io-common-py
+pandas.io.common.IOHandles.is_wrapped,pandas/io/common.py#L126,declaration,pandas.io.common.IOHandles.is_wrapped,file,implementation/pandas.io.md,file-pandas-io-common-py
 pandas.io.common.Literal,pandas/io/common.py#L40,binding,typing.Literal,file,implementation/pandas.io.md,file-pandas-io-common-py
 pandas.io.common.Mapping,pandas/io/common.py#L13,binding,collections.abc.Mapping,file,implementation/pandas.io.md,file-pandas-io-common-py
 pandas.io.common.Path,pandas/io/common.py#L31,binding,pathlib.Path,file,implementation/pandas.io.md,file-pandas-io-common-py
@@ -7715,6 +7727,19 @@ pandas.io.pytables.SeriesFixed,pandas/io/pytables.py#L4053,class,pandas.io.pytab
 pandas.io.pytables.StringDtype,pandas/core/arrays/string_.py#L102,class,pandas.core.arrays.string_.StringDtype,definition,implementation/pandas.core.arrays.md,string-py-stringdtype-l102
 pandas.io.pytables.Table,pandas/io/pytables.py#L4221,class,pandas.io.pytables.Table,definition,implementation/pandas.io.md,pytables-py-table-l4221
 pandas.io.pytables.TableIterator,pandas/io/pytables.py#L2498,class,pandas.io.pytables.TableIterator,definition,implementation/pandas.io.md,pytables-py-tableiterator-l2498
+pandas.io.pytables.TableIterator.__iter__,pandas/io/pytables.py#L2561,callable,pandas.io.pytables.TableIterator.__iter__,definition,implementation/pandas.io.md,pytables-py-tableiterator-iter-l2561
+pandas.io.pytables.TableIterator.auto_close,pandas/io/pytables.py#L2559,assignment,pandas.io.pytables.TableIterator.auto_close,file,implementation/pandas.io.md,file-pandas-io-pytables-py
+pandas.io.pytables.TableIterator.chunksize,pandas/io/pytables.py#L2518,assignment,pandas.io.pytables.TableIterator.chunksize,file,implementation/pandas.io.md,file-pandas-io-pytables-py
+pandas.io.pytables.TableIterator.close,pandas/io/pytables.py#L2583,callable,pandas.io.pytables.TableIterator.close,definition,implementation/pandas.io.md,pytables-py-tableiterator-close-l2583
+pandas.io.pytables.TableIterator.coordinates,pandas/io/pytables.py#L2550,assignment,pandas.io.pytables.TableIterator.coordinates,file,implementation/pandas.io.md,file-pandas-io-pytables-py
+pandas.io.pytables.TableIterator.func,pandas/io/pytables.py#L2537,assignment,pandas.io.pytables.TableIterator.func,file,implementation/pandas.io.md,file-pandas-io-pytables-py
+pandas.io.pytables.TableIterator.get_result,pandas/io/pytables.py#L2587,callable,pandas.io.pytables.TableIterator.get_result,definition,implementation/pandas.io.md,pytables-py-tableiterator-get-result-l2587
+pandas.io.pytables.TableIterator.nrows,pandas/io/pytables.py#L2546,assignment,pandas.io.pytables.TableIterator.nrows,file,implementation/pandas.io.md,file-pandas-io-pytables-py
+pandas.io.pytables.TableIterator.s,pandas/io/pytables.py#L2520,assignment,pandas.io.pytables.TableIterator.s,file,implementation/pandas.io.md,file-pandas-io-pytables-py
+pandas.io.pytables.TableIterator.start,pandas/io/pytables.py#L2547,assignment,pandas.io.pytables.TableIterator.start,file,implementation/pandas.io.md,file-pandas-io-pytables-py
+pandas.io.pytables.TableIterator.stop,pandas/io/pytables.py#L2548,assignment,pandas.io.pytables.TableIterator.stop,file,implementation/pandas.io.md,file-pandas-io-pytables-py
+pandas.io.pytables.TableIterator.store,pandas/io/pytables.py#L2519,assignment,pandas.io.pytables.TableIterator.store,file,implementation/pandas.io.md,file-pandas-io-pytables-py
+pandas.io.pytables.TableIterator.where,pandas/io/pytables.py#L2538,assignment,pandas.io.pytables.TableIterator.where,file,implementation/pandas.io.md,file-pandas-io-pytables-py
 pandas.io.pytables.Term,pandas/core/computation/pytables.py#L604,class,pandas.core.computation.pytables.PyTablesExpr,definition,implementation/pandas.core.computation.md,pytables-py-pytablesexpr-l604
 pandas.io.pytables.TimedeltaIndex,pandas/core/indexes/timedeltas.py#L95,class,pandas.core.indexes.timedeltas.TimedeltaIndex,definition,implementation/pandas.core.indexes.md,timedeltas-py-timedeltaindex-l95
 pandas.io.pytables.TypeAlias,pandas/io/pytables.py#L24,binding,typing.TypeAlias,file,implementation/pandas.io.md,file-pandas-io-pytables-py

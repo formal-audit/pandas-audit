@@ -36,7 +36,7 @@ Each item isolates a parameter. Evidence can come from the manual, a type declar
 ## [`pandas.CategoricalIndex.str.extract`](../../objects/pandas/CategoricalIndex.str.md#categoricalindex-str-extract)
 
 - [ ] <a id="categoricalindex-str-extract-expand-false"></a>`pandas.CategoricalIndex.str.extract(expand=False)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default
-- [ ] <a id="categoricalindex-str-extract-expand-true"></a>`pandas.CategoricalIndex.str.extract(expand=True)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default
+- [ ] <a id="categoricalindex-str-extract-expand-true"></a>`pandas.CategoricalIndex.str.extract(expand=True)` Check the result type and the return on omission. Enumerate matches and captured groups. Check optional groups, nonmatching rows, index repetition and column names. [`pandas.DataFrame`](../../reference/frame.md#dataframe) · annotation, boolean default
 
 <a id="section-pandas-categoricalindex-str-fullmatch"></a>
 
@@ -74,7 +74,7 @@ Each item isolates a parameter. Evidence can come from the manual, a type declar
 ## [`pandas.CategoricalIndex.str.partition`](../../objects/pandas/CategoricalIndex.str.md#categoricalindex-str-partition)
 
 - [ ] <a id="categoricalindex-str-partition-expand-false"></a>`pandas.CategoricalIndex.str.partition(expand=False)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default
-- [ ] <a id="categoricalindex-str-partition-expand-true"></a>`pandas.CategoricalIndex.str.partition(expand=True)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default
+- [ ] <a id="categoricalindex-str-partition-expand-true"></a>`pandas.CategoricalIndex.str.partition(expand=True)` Compare the levels with Python string partitioning in each direction, including a missing separator and a missing input. [`pandas.MultiIndex`](../../reference/indexing.md#multiindex) · annotation, boolean default
 
 <a id="section-pandas-categoricalindex-str-replace"></a>
 
@@ -91,21 +91,21 @@ Each item isolates a parameter. Evidence can come from the manual, a type declar
 ## [`pandas.CategoricalIndex.str.rpartition`](../../objects/pandas/CategoricalIndex.str.md#categoricalindex-str-rpartition)
 
 - [ ] <a id="categoricalindex-str-rpartition-expand-false"></a>`pandas.CategoricalIndex.str.rpartition(expand=False)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default
-- [ ] <a id="categoricalindex-str-rpartition-expand-true"></a>`pandas.CategoricalIndex.str.rpartition(expand=True)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default
+- [ ] <a id="categoricalindex-str-rpartition-expand-true"></a>`pandas.CategoricalIndex.str.rpartition(expand=True)` Compare the levels with Python string partitioning in each direction, including a missing separator and a missing input. [`pandas.MultiIndex`](../../reference/indexing.md#multiindex) · annotation, boolean default
 
 <a id="section-pandas-categoricalindex-str-rsplit"></a>
 
 ## [`pandas.CategoricalIndex.str.rsplit`](../../objects/pandas/CategoricalIndex.str.md#categoricalindex-str-rsplit)
 
 - [ ] <a id="categoricalindex-str-rsplit-expand-false"></a>`pandas.CategoricalIndex.str.rsplit(expand=False)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default
-- [ ] <a id="categoricalindex-str-rsplit-expand-true"></a>`pandas.CategoricalIndex.str.rsplit(expand=True)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default
+- [ ] <a id="categoricalindex-str-rsplit-expand-true"></a>`pandas.CategoricalIndex.str.rsplit(expand=True)` Compare splitting into several levels with a single output field. Check the index type, missing values and padding for unequal lengths. [`pandas.MultiIndex`](../../reference/indexing.md#multiindex) · annotation, boolean default
 
 <a id="section-pandas-categoricalindex-str-split"></a>
 
 ## [`pandas.CategoricalIndex.str.split`](../../objects/pandas/CategoricalIndex.str.md#categoricalindex-str-split)
 
 - [ ] <a id="categoricalindex-str-split-expand-false"></a>`pandas.CategoricalIndex.str.split(expand=False)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default
-- [ ] <a id="categoricalindex-str-split-expand-true"></a>`pandas.CategoricalIndex.str.split(expand=True)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default
+- [ ] <a id="categoricalindex-str-split-expand-true"></a>`pandas.CategoricalIndex.str.split(expand=True)` Compare splitting into several levels with a single output field. Check the index type, missing values and padding for unequal lengths. [`pandas.MultiIndex`](../../reference/indexing.md#multiindex) · annotation, boolean default
 - [ ] <a id="categoricalindex-str-split-regex-false"></a>`pandas.CategoricalIndex.str.split(regex=False)` Contrast literal metacharacters with patterns, Unicode case behavior, missing strings and empty matches. annotation
 - [ ] <a id="categoricalindex-str-split-regex-none"></a>`pandas.CategoricalIndex.str.split(regex=None)` Contrast literal metacharacters with patterns, Unicode case behavior, missing strings and empty matches. annotation
 - [ ] <a id="categoricalindex-str-split-regex-true"></a>`pandas.CategoricalIndex.str.split(regex=True)` Contrast literal metacharacters with patterns, Unicode case behavior, missing strings and empty matches. annotation

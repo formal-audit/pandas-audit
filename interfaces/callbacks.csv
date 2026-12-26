@@ -210,6 +210,7 @@ pandas.io.parsers.read_table,converters,docstring
 pandas.io.parsers.read_table,on_bad_lines,docstring
 pandas.io.parsers.read_table,skiprows,docstring
 pandas.io.parsers.read_table,usecols,docstring
+pandas.io.pytables.TableIterator,func,docstring
 pandas.io.sql.SQLTable.insert,method,annotation
 pandas.io.sql.to_sql,method,annotation
 pandas.pivot_table,aggfunc,annotation docstring manual

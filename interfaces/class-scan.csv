@@ -3768,6 +3768,8 @@ pandas.io.api.HDFStore,select_as_coordinates,pandas.HDFStore,exported,pandas.io.
 pandas.io.api.HDFStore,select_as_multiple,pandas.HDFStore,exported,pandas.io.api.HDFStore.select_as_multiple
 pandas.io.api.HDFStore,select_column,pandas.HDFStore,exported,pandas.io.api.HDFStore.select_column
 pandas.io.api.HDFStore,walk,pandas.HDFStore,exported,pandas.io.api.HDFStore.walk
+pandas.io.common.IOHandles,close,pandas.io.common.IOHandles,observed,pandas.io.common.IOHandles.close
+pandas.io.common.IOHandles,is_wrapped,pandas.io.common.IOHandles,observed,pandas.io.common.IOHandles.is_wrapped
 pandas.io.excel.ExcelFile,CalamineReader,pandas.ExcelFile,exported,pandas.io.excel.ExcelFile.CalamineReader
 pandas.io.excel.ExcelFile,ODFReader,pandas.ExcelFile,exported,pandas.io.excel.ExcelFile.ODFReader
 pandas.io.excel.ExcelFile,OpenpyxlReader,pandas.ExcelFile,exported,pandas.io.excel.ExcelFile.OpenpyxlReader
@@ -3838,6 +3840,8 @@ pandas.io.parsers.TextFileReader,read,pandas.io.parsers.readers.TextFileReader,p
 pandas.io.parsers.readers.TextFileReader,close,pandas.io.parsers.readers.TextFileReader,public,pandas.io.parsers.readers.TextFileReader.close
 pandas.io.parsers.readers.TextFileReader,get_chunk,pandas.io.parsers.readers.TextFileReader,public,pandas.io.parsers.readers.TextFileReader.get_chunk
 pandas.io.parsers.readers.TextFileReader,read,pandas.io.parsers.readers.TextFileReader,public,pandas.io.parsers.readers.TextFileReader.read
+pandas.io.pytables.TableIterator,close,pandas.io.pytables.TableIterator,observed,pandas.io.pytables.TableIterator.close
+pandas.io.pytables.TableIterator,get_result,pandas.io.pytables.TableIterator,observed,pandas.io.pytables.TableIterator.get_result
 pandas.io.sas.sas7bdat.SAS7BDATReader,close,pandas.io.sas.sas7bdat.SAS7BDATReader,observed,pandas.io.sas.sas7bdat.SAS7BDATReader.close
 pandas.io.sas.sas7bdat.SAS7BDATReader,column_data_lengths,pandas.io.sas.sas7bdat.SAS7BDATReader,observed,pandas.io.sas.sas7bdat.SAS7BDATReader.column_data_lengths
 pandas.io.sas.sas7bdat.SAS7BDATReader,column_data_offsets,pandas.io.sas.sas7bdat.SAS7BDATReader,observed,pandas.io.sas.sas7bdat.SAS7BDATReader.column_data_offsets

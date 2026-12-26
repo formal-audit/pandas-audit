@@ -44,5 +44,34 @@ pandas.cut,pandas.cut(retbins=True)[0],Returns,0,out,"Categorical, Series, or nd
 pandas.cut,pandas.cut(retbins=True)[1],Returns,1,bins,numpy.ndarray or IntervalIndex.,retbins=True
 pandas.factorize,pandas.factorize()[0],Returns,0,codes,ndarray,
 pandas.factorize,pandas.factorize()[1],Returns,1,uniques,"ndarray, Index, or Categorical",
+pandas.io.sas.sas_xport.XportReader.fields,pandas.io.sas.sas_xport.XportReader.fields[key]['field_length'],Mapping,,field_length,,xport
+pandas.io.sas.sas_xport.XportReader.fields,pandas.io.sas.sas_xport.XportReader.fields[key]['label'],Mapping,,label,,xport
+pandas.io.sas.sas_xport.XportReader.fields,pandas.io.sas.sas_xport.XportReader.fields[key]['name'],Mapping,,name,,xport
+pandas.io.sas.sas_xport.XportReader.fields,pandas.io.sas.sas_xport.XportReader.fields[key]['nfill'],Mapping,,nfill,,xport
+pandas.io.sas.sas_xport.XportReader.fields,pandas.io.sas.sas_xport.XportReader.fields[key]['nfj'],Mapping,,nfj,,xport
+pandas.io.sas.sas_xport.XportReader.fields,pandas.io.sas.sas_xport.XportReader.fields[key]['nfl'],Mapping,,nfl,,xport
+pandas.io.sas.sas_xport.XportReader.fields,pandas.io.sas.sas_xport.XportReader.fields[key]['nform'],Mapping,,nform,,xport
+pandas.io.sas.sas_xport.XportReader.fields,pandas.io.sas.sas_xport.XportReader.fields[key]['nhfun'],Mapping,,nhfun,,xport
+pandas.io.sas.sas_xport.XportReader.fields,pandas.io.sas.sas_xport.XportReader.fields[key]['nifd'],Mapping,,nifd,,xport
+pandas.io.sas.sas_xport.XportReader.fields,pandas.io.sas.sas_xport.XportReader.fields[key]['nifl'],Mapping,,nifl,,xport
+pandas.io.sas.sas_xport.XportReader.fields,pandas.io.sas.sas_xport.XportReader.fields[key]['niform'],Mapping,,niform,,xport
+pandas.io.sas.sas_xport.XportReader.fields,pandas.io.sas.sas_xport.XportReader.fields[key]['npos'],Mapping,,npos,,xport
+pandas.io.sas.sas_xport.XportReader.fields,pandas.io.sas.sas_xport.XportReader.fields[key]['ntype'],Mapping,,ntype,,xport
+pandas.io.sas.sas_xport.XportReader.fields,pandas.io.sas.sas_xport.XportReader.fields[key]['num_decimals'],Mapping,,num_decimals,,xport
+pandas.io.sas.sas_xport.XportReader.fields,pandas.io.sas.sas_xport.XportReader.fields[key]['nvar0'],Mapping,,nvar0,,xport
+pandas.io.sas.sas_xport.XportReader.file_info,pandas.io.sas.sas_xport.XportReader.file_info['OS'],Mapping,,OS,,xport
+pandas.io.sas.sas_xport.XportReader.file_info,pandas.io.sas.sas_xport.XportReader.file_info['created'],Mapping,,created,,xport
+pandas.io.sas.sas_xport.XportReader.file_info,pandas.io.sas.sas_xport.XportReader.file_info['modified'],Mapping,,modified,,xport
+pandas.io.sas.sas_xport.XportReader.file_info,pandas.io.sas.sas_xport.XportReader.file_info['prefix'],Mapping,,prefix,,xport
+pandas.io.sas.sas_xport.XportReader.file_info,pandas.io.sas.sas_xport.XportReader.file_info['version'],Mapping,,version,,xport
+pandas.io.sas.sas_xport.XportReader.member_info,pandas.io.sas.sas_xport.XportReader.member_info['OS'],Mapping,,OS,,xport
+pandas.io.sas.sas_xport.XportReader.member_info,pandas.io.sas.sas_xport.XportReader.member_info['created'],Mapping,,created,,xport
+pandas.io.sas.sas_xport.XportReader.member_info,pandas.io.sas.sas_xport.XportReader.member_info['label'],Mapping,,label,,xport
+pandas.io.sas.sas_xport.XportReader.member_info,pandas.io.sas.sas_xport.XportReader.member_info['modified'],Mapping,,modified,,xport
+pandas.io.sas.sas_xport.XportReader.member_info,pandas.io.sas.sas_xport.XportReader.member_info['prefix'],Mapping,,prefix,,xport
+pandas.io.sas.sas_xport.XportReader.member_info,pandas.io.sas.sas_xport.XportReader.member_info['sasdata'],Mapping,,sasdata,,xport
+pandas.io.sas.sas_xport.XportReader.member_info,pandas.io.sas.sas_xport.XportReader.member_info['set_name'],Mapping,,set_name,,xport
+pandas.io.sas.sas_xport.XportReader.member_info,pandas.io.sas.sas_xport.XportReader.member_info['type'],Mapping,,type,,xport
+pandas.io.sas.sas_xport.XportReader.member_info,pandas.io.sas.sas_xport.XportReader.member_info['version'],Mapping,,version,,xport
 pandas.qcut,pandas.qcut(retbins=True)[0],Returns,0,out,Categorical or Series or array of integers if labels is False,retbins=True
 pandas.qcut,pandas.qcut(retbins=True)[1],Returns,1,bins,ndarray of floats,retbins=True

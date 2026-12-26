@@ -4,7 +4,7 @@
 
 Follow a linked name for its review. Import visibility alone does not establish a public guarantee.
 
-[Access](#section-access) · [Other visible names](#section-other-visible-names)
+[Access](#section-access) · [Other visible names](#section-other-visible-names) · [Classes](#section-classes)
 
 <a id="section-access"></a>
 
@@ -29,7 +29,6 @@ Follow a linked name for its review. Import visibility alone does not establish 
 - [ ] <a id="io-common-io"></a>[`pandas.io.common.IO`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L35) (exposed) Compare with the linked spelling, including signature, warnings, return type and exception behavior. [Alias target](pandas.io.stata.md#io-stata-io)
 - [ ] <a id="io-common-ioargs"></a>[`pandas.io.common.IOArgs`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L94) (exposed) Check constructor defaults, invariants, representation and behavior on empty or incompatible input. [Choices](../interfaces/modes/exposed.md#io-common-ioargs-should-close-false)
 - [ ] <a id="io-common-iobase"></a>[`pandas.io.common.IOBase`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L22) (exposed) Check constructor defaults, invariants, representation and behavior on empty or incompatible input.
-- [ ] <a id="io-common-iohandles"></a>[`pandas.io.common.IOHandles`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L108) (exposed) Check constructor defaults, invariants, representation and behavior on empty or incompatible input. [Choices](../interfaces/modes/exposed.md#io-common-iohandles-is-wrapped-false)
 - [ ] <a id="io-common-literal"></a>[`pandas.io.common.Literal`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L40) (exposed) Compare the value and type with the underlying state. Check availability, mutability and invalidation after a change.
 - [ ] <a id="io-common-mapping"></a>[`pandas.io.common.Mapping`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L13) (exposed) Check constructor defaults, invariants, representation and behavior on empty or incompatible input.
 - [ ] <a id="io-common-path"></a>[`pandas.io.common.Path`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L31) (exposed) Check constructor defaults, invariants, representation and behavior on empty or incompatible input.
@@ -81,3 +80,9 @@ Follow a linked name for its review. Import visibility alone does not establish 
 - [ ] <a id="io-common-validate-header-arg"></a>[`pandas.io.common.validate_header_arg`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L202) (exposed) Compare with the linked spelling, including signature, warnings, return type and exception behavior. [Alias target](pandas.io.html.md#io-html-validate-header-arg)
 - [ ] <a id="io-common-warnings"></a>[`pandas.io.common.warnings`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L1) (exposed) Check attribute access and direct import independently. Record the providing module and its exports.
 - [ ] <a id="io-common-zipfile"></a>[`pandas.io.common.zipfile`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L1) (exposed) Check attribute access and direct import independently. Record the providing module and its exports.
+
+<a id="section-classes"></a>
+
+## Classes
+
+- [ ] <a id="io-common-iohandles"></a>[`pandas.io.common.IOHandles`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L108) (observed) Compare caller-owned streams with handles opened by pandas. Inspect compression, wrapper detachment, repeated closure and cleanup on exceptions. [Members](../objects/io.common/IOHandles.md) · [Choices](../interfaces/modes/members.io.common.md#io-common-iohandles-is-wrapped-false)

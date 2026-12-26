@@ -379,6 +379,85 @@ def check_coverage(root, api, targets):
         ),
         "Missing result provider",
     )
+    deferred = set()
+    for row in table("deferred"):
+        name, provider, binding = row["contract"], row["provider"], row["binding"]
+        require(
+            provider in owners
+            and binding in owners
+            and row["source"] == api[binding]["source"]
+            and (name in owners or name in targets),
+            "Missing deferred binding " + name,
+        )
+        if name in targets:
+            require(
+                targets[name]["group"] == "deferred"
+                and targets[name]["owner"] == row["symbol"],
+                "Deferred owner " + name,
+            )
+        receiver = row["receiver"]
+        if name == "pandas.qcut(x=Expression)":
+            require(
+                receiver == "pandas.api.typing.Expression" and binding == "pandas.qcut",
+                "Deferred qcut",
+            )
+        else:
+            require(
+                receiver in {"pandas.Series", "pandas.DataFrame"}
+                and provider.startswith(receiver + ".")
+                and name == "pandas.api.typing.Expression" + provider[len(receiver) :]
+                and binding
+                == (
+                    name
+                    if name in owners
+                    else "pandas.api.typing.Expression.__getattr__"
+                ),
+                "Deferred receiver " + name,
+            )
+        deferred.add((name, provider))
+    expect = {
+        ("pandas.api.typing.Expression" + name[len(base) :], name)
+        for name in owners
+        for base in ("pandas.Series", "pandas.DataFrame")
+        if (api[name]["owner"] == base or api[name]["owner"].startswith(base + "."))
+        and not name.rpartition(".")[2].startswith("_")
+    }
+    expect.add(("pandas.qcut(x=Expression)", "pandas.qcut"))
+    same(deferred, expect, "Deferred providers")
+    for name, row in targets.items():
+        if row["group"] == "deferred":
+            require(
+                (name, row["target"]) in deferred and row["scope"] == "protocol",
+                "Deferred target " + name,
+            )
+    exchange = {name for name, row in targets.items() if row["group"] == "interchange"}
+    same((r["contract"] for r in table("interchange")), exchange, "Interchange fields")
+    for row in table("interchange"):
+        review = targets[row["contract"]]
+        require(
+            row["symbol"] == review["owner"]
+            and review["scope"] == "protocol"
+            and row["source"] == review["source"]
+            and row["provider"]
+            and row["protocol"],
+            "Interchange binding " + row["contract"],
+        )
+    for row in table("producers"):
+        require(
+            row["symbol"] in owners and row["target"] in owners,
+            "Unknown result provider " + row["symbol"],
+        )
+    for row in table("conditions"):
+        key = row["contract"]
+        require(
+            key in targets
+            and targets[key]["owner"] == row["symbol"]
+            and row["symbol"] in owners
+            and row["target"] in owners
+            and targets[key]["target"] == row["target"]
+            and row["relation"] in {"result", "mapping value", "iterator element"},
+            "Conditional provider " + key,
+        )
     for row in table("choices"):
         if row["contract"]:
             require(row["contract"] in targets, "Missing choice " + str(row))
@@ -395,9 +474,7 @@ def check_coverage(root, api, targets):
         "frequencies",
         "dtypes",
         "missing",
-        "interchange",
         "trials",
-        "conditions",
         "plotting",
         "expressions",
         "results",

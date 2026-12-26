@@ -9,7 +9,18 @@ from collections import defaultdict
 
 from .model import GITHUB, PUBLIC_SCOPES, ROOT, read
 from .pages import code
-from .routes import PRODUCERS, paths
+from .routes import (
+    COLUMN,
+    EXCHANGE,
+    EXPR,
+    FLOAT_FORMAT,
+    PRODUCERS,
+    QCUT,
+    SAS,
+    SAS_READERS,
+    TABLE_ITERATOR,
+    paths,
+)
 
 CALLABLE = {"function", "class", "method", "exception"}
 PUBLIC = frozenset(PUBLIC_SCOPES)
@@ -92,6 +103,15 @@ class Index:
         for candidate in paths(query):
             if candidate in self.entries:
                 return self.entries[candidate]
+            if candidate.startswith(SAS + "."):
+                suffix = candidate[len(SAS) :]
+                hits = [
+                    self.entries[provider + suffix]
+                    for provider in SAS_READERS.values()
+                    if provider + suffix in self.entries
+                ]
+                if len(hits) == 1:
+                    return hits[0]
             # A module may expose a documented class under another import path.
             head = candidate.partition("(")[0].partition("[")[0]
             while head.startswith("pandas.") and "." in head:
@@ -166,10 +186,13 @@ class Index:
             question = question.removesuffix(" " + code(row["value"]))
         return question.removeprefix("(" + primary["scope"] + ") ")
 
+    def deferred(self, row):
+        return list(records(self.root, "interfaces/deferred", "contract", {key(row)}))
+
     def info(self, row):
         data = {**row, **self.summary(row)}
         owner = row.get("symbol") or row["owner"]
-        if row.get("group") == "extensions":
+        if row.get("group") in {"extensions", "deferred"}:
             owner = row["target"]
             data["provider"] = owner
         e = self.api[owner]
@@ -189,6 +212,32 @@ class Index:
         for value in records(self.root, "interfaces/calls", "symbol", {primary}):
             if value["form"] == "runtime" or "signature" not in data:
                 data["signature"] = value["signature"]
+        if row.get("group") == "deferred":
+            details = self.deferred(row)
+            providers = [r["provider"] for r in details]
+            data["providers"] = providers
+            data["binding"] = details[0]["binding"]
+            if len(providers) > 1:
+                signatures = {}
+                for call in records(
+                    self.root, "interfaces/calls", "symbol", set(providers)
+                ):
+                    if call["form"] == "runtime" or call["symbol"] not in signatures:
+                        signatures[call["symbol"]] = call["signature"]
+                if signatures:
+                    data["signature"] = " | ".join(
+                        name + sig for name, sig in sorted(signatures.items())
+                    )
+            return data
+        if row.get("group") == "interchange":
+            data.pop("signature", None)
+            detail = next(
+                records(self.root, "interfaces/interchange", "contract", {key(row)})
+            )
+            data["binding"] = detail["provider"]
+            if detail["signature"]:
+                data["signature"] = detail["signature"]
+            return data
         if row.get("group") == "intermediates":
             data.pop("signature", None)
             details = list(
@@ -317,6 +366,47 @@ class Index:
         sym = entry.get("symbol") or entry["owner"]
         e = self.api[sym]
         names = {sym, e["progress"]}
+        if sym in {
+            EXCHANGE + ".get_columns",
+            EXCHANGE + ".get_column_by_name",
+        } and mode in {"members", "protocols", "returns"}:
+            names.add(EXCHANGE + ".get_column")
+        if entry.get("group") == "interchange":
+            if mode in {"signature", "source", "returns"}:
+                for row in records(
+                    self.root, "interfaces/interchange", "contract", {key(entry)}
+                ):
+                    yield self.evidence("interfaces/interchange", row)
+                return
+            if mode == "members" and not entry.get("target"):
+                base = key(entry)
+                if base == COLUMN + ".describe_categorical['categories']":
+                    base = COLUMN
+                for row in self.by_owner[sym]:
+                    if row["group"] == "interchange" and key(row).startswith(
+                        (base + "[", base + "().", base + "()[", base + ".")
+                    ):
+                        yield self.summary(row)
+                return
+        if entry.get("group") == "deferred":
+            if mode == "members" and sym == EXPR:
+                nested = [
+                    row
+                    for row in self.by_owner[EXPR]
+                    if row["group"] == "deferred"
+                    and key(row).rpartition(".")[0] == key(entry)
+                ]
+                if nested or entry["target"] not in PRODUCERS:
+                    for row in nested:
+                        yield self.summary(row)
+                    return
+            details = self.deferred(entry)
+            names = {r["provider"] for r in details}
+            if mode in {"source", "signature", "returns"}:
+                for record in details:
+                    yield self.evidence("interfaces/deferred", record)
+            if mode == "source":
+                names.update(r["binding"] for r in details)
         if entry.get("group") == "extensions" and mode in {
             "signature",
             "source",
@@ -331,8 +421,26 @@ class Index:
                     yield self.summary(item)
             return
         if mode in {"members", "protocols"}:
-            receiver = entry.get("target") or PRODUCERS.get(sym, sym)
-            owners = {sym, receiver}
+            receiver = (
+                EXPR
+                if key(entry) == QCUT
+                else entry.get("target") or PRODUCERS.get(sym, sym)
+            )
+            if entry.get("group") == "deferred" and sym == EXPR:
+                receiver = PRODUCERS.get(entry["target"], entry["target"])
+                owners = {receiver}
+            elif key(entry) == FLOAT_FORMAT:
+                owners = {"pandas.set_eng_float_format"}
+            elif entry.get("target") and (
+                receiver == TABLE_ITERATOR or entry["group"] == "interchange"
+            ):
+                owners = {receiver}
+            else:
+                owners = {sym, receiver}
+                if sym in {EXCHANGE + ".get_columns", EXCHANGE + ".get_column_by_name"}:
+                    owners.add(EXCHANGE + ".get_column")
+            if receiver == SAS:
+                owners.update(SAS_READERS.values())
             if e["alias"] and not any(v["owner"] == sym for v in self.api.values()):
                 owners.add(e["alias"])
             for row in self.api.values():
@@ -345,12 +453,20 @@ class Index:
             if mode == "members":
                 for name in sorted(owners):
                     for row in self.by_owner.get(name, ()):
-                        if row["group"] in {
-                            "intermediates",
-                            "interchange",
-                            "plotting",
-                            "extensions",
-                        }:
+                        if (
+                            (
+                                row["group"] == "deferred"
+                                and key(row).rpartition(".")[0] == name
+                            )
+                            or row["kind"] == "mapping field"
+                            or row["group"]
+                            in {
+                                "intermediates",
+                                "interchange",
+                                "plotting",
+                                "extensions",
+                            }
+                        ):
                             yield self.summary(row)
                 return
         if mode in {"contracts", "protocols"}:

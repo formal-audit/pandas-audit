@@ -391,6 +391,259 @@ def hashability():
         raise AssertionError(type(obj))
 
 
+@case(
+    "col",
+    "api.typing.Expression.__getattr__",
+    "api.typing.Expression.__call__",
+    "api.typing.Expression.case_when",
+    "DataFrame.select",
+    "DataFrame.assign",
+    "DataFrame.filter",
+    "Series.str.title",
+    "Series.dt.year",
+    "qcut",
+)
+def deferred_columns():
+    """Evaluate deferred accessors, arguments and repeated labels against explicit results."""
+    text = pd.col("name").str.title()
+    when = pd.col("date").dt.year
+    ranked = pd.qcut(pd.col("value"), 2, labels=False)
+    amended = pd.col("value").case_when([(pd.col("value") > 2, pd.col("value") + 1)])
+    df = pd.DataFrame(
+        {
+            "name": ["blue jay", "ibis", "tern"],
+            "date": pd.date_range("2023-12-31", periods=3),
+            "value": [1, 3, 2],
+        }
+    )
+    result = df.select(title=text, year=when, ranked=ranked, amended=amended)
+    expected = pd.DataFrame(
+        {
+            "title": ["Blue Jay", "Ibis", "Tern"],
+            "year": [2023, 2024, 2024],
+            "ranked": [0, 1, 0],
+            "amended": [1, 4, 2],
+        }
+    )
+    pd.testing.assert_frame_equal(result, expected, check_dtype=False)
+    check(df.loc[pd.col("value") > 1, "name"].tolist() == ["ibis", "tern"], df)
+    pd.testing.assert_frame_equal(df.filter(pd.col("value") > 1), df.iloc[1:])
+    values = df.assign(
+        subtotal=pd.col("value").iloc[:2].sum(), adjusted=(pd.col("value") + 1).round(2)
+    )
+    check(
+        values.subtotal.tolist() == [4, 4, 4] and values.adjusted.tolist() == [2, 4, 3],
+        values,
+    )
+    df.loc[0, "name"] = "waxwing"
+    check(df.assign(label=text).loc[0, "label"] == "Waxwing", df)
+    repeated = pd.DataFrame([[1, 2], [3, 4]], columns=["x", "x"])
+    totals = repeated.assign(total=pd.col("x").sum(axis=1))["total"]
+    check(totals.tolist() == [3, 7], totals)
+
+
+@case("io.common.IOHandles.close", "io.parsers.TextFileReader.close", "read_csv")
+def reader_handles():
+    """Close a reader and its compression wrapper while keeping the supplied stream open."""
+    import gzip
+
+    with BytesIO(gzip.compress(b"v\n10\n20\n")) as source:
+        with pd.read_csv(source, compression="gzip", iterator=True) as reader:
+            handles = reader.handles
+            wrapper = handles.handle
+            check(reader.get_chunk(1).v.tolist() == [10], reader)
+            check(not wrapper.closed, wrapper)
+        check(wrapper.closed, wrapper)
+        handles.close()
+        check(
+            not source.closed and gzip.decompress(source.getvalue()) == b"v\n10\n20\n",
+            source,
+        )
+
+
+@case("io.pytables.TableIterator.close", "HDFStore.select", "read_hdf", optional=True)
+def table_chunks():
+    """Recover the selected rows across chunk boundaries and retain the caller's store."""
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+
+    df = pd.DataFrame({"v": [7, 8, 9, 10]}, index=[2, 4, 6, 8])
+    with (
+        TemporaryDirectory() as work,
+        pd.HDFStore(
+            Path(work) / "items.h5",
+            mode="w",
+            driver="H5FD_CORE",
+            driver_core_backing_store=0,
+        ) as store,
+    ):
+        store.put("items", df, format="table", track_times=False)
+        for read in (store.select, lambda key, **kw: pd.read_hdf(store, key=key, **kw)):
+            reader = read("items", start=1, iterator=True, chunksize=2)
+            try:
+                chunks = list(reader)
+                check([len(chunk) for chunk in chunks] == [2, 1], chunks)
+                pd.testing.assert_frame_equal(pd.concat(chunks), df.iloc[1:])
+            finally:
+                reader.close()
+            check(store.is_open, store)
+
+
+@case(
+    "read_sas",
+    "io.sas.sas7bdat.SAS7BDATReader.columns",
+    "io.sas.sas_xport.XportReader.fields",
+    optional=True,
+)
+def sas_chunks():
+    """Match SAS column metadata and concatenated chunks to the source records."""
+    if __package__:
+        from .objects import sas7bdat, xport
+    else:
+        from objects import sas7bdat, xport
+
+    with pd.read_sas(
+        sas7bdat(), format="sas7bdat", encoding="ascii", chunksize=2
+    ) as reader:
+        field = reader.columns[0]
+        check((field.name, field.label, field.length) == ("x", "Value", 8), field)
+        chunks = list(reader)
+        check([len(part) for part in chunks] == [2, 1], chunks)
+        pd.testing.assert_frame_equal(
+            pd.concat(chunks), pd.DataFrame({"x": [5.0, 7.0, 9.0]})
+        )
+    with pd.read_sas(
+        xport(), format="xport", encoding="ascii", iterator=True
+    ) as reader:
+        check(
+            reader.fields[0]["name"] == b"x" and reader.columns == ["x"], reader.fields
+        )
+        check(reader.get_chunk(1).x.tolist() == ["a"], reader.columns)
+        check(reader.read().x.tolist() == ["b"], reader.columns)
+
+
+@case(
+    *(
+        f"{kind}.str.{method}"
+        for kind in ("Series", "Index", "CategoricalIndex")
+        for method in ("split", "rsplit", "partition", "rpartition", "extract")
+    )
+)
+def expanded_strings():
+    """Compare expanded text fields, missing pieces and the index type for unsplit labels."""
+    labels = ["a-b", "c"]
+    for cls in (pd.Series, pd.Index, pd.CategoricalIndex):
+        text = cls(labels).str
+        for operation in ("split", "rsplit", "partition", "rpartition"):
+            method = getattr(text, operation)
+            out = method("-", expand=True)
+            expected_type = pd.DataFrame if cls is pd.Series else pd.MultiIndex
+            check(isinstance(out, expected_type), out)
+            first, second = out.to_numpy().tolist()
+            if operation.endswith("split"):
+                check(
+                    list(first) == ["a", "b"]
+                    and second[0] == "c"
+                    and pd.isna(second[1]),
+                    out,
+                )
+                single = method("@", expand=True)
+                if cls is pd.Series:
+                    check(single.shape == (2, 1), single)
+                else:
+                    pd.testing.assert_index_equal(single, pd.Index(labels))
+            else:
+                check(
+                    list(first) == ["a", "-", "b"]
+                    and tuple(second) == getattr("c", operation)("-"),
+                    out,
+                )
+        result = text.extract(r"([a-z])", expand=True)
+        check(
+            isinstance(result, pd.DataFrame) and result[0].tolist() == ["a", "c"],
+            result,
+        )
+
+
+@case("set_eng_float_format", "get_option")
+def engineering_notation():
+    """Call the installed formatter and verify that the option context restores its predecessor."""
+    import warnings
+
+    name = "display.float_format"
+    previous = pd.get_option(name)
+    with (
+        pd.option_context(name, None),
+        warnings.catch_warnings(record=True) as captured,
+    ):
+        warnings.simplefilter("always", pd.errors.Pandas4Warning)
+        pd.set_eng_float_format(accuracy=2, use_eng_prefix=True)
+        formatter = pd.get_option(name)
+        check(
+            any(issubclass(w.category, pd.errors.Pandas4Warning) for w in captured),
+            captured,
+        )
+        check(
+            formatter(1_000_000) == " 1.00M" and formatter(-0.001) == "-1.00m",
+            formatter,
+        )
+    check(pd.get_option(name) is previous, name)
+
+
+@case(
+    "DataFrame.__dataframe__",
+    "api.interchange.DataFrame.get_column",
+    "api.interchange.DataFrame.get_column_by_name",
+    "api.interchange.DataFrame.metadata",
+)
+def column_buffers():
+    """Compare categorical codes and UTF-8 buffer sizes with the source values."""
+    import warnings
+
+    labels = pd.Categorical(["z", "a", None], categories=["z", "a"], ordered=True)
+    words = pd.array(["a", "é", None], dtype="string[python]")
+    df = pd.DataFrame({"labels": labels, "words": words}, index=[7, 11, 13])
+    with warnings.catch_warnings(record=True) as captured:
+        warnings.simplefilter("always", pd.errors.Pandas4Warning)
+        exchange = df.__dataframe__()
+    check(
+        any(issubclass(w.category, pd.errors.Pandas4Warning) for w in captured),
+        captured,
+    )
+    pd.testing.assert_index_equal(exchange.metadata["pandas.index"], df.index)
+    category = exchange.get_column(0)
+    check(
+        category.dtype[0].name == "CATEGORICAL" and category.describe_null[1] == -1,
+        category.dtype,
+    )
+    description = category.describe_categorical
+    check(
+        description["is_ordered"]
+        and description["categories"].size() == len(labels.categories),
+        description,
+    )
+    pairs = category.get_buffers()
+    code_buffer, code_dtype = pairs["data"]
+    check(
+        code_dtype[0].name == "INT" and code_buffer.bufsize == labels.codes.nbytes,
+        code_dtype,
+    )
+    check(pairs["offsets"] is None and pairs["validity"] is None, pairs)
+
+    text = exchange.get_column_by_name("words")
+    pd.testing.assert_index_equal(text.metadata["pandas.index"], df.index)
+    buffers = text.get_buffers()
+    data, physical = buffers["data"]
+    offsets, offset_type = buffers["offsets"]
+    check(text.dtype[0].name == "STRING" and physical[0].name == "UINT", physical)
+    check(data.bufsize == len("aé".encode()), data.bufsize)
+    check(offsets.bufsize * 8 == (len(words) + 1) * offset_type[1], offset_type)
+    check(
+        text.null_count == 1 and buffers["validity"][0].bufsize == len(words), buffers
+    )
+    check(data.__dlpack_device__()[0].name == "CPU", data.__dlpack_device__())
+
+
 def run(extended):
     for fn, optional, symbols in CASES:
         if optional and not extended:

@@ -37,7 +37,7 @@ def report(load):
         "",
         "Use these tables to trace a name from its discovery source to a review. The columns come from the release evidence and the Markdown locations in [api.csv](../api.csv) and [targets.csv](targets.csv). A destination means that a review is available. Its checkbox records the decision.",
         "",
-        "[Discovery sources](#sources) · [Reference topics](#reference) · [Namespaces](#namespaces) · [Classes and accessors](#objects)",
+        "[Discovery sources](#sources) · [Behavior checklists](#behavior) · [Reference topics](#reference) · [Namespaces](#namespaces) · [Classes and accessors](#objects)",
         "",
         '<a id="sources"></a>',
         "",
@@ -55,20 +55,27 @@ def report(load):
         ("API test expectations", "release/api-tests", "symbol"),
         ("Explicit exports", "interfaces/exports", "symbol"),
         ("Class directories and bases", "interfaces/class-scan", "symbol"),
+        ("Constructed objects", "interfaces/instances", "symbol"),
         ("Concrete fields and members", "interfaces/instance-members", "symbol"),
         ("Field assignments and annotations", "interfaces/assignments", "symbol"),
         ("Exported object members", "interfaces/singletons", "symbol"),
         ("Extension contracts", "interfaces/extensions", "contract"),
         ("Extension tests and fixtures", "interfaces/extension-tests", "symbol"),
         ("Protocol hooks", "interfaces/hooks", "symbol"),
+        ("GroupBy registries", "interfaces/groupby", "symbol"),
+        ("Plot settings and grouped plots", "interfaces/plotting", "contract"),
+        ("Conditional results", "interfaces/conditions", "contract"),
+        ("Return fields", "interfaces/results", "contract"),
         ("Intermediate results", "interfaces/intermediates", "contract"),
         ("Interchange objects", "interfaces/interchange", "contract"),
         ("Settings", "interfaces/options", "contract"),
         ("Dtype spellings", "interfaces/dtypes", "contract"),
         ("Frequency forms", "interfaces/frequencies", "contract"),
         ("Expression forms", "interfaces/expressions", "contract"),
+        ("Deferred column expressions", "interfaces/deferred", "contract"),
         ("CSV missing tokens", "interfaces/missing", "contract"),
         ("Parameter choices", "interfaces/choices", "contract"),
+        ("Selector trials", "interfaces/trials", "contract"),
     ):
         names = set()
         for row in rows(name):
@@ -88,7 +95,60 @@ def report(load):
     lines.extend(
         [
             "",
-            "The Sphinx row uses resolved targets. The class scan includes inherited accessors that can reject the receiver. The instance row covers named nonprivate attributes with a static binding. Data labels and user registrations use the [selection](indexing.md) and [extension](../reference/extensions.md) contracts. The choice row uses explicit review targets. Blank choice links mark a nullable annotation without another finite alternative.",
+            "The Sphinx row uses resolved targets. The instance row covers named nonprivate attributes with a static binding. Data labels and user registrations use the [selection](indexing.md) and [extension](../reference/extensions.md) contracts. The choice row uses explicit review targets. Blank choice links mark a nullable annotation without another finite alternative.",
+        ]
+    )
+    excluded = sorted({r["symbol"] for r in table("class-scan")} - public)
+    if excluded:
+        rejected = ", ".join(
+            link(
+                PAGE,
+                code(name.removeprefix("pandas.")),
+                api[name]["page"],
+                api[name]["anchor"],
+            )
+            for name in excluded
+        )
+        lines.extend(
+            [
+                "",
+                "The [wheel check](../verify_public.py) tests inherited text accessors on populated and empty indexes. Use `--all` to inspect "
+                + rejected
+                + ". These accessors raise `AttributeError` on their receivers.",
+            ]
+        )
+
+    lines.extend(
+        [
+            "",
+            '<a id="behavior"></a>',
+            "",
+            "## Behavior checklists",
+            "",
+            "Each row groups entries in [targets.csv](targets.csv). A discovery source can also point to an API review, such as [`Expression.case_when`](../objects/api.typing/Expression.md#api-typing-expression-case-when). Use `python3 audit.py --public --group results --names` to list the public contracts in a group. Other contracts cover compatibility paths, visible implementation details and native interfaces.",
+            "",
+            "| Checklist | Group | Public | Other |",
+            "| --- | --- | ---: | ---: |",
+        ]
+    )
+    groups = defaultdict(set)
+    for name, record in contracts.items():
+        groups[record["group"]].add(name)
+    for group, names in sorted(groups.items()):
+        destinations = {contracts[n]["page"] for n in names}
+        if group == "modes":
+            destination = "interfaces/modes/README.md"
+        else:
+            (destination,) = destinations
+        title = link(
+            PAGE, load(destination).split("\n", 1)[0].removeprefix("# "), destination
+        )
+        lines.append(
+            f"| {title} | {code(group)} | {len(names & public)} | {len(names - public)} |"
+        )
+
+    lines.extend(
+        [
             "",
             '<a id="reference"></a>',
             "",

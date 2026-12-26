@@ -43,7 +43,7 @@ Each item isolates a parameter. Evidence can come from the manual, a type declar
 ## [`pandas.Index.str.extract`](../../objects/pandas/Index.str.md#index-str-extract)
 
 - [ ] <a id="index-str-extract-expand-false"></a>`pandas.Index.str.extract(expand=False)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default
-- [ ] <a id="index-str-extract-expand-true"></a>`pandas.Index.str.extract(expand=True)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default
+- [ ] <a id="index-str-extract-expand-true"></a>`pandas.Index.str.extract(expand=True)` Check the result type and the return on omission. Enumerate matches and captured groups. Check optional groups, nonmatching rows, index repetition and column names. [`pandas.DataFrame`](../../reference/frame.md#dataframe) · annotation, boolean default
 
 <a id="section-pandas-index-str-fullmatch"></a>
 
@@ -81,7 +81,7 @@ Each item isolates a parameter. Evidence can come from the manual, a type declar
 ## [`pandas.Index.str.partition`](../../objects/pandas/Index.str.md#index-str-partition)
 
 - [ ] <a id="index-str-partition-expand-false"></a>`pandas.Index.str.partition(expand=False)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default
-- [ ] <a id="index-str-partition-expand-true"></a>`pandas.Index.str.partition(expand=True)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default
+- [ ] <a id="index-str-partition-expand-true"></a>`pandas.Index.str.partition(expand=True)` Compare the levels with Python string partitioning in each direction, including a missing separator and a missing input. [`pandas.MultiIndex`](../../reference/indexing.md#multiindex) · annotation, boolean default
 
 <a id="section-pandas-index-str-replace"></a>
 
@@ -98,21 +98,21 @@ Each item isolates a parameter. Evidence can come from the manual, a type declar
 ## [`pandas.Index.str.rpartition`](../../objects/pandas/Index.str.md#index-str-rpartition)
 
 - [ ] <a id="index-str-rpartition-expand-false"></a>`pandas.Index.str.rpartition(expand=False)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default
-- [ ] <a id="index-str-rpartition-expand-true"></a>`pandas.Index.str.rpartition(expand=True)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default
+- [ ] <a id="index-str-rpartition-expand-true"></a>`pandas.Index.str.rpartition(expand=True)` Compare the levels with Python string partitioning in each direction, including a missing separator and a missing input. [`pandas.MultiIndex`](../../reference/indexing.md#multiindex) · annotation, boolean default
 
 <a id="section-pandas-index-str-rsplit"></a>
 
 ## [`pandas.Index.str.rsplit`](../../objects/pandas/Index.str.md#index-str-rsplit)
 
 - [ ] <a id="index-str-rsplit-expand-false"></a>`pandas.Index.str.rsplit(expand=False)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default
-- [ ] <a id="index-str-rsplit-expand-true"></a>`pandas.Index.str.rsplit(expand=True)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default
+- [ ] <a id="index-str-rsplit-expand-true"></a>`pandas.Index.str.rsplit(expand=True)` Compare splitting into several levels with a single output field. Check the index type, missing values and padding for unequal lengths. [`pandas.MultiIndex`](../../reference/indexing.md#multiindex) · annotation, boolean default
 
 <a id="section-pandas-index-str-split"></a>
 
 ## [`pandas.Index.str.split`](../../objects/pandas/Index.str.md#index-str-split)
 
 - [ ] <a id="index-str-split-expand-false"></a>`pandas.Index.str.split(expand=False)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default
-- [ ] <a id="index-str-split-expand-true"></a>`pandas.Index.str.split(expand=True)` Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs. annotation, boolean default
+- [ ] <a id="index-str-split-expand-true"></a>`pandas.Index.str.split(expand=True)` Compare splitting into several levels with a single output field. Check the index type, missing values and padding for unequal lengths. [`pandas.MultiIndex`](../../reference/indexing.md#multiindex) · annotation, boolean default
 - [ ] <a id="index-str-split-regex-false"></a>`pandas.Index.str.split(regex=False)` Contrast literal metacharacters with patterns, Unicode case behavior, missing strings and empty matches. annotation
 - [ ] <a id="index-str-split-regex-none"></a>`pandas.Index.str.split(regex=None)` Contrast literal metacharacters with patterns, Unicode case behavior, missing strings and empty matches. annotation
 - [ ] <a id="index-str-split-regex-true"></a>`pandas.Index.str.split(regex=True)` Contrast literal metacharacters with patterns, Unicode case behavior, missing strings and empty matches. annotation

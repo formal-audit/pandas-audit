@@ -6423,6 +6423,16 @@ pandas.io.parsers.read_table,true_values,"list, optional",pandas/io/parsers/read
 pandas.io.parsers.read_table,usecols,"Sequence of Hashable or Callable, optional",pandas/io/parsers/readers.py#L1920
 pandas.io.parsers.readers.TextFileReader,engine,"{'c', 'python', 'pyarrow', 'python-fwf'}, optional",pandas/io/parsers/readers.py#L2641
 pandas.io.parsers.readers.TextFileReader,f,"str, path object, or file-like object",pandas/io/parsers/readers.py#L2641
+pandas.io.pytables.TableIterator,auto_close,"bool, default False",pandas/io/pytables.py#L2498
+pandas.io.pytables.TableIterator,chunksize,the passed chunking value (default is 100000),pandas/io/pytables.py#L2498
+pandas.io.pytables.TableIterator,func,the function to execute the query,pandas/io/pytables.py#L2498
+pandas.io.pytables.TableIterator,iterator,"bool, default False",pandas/io/pytables.py#L2498
+pandas.io.pytables.TableIterator,nrows,the rows to iterate on,pandas/io/pytables.py#L2498
+pandas.io.pytables.TableIterator,s,the referred storer,pandas/io/pytables.py#L2498
+pandas.io.pytables.TableIterator,start,the passed start value (default is None),pandas/io/pytables.py#L2498
+pandas.io.pytables.TableIterator,stop,the passed stop value (default is None),pandas/io/pytables.py#L2498
+pandas.io.pytables.TableIterator,store,HDFStore,pandas/io/pytables.py#L2498
+pandas.io.pytables.TableIterator,where,the where of the query,pandas/io/pytables.py#L2498
 pandas.io.sas.read_sas,chunksize,int,pandas/io/sas/sasreader.py#L87
 pandas.io.sas.read_sas,compression,"str or dict, default 'infer'",pandas/io/sas/sasreader.py#L87
 pandas.io.sas.read_sas,encoding,"str, 'infer' or None, default is None",pandas/io/sas/sasreader.py#L87

@@ -2,8 +2,31 @@
 
 from __future__ import annotations
 
+import warnings
+
 import pandas as pd
 import pyarrow as pa
+
+
+def sql_backends(df, samples):
+    """Inspect the database object on the table passed to an insertion callback."""
+    import sqlalchemy as sa
+
+    owner = "pandas.io.sql.SQLTable.pd_sql"
+    yield owner, owner, "sqlite3", samples["pandas.io.sql.SQLTable"].pd_sql
+    captured = []
+
+    def observe(table, conn, keys, data_iter):
+        captured.append(table.pd_sql)
+        return sum(1 for _ in data_iter)
+
+    engine = sa.create_engine("sqlite:///:memory:")
+    try:
+        with engine.begin() as conn:
+            df.to_sql("items", conn, index=False, method=observe)
+            yield owner, owner, "SQLAlchemy", captured[0]
+    finally:
+        engine.dispose()
 
 
 def results(samples):
@@ -62,6 +85,28 @@ def results(samples):
         "grouped index",
         samples["pandas.Index"].groupby(["x", "y"]),
     )
+    with pd.option_context("display.float_format", None), warnings.catch_warnings():
+        warnings.simplefilter("ignore", pd.errors.Pandas4Warning)
+        pd.set_eng_float_format(accuracy=2, use_eng_prefix=True)
+        yield (
+            "pandas.set_eng_float_format",
+            "pandas.options.display.float_format",
+            "engineering notation",
+            pd.get_option("display.float_format"),
+        )
+    owner = "pandas.io.common.IOHandles.handle"
+    yield (
+        owner,
+        owner,
+        "text input to CSV",
+        samples["pandas.io.common.IOHandles"].handle,
+    )
+    reader = "pandas.io.sas.sas7bdat.SAS7BDATReader"
+    owner = reader + ".columns"
+    yield owner, owner + "[key]", "sas7bdat", samples[reader].columns[0]
+    yield from sql_backends(df, samples)
+    owner = "pandas.api.typing.JsonReader.dtype_backend"
+    yield owner, owner, "omitted", samples["pandas.api.typing.JsonReader"].dtype_backend
     store = samples["pandas.HDFStore"]
     owner = "pandas.HDFStore.get_storer"
     for mode in ("fixed", "table"):

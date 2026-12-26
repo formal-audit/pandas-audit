@@ -25,7 +25,7 @@ Reassemble columns and chunks using the advertised metadata. Check slicing, vali
 
 ## Properties and attributes
 
-- [ ] <a id="api-interchange-dataframe-metadata"></a>[`pandas.api.interchange.DataFrame.metadata`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/interchange/dataframe_protocol.py#L391) Reassemble columns and chunks using the advertised metadata. Check slicing, validity buffers, zero-copy constraints and lifetime.
+- [ ] <a id="api-interchange-dataframe-metadata"></a>[`pandas.api.interchange.DataFrame.metadata`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/interchange/dataframe_protocol.py#L391) Reassemble columns and chunks using the advertised metadata. Check slicing, validity buffers, zero-copy constraints and lifetime. [Column protocol](../../interfaces/interchange.md#api-interchange-dataframe-metadata-pandas-index)
 - [ ] <a id="api-interchange-dataframe-version"></a>[`pandas.api.interchange.DataFrame.version`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/interchange/dataframe_protocol.py#L383) Reassemble columns and chunks using the advertised metadata. Check slicing, validity buffers, zero-copy constraints and lifetime.
 
 <a id="section-protocols-and-hooks"></a>

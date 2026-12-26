@@ -9,7 +9,7 @@ from contextlib import redirect_stdout
 from unittest.mock import patch
 
 import audit
-from auditlib.lookup import PUBLIC, Index, key, path, states
+from auditlib.lookup import PUBLIC, Index, key, path, records, states
 from auditlib.manifest import digest
 
 
@@ -64,6 +64,100 @@ class LookupTests(unittest.TestCase):
             with self.subTest(expression=expr):
                 self.assertLookup(expr, expected)
 
+    def test_deferred_calls(self):
+        for call, target in {
+            "pd.col('s').str.title()": "pandas.api.typing.Expression.str.title",
+            "(pd.col('v')+1).round(2)": "pandas.api.typing.Expression.round",
+            "(pd.col('v')>0).sum()": "pandas.api.typing.Expression.sum",
+            "pd.qcut(-pd.col('x'), 4)": "pandas.qcut(x=Expression)",
+            "pd.col('v').str[0]": "pandas.api.typing.Expression.__getitem__",
+            "pd.col('v').iloc[:3].sum()": "pandas.api.typing.Expression.sum",
+            "pd.col('s').str.strip().str.upper()": "pandas.api.typing.Expression.str.upper",
+            "pd.col('d').dt.year": "pandas.api.typing.Expression.dt.year",
+            "pd.col('v').index.dtype": "pandas.Index.dtype",
+            "pd.col('v').flags.allows_duplicate_labels": "pandas.Flags.allows_duplicate_labels",
+            "pd.col('v').case_when(cases)": "pandas.api.typing.Expression.case_when",
+            "pd.qcut(pd.col('x'), 4)": "pandas.qcut(x=Expression)",
+            "pd.qcut(x=pd.col('v').abs(), q=2)": "pandas.qcut(x=Expression)",
+        }.items():
+            with self.subTest(call=call):
+                self.assertLookup(call, target)
+        item = self.index.resolve("pd.col('v').sum()")
+        info = self.index.info(item)
+        self.assertEqual(
+            set(info["providers"]), {"pandas.Series.sum", "pandas.DataFrame.sum"}
+        )
+        self.assertEqual(info["binding"], "pandas.api.typing.Expression.__getattr__")
+        for provider in info["providers"]:
+            self.assertIn(provider + "(", info["signature"])
+        self.assertEqual(
+            {
+                r["provider"]
+                for r in self.index.view(item, "source")
+                if r.get("record") == "deferred"
+            },
+            set(info["providers"]),
+        )
+
+    def test_reader_calls(self):
+        sas7 = "pandas.io.sas.sas7bdat.SAS7BDATReader"
+        xport = "pandas.io.sas.sas_xport.XportReader"
+        for call, target in {
+            "pd.read_sas('DATA.SAS7BDAT.gz', iterator=True).column_names": sas7
+            + ".column_names",
+            "pd.read_sas(f, chunksize=2).column_names": sas7 + ".column_names",
+            "pd.read_sas(f, format='sas7bdat', chunksize=n).columns[0].label": sas7
+            + ".columns[key].label",
+            "pd.read_sas('data.sas7bdat', format='XPORT',iterator=True).get_chunk()": xport
+            + ".get_chunk",
+            "pd.read_sas('data.xpt',iterator=True).fields[0]['name']": xport
+            + ".fields[key]['name']",
+            "pd.read_sas(f, format='xport',iterator=True).file_info['created']": xport
+            + ".file_info['created']",
+            "pd.read_sas(f, iterator=True).handles.close()": "pandas.io.common.IOHandles.close",
+            "pd.read_csv(f, engine='c', iterator=True)": "pandas.read_csv(iterator=True)",
+            "pd.read_csv(f, iterator=True).handles.handle.read(2)": "pandas.io.common.IOHandles.handle.read",
+            "pd.read_json(f,lines=True,chunksize=n)": "pandas.read_json(chunksize=...)",
+            "pd.read_json(f,chunksize=n,lines=True).dtype_backend.name": "pandas.api.typing.JsonReader.dtype_backend.name",
+            "pd.read_hdf(f, key='a',iterator=True).close()": "pandas.read_hdf(iterator=True).close",
+            "pd.io.sql.SQLTable.pd_sql.run_transaction()": "pandas.io.sql.SQLTable.pd_sql.run_transaction",
+            "pd.get_option('display.float_format')(num)": "pandas.options.display.float_format.__call__",
+            "pd.get_option('display.float_format').accuracy": "pandas.options.display.float_format.accuracy",
+        }.items():
+            with self.subTest(call=call):
+                self.assertLookup(call, target)
+
+    def test_interchange_fields(self):
+        base = "pandas.api.interchange.DataFrame"
+        column = base + ".get_column()"
+        aliases = (
+            "df.__dataframe__().get_column(0)",
+            "df.__dataframe__().get_column_by_name('v')",
+            "df.__dataframe__().select_columns([0]).get_columns()[0]",
+            "next(df.__dataframe__().get_chunks()).get_column(0)",
+            "next(df.__dataframe__().get_column(0).get_chunks())",
+            "df.__dataframe__().get_column(0).describe_categorical['categories']",
+        )
+        for row in records(self.index.root, "interfaces/interchange"):
+            name = row["contract"]
+            for alias in aliases if name.startswith(column) else (base,):
+                query = name.replace(column, alias).replace(base, "df.__dataframe__()")
+                with self.subTest(query=query):
+                    self.assertLookup(query, name)
+        self.assertLookup(
+            "df.__dataframe__().metadata['pandas.index'].dtype", "pandas.Index.dtype"
+        )
+        dtype = self.index.resolve(aliases[1] + ".dtype[1]")
+        self.assertNotIn("signature", self.index.info(dtype))
+        item = self.index.resolve(aliases[0] + ".get_chunks()")
+        self.assertIn("n_chunks", self.index.info(item)["signature"])
+        self.assertTrue(
+            any(
+                row.get("provider", "").endswith(".PandasColumn.get_chunks")
+                for row in self.index.view(item, "source")
+            )
+        )
+
     def test_invalid_and_ambiguous(self):
         with self.assertRaisesRegex(ValueError, "Ambiguous"):
             self.index.resolve("mean")
@@ -82,6 +176,40 @@ class LookupTests(unittest.TestCase):
     def test_members_and_hooks(self):
         for expr, mode, name in (
             ("pd", "members", "pandas.merge"),
+            ("pd.col('v')", "members", "pandas.api.typing.Expression.sum"),
+            ("pd.col('v').str", "members", "pandas.api.typing.Expression.str.title"),
+            ("pd.col('v').index", "members", "pandas.Index.dtype"),
+            (
+                "pd.read_json(f, lines=True,chunksize=3)",
+                "members",
+                "pandas.api.typing.JsonReader.read",
+            ),
+            (
+                "pd.read_sas(f,iterator=True)",
+                "members",
+                "pandas.io.sas.sas7bdat.SAS7BDATReader.column_names",
+            ),
+            (
+                "pd.read_sas('a.xpt',iterator=True)",
+                "members",
+                "pandas.io.sas.sas_xport.XportReader.fields",
+            ),
+            (
+                "pd.read_hdf(f, chunksize=2)",
+                "members",
+                "pandas.io.pytables.TableIterator.close",
+            ),
+            (
+                "pd.read_csv(f,iterator=True).handles",
+                "members",
+                "pandas.io.common.IOHandles.close",
+            ),
+            (
+                "pd.get_option('display.float_format')",
+                "members",
+                "pandas.options.display.float_format.__call__",
+            ),
+            ("idx.str.rsplit('-',expand=True)", "members", "pandas.MultiIndex.levels"),
             ("Series.str", "members", "pandas.Series.str.contains"),
             ("pd.tseries.api.offsets", "members", "pandas.tseries.api.offsets.Day"),
             ("pd.tseries.holiday.MO", "members", "pandas.tseries.holiday.MO.__call__"),
@@ -164,6 +292,32 @@ class LookupTests(unittest.TestCase):
                 "update" in v["signature"] for v in self.index.view(online, "signature")
             )
         )
+
+    def test_behavior_report(self):
+        report = (self.index.root / "interfaces/coverage.md").read_text(
+            encoding="utf-8"
+        )
+        table = report.split("## Behavior checklists", 1)[1].split(
+            "## Reference topics", 1
+        )[0]
+        found = set()
+        parser = audit.parser()
+
+        def select(scope, group):
+            query = parser.parse_args([scope, "--group", group, "--names"])
+            return {key(r) for r in self.index.select(query)}
+
+        for line in table.splitlines():
+            if not line.startswith("| ["):
+                continue
+            _, _, group, public, other, _ = line.split("|")
+            group = group.strip(" `")
+            found.add(group)
+            with self.subTest(group=group):
+                visible = select("--public", group)
+                self.assertEqual(len(visible), int(public))
+                self.assertEqual(len(select("--all", group) - visible), int(other))
+        self.assertEqual(found, {row["group"] for row in self.index.targets.values()})
 
     def test_public_filter(self):
         query = audit.parser().parse_args(["--public", "--names"])

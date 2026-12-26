@@ -4,7 +4,7 @@
 
 Follow a linked name for its review. Import visibility alone does not establish a public guarantee.
 
-[Access](#section-access) · [Other visible names](#section-other-visible-names)
+[Access](#section-access) · [Other visible names](#section-other-visible-names) · [Classes](#section-classes)
 
 <a id="section-access"></a>
 
@@ -65,7 +65,6 @@ Follow a linked name for its review. Import visibility alone does not establish 
 - [ ] <a id="io-pytables-seriesfixed"></a>[`pandas.io.pytables.SeriesFixed`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/pytables.py#L4053) (exposed) Check constructor defaults, invariants, representation and behavior on empty or incompatible input.
 - [ ] <a id="io-pytables-stringdtype"></a>[`pandas.io.pytables.StringDtype`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/arrays/string_.py#L102) (exposed) Compare storage, logical dtype, null scalar, chunk boundaries and conversion with Python values. Include sliced buffers. [Alias target](../reference/arrays.md#stringdtype) · [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/frame/indexing/test_mask.py#L94)
 - [ ] <a id="io-pytables-table"></a>[`pandas.io.pytables.Table`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/pytables.py#L4221) (exposed) Check constructor defaults, invariants, representation and behavior on empty or incompatible input.
-- [ ] <a id="io-pytables-tableiterator"></a>[`pandas.io.pytables.TableIterator`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/pytables.py#L2498) (exposed) Check constructor defaults, invariants, representation and behavior on empty or incompatible input. [Choices](../interfaces/modes/exposed.md#io-pytables-tableiterator-auto-close-false)
 - [ ] <a id="io-pytables-term"></a>[`pandas.io.pytables.Term`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/computation/pytables.py#L604) (exposed) Compare with the linked spelling, including signature, warnings, return type and exception behavior. [Alias target](#io-pytables-pytablesexpr) · [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/pytables/test_errors.py#L164)
 - [ ] <a id="io-pytables-timedeltaindex"></a>[`pandas.io.pytables.TimedeltaIndex`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/indexes/timedeltas.py#L95) (exposed) Round trip signed durations through integer ticks. Include missing values, negative remainders and representational bounds. [Alias target](../reference/indexing.md#timedeltaindex) · [Choices](../interfaces/modes/exposed.md#io-pytables-timedeltaindex-copy-false) · [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/indexes/datetimelike_/test_sort_values.py#L170)
 - [ ] <a id="io-pytables-typealias"></a>[`pandas.io.pytables.TypeAlias`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/pytables.py#L24) (exposed) Compare the value and type with the underlying state. Check availability, mutability and invalidation after a change.
@@ -118,3 +117,9 @@ Follow a linked name for its review. Import visibility alone does not establish 
 - [ ] <a id="io-pytables-tzinfo"></a>[`pandas.io.pytables.tzinfo`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/pytables.py#L12) (exposed) Compare metadata with stored ticks, timezone and inferred spacing. Check slicing, gaps and missing values.
 - [ ] <a id="io-pytables-using-string-dtype"></a>[`pandas.io.pytables.using_string_dtype`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/_config/__init__.py#L31) (exposed) Compare with the linked spelling, including signature, warnings, return type and exception behavior. [Alias target](pandas.io.sql.md#io-sql-using-string-dtype)
 - [ ] <a id="io-pytables-warnings"></a>[`pandas.io.pytables.warnings`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/pytables.py#L1) (exposed) Check attribute access and direct import independently. Record the providing module and its exports.
+
+<a id="section-classes"></a>
+
+## Classes
+
+- [ ] <a id="io-pytables-tableiterator"></a>[`pandas.io.pytables.TableIterator`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/pytables.py#L2498) (observed) Read past a short final chunk and compare with eager selection. Check early closure and the lifetime of an externally opened store. [Members](../objects/io.pytables/TableIterator.md) · [Choices](../interfaces/modes/members.io.pytables.md#io-pytables-tableiterator-auto-close-false) · [Callbacks](../interfaces/callbacks.md#io-pytables-tableiterator-func)

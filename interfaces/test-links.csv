@@ -4248,8 +4248,6 @@ pandas.api.typing.RollingGroupby.skew,pandas.api.typing.RollingGroupBy.skew,alia
 pandas.api.typing.RollingGroupby.std,pandas.api.typing.RollingGroupBy.std,alias / test name,pandas/tests/groupby/aggregate/test_aggregate.py#L276,test_std_masked_dtype
 pandas.api.typing.RollingGroupby.sum,pandas.api.typing.RollingGroupBy.sum,alias / inferred receiver,pandas/tests/window/test_base_indexer.py#L455,test_rolling_groupby_with_fixed_forward_many
 pandas.api.typing.RollingGroupby.var,pandas.api.typing.RollingGroupBy.var,alias / inferred receiver,pandas/tests/window/test_groupby.py#L833,TestRolling.test_groupby_rolling_var
-pandas.api.typing.SASReader.handles,pandas.api.typing.SASReader.handles,inferred receiver,pandas/tests/io/sas/test_sas7bdat.py#L916,test_chunked_read_closes_the_file_it_rejects
-pandas.api.typing.SASReader.read,pandas.api.typing.SASReader.read,inferred receiver,pandas/tests/io/sas/test_sas7bdat.py#L914,test_chunked_read_closes_the_file_it_rejects
 pandas.api.typing.SeriesGroupBy,pandas.api.typing.SeriesGroupBy,test name,pandas/tests/groupby/methods/test_value_counts.py#L264,test_against_frame_and_seriesgroupby
 pandas.api.typing.SeriesGroupBy.__dir__,pandas.api.typing.SeriesGroupBy,owner / test name,pandas/tests/groupby/methods/test_value_counts.py#L264,test_against_frame_and_seriesgroupby
 pandas.api.typing.SeriesGroupBy.__getattr__,pandas.api.typing.SeriesGroupBy,owner / test name,pandas/tests/groupby/methods/test_value_counts.py#L264,test_against_frame_and_seriesgroupby
@@ -5985,6 +5983,7 @@ pandas.io.clipboard.CheckedCall,pandas.io.clipboard.CheckedCall,imported,pandas/
 pandas.io.clipboard.init_qt_clipboard,pandas.io.clipboard.init_qt_clipboard,imported,pandas/tests/io/test_clipboard.py#L240,test_init_qt_clipboard_restores_locale
 pandas.io.clipboards.option_context,pandas.option_context,alias / qualified,pandas/tests/util/test_numba.py#L11,test_numba_not_installed_option_context
 pandas.io.clipboards.read_clipboard,pandas.read_clipboard,alias / qualified,pandas/tests/io/test_clipboard.py#L334,TestClipboard.test_read_clipboard_infer_excel
+pandas.io.common.IOHandles.handle,pandas.io.common.IOHandles.handle,inferred receiver,pandas/tests/io/json/test_readlines.py#L251,test_readjson_chunks_closes
 pandas.io.common.file_path_to_url,pandas.io.common.file_path_to_url,imported,pandas/tests/io/test_html.py#L414,TestReadHtml.test_file_url
 pandas.io.common.get_handle,pandas.io.common.get_handle,qualified,pandas/tests/io/test_common.py#L117,TestCommonIOCapabilities.test_get_handle_with_path
 pandas.io.common.infer_compression,pandas.io.common.infer_compression,qualified,pandas/tests/io/test_common.py#L110,TestCommonIOCapabilities.test_infer_compression_from_path
@@ -6361,12 +6360,12 @@ pandas.io.sas.sas7bdat.SAS7BDATReader.date_created,pandas.io.sas.sas7bdat.SAS7BD
 pandas.io.sas.sas7bdat.SAS7BDATReader.date_modified,pandas.io.sas.sas7bdat.SAS7BDATReader,owner / imported,pandas/tests/io/sas/test_sas7bdat.py#L158,test_encoding_default_deprecated_sas7bdatreader
 pandas.io.sas.sas7bdat.SAS7BDATReader.default_encoding,pandas.io.sas.sas7bdat.SAS7BDATReader,owner / imported,pandas/tests/io/sas/test_sas7bdat.py#L158,test_encoding_default_deprecated_sas7bdatreader
 pandas.io.sas.sas7bdat.SAS7BDATReader.encoding,pandas.io.sas.sas7bdat.SAS7BDATReader,owner / imported,pandas/tests/io/sas/test_sas7bdat.py#L158,test_encoding_default_deprecated_sas7bdatreader
-pandas.io.sas.sas7bdat.SAS7BDATReader.handles,pandas.io.sas.sas7bdat.SAS7BDATReader,owner / imported,pandas/tests/io/sas/test_sas7bdat.py#L158,test_encoding_default_deprecated_sas7bdatreader
+pandas.io.sas.sas7bdat.SAS7BDATReader.handles,pandas.io.sas.sas7bdat.SAS7BDATReader.handles,inferred receiver,pandas/tests/io/sas/test_sas7bdat.py#L916,test_chunked_read_closes_the_file_it_rejects
 pandas.io.sas.sas7bdat.SAS7BDATReader.header_length,pandas.io.sas.sas7bdat.SAS7BDATReader,owner / imported,pandas/tests/io/sas/test_sas7bdat.py#L158,test_encoding_default_deprecated_sas7bdatreader
 pandas.io.sas.sas7bdat.SAS7BDATReader.index,pandas.io.sas.sas7bdat.SAS7BDATReader.index,test name,pandas/tests/indexes/base_class/test_constructors.py#L46,TestIndexConstructor.test_index_string_inference
 pandas.io.sas.sas7bdat.SAS7BDATReader.inferred_encoding,pandas.io.sas.sas7bdat.SAS7BDATReader,owner / imported,pandas/tests/io/sas/test_sas7bdat.py#L158,test_encoding_default_deprecated_sas7bdatreader
 pandas.io.sas.sas7bdat.SAS7BDATReader.need_byteswap,pandas.io.sas.sas7bdat.SAS7BDATReader,owner / imported,pandas/tests/io/sas/test_sas7bdat.py#L158,test_encoding_default_deprecated_sas7bdatreader
-pandas.io.sas.sas7bdat.SAS7BDATReader.read,pandas.io.sas.sas7bdat.SAS7BDATReader,owner / imported,pandas/tests/io/sas/test_sas7bdat.py#L158,test_encoding_default_deprecated_sas7bdatreader
+pandas.io.sas.sas7bdat.SAS7BDATReader.read,pandas.io.sas.sas7bdat.SAS7BDATReader.read,inferred receiver,pandas/tests/io/sas/test_sas7bdat.py#L914,test_chunked_read_closes_the_file_it_rejects
 pandas.io.sas.sas7bdat.SAS7BDATReader.row_count,pandas.io.sas.sas7bdat.SAS7BDATReader,owner / imported,pandas/tests/io/sas/test_sas7bdat.py#L158,test_encoding_default_deprecated_sas7bdatreader
 pandas.io.sas.sas7bdat.SAS7BDATReader.row_length,pandas.io.sas.sas7bdat.SAS7BDATReader,owner / imported,pandas/tests/io/sas/test_sas7bdat.py#L158,test_encoding_default_deprecated_sas7bdatreader
 pandas.io.sas.sas7bdat.StringDtype,pandas.StringDtype,alias / qualified,pandas/tests/frame/indexing/test_mask.py#L94,test_mask_stringdtype
