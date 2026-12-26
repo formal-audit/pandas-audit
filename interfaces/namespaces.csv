@@ -1,0 +1,1755 @@
+module,name,kind,scope,origin,provider
+pandas,ArrowDtype,class,public,dir export,pandas.ArrowDtype
+pandas,BooleanDtype,class,public,dir export,pandas.BooleanDtype
+pandas,Categorical,class,public,dir export,pandas.Categorical
+pandas,CategoricalDtype,class,public,dir export,pandas.CategoricalDtype
+pandas,CategoricalIndex,class,public,dir export,pandas.CategoricalIndex
+pandas,DataFrame,class,public,dir export,pandas.DataFrame
+pandas,DateOffset,class,public,dir export,pandas.DateOffset
+pandas,DatetimeIndex,class,public,dir export,pandas.DatetimeIndex
+pandas,DatetimeTZDtype,class,public,dir export,pandas.DatetimeTZDtype
+pandas,ExcelFile,class,public,dir export,pandas.ExcelFile
+pandas,ExcelWriter,class,public,dir export,pandas.ExcelWriter
+pandas,Flags,class,public,dir export,pandas.Flags
+pandas,Float32Dtype,class,public,dir export,pandas.Float32Dtype
+pandas,Float64Dtype,class,public,dir export,pandas.Float64Dtype
+pandas,Grouper,class,public,dir export,pandas.Grouper
+pandas,HDFStore,class,public,dir export,pandas.HDFStore
+pandas,Index,class,public,dir export,pandas.Index
+pandas,IndexSlice,data,public,dir export,pandas.core.indexing._IndexSlice
+pandas,Int16Dtype,class,public,dir export,pandas.Int16Dtype
+pandas,Int32Dtype,class,public,dir export,pandas.Int32Dtype
+pandas,Int64Dtype,class,public,dir export,pandas.Int64Dtype
+pandas,Int8Dtype,class,public,dir export,pandas.Int8Dtype
+pandas,Interval,class,public,dir export,pandas.Interval
+pandas,IntervalDtype,class,public,dir export,pandas.IntervalDtype
+pandas,IntervalIndex,class,public,dir export,pandas.IntervalIndex
+pandas,MultiIndex,class,public,dir export,pandas.MultiIndex
+pandas,NA,data,public,dir export,pandas.api.typing.NAType
+pandas,NaT,data,public,dir export,pandas.api.typing.NaTType
+pandas,NamedAgg,class,public,dir export,pandas.NamedAgg
+pandas,NamedFunc,class,public,dir export,pandas.NamedAgg
+pandas,Period,class,public,dir export,pandas.Period
+pandas,PeriodDtype,class,public,dir export,pandas.PeriodDtype
+pandas,PeriodIndex,class,public,dir export,pandas.PeriodIndex
+pandas,RangeIndex,class,public,dir export,pandas.RangeIndex
+pandas,Series,class,public,dir export,pandas.Series
+pandas,SparseDtype,class,public,dir export,pandas.SparseDtype
+pandas,StringDtype,class,public,dir export,pandas.StringDtype
+pandas,Timedelta,class,public,dir export,pandas.Timedelta
+pandas,TimedeltaIndex,class,public,dir export,pandas.TimedeltaIndex
+pandas,Timestamp,class,public,dir export,pandas.Timestamp
+pandas,UInt16Dtype,class,public,dir export,pandas.UInt16Dtype
+pandas,UInt32Dtype,class,public,dir export,pandas.UInt32Dtype
+pandas,UInt64Dtype,class,public,dir export,pandas.UInt64Dtype
+pandas,UInt8Dtype,class,public,dir export,pandas.UInt8Dtype
+pandas,__git_version__,data,public,export,builtins.str
+pandas,__version__,data,public,export,builtins.str
+pandas,api,module,public,dir export,pandas.api
+pandas,array,function,public,dir export,pandas.array
+pandas,arrays,module,public,dir export,pandas.arrays
+pandas,bdate_range,function,public,dir export,pandas.bdate_range
+pandas,col,function,public,dir export,pandas.col
+pandas,compat,module,exposed,dir,pandas.compat
+pandas,concat,function,public,dir export,pandas.concat
+pandas,core,module,exposed,dir,pandas.core
+pandas,crosstab,function,public,dir export,pandas.crosstab
+pandas,cut,function,public,dir export,pandas.cut
+pandas,date_range,function,public,dir export,pandas.date_range
+pandas,describe_option,function,public,dir export,pandas.describe_option
+pandas,errors,module,public,dir export,pandas.errors
+pandas,eval,function,public,dir export,pandas.eval
+pandas,factorize,function,public,dir export,pandas.factorize
+pandas,from_dummies,function,public,dir export,pandas.from_dummies
+pandas,get_dummies,function,public,dir export,pandas.get_dummies
+pandas,get_option,function,public,dir export,pandas.get_option
+pandas,infer_freq,function,public,dir export,pandas.infer_freq
+pandas,interval_range,function,public,dir export,pandas.interval_range
+pandas,io,module,public,dir export,pandas.io
+pandas,isna,function,public,dir export,pandas.isna
+pandas,isnull,function,public,dir export,pandas.isna
+pandas,json_normalize,function,public,dir export,pandas.json_normalize
+pandas,lreshape,function,public,dir export,pandas.lreshape
+pandas,melt,function,public,dir export,pandas.melt
+pandas,merge,function,public,dir export,pandas.merge
+pandas,merge_asof,function,public,dir export,pandas.merge_asof
+pandas,merge_ordered,function,public,dir export,pandas.merge_ordered
+pandas,notna,function,public,dir export,pandas.notna
+pandas,notnull,function,public,dir export,pandas.notna
+pandas,offsets,module,public,dir export,pandas.tseries.offsets
+pandas,option_context,function,public,dir export,pandas.option_context
+pandas,options,data,public,dir export,pandas._config.config.DictWrapper
+pandas,pandas,module,exposed,dir,pandas
+pandas,period_range,function,public,dir export,pandas.period_range
+pandas,pivot,function,public,dir export,pandas.pivot
+pandas,pivot_table,function,public,dir export,pandas.pivot_table
+pandas,plotting,module,public,dir export,pandas.plotting
+pandas,qcut,function,public,dir export,pandas.qcut
+pandas,read_clipboard,function,public,dir export,pandas.read_clipboard
+pandas,read_csv,function,public,dir export,pandas.read_csv
+pandas,read_excel,function,public,dir export,pandas.read_excel
+pandas,read_feather,function,public,dir export,pandas.read_feather
+pandas,read_fwf,function,public,dir export,pandas.read_fwf
+pandas,read_hdf,function,public,dir export,pandas.read_hdf
+pandas,read_html,function,public,dir export,pandas.read_html
+pandas,read_iceberg,function,public,dir export,pandas.read_iceberg
+pandas,read_json,function,public,dir export,pandas.read_json
+pandas,read_orc,function,public,dir export,pandas.read_orc
+pandas,read_parquet,function,public,dir export,pandas.read_parquet
+pandas,read_pickle,function,public,dir export,pandas.read_pickle
+pandas,read_sas,function,public,dir export,pandas.read_sas
+pandas,read_spss,function,public,dir export,pandas.read_spss
+pandas,read_sql,function,public,dir export,pandas.read_sql
+pandas,read_sql_query,function,public,dir export,pandas.read_sql_query
+pandas,read_sql_table,function,public,dir export,pandas.read_sql_table
+pandas,read_stata,function,public,dir export,pandas.read_stata
+pandas,read_table,function,public,dir export,pandas.read_table
+pandas,read_xml,function,public,dir export,pandas.read_xml
+pandas,reset_option,function,public,dir export,pandas.reset_option
+pandas,set_eng_float_format,function,public,dir export,pandas.set_eng_float_format
+pandas,set_option,function,public,dir export,pandas.set_option
+pandas,show_versions,function,public,dir export,pandas.show_versions
+pandas,test,function,public,dir export,pandas.test
+pandas,testing,module,public,dir export,pandas.testing
+pandas,timedelta_range,function,public,dir export,pandas.timedelta_range
+pandas,to_datetime,function,public,dir export,pandas.to_datetime
+pandas,to_numeric,function,public,dir export,pandas.to_numeric
+pandas,to_pickle,function,public,dir export,pandas.to_pickle
+pandas,to_timedelta,function,public,dir export,pandas.to_timedelta
+pandas,tseries,module,public,dir export,pandas.tseries
+pandas,unique,function,public,dir export,pandas.unique
+pandas,util,module,public,dir,pandas.util
+pandas,wide_to_long,function,public,dir export,pandas.wide_to_long
+pandas.api,executors,module,public,dir export,pandas.api.executors
+pandas.api,extensions,module,public,dir export,pandas.api.extensions
+pandas.api,indexers,module,public,dir export,pandas.api.indexers
+pandas.api,interchange,module,public,dir export,pandas.api.interchange
+pandas.api,internals,module,public,dir export,pandas.api.internals
+pandas.api,types,module,public,dir export,pandas.api.types
+pandas.api,typing,module,public,dir export,pandas.api.typing
+pandas.api.executors,BaseExecutionEngine,class,public,dir export,pandas.api.executors.BaseExecutionEngine
+pandas.api.extensions,ExtensionArray,class,public,dir export,pandas.api.extensions.ExtensionArray
+pandas.api.extensions,ExtensionDtype,class,public,dir export,pandas.api.extensions.ExtensionDtype
+pandas.api.extensions,ExtensionScalarOpsMixin,class,public,dir export,pandas.api.extensions.ExtensionScalarOpsMixin
+pandas.api.extensions,no_default,data,public,dir export,pandas._libs.lib._NoDefault
+pandas.api.extensions,register_dataframe_accessor,function,public,dir export,pandas.api.extensions.register_dataframe_accessor
+pandas.api.extensions,register_extension_dtype,function,public,dir export,pandas.api.extensions.register_extension_dtype
+pandas.api.extensions,register_index_accessor,function,public,dir export,pandas.api.extensions.register_index_accessor
+pandas.api.extensions,register_series_accessor,function,public,dir export,pandas.api.extensions.register_series_accessor
+pandas.api.extensions,take,function,public,dir export,pandas.api.extensions.take
+pandas.api.indexers,BaseIndexer,class,public,dir export,pandas.api.indexers.BaseIndexer
+pandas.api.indexers,FixedForwardWindowIndexer,class,public,dir export,pandas.api.indexers.FixedForwardWindowIndexer
+pandas.api.indexers,VariableOffsetWindowIndexer,class,public,dir export,pandas.api.indexers.VariableOffsetWindowIndexer
+pandas.api.indexers,check_array_indexer,function,public,dir export,pandas.api.indexers.check_array_indexer
+pandas.api.interchange,DataFrame,class,public,dir export,pandas.api.interchange.DataFrame
+pandas.api.interchange,from_dataframe,function,public,dir export,pandas.api.interchange.from_dataframe
+pandas.api.internals,ArrayLike,data,exposed,dir,typing.Union
+pandas.api.internals,DataFrame,class,exposed,dir,pandas.DataFrame
+pandas.api.internals,Index,class,exposed,dir,pandas.Index
+pandas.api.internals,create_dataframe_from_blocks,function,documented,dir,pandas.api.internals.create_dataframe_from_blocks
+pandas.api.internals,np,module,exposed,dir,numpy
+pandas.api.types,CategoricalDtype,class,public,dir export,pandas.CategoricalDtype
+pandas.api.types,DatetimeTZDtype,class,public,dir export,pandas.DatetimeTZDtype
+pandas.api.types,IntervalDtype,class,public,dir export,pandas.IntervalDtype
+pandas.api.types,PeriodDtype,class,public,dir export,pandas.PeriodDtype
+pandas.api.types,infer_dtype,function,public,dir export,pandas.api.types.infer_dtype
+pandas.api.types,is_any_real_numeric_dtype,function,public,dir,pandas.api.types.is_any_real_numeric_dtype
+pandas.api.types,is_array_like,function,public,dir,pandas.api.types.is_array_like
+pandas.api.types,is_bool,function,public,dir,pandas.api.types.is_bool
+pandas.api.types,is_bool_dtype,function,public,dir,pandas.api.types.is_bool_dtype
+pandas.api.types,is_categorical_dtype,function,public,dir,pandas.api.types.is_categorical_dtype
+pandas.api.types,is_complex,function,public,dir,pandas.api.types.is_complex
+pandas.api.types,is_complex_dtype,function,public,dir,pandas.api.types.is_complex_dtype
+pandas.api.types,is_datetime64_any_dtype,function,public,dir,pandas.api.types.is_datetime64_any_dtype
+pandas.api.types,is_datetime64_dtype,function,public,dir,pandas.api.types.is_datetime64_dtype
+pandas.api.types,is_datetime64_ns_dtype,function,public,dir,pandas.api.types.is_datetime64_ns_dtype
+pandas.api.types,is_datetime64tz_dtype,function,public,dir,pandas.api.types.is_datetime64tz_dtype
+pandas.api.types,is_dict_like,function,public,dir,pandas.api.types.is_dict_like
+pandas.api.types,is_dtype_equal,function,public,dir,pandas.api.types.is_dtype_equal
+pandas.api.types,is_extension_array_dtype,function,public,dir,pandas.api.types.is_extension_array_dtype
+pandas.api.types,is_file_like,function,public,dir,pandas.api.types.is_file_like
+pandas.api.types,is_float,function,public,dir,pandas.api.types.is_float
+pandas.api.types,is_float_dtype,function,public,dir,pandas.api.types.is_float_dtype
+pandas.api.types,is_hashable,function,public,dir,pandas.api.types.is_hashable
+pandas.api.types,is_int64_dtype,function,public,dir,pandas.api.types.is_int64_dtype
+pandas.api.types,is_integer,function,public,dir,pandas.api.types.is_integer
+pandas.api.types,is_integer_dtype,function,public,dir,pandas.api.types.is_integer_dtype
+pandas.api.types,is_interval_dtype,function,public,dir,pandas.api.types.is_interval_dtype
+pandas.api.types,is_iterator,function,public,dir,pandas.api.types.is_iterator
+pandas.api.types,is_list_like,function,public,dir,pandas.api.types.is_list_like
+pandas.api.types,is_named_tuple,function,public,dir,pandas.api.types.is_named_tuple
+pandas.api.types,is_number,function,public,dir,pandas.api.types.is_number
+pandas.api.types,is_numeric_dtype,function,public,dir,pandas.api.types.is_numeric_dtype
+pandas.api.types,is_object_dtype,function,public,dir,pandas.api.types.is_object_dtype
+pandas.api.types,is_period_dtype,function,public,dir,pandas.api.types.is_period_dtype
+pandas.api.types,is_re,function,public,dir,pandas.api.types.is_re
+pandas.api.types,is_re_compilable,function,public,dir,pandas.api.types.is_re_compilable
+pandas.api.types,is_scalar,function,public,dir,pandas.api.types.is_scalar
+pandas.api.types,is_signed_integer_dtype,function,public,dir,pandas.api.types.is_signed_integer_dtype
+pandas.api.types,is_sparse,function,public,dir,pandas.api.types.is_sparse
+pandas.api.types,is_string_dtype,function,public,dir,pandas.api.types.is_string_dtype
+pandas.api.types,is_timedelta64_dtype,function,public,dir,pandas.api.types.is_timedelta64_dtype
+pandas.api.types,is_timedelta64_ns_dtype,function,public,dir,pandas.api.types.is_timedelta64_ns_dtype
+pandas.api.types,is_unsigned_integer_dtype,function,public,dir,pandas.api.types.is_unsigned_integer_dtype
+pandas.api.types,pandas_dtype,function,public,dir,pandas.api.types.pandas_dtype
+pandas.api.types,union_categoricals,function,public,dir export,pandas.api.types.union_categoricals
+pandas.api.typing,DataFrameGroupBy,class,public,dir export,pandas.api.typing.DataFrameGroupBy
+pandas.api.typing,DatetimeIndexResamplerGroupBy,class,public,dir export,pandas.api.typing.DatetimeIndexResamplerGroupBy
+pandas.api.typing,DatetimeIndexResamplerGroupby,class,compatibility,lazy,pandas.api.typing.DatetimeIndexResamplerGroupBy
+pandas.api.typing,Expanding,class,public,dir export,pandas.api.typing.Expanding
+pandas.api.typing,ExpandingGroupBy,class,public,dir export,pandas.api.typing.ExpandingGroupBy
+pandas.api.typing,ExpandingGroupby,class,compatibility,lazy,pandas.api.typing.ExpandingGroupBy
+pandas.api.typing,ExponentialMovingWindow,class,public,dir export,pandas.api.typing.ExponentialMovingWindow
+pandas.api.typing,ExponentialMovingWindowGroupBy,class,public,dir export,pandas.api.typing.ExponentialMovingWindowGroupBy
+pandas.api.typing,ExponentialMovingWindowGroupby,class,compatibility,lazy,pandas.api.typing.ExponentialMovingWindowGroupBy
+pandas.api.typing,Expression,class,public,dir export,pandas.api.typing.Expression
+pandas.api.typing,FrozenList,class,public,dir export,pandas.api.typing.FrozenList
+pandas.api.typing,JsonReader,class,public,dir export,pandas.api.typing.JsonReader
+pandas.api.typing,NAType,class,public,dir export,pandas.api.typing.NAType
+pandas.api.typing,NaTType,class,public,dir export,pandas.api.typing.NaTType
+pandas.api.typing,NoDefault,data,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing,PeriodIndexResamplerGroupBy,class,public,dir export,pandas.api.typing.PeriodIndexResamplerGroupBy
+pandas.api.typing,PeriodIndexResamplerGroupby,class,compatibility,lazy,pandas.api.typing.PeriodIndexResamplerGroupBy
+pandas.api.typing,Resampler,class,public,dir export,pandas.api.typing.Resampler
+pandas.api.typing,Rolling,class,public,dir export,pandas.api.typing.Rolling
+pandas.api.typing,RollingGroupBy,class,public,dir export,pandas.api.typing.RollingGroupBy
+pandas.api.typing,RollingGroupby,class,compatibility,lazy,pandas.api.typing.RollingGroupBy
+pandas.api.typing,SASReader,class,public,dir export,pandas.api.typing.SASReader
+pandas.api.typing,SeriesGroupBy,class,public,dir export,pandas.api.typing.SeriesGroupBy
+pandas.api.typing,StataReader,class,public,dir export,pandas.api.typing.StataReader
+pandas.api.typing,TimeGrouper,class,public,dir export,pandas.api.typing.TimeGrouper
+pandas.api.typing,TimedeltaIndexResamplerGroupBy,class,public,dir export,pandas.api.typing.TimedeltaIndexResamplerGroupBy
+pandas.api.typing,TimedeltaIndexResamplerGroupby,class,compatibility,lazy,pandas.api.typing.TimedeltaIndexResamplerGroupBy
+pandas.api.typing,Window,class,public,dir export,pandas.api.typing.Window
+pandas.api.typing.aliases,AggFuncType,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,AlignJoin,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,AnyAll,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,AnyArrayLike,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,ArrayLike,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,AstypeArg,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,Axes,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,Axis,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,CSVEngine,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,ColspaceArgType,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,CompressionOptions,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,CorrelationMethod,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,DropKeep,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,Dtype,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,DtypeArg,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,DtypeBackend,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,DtypeObj,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,ExcelWriterIfSheetExists,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,ExcelWriterMergeCells,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,FilePath,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,FillnaOptions,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,FloatFormatType,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,FormattersType,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,FromDictOrient,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,HTMLFlavors,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,IgnoreRaise,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,IndexLabel,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,InterpolateOptions,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,IntervalClosedType,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,IntervalLeftRight,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,JSONEngine,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,JSONSerializable,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,JoinHow,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,JoinValidate,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,ListLike,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,MergeHow,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,MergeValidate,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,NaPosition,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,NsmallestNlargestKeep,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,OpenFileErrors,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,Ordered,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,ParquetCompressionOptions,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,QuantileInterpolation,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,ReadBuffer,type alias,public,dir export,pandas.api.typing.aliases.ReadBuffer
+pandas.api.typing.aliases,ReadCsvBuffer,type alias,public,dir export,pandas.api.typing.aliases.ReadCsvBuffer
+pandas.api.typing.aliases,ReadPickleBuffer,type alias,public,dir export,pandas.api.typing.aliases.ReadPickleBuffer
+pandas.api.typing.aliases,ReindexMethod,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,Scalar,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,ScalarIndexer,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,SequenceIndexer,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,SequenceNotStr,type alias,public,dir export,pandas.api.typing.aliases.SequenceNotStr
+pandas.api.typing.aliases,SliceType,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,SortKind,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,StorageOptions,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,Suffixes,type alias,public,dir export,types.GenericAlias
+pandas.api.typing.aliases,TakeIndexer,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,TimeAmbiguous,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,TimeGrouperOrigin,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,TimeNonexistent,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,TimeUnit,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,TimedeltaConvertibleTypes,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,TimestampConvertibleTypes,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,ToStataByteorder,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,ToTimestampHow,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,UpdateJoin,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,UsecolsArgType,type alias,public,dir export,typing.Union
+pandas.api.typing.aliases,WindowingRankType,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.api.typing.aliases,WriteBuffer,type alias,public,dir export,pandas.api.typing.aliases.WriteBuffer
+pandas.api.typing.aliases,WriteExcelBuffer,type alias,public,dir export,pandas.api.typing.aliases.WriteExcelBuffer
+pandas.api.typing.aliases,XMLParsers,type alias,public,dir export,typing._LiteralGenericAlias
+pandas.arrays,ArrowExtensionArray,class,public,dir export,pandas.arrays.ArrowExtensionArray
+pandas.arrays,ArrowStringArray,class,public,dir export,pandas.arrays.ArrowStringArray
+pandas.arrays,BooleanArray,class,public,dir export,pandas.arrays.BooleanArray
+pandas.arrays,Categorical,class,public,dir export,pandas.Categorical
+pandas.arrays,DatetimeArray,class,public,dir export,pandas.arrays.DatetimeArray
+pandas.arrays,FloatingArray,class,public,dir export,pandas.arrays.FloatingArray
+pandas.arrays,IntegerArray,class,public,dir export,pandas.arrays.IntegerArray
+pandas.arrays,IntervalArray,class,public,dir export,pandas.arrays.IntervalArray
+pandas.arrays,NumpyExtensionArray,class,public,dir export,pandas.arrays.NumpyExtensionArray
+pandas.arrays,PeriodArray,class,public,dir export,pandas.arrays.PeriodArray
+pandas.arrays,SparseArray,class,public,dir export,pandas.arrays.SparseArray
+pandas.arrays,StringArray,class,public,dir export,pandas.arrays.StringArray
+pandas.arrays,TimedeltaArray,class,public,dir export,pandas.arrays.TimedeltaArray
+pandas.errors,AbstractMethodError,exception,public,dir export,pandas.errors.AbstractMethodError
+pandas.errors,AttributeConflictWarning,exception,public,dir export,pandas.errors.AttributeConflictWarning
+pandas.errors,CSSWarning,exception,public,dir export,pandas.errors.CSSWarning
+pandas.errors,CategoricalConversionWarning,exception,public,dir export,pandas.errors.CategoricalConversionWarning
+pandas.errors,ChainedAssignmentError,exception,public,dir export,pandas.errors.ChainedAssignmentError
+pandas.errors,ClosedFileError,exception,public,dir export,pandas.errors.ClosedFileError
+pandas.errors,DataError,exception,public,dir export,pandas.errors.DataError
+pandas.errors,DatabaseError,exception,public,dir export,pandas.errors.DatabaseError
+pandas.errors,DtypeWarning,exception,public,dir export,pandas.errors.DtypeWarning
+pandas.errors,DuplicateLabelError,exception,public,dir export,pandas.errors.DuplicateLabelError
+pandas.errors,EmptyDataError,exception,public,dir export,pandas.errors.EmptyDataError
+pandas.errors,IncompatibilityWarning,exception,public,dir export,pandas.errors.IncompatibilityWarning
+pandas.errors,IncompatibleFrequency,exception,public,dir export,pandas.errors.IncompatibleFrequency
+pandas.errors,IndexingError,exception,public,dir export,pandas.errors.IndexingError
+pandas.errors,IntCastingNaNError,exception,public,dir export,pandas.errors.IntCastingNaNError
+pandas.errors,InvalidColumnName,exception,public,dir export,pandas.errors.InvalidColumnName
+pandas.errors,InvalidComparison,exception,public,dir export,pandas.errors.InvalidComparison
+pandas.errors,InvalidIndexError,exception,public,dir export,pandas.errors.InvalidIndexError
+pandas.errors,InvalidVersion,exception,public,dir export,pandas.errors.InvalidVersion
+pandas.errors,LossySetitemError,exception,public,dir export,pandas.errors.LossySetitemError
+pandas.errors,MergeError,exception,public,dir export,pandas.errors.MergeError
+pandas.errors,NoBufferPresent,exception,public,dir export,pandas.errors.NoBufferPresent
+pandas.errors,NullFrequencyError,exception,public,dir export,pandas.errors.NullFrequencyError
+pandas.errors,NumExprClobberingError,exception,public,dir export,pandas.errors.NumExprClobberingError
+pandas.errors,NumbaUtilError,exception,public,dir export,pandas.errors.NumbaUtilError
+pandas.errors,OptionError,exception,public,dir export,pandas.errors.OptionError
+pandas.errors,OutOfBoundsDatetime,exception,public,dir export,pandas.errors.OutOfBoundsDatetime
+pandas.errors,OutOfBoundsTimedelta,exception,public,dir export,pandas.errors.OutOfBoundsTimedelta
+pandas.errors,Pandas4Warning,exception,public,dir export,pandas.errors.Pandas4Warning
+pandas.errors,Pandas5Warning,exception,public,dir export,pandas.errors.Pandas5Warning
+pandas.errors,PandasChangeWarning,exception,public,dir export,pandas.errors.PandasChangeWarning
+pandas.errors,PandasDeprecationWarning,exception,public,dir export,pandas.errors.PandasDeprecationWarning
+pandas.errors,PandasFutureWarning,exception,public,dir export,pandas.errors.PandasFutureWarning
+pandas.errors,PandasPendingDeprecationWarning,exception,public,dir export,pandas.errors.PandasPendingDeprecationWarning
+pandas.errors,ParserError,exception,public,dir export,pandas.errors.ParserError
+pandas.errors,ParserWarning,exception,public,dir export,pandas.errors.ParserWarning
+pandas.errors,PerformanceWarning,exception,public,dir export,pandas.errors.PerformanceWarning
+pandas.errors,PossibleDataLossError,exception,public,dir export,pandas.errors.PossibleDataLossError
+pandas.errors,PossiblePrecisionLoss,exception,public,dir export,pandas.errors.PossiblePrecisionLoss
+pandas.errors,PyperclipException,exception,public,dir export,pandas.errors.PyperclipException
+pandas.errors,PyperclipWindowsException,exception,public,dir export,pandas.errors.PyperclipWindowsException
+pandas.errors,SpecificationError,exception,public,dir export,pandas.errors.SpecificationError
+pandas.errors,UndefinedVariableError,exception,public,dir export,pandas.errors.UndefinedVariableError
+pandas.errors,UnsortedIndexError,exception,public,dir export,pandas.errors.UnsortedIndexError
+pandas.errors,UnsupportedFunctionCall,exception,public,dir export,pandas.errors.UnsupportedFunctionCall
+pandas.errors,ValueLabelTypeMismatch,exception,public,dir export,pandas.errors.ValueLabelTypeMismatch
+pandas.errors,abc,module,exposed,dir,abc
+pandas.errors,cow,module,exposed,dir,pandas.errors.cow
+pandas.errors,ctypes,module,exposed,dir,ctypes
+pandas.io,api,module,public,dir,pandas.io.api
+pandas.io,clipboards,module,exposed,dir,pandas.io.clipboards
+pandas.io,common,module,exposed,dir,pandas.io.common
+pandas.io,excel,module,public,dir,pandas.io.excel
+pandas.io,feather_format,module,exposed,dir,pandas.io.feather_format
+pandas.io,formats,module,public,dir,pandas.io.formats
+pandas.io,html,module,exposed,dir,pandas.io.html
+pandas.io,iceberg,module,exposed,dir,pandas.io.iceberg
+pandas.io,json,module,public,dir,pandas.io.json
+pandas.io,orc,module,exposed,dir,pandas.io.orc
+pandas.io,parquet,module,exposed,dir,pandas.io.parquet
+pandas.io,parsers,module,public,dir,pandas.io.parsers
+pandas.io,pickle,module,exposed,dir,pandas.io.pickle
+pandas.io,pytables,module,public,dir,pandas.io.pytables
+pandas.io,sas,module,public,dir,pandas.io.sas
+pandas.io,spss,module,exposed,dir,pandas.io.spss
+pandas.io,sql,module,public,dir,pandas.io.sql
+pandas.io,stata,module,public,dir,pandas.io.stata
+pandas.io,xml,module,exposed,dir,pandas.io.xml
+pandas.io.api,ExcelFile,class,exported,dir export,pandas.ExcelFile
+pandas.io.api,ExcelWriter,class,exported,dir export,pandas.ExcelWriter
+pandas.io.api,HDFStore,class,exported,dir export,pandas.HDFStore
+pandas.io.api,read_clipboard,function,exported,dir export,pandas.read_clipboard
+pandas.io.api,read_csv,function,exported,dir export,pandas.read_csv
+pandas.io.api,read_excel,function,exported,dir export,pandas.read_excel
+pandas.io.api,read_feather,function,exported,dir export,pandas.read_feather
+pandas.io.api,read_fwf,function,exported,dir export,pandas.read_fwf
+pandas.io.api,read_hdf,function,exported,dir export,pandas.read_hdf
+pandas.io.api,read_html,function,exported,dir export,pandas.read_html
+pandas.io.api,read_iceberg,function,exported,dir export,pandas.read_iceberg
+pandas.io.api,read_json,function,exported,dir export,pandas.read_json
+pandas.io.api,read_orc,function,exported,dir export,pandas.read_orc
+pandas.io.api,read_parquet,function,exported,dir export,pandas.read_parquet
+pandas.io.api,read_pickle,function,exported,dir export,pandas.read_pickle
+pandas.io.api,read_sas,function,exported,dir export,pandas.read_sas
+pandas.io.api,read_spss,function,exported,dir export,pandas.read_spss
+pandas.io.api,read_sql,function,exported,dir export,pandas.read_sql
+pandas.io.api,read_sql_query,function,exported,dir export,pandas.read_sql_query
+pandas.io.api,read_sql_table,function,exported,dir export,pandas.read_sql_table
+pandas.io.api,read_stata,function,exported,dir export,pandas.read_stata
+pandas.io.api,read_table,function,exported,dir export,pandas.read_table
+pandas.io.api,read_xml,function,exported,dir export,pandas.read_xml
+pandas.io.api,to_pickle,function,exported,dir export,pandas.to_pickle
+pandas.io.clipboard,CheckedCall,class,exposed,dir,pandas.io.clipboard.CheckedCall
+pandas.io.clipboard,ENCODING,data,exposed,dir,builtins.str
+pandas.io.clipboard,EXCEPT_MSG,data,exposed,dir,builtins.str
+pandas.io.clipboard,HAS_DISPLAY,data,exposed,dir,builtins.str
+pandas.io.clipboard,PyperclipException,exception,exposed,dir,pandas.errors.PyperclipException
+pandas.io.clipboard,PyperclipTimeoutException,exception,exposed,dir,pandas.io.clipboard.PyperclipTimeoutException
+pandas.io.clipboard,PyperclipWindowsException,exception,exposed,dir,pandas.errors.PyperclipWindowsException
+pandas.io.clipboard,c_size_t,class,exposed,dir,ctypes.c_ulong
+pandas.io.clipboard,c_wchar,class,exposed,dir,ctypes.c_wchar
+pandas.io.clipboard,c_wchar_p,class,exposed,dir,ctypes.c_wchar_p
+pandas.io.clipboard,clipboard_get,function,exposed,dir,pandas.io.clipboard.lazy_load_stub_paste
+pandas.io.clipboard,clipboard_set,function,exposed,dir,pandas.io.clipboard.lazy_load_stub_copy
+pandas.io.clipboard,contextlib,module,exposed,dir,contextlib
+pandas.io.clipboard,copy,function,exported,dir export,pandas.io.clipboard.lazy_load_stub_copy
+pandas.io.clipboard,ctypes,module,exposed,dir,ctypes
+pandas.io.clipboard,determine_clipboard,function,exported,dir export,pandas.io.clipboard.determine_clipboard
+pandas.io.clipboard,find_stack_level,function,exposed,dir,pandas.util._exceptions.find_stack_level
+pandas.io.clipboard,get_errno,function,exposed,dir,_ctypes.get_errno
+pandas.io.clipboard,init_dev_clipboard_clipboard,function,exposed,dir,pandas.io.clipboard.init_dev_clipboard_clipboard
+pandas.io.clipboard,init_klipper_clipboard,function,exposed,dir,pandas.io.clipboard.init_klipper_clipboard
+pandas.io.clipboard,init_no_clipboard,function,exposed,dir,pandas.io.clipboard.init_no_clipboard
+pandas.io.clipboard,init_osx_pbcopy_clipboard,function,exposed,dir,pandas.io.clipboard.init_osx_pbcopy_clipboard
+pandas.io.clipboard,init_osx_pyobjc_clipboard,function,exposed,dir,pandas.io.clipboard.init_osx_pyobjc_clipboard
+pandas.io.clipboard,init_qt_clipboard,function,exposed,dir,pandas.io.clipboard.init_qt_clipboard
+pandas.io.clipboard,init_windows_clipboard,function,exposed,dir,pandas.io.clipboard.init_windows_clipboard
+pandas.io.clipboard,init_wl_clipboard,function,exposed,dir,pandas.io.clipboard.init_wl_clipboard
+pandas.io.clipboard,init_wsl_clipboard,function,exposed,dir,pandas.io.clipboard.init_wsl_clipboard
+pandas.io.clipboard,init_xclip_clipboard,function,exposed,dir,pandas.io.clipboard.init_xclip_clipboard
+pandas.io.clipboard,init_xsel_clipboard,function,exposed,dir,pandas.io.clipboard.init_xsel_clipboard
+pandas.io.clipboard,is_available,function,exposed,dir,pandas.io.clipboard.is_available
+pandas.io.clipboard,lazy_load_stub_copy,function,exposed,dir,pandas.io.clipboard.lazy_load_stub_copy
+pandas.io.clipboard,lazy_load_stub_paste,function,exposed,dir,pandas.io.clipboard.lazy_load_stub_paste
+pandas.io.clipboard,locale,module,exposed,dir,locale
+pandas.io.clipboard,os,module,exposed,dir,os
+pandas.io.clipboard,paste,function,exported,dir export,pandas.io.clipboard.lazy_load_stub_paste
+pandas.io.clipboard,platform,module,exposed,dir,platform
+pandas.io.clipboard,set_clipboard,function,exported,dir export,pandas.io.clipboard.set_clipboard
+pandas.io.clipboard,set_locale,function,exposed,dir,pandas._config.localization.set_locale
+pandas.io.clipboard,sizeof,function,exposed,dir,_ctypes.sizeof
+pandas.io.clipboard,subprocess,module,exposed,dir,subprocess
+pandas.io.clipboard,time,module,exposed,dir,time
+pandas.io.clipboard,waitForNewPaste,function,exported,dir export,pandas.io.clipboard.waitForNewPaste
+pandas.io.clipboard,waitForPaste,function,exported,dir export,pandas.io.clipboard.waitForPaste
+pandas.io.clipboard,warnings,module,exposed,dir,warnings
+pandas.io.clipboards,ABCDataFrame,class,exposed,dir,pandas.core.dtypes.generic.ABCDataFrame
+pandas.io.clipboards,StringIO,class,exposed,dir,_io.StringIO
+pandas.io.clipboards,check_dtype_backend,function,exposed,dir,pandas.util._validators.check_dtype_backend
+pandas.io.clipboards,config,data,exposed,dir,builtins.dict
+pandas.io.clipboards,find_stack_level,function,exposed,dir,pandas.util._exceptions.find_stack_level
+pandas.io.clipboards,lib,module,exposed,dir,pandas._libs.lib
+pandas.io.clipboards,option_context,function,exposed,dir,pandas.option_context
+pandas.io.clipboards,read_clipboard,function,exposed,dir,pandas.read_clipboard
+pandas.io.clipboards,set_module,function,exposed,dir,pandas.util._decorators.set_module
+pandas.io.clipboards,to_clipboard,function,exposed,dir,pandas.io.clipboards.to_clipboard
+pandas.io.clipboards,warnings,module,exposed,dir,warnings
+pandas.io.common,ABC,class,exposed,dir,abc.ABC
+pandas.io.common,ABCMultiIndex,class,exposed,dir,pandas.core.dtypes.generic.ABCMultiIndex
+pandas.io.common,Any,class,exposed,dir,typing.Any
+pandas.io.common,AnyStr,data,exposed,dir,typing.TypeVar
+pandas.io.common,BaseBuffer,class,exposed,dir,pandas._typing.BaseBuffer
+pandas.io.common,BaseBufferT,data,exposed,dir,typing.TypeVar
+pandas.io.common,BufferedIOBase,class,exposed,dir,io.BufferedIOBase
+pandas.io.common,BytesIO,class,exposed,dir,_io.BytesIO
+pandas.io.common,Generic,class,exposed,dir,typing.Generic
+pandas.io.common,Hashable,class,exposed,dir,collections.abc.Hashable
+pandas.io.common,IO,class,exposed,dir,typing.IO
+pandas.io.common,IOArgs,class,exposed,dir,pandas.io.common.IOArgs
+pandas.io.common,IOBase,class,exposed,dir,io.IOBase
+pandas.io.common,IOHandles,class,exposed,dir,pandas.io.common.IOHandles
+pandas.io.common,Literal,data,exposed,dir,typing._TypedCacheSpecialForm
+pandas.io.common,Mapping,class,exposed,dir,collections.abc.Mapping
+pandas.io.common,Path,class,exposed,dir,pathlib.Path
+pandas.io.common,RawIOBase,class,exposed,dir,io.RawIOBase
+pandas.io.common,ReadCsvBuffer,class,exposed,dir,pandas.api.typing.aliases.ReadCsvBuffer
+pandas.io.common,Sequence,class,exposed,dir,collections.abc.Sequence
+pandas.io.common,StringIO,class,exposed,dir,_io.StringIO
+pandas.io.common,TextIOBase,class,exposed,dir,io.TextIOBase
+pandas.io.common,TextIOWrapper,class,exposed,dir,_io.TextIOWrapper
+pandas.io.common,TypeVar,class,exposed,dir,typing.TypeVar
+pandas.io.common,UnsupportedOperation,exception,exposed,dir,io.UnsupportedOperation
+pandas.io.common,abstractmethod,function,exposed,dir,abc.abstractmethod
+pandas.io.common,cast,function,exposed,dir,typing.cast
+pandas.io.common,check_parent_directory,function,exposed,dir,pandas.io.common.check_parent_directory
+pandas.io.common,codecs,module,exposed,dir,codecs
+pandas.io.common,dataclasses,module,exposed,dir,dataclasses
+pandas.io.common,dedup_names,function,exposed,dir,pandas.io.common.dedup_names
+pandas.io.common,defaultdict,class,exposed,dir,collections.defaultdict
+pandas.io.common,extension_to_compression,data,exposed,dir,builtins.dict
+pandas.io.common,file_exists,function,exposed,dir,pandas.io.common.file_exists
+pandas.io.common,file_path_to_url,function,exposed,dir,pandas.io.common.file_path_to_url
+pandas.io.common,find_stack_level,function,exposed,dir,pandas.util._exceptions.find_stack_level
+pandas.io.common,functools,module,exposed,dir,functools
+pandas.io.common,get_compression_method,function,exposed,dir,pandas.io.common.get_compression_method
+pandas.io.common,get_handle,function,exposed,dir,pandas.io.common.get_handle
+pandas.io.common,gzip,module,exposed,dir,gzip
+pandas.io.common,import_optional_dependency,function,exposed,dir,pandas.compat._optional.import_optional_dependency
+pandas.io.common,infer_compression,function,exposed,dir,pandas.io.common.infer_compression
+pandas.io.common,is_bool,function,exposed,dir,pandas.api.types.is_bool
+pandas.io.common,is_file_like,function,exposed,dir,pandas.api.types.is_file_like
+pandas.io.common,is_fsspec_url,function,exposed,dir,pandas.io.common.is_fsspec_url
+pandas.io.common,is_integer,function,exposed,dir,pandas.api.types.is_integer
+pandas.io.common,is_list_like,function,exposed,dir,pandas.api.types.is_list_like
+pandas.io.common,is_potential_multi_index,function,exposed,dir,pandas.io.common.is_potential_multi_index
+pandas.io.common,is_url,function,exposed,dir,pandas.io.common.is_url
+pandas.io.common,mangle_dupe_names,function,exposed,dir,pandas.io.common.mangle_dupe_names
+pandas.io.common,mmap,module,exposed,dir,mmap
+pandas.io.common,os,module,exposed,dir,os
+pandas.io.common,overload,function,exposed,dir,typing.overload
+pandas.io.common,parse_url,function,exposed,dir,urllib.parse.urlparse
+pandas.io.common,re,module,exposed,dir,re
+pandas.io.common,stringify_path,function,exposed,dir,pandas.io.common.stringify_path
+pandas.io.common,tarfile,module,exposed,dir,tarfile
+pandas.io.common,urljoin,function,exposed,dir,urllib.parse.urljoin
+pandas.io.common,urlopen,function,exposed,dir,pandas.io.common.urlopen
+pandas.io.common,uses_netloc,data,exposed,dir,builtins.list
+pandas.io.common,uses_params,data,exposed,dir,builtins.list
+pandas.io.common,uses_relative,data,exposed,dir,builtins.list
+pandas.io.common,validate_header_arg,function,exposed,dir,pandas.io.common.validate_header_arg
+pandas.io.common,warnings,module,exposed,dir,warnings
+pandas.io.common,zipfile,module,exposed,dir,zipfile
+pandas.io.excel,ExcelFile,class,exported,dir export,pandas.ExcelFile
+pandas.io.excel,ExcelWriter,class,exported,dir export,pandas.ExcelWriter
+pandas.io.excel,read_excel,function,exported,dir export,pandas.read_excel
+pandas.io.excel,register_writer,function,exposed,dir,pandas.io.excel._util.register_writer
+pandas.io.feather_format,Any,class,exposed,dir,typing.Any
+pandas.io.feather_format,DataFrame,class,exposed,dir,pandas.DataFrame
+pandas.io.feather_format,arrow_table_to_pandas,function,exposed,dir,pandas.io._util.arrow_table_to_pandas
+pandas.io.feather_format,check_dtype_backend,function,exposed,dir,pandas.util._validators.check_dtype_backend
+pandas.io.feather_format,get_handle,function,exposed,dir,pandas.io.common.get_handle
+pandas.io.feather_format,import_optional_dependency,function,exposed,dir,pandas.compat._optional.import_optional_dependency
+pandas.io.feather_format,lib,module,exposed,dir,pandas._libs.lib
+pandas.io.feather_format,read_feather,function,exposed,dir,pandas.read_feather
+pandas.io.feather_format,set_module,function,exposed,dir,pandas.util._decorators.set_module
+pandas.io.feather_format,suppress_pyarrow_values_warning,function,exposed,dir,pandas.io._util.suppress_pyarrow_values_warning
+pandas.io.feather_format,to_feather,function,exposed,dir,pandas.io.feather_format.to_feather
+pandas.io.feather_format,warnings,module,exposed,dir,warnings
+pandas.io.formats,console,module,exposed,dir,pandas.io.formats.console
+pandas.io.formats,format,module,exposed,dir,pandas.io.formats.format
+pandas.io.formats,info,module,exposed,dir,pandas.io.formats.info
+pandas.io.formats,printing,module,exposed,dir,pandas.io.formats.printing
+pandas.io.formats.console,get_console_size,function,exposed,dir,pandas.io.formats.console.get_console_size
+pandas.io.formats.console,get_terminal_size,function,exposed,dir,shutil.get_terminal_size
+pandas.io.formats.console,in_interactive_session,function,exposed,dir,pandas.io.formats.console.in_interactive_session
+pandas.io.formats.console,in_ipython_frontend,function,exposed,dir,pandas.io.formats.console.in_ipython_frontend
+pandas.io.formats.css,CSSResolver,class,exposed,dir,pandas.io.formats.css.CSSResolver
+pandas.io.formats.css,CSSWarning,exception,exposed,dir,pandas.errors.CSSWarning
+pandas.io.formats.css,find_stack_level,function,exposed,dir,pandas.util._exceptions.find_stack_level
+pandas.io.formats.css,re,module,exposed,dir,re
+pandas.io.formats.css,warnings,module,exposed,dir,warnings
+pandas.io.formats.csvs,ABCDatetimeIndex,class,exposed,dir,pandas.core.dtypes.generic.ABCDatetimeIndex
+pandas.io.formats.csvs,ABCIndex,class,exposed,dir,pandas.core.dtypes.generic.ABCIndex
+pandas.io.formats.csvs,ABCMultiIndex,class,exposed,dir,pandas.core.dtypes.generic.ABCMultiIndex
+pandas.io.formats.csvs,ABCPeriodIndex,class,exposed,dir,pandas.core.dtypes.generic.ABCPeriodIndex
+pandas.io.formats.csvs,Any,class,exposed,dir,typing.Any
+pandas.io.formats.csvs,CSVFormatter,class,exposed,dir,pandas.io.formats.csvs.CSVFormatter
+pandas.io.formats.csvs,Hashable,class,exposed,dir,collections.abc.Hashable
+pandas.io.formats.csvs,Index,class,exposed,dir,pandas.Index
+pandas.io.formats.csvs,Iterable,class,exposed,dir,collections.abc.Iterable
+pandas.io.formats.csvs,Iterator,class,exposed,dir,collections.abc.Iterator
+pandas.io.formats.csvs,Sequence,class,exposed,dir,collections.abc.Sequence
+pandas.io.formats.csvs,cache_readonly,class,exposed,dir,pandas._libs.properties.CachedProperty
+pandas.io.formats.csvs,cast,function,exposed,dir,typing.cast
+pandas.io.formats.csvs,csvlib,module,exposed,dir,csv
+pandas.io.formats.csvs,get_handle,function,exposed,dir,pandas.io.common.get_handle
+pandas.io.formats.csvs,libwriters,module,exposed,dir,pandas._libs.writers
+pandas.io.formats.csvs,notna,function,exposed,dir,pandas.notna
+pandas.io.formats.csvs,np,module,exposed,dir,numpy
+pandas.io.formats.csvs,os,module,exposed,dir,os
+pandas.io.formats.excel,Any,class,exposed,dir,typing.Any
+pandas.io.formats.excel,CSS4_COLORS,data,exposed,dir,builtins.dict
+pandas.io.formats.excel,CSSResolver,class,exposed,dir,pandas.io.formats.css.CSSResolver
+pandas.io.formats.excel,CSSToExcelConverter,class,exposed,dir,pandas.io.formats.excel.CSSToExcelConverter
+pandas.io.formats.excel,CSSWarning,exception,exposed,dir,pandas.errors.CSSWarning
+pandas.io.formats.excel,CssExcelCell,class,exposed,dir,pandas.io.formats.excel.CssExcelCell
+pandas.io.formats.excel,DataFrame,class,exposed,dir,pandas.DataFrame
+pandas.io.formats.excel,ExcelCell,class,exposed,dir,pandas.io.formats.excel.ExcelCell
+pandas.io.formats.excel,ExcelFormatter,class,exposed,dir,pandas.io.formats.excel.ExcelFormatter
+pandas.io.formats.excel,Index,class,exposed,dir,pandas.Index
+pandas.io.formats.excel,MultiIndex,class,exposed,dir,pandas.MultiIndex
+pandas.io.formats.excel,Period,class,exposed,dir,pandas.Period
+pandas.io.formats.excel,PeriodIndex,class,exposed,dir,pandas.PeriodIndex
+pandas.io.formats.excel,cast,function,exposed,dir,typing.cast
+pandas.io.formats.excel,com,module,exposed,dir,pandas.core.common
+pandas.io.formats.excel,find_stack_level,function,exposed,dir,pandas.util._exceptions.find_stack_level
+pandas.io.formats.excel,functools,module,exposed,dir,functools
+pandas.io.formats.excel,get_level_lengths,function,exposed,dir,pandas.io.formats.format.get_level_lengths
+pandas.io.formats.excel,is_float,function,exposed,dir,pandas.api.types.is_float
+pandas.io.formats.excel,is_list_like,function,exposed,dir,pandas.api.types.is_list_like
+pandas.io.formats.excel,is_scalar,function,exposed,dir,pandas.api.types.is_scalar
+pandas.io.formats.excel,itertools,module,exposed,dir,itertools
+pandas.io.formats.excel,missing,module,exposed,dir,pandas.core.dtypes.missing
+pandas.io.formats.excel,np,module,exposed,dir,numpy
+pandas.io.formats.excel,re,module,exposed,dir,re
+pandas.io.formats.excel,warnings,module,exposed,dir,warnings
+pandas.io.formats.format,Any,class,exposed,dir,typing.Any
+pandas.io.formats.format,Callable,class,exposed,dir,collections.abc.Callable
+pandas.io.formats.format,Categorical,class,exposed,dir,pandas.Categorical
+pandas.io.formats.format,CategoricalDtype,class,exposed,dir,pandas.CategoricalDtype
+pandas.io.formats.format,DataFrameFormatter,class,exposed,dir,pandas.io.formats.format.DataFrameFormatter
+pandas.io.formats.format,DataFrameRenderer,class,exposed,dir,pandas.io.formats.format.DataFrameRenderer
+pandas.io.formats.format,DatetimeArray,class,exposed,dir,pandas.arrays.DatetimeArray
+pandas.io.formats.format,DatetimeIndex,class,exposed,dir,pandas.DatetimeIndex
+pandas.io.formats.format,DatetimeTZDtype,class,exposed,dir,pandas.DatetimeTZDtype
+pandas.io.formats.format,Decimal,class,exposed,dir,decimal.Decimal
+pandas.io.formats.format,EngFormatter,class,exposed,dir,pandas.io.formats.format.EngFormatter
+pandas.io.formats.format,ExtensionArray,class,exposed,dir,pandas.api.extensions.ExtensionArray
+pandas.io.formats.format,ExtensionDtype,class,exposed,dir,pandas.api.extensions.ExtensionDtype
+pandas.io.formats.format,FloatArrayFormatter,class,exposed,dir,pandas.io.formats.format.FloatArrayFormatter
+pandas.io.formats.format,Generator,class,exposed,dir,collections.abc.Generator
+pandas.io.formats.format,Hashable,class,exposed,dir,collections.abc.Hashable
+pandas.io.formats.format,Index,class,exposed,dir,pandas.Index
+pandas.io.formats.format,Mapping,class,exposed,dir,collections.abc.Mapping
+pandas.io.formats.format,MultiIndex,class,exposed,dir,pandas.MultiIndex
+pandas.io.formats.format,NA,data,exposed,dir,pandas.api.typing.NAType
+pandas.io.formats.format,NaT,data,exposed,dir,pandas.api.typing.NaTType
+pandas.io.formats.format,NaTType,class,exposed,dir,pandas.api.typing.NaTType
+pandas.io.formats.format,NpyDatetimeUnit,class,exposed,dir,pandas._libs.tslibs.dtypes.NpyDatetimeUnit
+pandas.io.formats.format,Pandas4Warning,exception,exposed,dir,pandas.errors.Pandas4Warning
+pandas.io.formats.format,PandasObject,class,exposed,dir,pandas.core.base.PandasObject
+pandas.io.formats.format,PeriodIndex,class,exposed,dir,pandas.PeriodIndex
+pandas.io.formats.format,QUOTE_NONE,data,exposed,dir,builtins.int
+pandas.io.formats.format,Sequence,class,exposed,dir,collections.abc.Sequence
+pandas.io.formats.format,SeriesFormatter,class,exposed,dir,pandas.io.formats.format.SeriesFormatter
+pandas.io.formats.format,StringIO,class,exposed,dir,_io.StringIO
+pandas.io.formats.format,Timedelta,class,exposed,dir,pandas.Timedelta
+pandas.io.formats.format,TimedeltaArray,class,exposed,dir,pandas.arrays.TimedeltaArray
+pandas.io.formats.format,TimedeltaIndex,class,exposed,dir,pandas.TimedeltaIndex
+pandas.io.formats.format,Timestamp,class,exposed,dir,pandas.Timestamp
+pandas.io.formats.format,VALID_JUSTIFY_PARAMETERS,data,exposed,dir,builtins.tuple
+pandas.io.formats.format,buffer_put_lines,function,exposed,dir,pandas.io.formats.format.buffer_put_lines
+pandas.io.formats.format,cast,function,exposed,dir,typing.cast
+pandas.io.formats.format,check_parent_directory,function,exposed,dir,pandas.io.common.check_parent_directory
+pandas.io.formats.format,com,module,exposed,dir,pandas.core.common
+pandas.io.formats.format,config,data,exposed,dir,builtins.dict
+pandas.io.formats.format,contextmanager,function,exposed,dir,contextlib.contextmanager
+pandas.io.formats.format,ensure_index,function,exposed,dir,pandas.core.indexes.base.ensure_index
+pandas.io.formats.format,find_stack_level,function,exposed,dir,pandas.util._exceptions.find_stack_level
+pandas.io.formats.format,format_array,function,exposed,dir,pandas.io.formats.format.format_array
+pandas.io.formats.format,format_name,function,exposed,dir,pandas.io.formats.format.format_name
+pandas.io.formats.format,format_percentiles,function,exposed,dir,pandas.io.formats.format.format_percentiles
+pandas.io.formats.format,get_dataframe_repr_params,function,exposed,dir,pandas.io.formats.format.get_dataframe_repr_params
+pandas.io.formats.format,get_format_datetime64,function,exposed,dir,pandas.io.formats.format.get_format_datetime64
+pandas.io.formats.format,get_format_timedelta64,function,exposed,dir,pandas.io.formats.format.get_format_timedelta64
+pandas.io.formats.format,get_level_lengths,function,exposed,dir,pandas.io.formats.format.get_level_lengths
+pandas.io.formats.format,get_precision,function,exposed,dir,pandas.io.formats.format.get_precision
+pandas.io.formats.format,get_series_repr_params,function,exposed,dir,pandas.io.formats.format.get_series_repr_params
+pandas.io.formats.format,get_terminal_size,function,exposed,dir,shutil.get_terminal_size
+pandas.io.formats.format,iNaT,data,exposed,dir,builtins.int
+pandas.io.formats.format,is_complex_dtype,function,exposed,dir,pandas.api.types.is_complex_dtype
+pandas.io.formats.format,is_float,function,exposed,dir,pandas.api.types.is_float
+pandas.io.formats.format,is_integer,function,exposed,dir,pandas.api.types.is_integer
+pandas.io.formats.format,is_list_like,function,exposed,dir,pandas.api.types.is_list_like
+pandas.io.formats.format,is_numeric_dtype,function,exposed,dir,pandas.api.types.is_numeric_dtype
+pandas.io.formats.format,is_scalar,function,exposed,dir,pandas.api.types.is_scalar
+pandas.io.formats.format,isna,function,exposed,dir,pandas.isna
+pandas.io.formats.format,lib,module,exposed,dir,pandas._libs.lib
+pandas.io.formats.format,math,module,exposed,dir,math
+pandas.io.formats.format,notna,function,exposed,dir,pandas.notna
+pandas.io.formats.format,np,module,exposed,dir,numpy
+pandas.io.formats.format,partial,class,exposed,dir,functools.partial
+pandas.io.formats.format,periods_per_second,function,exposed,dir,pandas._libs.tslibs.dtypes.periods_per_second
+pandas.io.formats.format,printing,module,exposed,dir,pandas.io.formats.printing
+pandas.io.formats.format,re,module,exposed,dir,re
+pandas.io.formats.format,save_to_buffer,function,exposed,dir,pandas.io.formats.format.save_to_buffer
+pandas.io.formats.format,set_eng_float_format,function,exposed,dir,pandas.set_eng_float_format
+pandas.io.formats.format,set_module,function,exposed,dir,pandas.util._decorators.set_module
+pandas.io.formats.format,set_option,function,exposed,dir,pandas.set_option
+pandas.io.formats.format,stringify_path,function,exposed,dir,pandas.io.common.stringify_path
+pandas.io.formats.format,warnings,module,exposed,dir,warnings
+pandas.io.formats.html,Any,class,exposed,dir,typing.Any
+pandas.io.formats.html,DataFrameFormatter,class,exposed,dir,pandas.io.formats.format.DataFrameFormatter
+pandas.io.formats.html,Final,data,exposed,dir,typing._SpecialForm
+pandas.io.formats.html,HTMLFormatter,class,exposed,dir,pandas.io.formats.html.HTMLFormatter
+pandas.io.formats.html,MultiIndex,class,exposed,dir,pandas.MultiIndex
+pandas.io.formats.html,NotebookFormatter,class,exposed,dir,pandas.io.formats.html.NotebookFormatter
+pandas.io.formats.html,cast,function,exposed,dir,typing.cast
+pandas.io.formats.html,config,data,exposed,dir,builtins.dict
+pandas.io.formats.html,dedent,function,exposed,dir,textwrap.dedent
+pandas.io.formats.html,format_name,function,exposed,dir,pandas.io.formats.format.format_name
+pandas.io.formats.html,get_level_lengths,function,exposed,dir,pandas.io.formats.format.get_level_lengths
+pandas.io.formats.html,is_url,function,exposed,dir,pandas.io.common.is_url
+pandas.io.formats.html,lib,module,exposed,dir,pandas._libs.lib
+pandas.io.formats.html,option_context,function,exposed,dir,pandas.option_context
+pandas.io.formats.html,pprint_thing,function,exposed,dir,pandas.io.formats.printing.pprint_thing
+pandas.io.formats.info,ABC,class,exposed,dir,abc.ABC
+pandas.io.formats.info,DataFrameInfo,class,exposed,dir,pandas.io.formats.info.DataFrameInfo
+pandas.io.formats.info,SeriesInfo,class,exposed,dir,pandas.io.formats.info.SeriesInfo
+pandas.io.formats.info,abstractmethod,function,exposed,dir,abc.abstractmethod
+pandas.io.formats.info,cached_property,class,exposed,dir,functools.cached_property
+pandas.io.formats.info,config,data,exposed,dir,builtins.dict
+pandas.io.formats.info,fmt,module,exposed,dir,pandas.io.formats.format
+pandas.io.formats.info,get_adjustment,function,exposed,dir,pandas.io.formats.printing.get_adjustment
+pandas.io.formats.info,pprint_thing,function,exposed,dir,pandas.io.formats.printing.pprint_thing
+pandas.io.formats.info,sys,module,exposed,dir,sys
+pandas.io.formats.printing,ABCExtensionArray,class,exposed,dir,pandas.core.dtypes.generic.ABCExtensionArray
+pandas.io.formats.printing,ABCIndex,class,exposed,dir,pandas.core.dtypes.generic.ABCIndex
+pandas.io.formats.printing,ABCNDFrame,class,exposed,dir,pandas.core.dtypes.generic.ABCNDFrame
+pandas.io.formats.printing,Any,class,exposed,dir,typing.Any
+pandas.io.formats.printing,Callable,class,exposed,dir,collections.abc.Callable
+pandas.io.formats.printing,EscapeChars,data,exposed,dir,typing.Union
+pandas.io.formats.printing,Iterable,class,exposed,dir,collections.abc.Iterable
+pandas.io.formats.printing,Mapping,class,exposed,dir,collections.abc.Mapping
+pandas.io.formats.printing,PrettyDict,class,exposed,dir,pandas.io.formats.printing.PrettyDict
+pandas.io.formats.printing,Sequence,class,exposed,dir,collections.abc.Sequence
+pandas.io.formats.printing,TypeAlias,data,exposed,dir,typing._SpecialForm
+pandas.io.formats.printing,TypeVar,class,exposed,dir,typing.TypeVar
+pandas.io.formats.printing,adjoin,function,exposed,dir,pandas.io.formats.printing.adjoin
+pandas.io.formats.printing,config,data,exposed,dir,builtins.dict
+pandas.io.formats.printing,default_pprint,function,exposed,dir,pandas.io.formats.printing.default_pprint
+pandas.io.formats.printing,east_asian_width,function,exposed,dir,unicodedata.east_asian_width
+pandas.io.formats.printing,enable_data_resource_formatter,function,exposed,dir,pandas.io.formats.printing.enable_data_resource_formatter
+pandas.io.formats.printing,format_object_summary,function,exposed,dir,pandas.io.formats.printing.format_object_summary
+pandas.io.formats.printing,get_adjustment,function,exposed,dir,pandas.io.formats.printing.get_adjustment
+pandas.io.formats.printing,get_console_size,function,exposed,dir,pandas.io.formats.console.get_console_size
+pandas.io.formats.printing,is_float,function,exposed,dir,pandas.api.types.is_float
+pandas.io.formats.printing,is_scalar,function,exposed,dir,pandas.api.types.is_scalar
+pandas.io.formats.printing,notna,function,exposed,dir,pandas.notna
+pandas.io.formats.printing,np,module,exposed,dir,numpy
+pandas.io.formats.printing,pprint_thing,function,exposed,dir,pandas.io.formats.printing.pprint_thing
+pandas.io.formats.printing,pprint_thing_encoded,function,exposed,dir,pandas.io.formats.printing.pprint_thing_encoded
+pandas.io.formats.printing,sys,module,exposed,dir,sys
+pandas.io.formats.string,StringFormatter,class,exposed,dir,pandas.io.formats.string.StringFormatter
+pandas.io.formats.string,get_terminal_size,function,exposed,dir,shutil.get_terminal_size
+pandas.io.formats.string,np,module,exposed,dir,numpy
+pandas.io.formats.string,pprint_thing,function,exposed,dir,pandas.io.formats.printing.pprint_thing
+pandas.io.formats.style,CSSProperties,data,exposed,dir,typing.Union
+pandas.io.formats.style,CSSStyles,data,exposed,dir,types.GenericAlias
+pandas.io.formats.style,Concatenate,data,exposed,dir,typing._SpecialForm
+pandas.io.formats.style,DataFrame,class,exposed,dir,pandas.DataFrame
+pandas.io.formats.style,ExtFormatter,data,exposed,dir,typing.Union
+pandas.io.formats.style,IndexSlice,data,exposed,dir,pandas.core.indexing._IndexSlice
+pandas.io.formats.style,RangeIndex,class,exposed,dir,pandas.RangeIndex
+pandas.io.formats.style,Self,data,exposed,dir,typing._SpecialForm
+pandas.io.formats.style,Series,class,exposed,dir,pandas.Series
+pandas.io.formats.style,Styler,class,public,dir,pandas.io.formats.style.Styler
+pandas.io.formats.style,StylerRenderer,class,exposed,dir,pandas.io.formats.style_render.StylerRenderer
+pandas.io.formats.style,Subset,data,exposed,dir,typing.Union
+pandas.io.formats.style,Tooltips,class,exposed,dir,pandas.io.formats.style_render.Tooltips
+pandas.io.formats.style,com,module,exposed,dir,pandas.core.common
+pandas.io.formats.style,config,data,exposed,dir,builtins.dict
+pandas.io.formats.style,copy,module,exposed,dir,copy
+pandas.io.formats.style,format_table_styles,function,exposed,dir,pandas.io.formats.style_render.format_table_styles
+pandas.io.formats.style,import_optional_dependency,function,exposed,dir,pandas.compat._optional.import_optional_dependency
+pandas.io.formats.style,jinja2,module,exposed,dir,jinja2
+pandas.io.formats.style,maybe_convert_css_to_tuples,function,exposed,dir,pandas.io.formats.style_render.maybe_convert_css_to_tuples
+pandas.io.formats.style,non_reducing_slice,function,exposed,dir,pandas.io.formats.style_render.non_reducing_slice
+pandas.io.formats.style,np,module,exposed,dir,numpy
+pandas.io.formats.style,operator,module,exposed,dir,operator
+pandas.io.formats.style,overload,function,exposed,dir,typing.overload
+pandas.io.formats.style,partial,class,exposed,dir,functools.partial
+pandas.io.formats.style,pd,module,exposed,dir,pandas
+pandas.io.formats.style,refactor_levels,function,exposed,dir,pandas.io.formats.style_render.refactor_levels
+pandas.io.formats.style,save_to_buffer,function,exposed,dir,pandas.io.formats.format.save_to_buffer
+pandas.io.formats.style_render,ABCSeries,class,exposed,dir,pandas.core.dtypes.generic.ABCSeries
+pandas.io.formats.style_render,Any,class,exposed,dir,typing.Any
+pandas.io.formats.style_render,BaseFormatter,data,exposed,dir,typing.Union
+pandas.io.formats.style_render,CSSDict,class,exposed,dir,pandas.io.formats.style_render.CSSDict
+pandas.io.formats.style_render,CSSList,data,exposed,dir,types.GenericAlias
+pandas.io.formats.style_render,CSSPair,data,exposed,dir,types.GenericAlias
+pandas.io.formats.style_render,CSSProperties,data,exposed,dir,typing.Union
+pandas.io.formats.style_render,CSSStyles,data,exposed,dir,types.GenericAlias
+pandas.io.formats.style_render,Callable,class,exposed,dir,collections.abc.Callable
+pandas.io.formats.style_render,DataFrame,class,exposed,dir,pandas.DataFrame
+pandas.io.formats.style_render,ExtFormatter,data,exposed,dir,typing.Union
+pandas.io.formats.style_render,Index,class,exposed,dir,pandas.Index
+pandas.io.formats.style_render,IndexSlice,data,exposed,dir,pandas.core.indexing._IndexSlice
+pandas.io.formats.style_render,Mapping,class,exposed,dir,collections.abc.Mapping
+pandas.io.formats.style_render,MultiIndex,class,exposed,dir,pandas.MultiIndex
+pandas.io.formats.style_render,Sequence,class,exposed,dir,collections.abc.Sequence
+pandas.io.formats.style_render,Series,class,exposed,dir,pandas.Series
+pandas.io.formats.style_render,StylerRenderer,class,exposed,dir,pandas.io.formats.style_render.StylerRenderer
+pandas.io.formats.style_render,Subset,data,exposed,dir,typing.Union
+pandas.io.formats.style_render,Tooltips,class,exposed,dir,pandas.io.formats.style_render.Tooltips
+pandas.io.formats.style_render,TypeAlias,data,exposed,dir,typing._SpecialForm
+pandas.io.formats.style_render,TypedDict,function,exposed,dir,typing.TypedDict
+pandas.io.formats.style_render,com,module,exposed,dir,pandas.core.common
+pandas.io.formats.style_render,config,data,exposed,dir,builtins.dict
+pandas.io.formats.style_render,defaultdict,class,exposed,dir,collections.defaultdict
+pandas.io.formats.style_render,escape_html,function,exposed,dir,markupsafe.escape
+pandas.io.formats.style_render,format_table_styles,function,exposed,dir,pandas.io.formats.style_render.format_table_styles
+pandas.io.formats.style_render,import_optional_dependency,function,exposed,dir,pandas.compat._optional.import_optional_dependency
+pandas.io.formats.style_render,is_complex,function,exposed,dir,pandas.api.types.is_complex
+pandas.io.formats.style_render,is_float,function,exposed,dir,pandas.api.types.is_float
+pandas.io.formats.style_render,is_integer,function,exposed,dir,pandas.api.types.is_integer
+pandas.io.formats.style_render,is_list_like,function,exposed,dir,pandas.api.types.is_list_like
+pandas.io.formats.style_render,isna,function,exposed,dir,pandas.isna
+pandas.io.formats.style_render,jinja2,module,exposed,dir,jinja2
+pandas.io.formats.style_render,lib,module,exposed,dir,pandas._libs.lib
+pandas.io.formats.style_render,maybe_convert_css_to_tuples,function,exposed,dir,pandas.io.formats.style_render.maybe_convert_css_to_tuples
+pandas.io.formats.style_render,non_reducing_slice,function,exposed,dir,pandas.io.formats.style_render.non_reducing_slice
+pandas.io.formats.style_render,np,module,exposed,dir,numpy
+pandas.io.formats.style_render,partial,class,exposed,dir,functools.partial
+pandas.io.formats.style_render,pathlib,module,exposed,dir,pathlib
+pandas.io.formats.style_render,re,module,exposed,dir,re
+pandas.io.formats.style_render,refactor_levels,function,exposed,dir,pandas.io.formats.style_render.refactor_levels
+pandas.io.formats.style_render,uuid4,function,exposed,dir,uuid.uuid4
+pandas.io.formats.xml,AbstractMethodError,exception,exposed,dir,pandas.errors.AbstractMethodError
+pandas.io.formats.xml,Any,class,exposed,dir,typing.Any
+pandas.io.formats.xml,EtreeXMLFormatter,class,exposed,dir,pandas.io.formats.xml.EtreeXMLFormatter
+pandas.io.formats.xml,LxmlXMLFormatter,class,exposed,dir,pandas.io.formats.xml.LxmlXMLFormatter
+pandas.io.formats.xml,Pandas4Warning,exception,exposed,dir,pandas.errors.Pandas4Warning
+pandas.io.formats.xml,cache_readonly,class,exposed,dir,pandas._libs.properties.CachedProperty
+pandas.io.formats.xml,codecs,module,exposed,dir,codecs
+pandas.io.formats.xml,final,function,exposed,dir,typing.final
+pandas.io.formats.xml,get_data_from_filepath,function,exposed,dir,pandas.io.xml.get_data_from_filepath
+pandas.io.formats.xml,get_handle,function,exposed,dir,pandas.io.common.get_handle
+pandas.io.formats.xml,io,module,exposed,dir,io
+pandas.io.formats.xml,is_list_like,function,exposed,dir,pandas.api.types.is_list_like
+pandas.io.formats.xml,isna,function,exposed,dir,pandas.isna
+pandas.io.formats.xml,warnings,module,exposed,dir,warnings
+pandas.io.html,AbstractMethodError,exception,exposed,dir,pandas.errors.AbstractMethodError
+pandas.io.html,EmptyDataError,exception,exposed,dir,pandas.errors.EmptyDataError
+pandas.io.html,Index,class,exposed,dir,pandas.Index
+pandas.io.html,Literal,data,exposed,dir,typing._TypedCacheSpecialForm
+pandas.io.html,MultiIndex,class,exposed,dir,pandas.MultiIndex
+pandas.io.html,Pattern,class,exposed,dir,re.Pattern
+pandas.io.html,Series,class,exposed,dir,pandas.Series
+pandas.io.html,TextParser,function,exposed,dir,pandas.io.parsers.readers.TextParser
+pandas.io.html,abc,module,exposed,dir,collections.abc
+pandas.io.html,cast,function,exposed,dir,typing.cast
+pandas.io.html,check_dtype_backend,function,exposed,dir,pandas.util._validators.check_dtype_backend
+pandas.io.html,get_handle,function,exposed,dir,pandas.io.common.get_handle
+pandas.io.html,import_optional_dependency,function,exposed,dir,pandas.compat._optional.import_optional_dependency
+pandas.io.html,is_list_like,function,exposed,dir,pandas.api.types.is_list_like
+pandas.io.html,is_url,function,exposed,dir,pandas.io.common.is_url
+pandas.io.html,isna,function,exposed,dir,pandas.isna
+pandas.io.html,lib,module,exposed,dir,pandas._libs.lib
+pandas.io.html,numbers,module,exposed,dir,numbers
+pandas.io.html,pprint_thing,function,exposed,dir,pandas.io.formats.printing.pprint_thing
+pandas.io.html,re,module,exposed,dir,re
+pandas.io.html,read_html,function,exposed,dir,pandas.read_html
+pandas.io.html,set_module,function,exposed,dir,pandas.util._decorators.set_module
+pandas.io.html,stringify_path,function,exposed,dir,pandas.io.common.stringify_path
+pandas.io.html,validate_header_arg,function,exposed,dir,pandas.io.common.validate_header_arg
+pandas.io.iceberg,Any,class,exposed,dir,typing.Any
+pandas.io.iceberg,DataFrame,class,exposed,dir,pandas.DataFrame
+pandas.io.iceberg,arrow_table_to_pandas,function,exposed,dir,pandas.io._util.arrow_table_to_pandas
+pandas.io.iceberg,import_optional_dependency,function,exposed,dir,pandas.compat._optional.import_optional_dependency
+pandas.io.iceberg,read_iceberg,function,exposed,dir,pandas.read_iceberg
+pandas.io.iceberg,set_module,function,exposed,dir,pandas.util._decorators.set_module
+pandas.io.iceberg,suppress_pyarrow_values_warning,function,exposed,dir,pandas.io._util.suppress_pyarrow_values_warning
+pandas.io.iceberg,to_iceberg,function,exposed,dir,pandas.io.iceberg.to_iceberg
+pandas.io.json,build_table_schema,function,public,dir export,pandas.io.json._table_schema.build_table_schema
+pandas.io.json,read_json,function,exported,dir export,pandas.read_json
+pandas.io.json,to_json,function,exported,dir export,pandas.io.json._json.to_json
+pandas.io.json,ujson_dumps,function,exported,dir export,pandas._libs._ujson.ujson_dumps
+pandas.io.json,ujson_loads,function,exported,dir export,pandas._libs._ujson.ujson_loads
+pandas.io.orc,Any,class,exposed,dir,typing.Any
+pandas.io.orc,Literal,data,exposed,dir,typing._TypedCacheSpecialForm
+pandas.io.orc,arrow_table_to_pandas,function,exposed,dir,pandas.io._util.arrow_table_to_pandas
+pandas.io.orc,check_dtype_backend,function,exposed,dir,pandas.util._validators.check_dtype_backend
+pandas.io.orc,default_index,function,exposed,dir,pandas.core.indexes.api.default_index
+pandas.io.orc,get_handle,function,exposed,dir,pandas.io.common.get_handle
+pandas.io.orc,import_optional_dependency,function,exposed,dir,pandas.compat._optional.import_optional_dependency
+pandas.io.orc,io,module,exposed,dir,io
+pandas.io.orc,is_fsspec_url,function,exposed,dir,pandas.io.common.is_fsspec_url
+pandas.io.orc,lib,module,exposed,dir,pandas._libs.lib
+pandas.io.orc,read_orc,function,exposed,dir,pandas.read_orc
+pandas.io.orc,set_module,function,exposed,dir,pandas.util._decorators.set_module
+pandas.io.orc,suppress_pyarrow_values_warning,function,exposed,dir,pandas.io._util.suppress_pyarrow_values_warning
+pandas.io.orc,to_orc,function,exposed,dir,pandas.io.orc.to_orc
+pandas.io.parquet,AbstractMethodError,exception,exposed,dir,pandas.errors.AbstractMethodError
+pandas.io.parquet,Any,class,exposed,dir,typing.Any
+pandas.io.parquet,BaseImpl,class,exposed,dir,pandas.io.parquet.BaseImpl
+pandas.io.parquet,DataFrame,class,exposed,dir,pandas.DataFrame
+pandas.io.parquet,FastParquetImpl,class,exposed,dir,pandas.io.parquet.FastParquetImpl
+pandas.io.parquet,IOHandles,class,exposed,dir,pandas.io.common.IOHandles
+pandas.io.parquet,Literal,data,exposed,dir,typing._TypedCacheSpecialForm
+pandas.io.parquet,Pandas4Warning,exception,exposed,dir,pandas.errors.Pandas4Warning
+pandas.io.parquet,PyArrowImpl,class,exposed,dir,pandas.io.parquet.PyArrowImpl
+pandas.io.parquet,arrow_table_to_pandas,function,exposed,dir,pandas.io._util.arrow_table_to_pandas
+pandas.io.parquet,catch_warnings,class,exposed,dir,_py_warnings.catch_warnings
+pandas.io.parquet,check_dtype_backend,function,exposed,dir,pandas.util._validators.check_dtype_backend
+pandas.io.parquet,check_parent_directory,function,exposed,dir,pandas.io.common.check_parent_directory
+pandas.io.parquet,config,data,exposed,dir,builtins.dict
+pandas.io.parquet,filterwarnings,function,exposed,dir,_py_warnings.filterwarnings
+pandas.io.parquet,find_stack_level,function,exposed,dir,pandas.util._exceptions.find_stack_level
+pandas.io.parquet,get_engine,function,exposed,dir,pandas.io.parquet.get_engine
+pandas.io.parquet,get_handle,function,exposed,dir,pandas.io.common.get_handle
+pandas.io.parquet,import_optional_dependency,function,exposed,dir,pandas.compat._optional.import_optional_dependency
+pandas.io.parquet,io,module,exposed,dir,io
+pandas.io.parquet,is_fsspec_url,function,exposed,dir,pandas.io.common.is_fsspec_url
+pandas.io.parquet,is_url,function,exposed,dir,pandas.io.common.is_url
+pandas.io.parquet,json,module,exposed,dir,json
+pandas.io.parquet,lib,module,exposed,dir,pandas._libs.lib
+pandas.io.parquet,os,module,exposed,dir,os
+pandas.io.parquet,read_parquet,function,exposed,dir,pandas.read_parquet
+pandas.io.parquet,set_module,function,exposed,dir,pandas.util._decorators.set_module
+pandas.io.parquet,stringify_path,function,exposed,dir,pandas.io.common.stringify_path
+pandas.io.parquet,suppress_pyarrow_values_warning,function,exposed,dir,pandas.io._util.suppress_pyarrow_values_warning
+pandas.io.parquet,to_parquet,function,exposed,dir,pandas.io.parquet.to_parquet
+pandas.io.parquet,warnings,module,exposed,dir,warnings
+pandas.io.parsers,TextFileReader,class,public,dir export,pandas.io.parsers.readers.TextFileReader
+pandas.io.parsers,TextParser,function,exported,dir export,pandas.io.parsers.readers.TextParser
+pandas.io.parsers,arrow_parser_wrapper,module,exposed,dir,pandas.io.parsers.arrow_parser_wrapper
+pandas.io.parsers,base_parser,module,exposed,dir,pandas.io.parsers.base_parser
+pandas.io.parsers,c_parser_wrapper,module,exposed,dir,pandas.io.parsers.c_parser_wrapper
+pandas.io.parsers,python_parser,module,exposed,dir,pandas.io.parsers.python_parser
+pandas.io.parsers,read_csv,function,documented,dir export,pandas.read_csv
+pandas.io.parsers,read_fwf,function,exported,dir export,pandas.read_fwf
+pandas.io.parsers,read_table,function,exported,dir export,pandas.read_table
+pandas.io.parsers,readers,module,public,dir,pandas.io.parsers.readers
+pandas.io.parsers.arrow_parser_wrapper,ArrowParserWrapper,class,exposed,dir,pandas.io.parsers.arrow_parser_wrapper.ArrowParserWrapper
+pandas.io.parsers.arrow_parser_wrapper,CategoricalDtype,class,exposed,dir,pandas.CategoricalDtype
+pandas.io.parsers.arrow_parser_wrapper,EmptyDataError,exception,exposed,dir,pandas.errors.EmptyDataError
+pandas.io.parsers.arrow_parser_wrapper,Pandas4Warning,exception,exposed,dir,pandas.errors.Pandas4Warning
+pandas.io.parsers.arrow_parser_wrapper,ParserBase,class,exposed,dir,pandas.io.parsers.base_parser.ParserBase
+pandas.io.parsers.arrow_parser_wrapper,ParserError,exception,exposed,dir,pandas.errors.ParserError
+pandas.io.parsers.arrow_parser_wrapper,ParserWarning,exception,exposed,dir,pandas.errors.ParserWarning
+pandas.io.parsers.arrow_parser_wrapper,arrow_table_to_pandas,function,exposed,dir,pandas.io._util.arrow_table_to_pandas
+pandas.io.parsers.arrow_parser_wrapper,cast,function,exposed,dir,typing.cast
+pandas.io.parsers.arrow_parser_wrapper,date_converter,function,exposed,dir,pandas.io.parsers.base_parser.date_converter
+pandas.io.parsers.arrow_parser_wrapper,defaultdict,class,exposed,dir,collections.defaultdict
+pandas.io.parsers.arrow_parser_wrapper,find_stack_level,function,exposed,dir,pandas.util._exceptions.find_stack_level
+pandas.io.parsers.arrow_parser_wrapper,import_optional_dependency,function,exposed,dir,pandas.compat._optional.import_optional_dependency
+pandas.io.parsers.arrow_parser_wrapper,is_integer,function,exposed,dir,pandas.api.types.is_integer
+pandas.io.parsers.arrow_parser_wrapper,lib,module,exposed,dir,pandas._libs.lib
+pandas.io.parsers.arrow_parser_wrapper,mangle_dupe_names,function,exposed,dir,pandas.io.common.mangle_dupe_names
+pandas.io.parsers.arrow_parser_wrapper,pa_version_under25p0,data,exposed,dir,builtins.bool
+pandas.io.parsers.arrow_parser_wrapper,pandas_dtype,function,exposed,dir,pandas.api.types.pandas_dtype
+pandas.io.parsers.arrow_parser_wrapper,to_pyarrow_type,function,exposed,dir,pandas.core.arrays.arrow.array.to_pyarrow_type
+pandas.io.parsers.arrow_parser_wrapper,using_string_dtype,function,exposed,dir,pandas._config.using_string_dtype
+pandas.io.parsers.arrow_parser_wrapper,warnings,module,exposed,dir,warnings
+pandas.io.parsers.base_parser,Any,class,exposed,dir,typing.Any
+pandas.io.parsers.base_parser,ArrowExtensionArray,class,exposed,dir,pandas.arrays.ArrowExtensionArray
+pandas.io.parsers.base_parser,BaseMaskedArray,class,exposed,dir,pandas.core.arrays.masked.BaseMaskedArray
+pandas.io.parsers.base_parser,BooleanArray,class,exposed,dir,pandas.arrays.BooleanArray
+pandas.io.parsers.base_parser,DataFrame,class,exposed,dir,pandas.DataFrame
+pandas.io.parsers.base_parser,DatetimeIndex,class,exposed,dir,pandas.DatetimeIndex
+pandas.io.parsers.base_parser,Enum,class,exposed,dir,enum.Enum
+pandas.io.parsers.base_parser,FloatingArray,class,exposed,dir,pandas.arrays.FloatingArray
+pandas.io.parsers.base_parser,Index,class,exposed,dir,pandas.Index
+pandas.io.parsers.base_parser,IntegerArray,class,exposed,dir,pandas.arrays.IntegerArray
+pandas.io.parsers.base_parser,MultiIndex,class,exposed,dir,pandas.MultiIndex
+pandas.io.parsers.base_parser,ParserBase,class,exposed,dir,pandas.io.parsers.base_parser.ParserBase
+pandas.io.parsers.base_parser,ParserError,exception,exposed,dir,pandas.errors.ParserError
+pandas.io.parsers.base_parser,ParserWarning,exception,exposed,dir,pandas.errors.ParserWarning
+pandas.io.parsers.base_parser,STR_NA_VALUES,data,exposed,dir,builtins.set
+pandas.io.parsers.base_parser,Series,class,exposed,dir,pandas.Series
+pandas.io.parsers.base_parser,StringDtype,class,exposed,dir,pandas.StringDtype
+pandas.io.parsers.base_parser,algorithms,module,exposed,dir,pandas.core.algorithms
+pandas.io.parsers.base_parser,cast,function,exposed,dir,typing.cast
+pandas.io.parsers.base_parser,copy,function,exposed,dir,copy.copy
+pandas.io.parsers.base_parser,csv,module,exposed,dir,csv
+pandas.io.parsers.base_parser,date_converter,function,exposed,dir,pandas.io.parsers.base_parser.date_converter
+pandas.io.parsers.base_parser,default_index,function,exposed,dir,pandas.core.indexes.api.default_index
+pandas.io.parsers.base_parser,defaultdict,class,exposed,dir,collections.defaultdict
+pandas.io.parsers.base_parser,ensure_index_from_sequences,function,exposed,dir,pandas.core.indexes.base.ensure_index_from_sequences
+pandas.io.parsers.base_parser,evaluate_callable_usecols,function,exposed,dir,pandas.io.parsers.base_parser.evaluate_callable_usecols
+pandas.io.parsers.base_parser,final,function,exposed,dir,typing.final
+pandas.io.parsers.base_parser,find_stack_level,function,exposed,dir,pandas.util._exceptions.find_stack_level
+pandas.io.parsers.base_parser,get_na_values,function,exposed,dir,pandas.io.parsers.base_parser.get_na_values
+pandas.io.parsers.base_parser,import_optional_dependency,function,exposed,dir,pandas.compat._optional.import_optional_dependency
+pandas.io.parsers.base_parser,is_bool_dtype,function,exposed,dir,pandas.api.types.is_bool_dtype
+pandas.io.parsers.base_parser,is_dict_like,function,exposed,dir,pandas.api.types.is_dict_like
+pandas.io.parsers.base_parser,is_float_dtype,function,exposed,dir,pandas.api.types.is_float_dtype
+pandas.io.parsers.base_parser,is_index_col,function,exposed,dir,pandas.io.parsers.base_parser.is_index_col
+pandas.io.parsers.base_parser,is_integer,function,exposed,dir,pandas.api.types.is_integer
+pandas.io.parsers.base_parser,is_integer_dtype,function,exposed,dir,pandas.api.types.is_integer_dtype
+pandas.io.parsers.base_parser,is_list_like,function,exposed,dir,pandas.api.types.is_list_like
+pandas.io.parsers.base_parser,is_object_dtype,function,exposed,dir,pandas.api.types.is_object_dtype
+pandas.io.parsers.base_parser,is_potential_multi_index,function,exposed,dir,pandas.io.common.is_potential_multi_index
+pandas.io.parsers.base_parser,is_string_dtype,function,exposed,dir,pandas.api.types.is_string_dtype
+pandas.io.parsers.base_parser,isna,function,exposed,dir,pandas.isna
+pandas.io.parsers.base_parser,itertools,module,exposed,dir,itertools
+pandas.io.parsers.base_parser,lib,module,exposed,dir,pandas._libs.lib
+pandas.io.parsers.base_parser,libops,module,exposed,dir,pandas._libs.ops
+pandas.io.parsers.base_parser,np,module,exposed,dir,numpy
+pandas.io.parsers.base_parser,overload,function,exposed,dir,typing.overload
+pandas.io.parsers.base_parser,parser_defaults,data,exposed,dir,builtins.dict
+pandas.io.parsers.base_parser,parsers,module,exposed,dir,pandas._libs.parsers
+pandas.io.parsers.base_parser,tools,module,exposed,dir,pandas.core.tools.datetimes
+pandas.io.parsers.base_parser,validate_parse_dates_presence,function,exposed,dir,pandas.io.parsers.base_parser.validate_parse_dates_presence
+pandas.io.parsers.base_parser,warnings,module,exposed,dir,warnings
+pandas.io.parsers.c_parser_wrapper,Any,class,exposed,dir,typing.Any
+pandas.io.parsers.c_parser_wrapper,ArrowExtensionArray,class,exposed,dir,pandas.arrays.ArrowExtensionArray
+pandas.io.parsers.c_parser_wrapper,ArrowStringArray,class,exposed,dir,pandas.arrays.ArrowStringArray
+pandas.io.parsers.c_parser_wrapper,CParserWrapper,class,exposed,dir,pandas.io.parsers.c_parser_wrapper.CParserWrapper
+pandas.io.parsers.c_parser_wrapper,CategoricalDtype,class,exposed,dir,pandas.CategoricalDtype
+pandas.io.parsers.c_parser_wrapper,DtypeWarning,exception,exposed,dir,pandas.errors.DtypeWarning
+pandas.io.parsers.c_parser_wrapper,ParserBase,class,exposed,dir,pandas.io.parsers.base_parser.ParserBase
+pandas.io.parsers.c_parser_wrapper,ParserError,exception,exposed,dir,pandas.errors.ParserError
+pandas.io.parsers.c_parser_wrapper,StringDtype,class,exposed,dir,pandas.StringDtype
+pandas.io.parsers.c_parser_wrapper,concat_compat,function,exposed,dir,pandas.core.dtypes.concat.concat_compat
+pandas.io.parsers.c_parser_wrapper,date_converter,function,exposed,dir,pandas.io.parsers.base_parser.date_converter
+pandas.io.parsers.c_parser_wrapper,dedup_names,function,exposed,dir,pandas.io.common.dedup_names
+pandas.io.parsers.c_parser_wrapper,defaultdict,class,exposed,dir,collections.defaultdict
+pandas.io.parsers.c_parser_wrapper,ensure_dtype_objs,function,exposed,dir,pandas.io.parsers.c_parser_wrapper.ensure_dtype_objs
+pandas.io.parsers.c_parser_wrapper,ensure_index_from_sequences,function,exposed,dir,pandas.core.indexes.base.ensure_index_from_sequences
+pandas.io.parsers.c_parser_wrapper,evaluate_callable_usecols,function,exposed,dir,pandas.io.parsers.base_parser.evaluate_callable_usecols
+pandas.io.parsers.c_parser_wrapper,find_stack_level,function,exposed,dir,pandas.util._exceptions.find_stack_level
+pandas.io.parsers.c_parser_wrapper,import_optional_dependency,function,exposed,dir,pandas.compat._optional.import_optional_dependency
+pandas.io.parsers.c_parser_wrapper,is_index_col,function,exposed,dir,pandas.io.parsers.base_parser.is_index_col
+pandas.io.parsers.c_parser_wrapper,is_potential_multi_index,function,exposed,dir,pandas.io.common.is_potential_multi_index
+pandas.io.parsers.c_parser_wrapper,lib,module,exposed,dir,pandas._libs.lib
+pandas.io.parsers.c_parser_wrapper,np,module,exposed,dir,numpy
+pandas.io.parsers.c_parser_wrapper,pandas_dtype,function,exposed,dir,pandas.api.types.pandas_dtype
+pandas.io.parsers.c_parser_wrapper,parsers,module,exposed,dir,pandas._libs.parsers
+pandas.io.parsers.c_parser_wrapper,union_categoricals,function,exposed,dir,pandas.api.types.union_categoricals
+pandas.io.parsers.c_parser_wrapper,validate_parse_dates_presence,function,exposed,dir,pandas.io.parsers.base_parser.validate_parse_dates_presence
+pandas.io.parsers.c_parser_wrapper,warnings,module,exposed,dir,warnings
+pandas.io.parsers.python_parser,Any,class,exposed,dir,typing.Any
+pandas.io.parsers.python_parser,BooleanDtype,class,exposed,dir,pandas.BooleanDtype
+pandas.io.parsers.python_parser,Categorical,class,exposed,dir,pandas.Categorical
+pandas.io.parsers.python_parser,CategoricalDtype,class,exposed,dir,pandas.CategoricalDtype
+pandas.io.parsers.python_parser,EmptyDataError,exception,exposed,dir,pandas.errors.EmptyDataError
+pandas.io.parsers.python_parser,ExtensionArray,class,exposed,dir,pandas.api.extensions.ExtensionArray
+pandas.io.parsers.python_parser,ExtensionDtype,class,exposed,dir,pandas.api.extensions.ExtensionDtype
+pandas.io.parsers.python_parser,FixedWidthFieldParser,class,exposed,dir,pandas.io.parsers.python_parser.FixedWidthFieldParser
+pandas.io.parsers.python_parser,FixedWidthReader,class,exposed,dir,pandas.io.parsers.python_parser.FixedWidthReader
+pandas.io.parsers.python_parser,IO,class,exposed,dir,typing.IO
+pandas.io.parsers.python_parser,Index,class,exposed,dir,pandas.Index
+pandas.io.parsers.python_parser,Literal,data,exposed,dir,typing._TypedCacheSpecialForm
+pandas.io.parsers.python_parser,ParserBase,class,exposed,dir,pandas.io.parsers.base_parser.ParserBase
+pandas.io.parsers.python_parser,ParserError,exception,exposed,dir,pandas.errors.ParserError
+pandas.io.parsers.python_parser,ParserWarning,exception,exposed,dir,pandas.errors.ParserWarning
+pandas.io.parsers.python_parser,PythonParser,class,exposed,dir,pandas.io.parsers.python_parser.PythonParser
+pandas.io.parsers.python_parser,StringIO,class,exposed,dir,_io.StringIO
+pandas.io.parsers.python_parser,abc,module,exposed,dir,collections.abc
+pandas.io.parsers.python_parser,algorithms,module,exposed,dir,pandas.core.algorithms
+pandas.io.parsers.python_parser,astype_array,function,exposed,dir,pandas.core.dtypes.astype.astype_array
+pandas.io.parsers.python_parser,cache_readonly,class,exposed,dir,pandas._libs.properties.CachedProperty
+pandas.io.parsers.python_parser,cast,function,exposed,dir,typing.cast
+pandas.io.parsers.python_parser,csv,module,exposed,dir,csv
+pandas.io.parsers.python_parser,dedup_names,function,exposed,dir,pandas.io.common.dedup_names
+pandas.io.parsers.python_parser,evaluate_callable_usecols,function,exposed,dir,pandas.io.parsers.base_parser.evaluate_callable_usecols
+pandas.io.parsers.python_parser,final,function,exposed,dir,typing.final
+pandas.io.parsers.python_parser,find_stack_level,function,exposed,dir,pandas.util._exceptions.find_stack_level
+pandas.io.parsers.python_parser,get_na_values,function,exposed,dir,pandas.io.parsers.base_parser.get_na_values
+pandas.io.parsers.python_parser,is_bool_dtype,function,exposed,dir,pandas.api.types.is_bool_dtype
+pandas.io.parsers.python_parser,is_extension_array_dtype,function,exposed,dir,pandas.api.types.is_extension_array_dtype
+pandas.io.parsers.python_parser,is_integer,function,exposed,dir,pandas.api.types.is_integer
+pandas.io.parsers.python_parser,is_numeric_dtype,function,exposed,dir,pandas.api.types.is_numeric_dtype
+pandas.io.parsers.python_parser,is_potential_multi_index,function,exposed,dir,pandas.io.common.is_potential_multi_index
+pandas.io.parsers.python_parser,is_string_dtype,function,exposed,dir,pandas.api.types.is_string_dtype
+pandas.io.parsers.python_parser,lib,module,exposed,dir,pandas._libs.lib
+pandas.io.parsers.python_parser,mangle_dupe_names,function,exposed,dir,pandas.io.common.mangle_dupe_names
+pandas.io.parsers.python_parser,np,module,exposed,dir,numpy
+pandas.io.parsers.python_parser,pandas_dtype,function,exposed,dir,pandas.api.types.pandas_dtype
+pandas.io.parsers.python_parser,parser_defaults,data,exposed,dir,builtins.dict
+pandas.io.parsers.python_parser,re,module,exposed,dir,re
+pandas.io.parsers.python_parser,validate_parse_dates_presence,function,exposed,dir,pandas.io.parsers.base_parser.validate_parse_dates_presence
+pandas.io.parsers.python_parser,warnings,module,exposed,dir,warnings
+pandas.io.parsers.readers,AbstractMethodError,exception,exposed,dir,pandas.errors.AbstractMethodError
+pandas.io.parsers.readers,Any,class,exposed,dir,typing.Any
+pandas.io.parsers.readers,ArrowDtype,class,exposed,dir,pandas.ArrowDtype
+pandas.io.parsers.readers,ArrowParserWrapper,class,exposed,dir,pandas.io.parsers.arrow_parser_wrapper.ArrowParserWrapper
+pandas.io.parsers.readers,BlockManager,class,exposed,dir,pandas.core.internals.managers.BlockManager
+pandas.io.parsers.readers,CParserWrapper,class,exposed,dir,pandas.io.parsers.c_parser_wrapper.CParserWrapper
+pandas.io.parsers.readers,DataFrame,class,exposed,dir,pandas.DataFrame
+pandas.io.parsers.readers,DatetimeArray,class,exposed,dir,pandas.arrays.DatetimeArray
+pandas.io.parsers.readers,EmptyDataError,exception,exposed,dir,pandas.errors.EmptyDataError
+pandas.io.parsers.readers,FixedWidthFieldParser,class,exposed,dir,pandas.io.parsers.python_parser.FixedWidthFieldParser
+pandas.io.parsers.readers,Generic,class,exposed,dir,typing.Generic
+pandas.io.parsers.readers,IO,class,exposed,dir,typing.IO
+pandas.io.parsers.readers,IOHandles,class,exposed,dir,pandas.io.common.IOHandles
+pandas.io.parsers.readers,Literal,data,exposed,dir,typing._TypedCacheSpecialForm
+pandas.io.parsers.readers,MANDATORY_DIALECT_ATTRS,data,exposed,dir,builtins.tuple
+pandas.io.parsers.readers,MultiIndex,class,exposed,dir,pandas.MultiIndex
+pandas.io.parsers.readers,Pandas4Warning,exception,exposed,dir,pandas.errors.Pandas4Warning
+pandas.io.parsers.readers,ParserBase,class,exposed,dir,pandas.io.parsers.base_parser.ParserBase
+pandas.io.parsers.readers,ParserError,exception,exposed,dir,pandas.errors.ParserError
+pandas.io.parsers.readers,ParserWarning,exception,exposed,dir,pandas.errors.ParserWarning
+pandas.io.parsers.readers,PythonParser,class,exposed,dir,pandas.io.parsers.python_parser.PythonParser
+pandas.io.parsers.readers,RangeIndex,class,exposed,dir,pandas.RangeIndex
+pandas.io.parsers.readers,STR_NA_VALUES,data,exposed,dir,builtins.set
+pandas.io.parsers.readers,Self,data,exposed,dir,typing._SpecialForm
+pandas.io.parsers.readers,Series,class,exposed,dir,pandas.Series
+pandas.io.parsers.readers,TextFileReader,class,public,dir,pandas.io.parsers.readers.TextFileReader
+pandas.io.parsers.readers,TextParser,function,exposed,dir,pandas.io.parsers.readers.TextParser
+pandas.io.parsers.readers,ThreadPoolExecutor,class,exposed,dir,concurrent.futures.thread.ThreadPoolExecutor
+pandas.io.parsers.readers,TimedeltaArray,class,exposed,dir,pandas.arrays.TimedeltaArray
+pandas.io.parsers.readers,TypedDict,function,exposed,dir,typing.TypedDict
+pandas.io.parsers.readers,Unpack,data,exposed,dir,typing._SpecialForm
+pandas.io.parsers.readers,abc,module,exposed,dir,collections.abc
+pandas.io.parsers.readers,available_cpu_count,function,exposed,dir,pandas.compat._cpu.available_cpu_count
+pandas.io.parsers.readers,cast,function,exposed,dir,typing.cast
+pandas.io.parsers.readers,check_dtype_backend,function,exposed,dir,pandas.util._validators.check_dtype_backend
+pandas.io.parsers.readers,codecs,module,exposed,dir,codecs
+pandas.io.parsers.readers,contextlib,module,exposed,dir,contextlib
+pandas.io.parsers.readers,csv,module,exposed,dir,csv
+pandas.io.parsers.readers,defaultdict,class,exposed,dir,collections.defaultdict
+pandas.io.parsers.readers,ensure_index,function,exposed,dir,pandas.core.indexes.base.ensure_index
+pandas.io.parsers.readers,find_stack_level,function,exposed,dir,pandas.util._exceptions.find_stack_level
+pandas.io.parsers.readers,get_handle,function,exposed,dir,pandas.io.common.get_handle
+pandas.io.parsers.readers,get_option,function,exposed,dir,pandas.get_option
+pandas.io.parsers.readers,infer_compression,function,exposed,dir,pandas.io.common.infer_compression
+pandas.io.parsers.readers,io,module,exposed,dir,io
+pandas.io.parsers.readers,is_file_like,function,exposed,dir,pandas.api.types.is_file_like
+pandas.io.parsers.readers,is_float,function,exposed,dir,pandas.api.types.is_float
+pandas.io.parsers.readers,is_index_col,function,exposed,dir,pandas.io.parsers.base_parser.is_index_col
+pandas.io.parsers.readers,is_integer,function,exposed,dir,pandas.api.types.is_integer
+pandas.io.parsers.readers,is_list_like,function,exposed,dir,pandas.api.types.is_list_like
+pandas.io.parsers.readers,is_potential_multi_index,function,exposed,dir,pandas.io.common.is_potential_multi_index
+pandas.io.parsers.readers,lib,module,exposed,dir,pandas._libs.lib
+pandas.io.parsers.readers,mmap,module,exposed,dir,mmap
+pandas.io.parsers.readers,np,module,exposed,dir,numpy
+pandas.io.parsers.readers,os,module,exposed,dir,os
+pandas.io.parsers.readers,overload,function,exposed,dir,typing.overload
+pandas.io.parsers.readers,pandas_dtype,function,exposed,dir,pandas.api.types.pandas_dtype
+pandas.io.parsers.readers,parser_defaults,data,exposed,dir,builtins.dict
+pandas.io.parsers.readers,queue,module,exposed,dir,queue
+pandas.io.parsers.readers,read_csv,function,exposed,dir,pandas.read_csv
+pandas.io.parsers.readers,read_fwf,function,exposed,dir,pandas.read_fwf
+pandas.io.parsers.readers,read_table,function,exposed,dir,pandas.read_table
+pandas.io.parsers.readers,set_module,function,exposed,dir,pandas.util._decorators.set_module
+pandas.io.parsers.readers,stringify_path,function,exposed,dir,pandas.io.common.stringify_path
+pandas.io.parsers.readers,sys,module,exposed,dir,sys
+pandas.io.parsers.readers,threading,module,exposed,dir,threading
+pandas.io.parsers.readers,validate_bool_kwarg,function,exposed,dir,pandas.util._validators.validate_bool_kwarg
+pandas.io.parsers.readers,validate_header_arg,function,exposed,dir,pandas.io.common.validate_header_arg
+pandas.io.parsers.readers,validate_integer,function,exposed,dir,pandas.io.parsers.readers.validate_integer
+pandas.io.parsers.readers,warnings,module,exposed,dir,warnings
+pandas.io.pickle,Any,class,exposed,dir,typing.Any
+pandas.io.pickle,get_handle,function,exposed,dir,pandas.io.common.get_handle
+pandas.io.pickle,pickle,module,exposed,dir,pickle
+pandas.io.pickle,pickle_compat,module,exposed,dir,pandas.compat.pickle_compat
+pandas.io.pickle,read_pickle,function,exposed,dir,pandas.read_pickle
+pandas.io.pickle,set_module,function,exposed,dir,pandas.util._decorators.set_module
+pandas.io.pickle,to_pickle,function,exposed,dir,pandas.to_pickle
+pandas.io.pickle,warnings,module,exposed,dir,warnings
+pandas.io.pytables,Any,class,exposed,dir,typing.Any
+pandas.io.pytables,AppendableFrameTable,class,exposed,dir,pandas.io.pytables.AppendableFrameTable
+pandas.io.pytables,AppendableMultiFrameTable,class,exposed,dir,pandas.io.pytables.AppendableMultiFrameTable
+pandas.io.pytables,AppendableMultiSeriesTable,class,exposed,dir,pandas.io.pytables.AppendableMultiSeriesTable
+pandas.io.pytables,AppendableSeriesTable,class,exposed,dir,pandas.io.pytables.AppendableSeriesTable
+pandas.io.pytables,AppendableTable,class,exposed,dir,pandas.io.pytables.AppendableTable
+pandas.io.pytables,AttributeConflictWarning,exception,exposed,dir,pandas.errors.AttributeConflictWarning
+pandas.io.pytables,BaseStringArray,class,exposed,dir,pandas.core.arrays.string_.BaseStringArray
+pandas.io.pytables,BlockManagerFixed,class,exposed,dir,pandas.io.pytables.BlockManagerFixed
+pandas.io.pytables,Categorical,class,exposed,dir,pandas.Categorical
+pandas.io.pytables,CategoricalDtype,class,exposed,dir,pandas.CategoricalDtype
+pandas.io.pytables,CategoricalIndex,class,exposed,dir,pandas.CategoricalIndex
+pandas.io.pytables,ClosedFileError,exception,exposed,dir,pandas.errors.ClosedFileError
+pandas.io.pytables,DataCol,class,exposed,dir,pandas.io.pytables.DataCol
+pandas.io.pytables,DataFrame,class,exposed,dir,pandas.DataFrame
+pandas.io.pytables,DataIndexableCol,class,exposed,dir,pandas.io.pytables.DataIndexableCol
+pandas.io.pytables,DatetimeArray,class,exposed,dir,pandas.arrays.DatetimeArray
+pandas.io.pytables,DatetimeIndex,class,exposed,dir,pandas.DatetimeIndex
+pandas.io.pytables,DatetimeTZDtype,class,exposed,dir,pandas.DatetimeTZDtype
+pandas.io.pytables,ExtensionDtype,class,exposed,dir,pandas.api.extensions.ExtensionDtype
+pandas.io.pytables,Final,data,exposed,dir,typing._SpecialForm
+pandas.io.pytables,Fixed,class,exposed,dir,pandas.io.pytables.Fixed
+pandas.io.pytables,FrameFixed,class,exposed,dir,pandas.io.pytables.FrameFixed
+pandas.io.pytables,GenericDataIndexableCol,class,exposed,dir,pandas.io.pytables.GenericDataIndexableCol
+pandas.io.pytables,GenericFixed,class,exposed,dir,pandas.io.pytables.GenericFixed
+pandas.io.pytables,GenericIndexCol,class,exposed,dir,pandas.io.pytables.GenericIndexCol
+pandas.io.pytables,GenericTable,class,exposed,dir,pandas.io.pytables.GenericTable
+pandas.io.pytables,HAS_PYARROW,data,exposed,dir,builtins.bool
+pandas.io.pytables,HDFStore,class,exposed,dir,pandas.HDFStore
+pandas.io.pytables,Index,class,exposed,dir,pandas.Index
+pandas.io.pytables,IndexCol,class,exposed,dir,pandas.io.pytables.IndexCol
+pandas.io.pytables,JointConditionBinOp,class,exposed,dir,pandas.core.computation.pytables.JointConditionBinOp
+pandas.io.pytables,Literal,data,exposed,dir,typing._TypedCacheSpecialForm
+pandas.io.pytables,MultiIndex,class,exposed,dir,pandas.MultiIndex
+pandas.io.pytables,PY312,data,exposed,dir,builtins.bool
+pandas.io.pytables,Pandas4Warning,exception,exposed,dir,pandas.errors.Pandas4Warning
+pandas.io.pytables,PerformanceWarning,exception,exposed,dir,pandas.errors.PerformanceWarning
+pandas.io.pytables,PeriodArray,class,exposed,dir,pandas.arrays.PeriodArray
+pandas.io.pytables,PeriodDtype,class,exposed,dir,pandas.PeriodDtype
+pandas.io.pytables,PeriodIndex,class,exposed,dir,pandas.PeriodIndex
+pandas.io.pytables,PossibleDataLossError,exception,exposed,dir,pandas.errors.PossibleDataLossError
+pandas.io.pytables,PyTablesExpr,class,exposed,dir,pandas.core.computation.pytables.PyTablesExpr
+pandas.io.pytables,RangeIndex,class,exposed,dir,pandas.RangeIndex
+pandas.io.pytables,Selection,class,exposed,dir,pandas.io.pytables.Selection
+pandas.io.pytables,Self,data,exposed,dir,typing._SpecialForm
+pandas.io.pytables,Series,class,exposed,dir,pandas.Series
+pandas.io.pytables,SeriesFixed,class,exposed,dir,pandas.io.pytables.SeriesFixed
+pandas.io.pytables,StringDtype,class,exposed,dir,pandas.StringDtype
+pandas.io.pytables,Table,class,exposed,dir,pandas.io.pytables.Table
+pandas.io.pytables,TableIterator,class,exposed,dir,pandas.io.pytables.TableIterator
+pandas.io.pytables,Term,class,exposed,dir,pandas.core.computation.pytables.PyTablesExpr
+pandas.io.pytables,TimedeltaIndex,class,exposed,dir,pandas.TimedeltaIndex
+pandas.io.pytables,TypeAlias,data,exposed,dir,typing._SpecialForm
+pandas.io.pytables,WORMTable,class,exposed,dir,pandas.io.pytables.WORMTable
+pandas.io.pytables,adjoin,function,exposed,dir,pandas.io.formats.printing.adjoin
+pandas.io.pytables,array_equivalent,function,exposed,dir,pandas.core.dtypes.missing.array_equivalent
+pandas.io.pytables,attribute_conflict_doc,data,exposed,dir,builtins.str
+pandas.io.pytables,cache_readonly,class,exposed,dir,pandas._libs.properties.CachedProperty
+pandas.io.pytables,cast,function,exposed,dir,typing.cast
+pandas.io.pytables,cf,module,exposed,dir,pandas._config.config
+pandas.io.pytables,com,module,exposed,dir,pandas.core.common
+pandas.io.pytables,concat,function,exposed,dir,pandas.concat
+pandas.io.pytables,config,data,exposed,dir,builtins.dict
+pandas.io.pytables,copy,module,exposed,dir,copy
+pandas.io.pytables,date,class,exposed,dir,datetime.date
+pandas.io.pytables,dedent,function,exposed,dir,textwrap.dedent
+pandas.io.pytables,dropna_doc,data,exposed,dir,builtins.str
+pandas.io.pytables,ensure_index,function,exposed,dir,pandas.core.indexes.base.ensure_index
+pandas.io.pytables,ensure_object,function,exposed,dir,pandas._libs.algos.ensure_object
+pandas.io.pytables,extract_array,function,exposed,dir,pandas.core.construction.extract_array
+pandas.io.pytables,find_stack_level,function,exposed,dir,pandas.util._exceptions.find_stack_level
+pandas.io.pytables,format_doc,data,exposed,dir,builtins.str
+pandas.io.pytables,import_optional_dependency,function,exposed,dir,pandas.compat._optional.import_optional_dependency
+pandas.io.pytables,is_bool_dtype,function,exposed,dir,pandas.api.types.is_bool_dtype
+pandas.io.pytables,is_complex_dtype,function,exposed,dir,pandas.api.types.is_complex_dtype
+pandas.io.pytables,is_list_like,function,exposed,dir,pandas.api.types.is_list_like
+pandas.io.pytables,is_string_array,function,exposed,dir,pandas._libs.lib.is_string_array
+pandas.io.pytables,is_string_dtype,function,exposed,dir,pandas.api.types.is_string_dtype
+pandas.io.pytables,isna,function,exposed,dir,pandas.isna
+pandas.io.pytables,itertools,module,exposed,dir,itertools
+pandas.io.pytables,lib,module,exposed,dir,pandas._libs.lib
+pandas.io.pytables,libwriters,module,exposed,dir,pandas._libs.writers
+pandas.io.pytables,maybe_expression,function,exposed,dir,pandas.core.computation.pytables.maybe_expression
+pandas.io.pytables,needs_i8_conversion,function,exposed,dir,pandas.core.dtypes.common.needs_i8_conversion
+pandas.io.pytables,np,module,exposed,dir,numpy
+pandas.io.pytables,os,module,exposed,dir,os
+pandas.io.pytables,overload,function,exposed,dir,typing.overload
+pandas.io.pytables,patch_pickle,function,exposed,dir,pandas.compat.pickle_compat.patch_pickle
+pandas.io.pytables,pd_array,function,exposed,dir,pandas.array
+pandas.io.pytables,performance_doc,data,exposed,dir,builtins.str
+pandas.io.pytables,pprint_thing,function,exposed,dir,pandas.io.formats.printing.pprint_thing
+pandas.io.pytables,re,module,exposed,dir,re
+pandas.io.pytables,read_hdf,function,exposed,dir,pandas.read_hdf
+pandas.io.pytables,set_module,function,exposed,dir,pandas.util._decorators.set_module
+pandas.io.pytables,stringify_path,function,exposed,dir,pandas.io.common.stringify_path
+pandas.io.pytables,suppress,class,exposed,dir,contextlib.suppress
+pandas.io.pytables,timezones,module,exposed,dir,pandas._libs.tslibs.timezones
+pandas.io.pytables,to_hdf,function,exposed,dir,pandas.io.pytables.to_hdf
+pandas.io.pytables,tz_to_dtype,function,exposed,dir,pandas.core.arrays.datetimes.tz_to_dtype
+pandas.io.pytables,tzinfo,class,exposed,dir,datetime.tzinfo
+pandas.io.pytables,using_string_dtype,function,exposed,dir,pandas._config.using_string_dtype
+pandas.io.pytables,warnings,module,exposed,dir,warnings
+pandas.io.sas,read_sas,function,exported,dir export,pandas.read_sas
+pandas.io.sas,sasreader,module,exposed,dir,pandas.io.sas.sasreader
+pandas.io.sas.sas7bdat,ArrowStringArray,class,exposed,dir,pandas.arrays.ArrowStringArray
+pandas.io.sas.sas7bdat,DataFrame,class,exposed,dir,pandas.DataFrame
+pandas.io.sas.sas7bdat,EmptyDataError,exception,exposed,dir,pandas.errors.EmptyDataError
+pandas.io.sas.sas7bdat,HAS_PYARROW,data,exposed,dir,builtins.bool
+pandas.io.sas.sas7bdat,OutOfBoundsDatetime,exception,exposed,dir,pandas.errors.OutOfBoundsDatetime
+pandas.io.sas.sas7bdat,Pandas4Warning,exception,exposed,dir,pandas.errors.Pandas4Warning
+pandas.io.sas.sas7bdat,Parser,class,exposed,dir,pandas._libs.sas.Parser
+pandas.io.sas.sas7bdat,SAS7BDATReader,class,observed,dir,pandas.io.sas.sas7bdat.SAS7BDATReader
+pandas.io.sas.sas7bdat,SASReader,class,exposed,dir,pandas.api.typing.SASReader
+pandas.io.sas.sas7bdat,StringDtype,class,exposed,dir,pandas.StringDtype
+pandas.io.sas.sas7bdat,Timestamp,class,exposed,dir,pandas.Timestamp
+pandas.io.sas.sas7bdat,cast_from_unit_vectorized,function,exposed,dir,pandas._libs.tslibs.conversion.cast_from_unit_vectorized
+pandas.io.sas.sas7bdat,codecs,module,exposed,dir,codecs
+pandas.io.sas.sas7bdat,collect_page_subheaders,function,exposed,dir,pandas._libs.sas.collect_page_subheaders
+pandas.io.sas.sas7bdat,const,module,exposed,dir,pandas.io.sas.sas_constants
+pandas.io.sas.sas7bdat,datetime,class,exposed,dir,datetime.datetime
+pandas.io.sas.sas7bdat,find_stack_level,function,exposed,dir,pandas.util._exceptions.find_stack_level
+pandas.io.sas.sas7bdat,functools,module,exposed,dir,functools
+pandas.io.sas.sas7bdat,get_handle,function,exposed,dir,pandas.io.common.get_handle
+pandas.io.sas.sas7bdat,lib,module,exposed,dir,pandas._libs.lib
+pandas.io.sas.sas7bdat,np,module,exposed,dir,numpy
+pandas.io.sas.sas7bdat,pd,module,exposed,dir,pandas
+pandas.io.sas.sas7bdat,read_double_with_byteswap,function,exposed,dir,pandas._libs.byteswap.read_double_with_byteswap
+pandas.io.sas.sas7bdat,read_float_with_byteswap,function,exposed,dir,pandas._libs.byteswap.read_float_with_byteswap
+pandas.io.sas.sas7bdat,read_uint16_with_byteswap,function,exposed,dir,pandas._libs.byteswap.read_uint16_with_byteswap
+pandas.io.sas.sas7bdat,read_uint32_with_byteswap,function,exposed,dir,pandas._libs.byteswap.read_uint32_with_byteswap
+pandas.io.sas.sas7bdat,read_uint64_with_byteswap,function,exposed,dir,pandas._libs.byteswap.read_uint64_with_byteswap
+pandas.io.sas.sas7bdat,sys,module,exposed,dir,sys
+pandas.io.sas.sas7bdat,using_string_dtype,function,exposed,dir,pandas._config.using_string_dtype
+pandas.io.sas.sas7bdat,warnings,module,exposed,dir,warnings
+pandas.io.sas.sas_constants,Final,data,exposed,dir,typing._SpecialForm
+pandas.io.sas.sas_constants,SASIndex,class,exposed,dir,pandas.io.sas.sas_constants.SASIndex
+pandas.io.sas.sas_constants,align_1_checker_value,data,exposed,dir,builtins.bytes
+pandas.io.sas.sas_constants,align_1_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,align_1_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,align_1_value,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,align_2_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,align_2_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,align_2_value,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,block_count_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,block_count_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,col_count_p1_multiplier,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,col_count_p2_multiplier,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_data_length_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_data_length_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_data_offset_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_format_length_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_format_length_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_format_offset_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_format_offset_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_format_text_subheader_index_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_format_text_subheader_index_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_label_length_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_label_length_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_label_offset_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_label_offset_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_label_text_subheader_index_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_label_text_subheader_index_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_name_length_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_name_length_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_name_offset_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_name_offset_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_name_pointer_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_name_text_subheader_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_name_text_subheader_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_type_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,column_type_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,compressed_subheader_id,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,compressed_subheader_type,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,compression_literals,data,exposed,dir,builtins.list
+pandas.io.sas.sas_constants,dataset_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,dataset_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,date_created_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,date_created_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,date_modified_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,date_modified_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,encoding_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,encoding_names,data,exposed,dir,builtins.dict
+pandas.io.sas.sas_constants,encoding_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,endianness_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,endianness_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,file_type_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,file_type_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,header_size_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,header_size_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,magic,data,exposed,dir,builtins.bytes
+pandas.io.sas.sas_constants,os_maker_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,os_maker_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,os_name_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,os_name_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,os_version_number_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,os_version_number_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,page_amd_type,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,page_bit_offset_x64,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,page_bit_offset_x86,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,page_comp_type,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,page_count_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,page_count_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,page_data_type,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,page_meta2_type,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,page_meta_type,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,page_meta_types,data,exposed,dir,builtins.list
+pandas.io.sas.sas_constants,page_mix_type,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,page_size_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,page_size_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,page_type_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,page_type_mask,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,page_type_mask2,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,page_type_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,platform_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,platform_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,rdc_compression,data,exposed,dir,builtins.bytes
+pandas.io.sas.sas_constants,rle_compression,data,exposed,dir,builtins.bytes
+pandas.io.sas.sas_constants,row_count_offset_multiplier,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,row_count_on_mix_page_offset_multiplier,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,row_length_offset_multiplier,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,sas_date_formats,data,exposed,dir,builtins.tuple
+pandas.io.sas.sas_constants,sas_datetime_formats,data,exposed,dir,builtins.tuple
+pandas.io.sas.sas_constants,sas_release_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,sas_release_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,sas_server_type_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,sas_server_type_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,string_mode_object,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,string_mode_table,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,string_mode_utf8,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,subheader_count_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,subheader_count_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,subheader_pointer_length_x64,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,subheader_pointer_length_x86,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,subheader_pointers_offset,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,subheader_signature_to_index,data,exposed,dir,builtins.dict
+pandas.io.sas.sas_constants,text_block_size_length,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,truncated_subheader_id,data,exposed,dir,builtins.int
+pandas.io.sas.sas_constants,u64_byte_checker_value,data,exposed,dir,builtins.bytes
+pandas.io.sas.sas_constants,undefined_byte,data,exposed,dir,builtins.int
+pandas.io.sas.sas_xport,Pandas4Warning,exception,exposed,dir,pandas.errors.Pandas4Warning
+pandas.io.sas.sas_xport,SASReader,class,exposed,dir,pandas.api.typing.SASReader
+pandas.io.sas.sas_xport,XportReader,class,observed,dir,pandas.io.sas.sas_xport.XportReader
+pandas.io.sas.sas_xport,datetime,class,exposed,dir,datetime.datetime
+pandas.io.sas.sas_xport,find_stack_level,function,exposed,dir,pandas.util._exceptions.find_stack_level
+pandas.io.sas.sas_xport,get_handle,function,exposed,dir,pandas.io.common.get_handle
+pandas.io.sas.sas_xport,lib,module,exposed,dir,pandas._libs.lib
+pandas.io.sas.sas_xport,np,module,exposed,dir,numpy
+pandas.io.sas.sas_xport,pd,module,exposed,dir,pandas
+pandas.io.sas.sas_xport,struct,module,exposed,dir,struct
+pandas.io.sas.sas_xport,warnings,module,exposed,dir,warnings
+pandas.io.sas.sasreader,ABC,class,exposed,dir,abc.ABC
+pandas.io.sas.sasreader,Iterator,class,exposed,dir,collections.abc.Iterator
+pandas.io.sas.sasreader,SASReader,class,exposed,dir,pandas.api.typing.SASReader
+pandas.io.sas.sasreader,Self,data,exposed,dir,typing._SpecialForm
+pandas.io.sas.sasreader,abstractmethod,function,exposed,dir,abc.abstractmethod
+pandas.io.sas.sasreader,lib,module,exposed,dir,pandas._libs.lib
+pandas.io.sas.sasreader,overload,function,exposed,dir,typing.overload
+pandas.io.sas.sasreader,read_sas,function,exposed,dir,pandas.read_sas
+pandas.io.sas.sasreader,set_module,function,exposed,dir,pandas.util._decorators.set_module
+pandas.io.sas.sasreader,stringify_path,function,exposed,dir,pandas.io.common.stringify_path
+pandas.io.spss,Any,class,exposed,dir,typing.Any
+pandas.io.spss,check_dtype_backend,function,exposed,dir,pandas.util._validators.check_dtype_backend
+pandas.io.spss,import_optional_dependency,function,exposed,dir,pandas.compat._optional.import_optional_dependency
+pandas.io.spss,is_list_like,function,exposed,dir,pandas.api.types.is_list_like
+pandas.io.spss,lib,module,exposed,dir,pandas._libs.lib
+pandas.io.spss,read_spss,function,exposed,dir,pandas.read_spss
+pandas.io.spss,set_module,function,exposed,dir,pandas.util._decorators.set_module
+pandas.io.spss,stringify_path,function,exposed,dir,pandas.io.common.stringify_path
+pandas.io.sql,ABC,class,exposed,dir,abc.ABC
+pandas.io.sql,ADBCDatabase,class,exposed,dir,pandas.io.sql.ADBCDatabase
+pandas.io.sql,AbstractMethodError,exception,exposed,dir,pandas.errors.AbstractMethodError
+pandas.io.sql,Any,class,exposed,dir,typing.Any
+pandas.io.sql,ArrowExtensionArray,class,exposed,dir,pandas.arrays.ArrowExtensionArray
+pandas.io.sql,BaseEngine,class,exposed,dir,pandas.io.sql.BaseEngine
+pandas.io.sql,DataFrame,class,exposed,dir,pandas.DataFrame
+pandas.io.sql,DatabaseError,exception,exposed,dir,pandas.errors.DatabaseError
+pandas.io.sql,DatetimeTZDtype,class,exposed,dir,pandas.DatetimeTZDtype
+pandas.io.sql,ExitStack,class,exposed,dir,contextlib.ExitStack
+pandas.io.sql,Literal,data,exposed,dir,typing._TypedCacheSpecialForm
+pandas.io.sql,Pandas4Warning,exception,exposed,dir,pandas.errors.Pandas4Warning
+pandas.io.sql,PandasObject,class,exposed,dir,pandas.core.base.PandasObject
+pandas.io.sql,PandasSQL,class,exposed,dir,pandas.io.sql.PandasSQL
+pandas.io.sql,SQLAlchemyEngine,class,exposed,dir,pandas.io.sql.SQLAlchemyEngine
+pandas.io.sql,SQLDatabase,class,exposed,dir,pandas.io.sql.SQLDatabase
+pandas.io.sql,SQLTable,class,documented,dir,pandas.io.sql.SQLTable
+pandas.io.sql,SQLiteDatabase,class,exposed,dir,pandas.io.sql.SQLiteDatabase
+pandas.io.sql,SQLiteTable,class,exposed,dir,pandas.io.sql.SQLiteTable
+pandas.io.sql,Self,data,exposed,dir,typing._SpecialForm
+pandas.io.sql,Series,class,exposed,dir,pandas.Series
+pandas.io.sql,StringDtype,class,exposed,dir,pandas.StringDtype
+pandas.io.sql,VERSIONS,data,exposed,dir,builtins.dict
+pandas.io.sql,abstractmethod,function,exposed,dir,abc.abstractmethod
+pandas.io.sql,arrow_table_to_pandas,function,exposed,dir,pandas.io._util.arrow_table_to_pandas
+pandas.io.sql,cast,function,exposed,dir,typing.cast
+pandas.io.sql,check_dtype_backend,function,exposed,dir,pandas.util._validators.check_dtype_backend
+pandas.io.sql,com,module,exposed,dir,pandas.core.common
+pandas.io.sql,config,data,exposed,dir,builtins.dict
+pandas.io.sql,contextmanager,function,exposed,dir,contextlib.contextmanager
+pandas.io.sql,convert_object_array,function,exposed,dir,pandas.core.internals.construction.convert_object_array
+pandas.io.sql,date,class,exposed,dir,datetime.date
+pandas.io.sql,datetime,class,exposed,dir,datetime.datetime
+pandas.io.sql,find_stack_level,function,exposed,dir,pandas.util._exceptions.find_stack_level
+pandas.io.sql,get_engine,function,exposed,dir,pandas.io.sql.get_engine
+pandas.io.sql,get_schema,function,exposed,dir,pandas.io.sql.get_schema
+pandas.io.sql,has_table,function,exposed,dir,pandas.io.sql.has_table
+pandas.io.sql,import_optional_dependency,function,exposed,dir,pandas.compat._optional.import_optional_dependency
+pandas.io.sql,is_dict_like,function,exposed,dir,pandas.api.types.is_dict_like
+pandas.io.sql,is_list_like,function,exposed,dir,pandas.api.types.is_list_like
+pandas.io.sql,is_object_dtype,function,exposed,dir,pandas.api.types.is_object_dtype
+pandas.io.sql,is_string_dtype,function,exposed,dir,pandas.api.types.is_string_dtype
+pandas.io.sql,isna,function,exposed,dir,pandas.isna
+pandas.io.sql,lib,module,exposed,dir,pandas._libs.lib
+pandas.io.sql,maybe_make_list,function,exposed,dir,pandas.core.common.maybe_make_list
+pandas.io.sql,np,module,exposed,dir,numpy
+pandas.io.sql,overload,function,exposed,dir,typing.overload
+pandas.io.sql,pandasSQL_builder,function,exposed,dir,pandas.io.sql.pandasSQL_builder
+pandas.io.sql,partial,class,exposed,dir,functools.partial
+pandas.io.sql,re,module,exposed,dir,re
+pandas.io.sql,read_sql,function,exposed,dir,pandas.read_sql
+pandas.io.sql,read_sql_query,function,exposed,dir,pandas.read_sql_query
+pandas.io.sql,read_sql_table,function,exposed,dir,pandas.read_sql_table
+pandas.io.sql,set_module,function,exposed,dir,pandas.util._decorators.set_module
+pandas.io.sql,stringify_numeric_column,function,exposed,dir,pandas.core.tools.datetimes.stringify_numeric_column
+pandas.io.sql,suppress_pyarrow_values_warning,function,exposed,dir,pandas.io._util.suppress_pyarrow_values_warning
+pandas.io.sql,table_exists,function,exposed,dir,pandas.io.sql.has_table
+pandas.io.sql,time,class,exposed,dir,datetime.time
+pandas.io.sql,to_datetime,function,exposed,dir,pandas.to_datetime
+pandas.io.sql,to_sql,function,exposed,dir,pandas.io.sql.to_sql
+pandas.io.sql,using_string_dtype,function,exposed,dir,pandas._config.using_string_dtype
+pandas.io.sql,warnings,module,exposed,dir,warnings
+pandas.io.stata,AnyStr,data,exposed,dir,typing.TypeVar
+pandas.io.stata,BytesIO,class,exposed,dir,_io.BytesIO
+pandas.io.stata,Categorical,class,exposed,dir,pandas.Categorical
+pandas.io.stata,CategoricalConversionWarning,exception,exposed,dir,pandas.errors.CategoricalConversionWarning
+pandas.io.stata,CategoricalDtype,class,exposed,dir,pandas.CategoricalDtype
+pandas.io.stata,DataFrame,class,exposed,dir,pandas.DataFrame
+pandas.io.stata,DatetimeIndex,class,exposed,dir,pandas.DatetimeIndex
+pandas.io.stata,ExtensionDtype,class,exposed,dir,pandas.api.extensions.ExtensionDtype
+pandas.io.stata,Final,data,exposed,dir,typing._SpecialForm
+pandas.io.stata,IO,class,exposed,dir,typing.IO
+pandas.io.stata,Index,class,exposed,dir,pandas.Index
+pandas.io.stata,InvalidColumnName,exception,exposed,dir,pandas.errors.InvalidColumnName
+pandas.io.stata,NaT,data,exposed,dir,pandas.api.typing.NaTType
+pandas.io.stata,OutOfBoundsDatetime,exception,exposed,dir,pandas.errors.OutOfBoundsDatetime
+pandas.io.stata,Pandas4Warning,exception,exposed,dir,pandas.errors.Pandas4Warning
+pandas.io.stata,PossiblePrecisionLoss,exception,exposed,dir,pandas.errors.PossiblePrecisionLoss
+pandas.io.stata,RangeIndex,class,exposed,dir,pandas.RangeIndex
+pandas.io.stata,Self,data,exposed,dir,typing._SpecialForm
+pandas.io.stata,Series,class,exposed,dir,pandas.Series
+pandas.io.stata,StataMissingValue,class,exposed,dir,pandas.io.stata.StataMissingValue
+pandas.io.stata,StataNonCatValueLabel,class,exposed,dir,pandas.io.stata.StataNonCatValueLabel
+pandas.io.stata,StataParser,class,exposed,dir,pandas.io.stata.StataParser
+pandas.io.stata,StataReader,class,documented,dir,pandas.api.typing.StataReader
+pandas.io.stata,StataStrLWriter,class,exposed,dir,pandas.io.stata.StataStrLWriter
+pandas.io.stata,StataValueLabel,class,exposed,dir,pandas.io.stata.StataValueLabel
+pandas.io.stata,StataWriter,class,documented,dir,pandas.io.stata.StataWriter
+pandas.io.stata,StataWriter117,class,exposed,dir,pandas.io.stata.StataWriter117
+pandas.io.stata,StataWriterUTF8,class,exposed,dir,pandas.io.stata.StataWriterUTF8
+pandas.io.stata,Timestamp,class,exposed,dir,pandas.Timestamp
+pandas.io.stata,ValueLabelTypeMismatch,exception,exposed,dir,pandas.errors.ValueLabelTypeMismatch
+pandas.io.stata,abc,module,exposed,dir,collections.abc
+pandas.io.stata,categorical_conversion_warning,data,exposed,dir,builtins.str
+pandas.io.stata,datetime,class,exposed,dir,datetime.datetime
+pandas.io.stata,ensure_object,function,exposed,dir,pandas._libs.algos.ensure_object
+pandas.io.stata,excessive_string_length_error,data,exposed,dir,builtins.str
+pandas.io.stata,find_stack_level,function,exposed,dir,pandas.util._exceptions.find_stack_level
+pandas.io.stata,get_handle,function,exposed,dir,pandas.io.common.get_handle
+pandas.io.stata,infer_dtype,function,exposed,dir,pandas.api.types.infer_dtype
+pandas.io.stata,invalid_name_doc,data,exposed,dir,builtins.str
+pandas.io.stata,is_numeric_dtype,function,exposed,dir,pandas.api.types.is_numeric_dtype
+pandas.io.stata,is_string_dtype,function,exposed,dir,pandas.api.types.is_string_dtype
+pandas.io.stata,isna,function,exposed,dir,pandas.isna
+pandas.io.stata,lib,module,exposed,dir,pandas._libs.lib
+pandas.io.stata,max_len_string_array,function,exposed,dir,pandas._libs.writers.max_len_string_array
+pandas.io.stata,np,module,exposed,dir,numpy
+pandas.io.stata,os,module,exposed,dir,os
+pandas.io.stata,precision_loss_doc,data,exposed,dir,builtins.str
+pandas.io.stata,read_stata,function,exposed,dir,pandas.read_stata
+pandas.io.stata,set_module,function,exposed,dir,pandas.util._decorators.set_module
+pandas.io.stata,stata_epoch,data,exposed,dir,datetime.datetime
+pandas.io.stata,struct,module,exposed,dir,struct
+pandas.io.stata,sys,module,exposed,dir,sys
+pandas.io.stata,timedelta,class,exposed,dir,datetime.timedelta
+pandas.io.stata,to_datetime,function,exposed,dir,pandas.to_datetime
+pandas.io.stata,unix_epoch,data,exposed,dir,datetime.datetime
+pandas.io.stata,value_label_mismatch_doc,data,exposed,dir,builtins.str
+pandas.io.stata,warnings,module,exposed,dir,warnings
+pandas.io.xml,AbstractMethodError,exception,exposed,dir,pandas.errors.AbstractMethodError
+pandas.io.xml,Any,class,exposed,dir,typing.Any
+pandas.io.xml,ParserError,exception,exposed,dir,pandas.errors.ParserError
+pandas.io.xml,PathLike,class,exposed,dir,os.PathLike
+pandas.io.xml,TextParser,function,exposed,dir,pandas.io.parsers.readers.TextParser
+pandas.io.xml,check_dtype_backend,function,exposed,dir,pandas.util._validators.check_dtype_backend
+pandas.io.xml,get_data_from_filepath,function,exposed,dir,pandas.io.xml.get_data_from_filepath
+pandas.io.xml,get_handle,function,exposed,dir,pandas.io.common.get_handle
+pandas.io.xml,import_optional_dependency,function,exposed,dir,pandas.compat._optional.import_optional_dependency
+pandas.io.xml,infer_compression,function,exposed,dir,pandas.io.common.infer_compression
+pandas.io.xml,io,module,exposed,dir,io
+pandas.io.xml,is_fsspec_url,function,exposed,dir,pandas.io.common.is_fsspec_url
+pandas.io.xml,is_list_like,function,exposed,dir,pandas.api.types.is_list_like
+pandas.io.xml,is_url,function,exposed,dir,pandas.io.common.is_url
+pandas.io.xml,lib,module,exposed,dir,pandas._libs.lib
+pandas.io.xml,partial,class,exposed,dir,functools.partial
+pandas.io.xml,preprocess_data,function,exposed,dir,pandas.io.xml.preprocess_data
+pandas.io.xml,read_xml,function,exposed,dir,pandas.read_xml
+pandas.io.xml,set_module,function,exposed,dir,pandas.util._decorators.set_module
+pandas.io.xml,stringify_path,function,exposed,dir,pandas.io.common.stringify_path
+pandas.offsets,BDay,class,public,dir export,pandas._libs.tslibs.offsets.BusinessDay
+pandas.offsets,BHalfYearBegin,class,public,dir export,pandas._libs.tslibs.offsets.BHalfYearBegin
+pandas.offsets,BHalfYearEnd,class,public,dir export,pandas._libs.tslibs.offsets.BHalfYearEnd
+pandas.offsets,BMonthBegin,class,public,dir export,pandas._libs.tslibs.offsets.BusinessMonthBegin
+pandas.offsets,BMonthEnd,class,public,dir export,pandas._libs.tslibs.offsets.BusinessMonthEnd
+pandas.offsets,BQuarterBegin,class,public,dir export,pandas._libs.tslibs.offsets.BQuarterBegin
+pandas.offsets,BQuarterEnd,class,public,dir export,pandas._libs.tslibs.offsets.BQuarterEnd
+pandas.offsets,BYearBegin,class,public,dir export,pandas._libs.tslibs.offsets.BYearBegin
+pandas.offsets,BYearEnd,class,public,dir export,pandas._libs.tslibs.offsets.BYearEnd
+pandas.offsets,BaseOffset,class,public,dir export,pandas._libs.tslibs.offsets.BaseOffset
+pandas.offsets,BusinessDay,class,public,dir export,pandas._libs.tslibs.offsets.BusinessDay
+pandas.offsets,BusinessHour,class,public,dir export,pandas._libs.tslibs.offsets.BusinessHour
+pandas.offsets,BusinessMonthBegin,class,public,dir export,pandas._libs.tslibs.offsets.BusinessMonthBegin
+pandas.offsets,BusinessMonthEnd,class,public,dir export,pandas._libs.tslibs.offsets.BusinessMonthEnd
+pandas.offsets,CBMonthBegin,class,public,dir export,pandas._libs.tslibs.offsets.CustomBusinessMonthBegin
+pandas.offsets,CBMonthEnd,class,public,dir export,pandas._libs.tslibs.offsets.CustomBusinessMonthEnd
+pandas.offsets,CDay,class,public,dir export,pandas._libs.tslibs.offsets.CustomBusinessDay
+pandas.offsets,CustomBusinessDay,class,public,dir export,pandas._libs.tslibs.offsets.CustomBusinessDay
+pandas.offsets,CustomBusinessHour,class,public,dir export,pandas._libs.tslibs.offsets.CustomBusinessHour
+pandas.offsets,CustomBusinessMonthBegin,class,public,dir export,pandas._libs.tslibs.offsets.CustomBusinessMonthBegin
+pandas.offsets,CustomBusinessMonthEnd,class,public,dir export,pandas._libs.tslibs.offsets.CustomBusinessMonthEnd
+pandas.offsets,DateOffset,class,public,dir export,pandas.DateOffset
+pandas.offsets,Day,class,public,dir export,pandas._libs.tslibs.offsets.Day
+pandas.offsets,Easter,class,public,dir export,pandas._libs.tslibs.offsets.Easter
+pandas.offsets,FY5253,class,public,dir export,pandas._libs.tslibs.offsets.FY5253
+pandas.offsets,FY5253Quarter,class,public,dir export,pandas._libs.tslibs.offsets.FY5253Quarter
+pandas.offsets,HalfYearBegin,class,public,dir export,pandas._libs.tslibs.offsets.HalfYearBegin
+pandas.offsets,HalfYearEnd,class,public,dir export,pandas._libs.tslibs.offsets.HalfYearEnd
+pandas.offsets,Hour,class,public,dir export,pandas._libs.tslibs.offsets.Hour
+pandas.offsets,LastWeekOfMonth,class,public,dir export,pandas._libs.tslibs.offsets.LastWeekOfMonth
+pandas.offsets,Micro,class,public,dir export,pandas._libs.tslibs.offsets.Micro
+pandas.offsets,Milli,class,public,dir export,pandas._libs.tslibs.offsets.Milli
+pandas.offsets,Minute,class,public,dir export,pandas._libs.tslibs.offsets.Minute
+pandas.offsets,MonthBegin,class,public,dir export,pandas._libs.tslibs.offsets.MonthBegin
+pandas.offsets,MonthEnd,class,public,dir export,pandas._libs.tslibs.offsets.MonthEnd
+pandas.offsets,Nano,class,public,dir export,pandas._libs.tslibs.offsets.Nano
+pandas.offsets,QuarterBegin,class,public,dir export,pandas._libs.tslibs.offsets.QuarterBegin
+pandas.offsets,QuarterEnd,class,public,dir export,pandas._libs.tslibs.offsets.QuarterEnd
+pandas.offsets,Second,class,public,dir export,pandas._libs.tslibs.offsets.Second
+pandas.offsets,SemiMonthBegin,class,public,dir export,pandas._libs.tslibs.offsets.SemiMonthBegin
+pandas.offsets,SemiMonthEnd,class,public,dir export,pandas._libs.tslibs.offsets.SemiMonthEnd
+pandas.offsets,Tick,class,public,dir export,pandas._libs.tslibs.offsets.Tick
+pandas.offsets,Week,class,public,dir export,pandas._libs.tslibs.offsets.Week
+pandas.offsets,WeekOfMonth,class,public,dir export,pandas._libs.tslibs.offsets.WeekOfMonth
+pandas.offsets,YearBegin,class,public,dir export,pandas._libs.tslibs.offsets.YearBegin
+pandas.offsets,YearEnd,class,public,dir export,pandas._libs.tslibs.offsets.YearEnd
+pandas.plotting,PlotAccessor,class,public,dir export,pandas.plotting.PlotAccessor
+pandas.plotting,andrews_curves,function,public,dir export,pandas.plotting.andrews_curves
+pandas.plotting,autocorrelation_plot,function,public,dir export,pandas.plotting.autocorrelation_plot
+pandas.plotting,bootstrap_plot,function,public,dir export,pandas.plotting.bootstrap_plot
+pandas.plotting,boxplot,function,public,dir export,pandas.plotting.boxplot
+pandas.plotting,boxplot_frame,function,public,dir export,pandas.plotting.boxplot_frame
+pandas.plotting,boxplot_frame_groupby,function,public,dir export,pandas.plotting.boxplot_frame_groupby
+pandas.plotting,deregister_matplotlib_converters,function,public,dir export,pandas.plotting.deregister
+pandas.plotting,hist_frame,function,public,dir export,pandas.plotting.hist_frame
+pandas.plotting,hist_series,function,public,dir export,pandas.plotting.hist_series
+pandas.plotting,lag_plot,function,public,dir export,pandas.plotting.lag_plot
+pandas.plotting,parallel_coordinates,function,public,dir export,pandas.plotting.parallel_coordinates
+pandas.plotting,plot_params,data,public,dir export,pandas.plotting._misc._Options
+pandas.plotting,radviz,function,public,dir export,pandas.plotting.radviz
+pandas.plotting,register_matplotlib_converters,function,public,dir export,pandas.plotting.register
+pandas.plotting,scatter_matrix,function,public,dir export,pandas.plotting.scatter_matrix
+pandas.plotting,table,function,public,dir export,pandas.plotting.table
+pandas.testing,assert_extension_array_equal,function,public,dir export,pandas.testing.assert_extension_array_equal
+pandas.testing,assert_frame_equal,function,public,dir export,pandas.testing.assert_frame_equal
+pandas.testing,assert_index_equal,function,public,dir export,pandas.testing.assert_index_equal
+pandas.testing,assert_series_equal,function,public,dir export,pandas.testing.assert_series_equal
+pandas.tseries,api,module,public,dir,pandas.tseries.api
+pandas.tseries,frequencies,module,public,dir,pandas.tseries.frequencies
+pandas.tseries,offsets,module,public,dir,pandas.tseries.offsets
+pandas.tseries.api,guess_datetime_format,function,public,dir export,pandas._libs.tslibs.parsing.guess_datetime_format
+pandas.tseries.api,infer_freq,function,exported,dir export,pandas.infer_freq
+pandas.tseries.api,offsets,module,exported,dir export,pandas.tseries.offsets
+pandas.tseries.frequencies,ABCIndex,class,exposed,dir,pandas.core.dtypes.generic.ABCIndex
+pandas.tseries.frequencies,ABCSeries,class,exposed,dir,pandas.core.dtypes.generic.ABCSeries
+pandas.tseries.frequencies,ArrowDtype,class,exposed,dir,pandas.ArrowDtype
+pandas.tseries.frequencies,BaseOffset,class,exposed,dir,pandas._libs.tslibs.offsets.BaseOffset
+pandas.tseries.frequencies,DatetimeTZDtype,class,exposed,dir,pandas.DatetimeTZDtype
+pandas.tseries.frequencies,Day,class,exported,dir export,pandas._libs.tslibs.offsets.Day
+pandas.tseries.frequencies,MONTH_ALIASES,data,exposed,dir,builtins.dict
+pandas.tseries.frequencies,MONTH_NUMBERS,data,exposed,dir,builtins.dict
+pandas.tseries.frequencies,OFFSET_TO_PERIOD_FREQSTR,data,exposed,dir,builtins.dict
+pandas.tseries.frequencies,Pandas4Warning,exception,exposed,dir,pandas.errors.Pandas4Warning
+pandas.tseries.frequencies,PeriodDtype,class,exposed,dir,pandas.PeriodDtype
+pandas.tseries.frequencies,Timestamp,class,exposed,dir,pandas.Timestamp
+pandas.tseries.frequencies,build_field_sarray,function,exposed,dir,pandas._libs.tslibs.fields.build_field_sarray
+pandas.tseries.frequencies,cache_readonly,class,exposed,dir,pandas._libs.properties.CachedProperty
+pandas.tseries.frequencies,find_stack_level,function,exposed,dir,pandas.util._exceptions.find_stack_level
+pandas.tseries.frequencies,get_period_alias,function,exported,dir export,pandas.tseries.frequencies.get_period_alias
+pandas.tseries.frequencies,get_rule_month,function,exposed,dir,pandas._libs.tslibs.parsing.get_rule_month
+pandas.tseries.frequencies,get_unit_from_dtype,function,exposed,dir,pandas._libs.tslibs.np_datetime.py_get_unit_from_dtype
+pandas.tseries.frequencies,infer_freq,function,exported,dir export,pandas.infer_freq
+pandas.tseries.frequencies,infer_freq_str,function,exposed,dir,pandas.tseries.frequencies.infer_freq_str
+pandas.tseries.frequencies,int_to_weekday,data,exposed,dir,builtins.dict
+pandas.tseries.frequencies,is_numeric_dtype,function,exposed,dir,pandas.api.types.is_numeric_dtype
+pandas.tseries.frequencies,is_subperiod,function,exported,dir export,pandas.tseries.frequencies.is_subperiod
+pandas.tseries.frequencies,is_superperiod,function,exported,dir export,pandas.tseries.frequencies.is_superperiod
+pandas.tseries.frequencies,lib,module,exposed,dir,pandas._libs.lib
+pandas.tseries.frequencies,maybe_convert_inferred_freq,function,exposed,dir,pandas.tseries.frequencies.maybe_convert_inferred_freq
+pandas.tseries.frequencies,month_position_check,function,exposed,dir,pandas._libs.tslibs.fields.month_position_check
+pandas.tseries.frequencies,np,module,exposed,dir,numpy
+pandas.tseries.frequencies,periods_per_day,function,exposed,dir,pandas._libs.tslibs.dtypes.periods_per_day
+pandas.tseries.frequencies,set_module,function,exposed,dir,pandas.util._decorators.set_module
+pandas.tseries.frequencies,to_offset,function,public,dir export,pandas._libs.tslibs.offsets.to_offset
+pandas.tseries.frequencies,tz_convert_from_utc,function,exposed,dir,pandas._libs.tslibs.vectorized.tz_convert_from_utc
+pandas.tseries.frequencies,unique_deltas,function,exposed,dir,pandas._libs.algos.unique_deltas
+pandas.tseries.frequencies,using_infer_freq_offset,function,exposed,dir,pandas._config.using_infer_freq_offset
+pandas.tseries.frequencies,warnings,module,exposed,dir,warnings
+pandas.tseries.holiday,AbstractHolidayCalendar,class,public,dir,pandas.tseries.holiday.AbstractHolidayCalendar
+pandas.tseries.holiday,BaseOffset,class,exposed,dir,pandas._libs.tslibs.offsets.BaseOffset
+pandas.tseries.holiday,DateOffset,class,exposed,dir,pandas.DateOffset
+pandas.tseries.holiday,DatetimeIndex,class,exposed,dir,pandas.DatetimeIndex
+pandas.tseries.holiday,Day,class,exposed,dir,pandas._libs.tslibs.offsets.Day
+pandas.tseries.holiday,Easter,class,exposed,dir,pandas._libs.tslibs.offsets.Easter
+pandas.tseries.holiday,EasterMonday,data,exposed,dir,pandas.tseries.holiday.Holiday
+pandas.tseries.holiday,FR,data,exported,dir export,dateutil._common.weekday
+pandas.tseries.holiday,GoodFriday,data,exposed,dir,pandas.tseries.holiday.Holiday
+pandas.tseries.holiday,Holiday,class,public,dir,pandas.tseries.holiday.Holiday
+pandas.tseries.holiday,HolidayCalendarFactory,function,public,dir export,pandas.tseries.holiday.HolidayCalendarFactory
+pandas.tseries.holiday,HolidayCalendarMetaClass,class,exposed,dir,pandas.tseries.holiday.HolidayCalendarMetaClass
+pandas.tseries.holiday,Literal,data,exposed,dir,typing._TypedCacheSpecialForm
+pandas.tseries.holiday,MO,data,documented,dir export,dateutil._common.weekday
+pandas.tseries.holiday,PerformanceWarning,exception,exposed,dir,pandas.errors.PerformanceWarning
+pandas.tseries.holiday,SA,data,exported,dir export,dateutil._common.weekday
+pandas.tseries.holiday,SU,data,exported,dir export,dateutil._common.weekday
+pandas.tseries.holiday,Series,class,exposed,dir,pandas.Series
+pandas.tseries.holiday,TH,data,exported,dir export,dateutil._common.weekday
+pandas.tseries.holiday,TU,data,exported,dir export,dateutil._common.weekday
+pandas.tseries.holiday,Timestamp,class,exposed,dir,pandas.Timestamp
+pandas.tseries.holiday,USColumbusDay,data,exposed,dir,pandas.tseries.holiday.Holiday
+pandas.tseries.holiday,USFederalHolidayCalendar,class,public,dir,pandas.tseries.holiday.USFederalHolidayCalendar
+pandas.tseries.holiday,USLaborDay,data,documented,dir,pandas.tseries.holiday.Holiday
+pandas.tseries.holiday,USMartinLutherKingJr,data,exposed,dir,pandas.tseries.holiday.Holiday
+pandas.tseries.holiday,USMemorialDay,data,documented,dir,pandas.tseries.holiday.Holiday
+pandas.tseries.holiday,USPresidentsDay,data,exposed,dir,pandas.tseries.holiday.Holiday
+pandas.tseries.holiday,USThanksgivingDay,data,exposed,dir,pandas.tseries.holiday.Holiday
+pandas.tseries.holiday,WE,data,exported,dir export,dateutil._common.weekday
+pandas.tseries.holiday,after_nearest_workday,function,public,dir export,pandas.tseries.holiday.after_nearest_workday
+pandas.tseries.holiday,before_nearest_workday,function,public,dir export,pandas.tseries.holiday.before_nearest_workday
+pandas.tseries.holiday,concat,function,exposed,dir,pandas.concat
+pandas.tseries.holiday,date_range,function,exposed,dir,pandas.date_range
+pandas.tseries.holiday,datetime,class,exposed,dir,datetime.datetime
+pandas.tseries.holiday,get_calendar,function,public,dir export,pandas.tseries.holiday.get_calendar
+pandas.tseries.holiday,holiday_calendars,data,exposed,dir,builtins.dict
+pandas.tseries.holiday,nearest_workday,function,public,dir export,pandas.tseries.holiday.nearest_workday
+pandas.tseries.holiday,next_monday,function,public,dir export,pandas.tseries.holiday.next_monday
+pandas.tseries.holiday,next_monday_or_tuesday,function,public,dir export,pandas.tseries.holiday.next_monday_or_tuesday
+pandas.tseries.holiday,next_workday,function,public,dir export,pandas.tseries.holiday.next_workday
+pandas.tseries.holiday,np,module,exposed,dir,numpy
+pandas.tseries.holiday,overload,function,exposed,dir,typing.overload
+pandas.tseries.holiday,previous_friday,function,public,dir export,pandas.tseries.holiday.previous_friday
+pandas.tseries.holiday,previous_workday,function,public,dir export,pandas.tseries.holiday.previous_workday
+pandas.tseries.holiday,register,function,public,dir export,pandas.tseries.holiday.register
+pandas.tseries.holiday,sunday_to_monday,function,public,dir export,pandas.tseries.holiday.sunday_to_monday
+pandas.tseries.holiday,timedelta,class,exposed,dir,datetime.timedelta
+pandas.tseries.holiday,warnings,module,exposed,dir,warnings
+pandas.tseries.holiday,weekend_to_monday,function,public,dir export,pandas.tseries.holiday.weekend_to_monday
+pandas.tseries.offsets,BDay,class,public,dir export,pandas._libs.tslibs.offsets.BusinessDay
+pandas.tseries.offsets,BHalfYearBegin,class,public,dir export,pandas._libs.tslibs.offsets.BHalfYearBegin
+pandas.tseries.offsets,BHalfYearEnd,class,public,dir export,pandas._libs.tslibs.offsets.BHalfYearEnd
+pandas.tseries.offsets,BMonthBegin,class,public,dir export,pandas._libs.tslibs.offsets.BusinessMonthBegin
+pandas.tseries.offsets,BMonthEnd,class,public,dir export,pandas._libs.tslibs.offsets.BusinessMonthEnd
+pandas.tseries.offsets,BQuarterBegin,class,public,dir export,pandas._libs.tslibs.offsets.BQuarterBegin
+pandas.tseries.offsets,BQuarterEnd,class,public,dir export,pandas._libs.tslibs.offsets.BQuarterEnd
+pandas.tseries.offsets,BYearBegin,class,public,dir export,pandas._libs.tslibs.offsets.BYearBegin
+pandas.tseries.offsets,BYearEnd,class,public,dir export,pandas._libs.tslibs.offsets.BYearEnd
+pandas.tseries.offsets,BaseOffset,class,public,dir export,pandas._libs.tslibs.offsets.BaseOffset
+pandas.tseries.offsets,BusinessDay,class,public,dir export,pandas._libs.tslibs.offsets.BusinessDay
+pandas.tseries.offsets,BusinessHour,class,public,dir export,pandas._libs.tslibs.offsets.BusinessHour
+pandas.tseries.offsets,BusinessMonthBegin,class,public,dir export,pandas._libs.tslibs.offsets.BusinessMonthBegin
+pandas.tseries.offsets,BusinessMonthEnd,class,public,dir export,pandas._libs.tslibs.offsets.BusinessMonthEnd
+pandas.tseries.offsets,CBMonthBegin,class,public,dir export,pandas._libs.tslibs.offsets.CustomBusinessMonthBegin
+pandas.tseries.offsets,CBMonthEnd,class,public,dir export,pandas._libs.tslibs.offsets.CustomBusinessMonthEnd
+pandas.tseries.offsets,CDay,class,public,dir export,pandas._libs.tslibs.offsets.CustomBusinessDay
+pandas.tseries.offsets,CustomBusinessDay,class,public,dir export,pandas._libs.tslibs.offsets.CustomBusinessDay
+pandas.tseries.offsets,CustomBusinessHour,class,public,dir export,pandas._libs.tslibs.offsets.CustomBusinessHour
+pandas.tseries.offsets,CustomBusinessMonthBegin,class,public,dir export,pandas._libs.tslibs.offsets.CustomBusinessMonthBegin
+pandas.tseries.offsets,CustomBusinessMonthEnd,class,public,dir export,pandas._libs.tslibs.offsets.CustomBusinessMonthEnd
+pandas.tseries.offsets,DateOffset,class,public,dir export,pandas.DateOffset
+pandas.tseries.offsets,Day,class,public,dir export,pandas._libs.tslibs.offsets.Day
+pandas.tseries.offsets,Easter,class,public,dir export,pandas._libs.tslibs.offsets.Easter
+pandas.tseries.offsets,FY5253,class,public,dir export,pandas._libs.tslibs.offsets.FY5253
+pandas.tseries.offsets,FY5253Quarter,class,public,dir export,pandas._libs.tslibs.offsets.FY5253Quarter
+pandas.tseries.offsets,HalfYearBegin,class,public,dir export,pandas._libs.tslibs.offsets.HalfYearBegin
+pandas.tseries.offsets,HalfYearEnd,class,public,dir export,pandas._libs.tslibs.offsets.HalfYearEnd
+pandas.tseries.offsets,Hour,class,public,dir export,pandas._libs.tslibs.offsets.Hour
+pandas.tseries.offsets,LastWeekOfMonth,class,public,dir export,pandas._libs.tslibs.offsets.LastWeekOfMonth
+pandas.tseries.offsets,Micro,class,public,dir export,pandas._libs.tslibs.offsets.Micro
+pandas.tseries.offsets,Milli,class,public,dir export,pandas._libs.tslibs.offsets.Milli
+pandas.tseries.offsets,Minute,class,public,dir export,pandas._libs.tslibs.offsets.Minute
+pandas.tseries.offsets,MonthBegin,class,public,dir export,pandas._libs.tslibs.offsets.MonthBegin
+pandas.tseries.offsets,MonthEnd,class,public,dir export,pandas._libs.tslibs.offsets.MonthEnd
+pandas.tseries.offsets,Nano,class,public,dir export,pandas._libs.tslibs.offsets.Nano
+pandas.tseries.offsets,QuarterBegin,class,public,dir export,pandas._libs.tslibs.offsets.QuarterBegin
+pandas.tseries.offsets,QuarterEnd,class,public,dir export,pandas._libs.tslibs.offsets.QuarterEnd
+pandas.tseries.offsets,Second,class,public,dir export,pandas._libs.tslibs.offsets.Second
+pandas.tseries.offsets,SemiMonthBegin,class,public,dir export,pandas._libs.tslibs.offsets.SemiMonthBegin
+pandas.tseries.offsets,SemiMonthEnd,class,public,dir export,pandas._libs.tslibs.offsets.SemiMonthEnd
+pandas.tseries.offsets,Tick,class,public,dir export,pandas._libs.tslibs.offsets.Tick
+pandas.tseries.offsets,Week,class,public,dir export,pandas._libs.tslibs.offsets.Week
+pandas.tseries.offsets,WeekOfMonth,class,public,dir export,pandas._libs.tslibs.offsets.WeekOfMonth
+pandas.tseries.offsets,YearBegin,class,public,dir export,pandas._libs.tslibs.offsets.YearBegin
+pandas.tseries.offsets,YearEnd,class,public,dir export,pandas._libs.tslibs.offsets.YearEnd
+pandas.util,Appender,class,exposed,lazy,pandas.util._decorators.Appender
+pandas.util,Substitution,class,exposed,lazy,pandas.util._decorators.Substitution
+pandas.util,cache_readonly,class,exposed,lazy,pandas._libs.properties.CachedProperty
+pandas.util,hash_array,function,public,dir,pandas.core.util.hashing.hash_array
+pandas.util,hash_pandas_object,function,public,dir,pandas.core.util.hashing.hash_pandas_object
+pandas.util,version,module,public,dir,pandas.util.version
+pandas.util.version,Any,class,exposed,dir,typing.Any
+pandas.util.version,Callable,class,exposed,dir,collections.abc.Callable
+pandas.util.version,CmpKey,data,exposed,dir,types.GenericAlias
+pandas.util.version,CmpLocalType,data,exposed,dir,typing.Union
+pandas.util.version,CmpPrePostDevType,data,exposed,dir,typing.Union
+pandas.util.version,Infinity,data,exposed,dir,pandas.util.version.InfinityType
+pandas.util.version,InfinityType,class,exposed,dir,pandas.util.version.InfinityType
+pandas.util.version,InvalidVersion,exception,exported,dir export,pandas.errors.InvalidVersion
+pandas.util.version,LocalType,data,exposed,dir,types.GenericAlias
+pandas.util.version,NamedTuple,function,exposed,dir,typing.NamedTuple
+pandas.util.version,NegativeInfinity,data,exposed,dir,pandas.util.version.NegativeInfinityType
+pandas.util.version,NegativeInfinityType,class,exposed,dir,pandas.util.version.NegativeInfinityType
+pandas.util.version,SupportsInt,class,exposed,dir,typing.SupportsInt
+pandas.util.version,TypeAlias,data,exposed,dir,typing._SpecialForm
+pandas.util.version,VERSION_PATTERN,data,exported,dir export,builtins.str
+pandas.util.version,Version,class,exported,dir export,pandas.util.version.Version
+pandas.util.version,VersionComparisonMethod,data,exposed,dir,collections.abc._CallableGenericAlias
+pandas.util.version,itertools,module,exposed,dir,itertools
+pandas.util.version,parse,function,exported,dir export,pandas.util.version.parse
+pandas.util.version,re,module,exposed,dir,re

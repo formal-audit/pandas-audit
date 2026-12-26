@@ -1,0 +1,38 @@
+# `pandas.io.xml`
+
+[All topics](../README.md) · [Module map](README.md) · [Objects](../objects/README.md) · [Audit guide](../guide.md)
+
+Follow a linked name for its review. Import visibility alone does not establish a public guarantee.
+
+[Access](#section-access) · [Other visible names](#section-other-visible-names)
+
+<a id="section-access"></a>
+
+## Access
+
+- [ ] <a id="io-xml"></a>[`pandas.io.xml`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/xml.py#L1) (exposed) Check fresh import, exported names, lazy attributes and optional dependency behavior.
+
+<a id="section-other-visible-names"></a>
+
+## Other visible names
+
+- [ ] <a id="io-xml-abstractmethoderror"></a>[`pandas.io.xml.AbstractMethodError`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/errors/__init__.py#L487) (exposed) Trigger the documented failure with minimal input. Check type, message, exception chaining and state after failure. [Alias target](../reference/testing.md#errors-abstractmethoderror) · [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/test_errors.py#L87)
+- [ ] <a id="io-xml-any"></a>[`pandas.io.xml.Any`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/xml.py#L12) (exposed) Compare with the linked spelling, including signature, warnings, return type and exception behavior. [Alias target](pandas.io.orc.md#io-orc-any)
+- [ ] <a id="io-xml-parsererror"></a>[`pandas.io.xml.ParserError`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/errors/__init__.py#L308) (exposed) Trigger the documented failure with minimal input. Check type, message, exception chaining and state after failure. [Alias target](../reference/testing.md#errors-parsererror)
+- [ ] <a id="io-xml-pathlike"></a>[`pandas.io.xml.PathLike`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/xml.py#L9) (exposed) Check constructor defaults, invariants, representation and behavior on empty or incompatible input.
+- [ ] <a id="io-xml-textparser"></a>[`pandas.io.xml.TextParser`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/parsers/readers.py#L3184) (exposed) Parse records with mixed widths, headers and missing fields. Compare columns, dtype inference, row limits and iteration with the equivalent delimited input. [Alias target](pandas.io.parsers.md#io-parsers-textparser) · [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/parser/common/test_data_list.py#L28)
+- [ ] <a id="io-xml-check-dtype-backend"></a>[`pandas.io.xml.check_dtype_backend`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/util/_validators.py#L466) (exposed) Compare with the linked spelling, including signature, warnings, return type and exception behavior. [Alias target](pandas.io.orc.md#io-orc-check-dtype-backend) · [Choices](../interfaces/modes/exposed.md#io-xml-check-dtype-backend-dtype-backend-numpy-nullable)
+- [ ] <a id="io-xml-get-data-from-filepath"></a>[`pandas.io.xml.get_data_from_filepath`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/xml.py#L701) (exposed) Check the signature and preconditions, then compare values, metadata and failure behavior on empty and boundary inputs. [Choices](../interfaces/modes/exposed.md#io-xml-get-data-from-filepath-compression-bz2)
+- [ ] <a id="io-xml-get-handle"></a>[`pandas.io.xml.get_handle`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L707) (exposed) Compare with the linked spelling, including signature, warnings, return type and exception behavior. [Alias target](pandas.io.orc.md#io-orc-get-handle) · [Choices](../interfaces/modes/exposed.md#io-xml-get-handle-compression-bz2)
+- [ ] <a id="io-xml-import-optional-dependency"></a>[`pandas.io.xml.import_optional_dependency`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/compat/_optional.py#L106) (exposed) Compare with the linked spelling, including signature, warnings, return type and exception behavior. [Alias target](pandas.io.orc.md#io-orc-import-optional-dependency) · [Choices](../interfaces/modes/exposed.md#io-xml-import-optional-dependency-errors-ignore)
+- [ ] <a id="io-xml-infer-compression"></a>[`pandas.io.xml.infer_compression`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L580) (exposed) Check the signature and preconditions, then compare values, metadata and failure behavior on empty and boundary inputs.
+- [ ] <a id="io-xml-io"></a>[`pandas.io.xml.io`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/xml.py#L1) (exposed) Check attribute access and direct import independently. Record the providing module and its exports.
+- [ ] <a id="io-xml-is-fsspec-url"></a>[`pandas.io.xml.is_fsspec_url`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L293) (exposed) Compare with the linked spelling, including signature, warnings, return type and exception behavior. [Alias target](pandas.io.orc.md#io-orc-is-fsspec-url)
+- [ ] <a id="io-xml-is-list-like"></a>[`pandas.io.xml.is_list_like`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/_libs/lib.pyx#L1407) (exposed) Compare with the linked spelling, including signature, warnings, return type and exception behavior. [Alias target](../reference/arrays.md#api-types-is-list-like) · [Choices](../interfaces/modes/exposed.md#io-xml-is-list-like-allow-sets-false) · [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/dtypes/test_inference.py#L186)
+- [ ] <a id="io-xml-is-url"></a>[`pandas.io.xml.is_url`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L157) (exposed) Check the signature and preconditions, then compare values, metadata and failure behavior on empty and boundary inputs.
+- [ ] <a id="io-xml-lib"></a>[`pandas.io.xml.lib`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/_libs/lib.pyx#L1) (exposed) Check attribute access and direct import independently. Record the providing module and its exports.
+- [ ] <a id="io-xml-partial"></a>[`pandas.io.xml.partial`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/xml.py#L7) (exposed) Compare with the linked spelling, including signature, warnings, return type and exception behavior. [Alias target](pandas.io.sql.md#io-sql-partial)
+- [ ] <a id="io-xml-preprocess-data"></a>[`pandas.io.xml.preprocess_data`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/xml.py#L729) (exposed) Check the signature and preconditions, then compare values, metadata and failure behavior on empty and boundary inputs.
+- [ ] <a id="io-xml-read-xml"></a>[`pandas.io.xml.read_xml`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/xml.py#L864) (exposed) Check namespaces, attribute selection, repeated elements and empty nodes against a local tree traversal. [Alias target](../reference/io.md#read-xml) · [Choices](../interfaces/modes/exposed.md#io-xml-read-xml-attrs-only-false) · [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/xml/test_xml.py#L2072)
+- [ ] <a id="io-xml-set-module"></a>[`pandas.io.xml.set_module`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/util/_decorators.py#L464) (exposed) Compare with the linked spelling, including signature, warnings, return type and exception behavior. [Alias target](pandas.io.orc.md#io-orc-set-module)
+- [ ] <a id="io-xml-stringify-path"></a>[`pandas.io.xml.stringify_path`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L243) (exposed) Check the signature and preconditions, then compare values, metadata and failure behavior on empty and boundary inputs. [Choices](../interfaces/modes/exposed.md#io-xml-stringify-path-convert-file-like-false)

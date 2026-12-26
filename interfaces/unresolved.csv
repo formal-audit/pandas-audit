@@ -1,0 +1,3 @@
+symbol,origin,role,reference
+pandas.DataFrame.from_csv,redirect unresolved,,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.read_csv.html#pandas.read_csv
+pandas.io.json.json_normalize,redirect,,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.json_normalize.html#pandas.json_normalize

@@ -1,0 +1,79 @@
+symbol,contract,parameter,value,fixture,outcome,result,warnings,example
+pandas.Series.interpolate,pandas.Series.interpolate(method='akima'),method,'akima',RangeIndex and no order,returned,"Series(6,) float64",,examples/trials.py#L168
+pandas.Series.interpolate,pandas.Series.interpolate(method='barycentric'),method,'barycentric',RangeIndex and no order,returned,"Series(6,) float64",,examples/trials.py#L168
+pandas.Series.interpolate,pandas.Series.interpolate(method='cubic'),method,'cubic',RangeIndex and no order,returned,"Series(6,) float64",,examples/trials.py#L168
+pandas.Series.interpolate,pandas.Series.interpolate(method='cubicspline'),method,'cubicspline',RangeIndex and no order,returned,"Series(6,) float64",,examples/trials.py#L168
+pandas.Series.interpolate,pandas.Series.interpolate(method='from_derivatives'),method,'from_derivatives',RangeIndex and no order,returned,"Series(6,) float64",,examples/trials.py#L168
+pandas.Series.interpolate,pandas.Series.interpolate(method='index'),method,'index',RangeIndex and no order,returned,"Series(6,) float64",,examples/trials.py#L168
+pandas.Series.interpolate,pandas.Series.interpolate(method='krogh'),method,'krogh',RangeIndex and no order,returned,"Series(6,) float64",,examples/trials.py#L168
+pandas.Series.interpolate,pandas.Series.interpolate(method='linear'),method,'linear',RangeIndex and no order,returned,"Series(6,) float64",,examples/trials.py#L168
+pandas.Series.interpolate,pandas.Series.interpolate(method='nearest'),method,'nearest',RangeIndex and no order,returned,"Series(6,) float64",,examples/trials.py#L168
+pandas.Series.interpolate,pandas.Series.interpolate(method='pchip'),method,'pchip',RangeIndex and no order,returned,"Series(6,) float64",,examples/trials.py#L168
+pandas.Series.interpolate,pandas.Series.interpolate(method='piecewise_polynomial'),method,'piecewise_polynomial',RangeIndex and no order,returned,"Series(6,) float64",,examples/trials.py#L168
+pandas.Series.interpolate,pandas.Series.interpolate(method='polynomial'),method,'polynomial',RangeIndex and no order,exception,ValueError,,examples/trials.py#L168
+pandas.Series.interpolate,pandas.Series.interpolate(method='polynomial'),method,'polynomial',RangeIndex with order=2,returned,"Series(6,) float64",,examples/trials.py#L175
+pandas.Series.interpolate,pandas.Series.interpolate(method='quadratic'),method,'quadratic',RangeIndex and no order,returned,"Series(6,) float64",,examples/trials.py#L168
+pandas.Series.interpolate,pandas.Series.interpolate(method='slinear'),method,'slinear',RangeIndex and no order,returned,"Series(6,) float64",,examples/trials.py#L168
+pandas.Series.interpolate,pandas.Series.interpolate(method='spline'),method,'spline',RangeIndex and no order,exception,ValueError,,examples/trials.py#L168
+pandas.Series.interpolate,pandas.Series.interpolate(method='spline'),method,'spline',RangeIndex with order=2,returned,"Series(6,) float64",,examples/trials.py#L175
+pandas.Series.interpolate,pandas.Series.interpolate(method='time'),method,'time',DatetimeIndex,returned,"Series(6,) float64",,examples/trials.py#L183
+pandas.Series.interpolate,pandas.Series.interpolate(method='time'),method,'time',RangeIndex and no order,exception,ValueError,,examples/trials.py#L168
+pandas.Series.interpolate,pandas.Series.interpolate(method='values'),method,'values',RangeIndex and no order,returned,"Series(6,) float64",,examples/trials.py#L168
+pandas.Series.interpolate,pandas.Series.interpolate(method='zero'),method,'zero',RangeIndex and no order,returned,"Series(6,) float64",,examples/trials.py#L168
+pandas.Series.rolling,pandas.Series.rolling(closed='both'),closed,'both',window=2 then sum,returned,"Series(6,) float64",,examples/trials.py#L190
+pandas.Series.rolling,pandas.Series.rolling(closed='left'),closed,'left',window=2 then sum,returned,"Series(6,) float64",,examples/trials.py#L190
+pandas.Series.rolling,pandas.Series.rolling(closed='neither'),closed,'neither',window=2 then sum,returned,"Series(6,) float64",,examples/trials.py#L190
+pandas.Series.rolling,pandas.Series.rolling(closed='right'),closed,'right',window=2 then sum,returned,"Series(6,) float64",,examples/trials.py#L190
+pandas.Series.rolling,pandas.Series.rolling(closed=None),closed,None,window=2 then sum,returned,"Series(6,) float64",,examples/trials.py#L190
+pandas.Series.str.extract,pandas.Series.str.extract(expand=False),expand,False,([a-z]),returned,"Series(3,) string",,examples/trials.py#L205
+pandas.Series.str.extract,pandas.Series.str.extract(expand=False),expand,False,([a-z])([0-9]),returned,"DataFrame(3, 2) string, string",,examples/trials.py#L205
+pandas.Series.str.extract,pandas.Series.str.extract(expand=True),expand,True,([a-z]),returned,"DataFrame(3, 1) string",,examples/trials.py#L205
+pandas.Series.str.extract,pandas.Series.str.extract(expand=True),expand,True,([a-z])([0-9]),returned,"DataFrame(3, 2) string, string",,examples/trials.py#L205
+pandas.cut,pandas.cut(retbins=False),retbins,False,integer bin count,returned,"Series(6,) category",,examples/trials.py#L197
+pandas.cut,pandas.cut(retbins=True),retbins,True,integer bin count,returned,"tuple(Series(6,) category, ndarray(4,) float64)",,examples/trials.py#L197
+pandas.merge,pandas.merge(how='cross'),how,'cross',repeated left key,returned,"DataFrame(6, 4) int64, int64, int64, int64",,examples/trials.py#L117
+pandas.merge,pandas.merge(how='inner'),how,'inner',repeated left key,returned,"DataFrame(2, 3) int64, int64, int64",,examples/trials.py#L117
+pandas.merge,pandas.merge(how='left'),how,'left',repeated left key,returned,"DataFrame(3, 3) int64, int64, float64",,examples/trials.py#L117
+pandas.merge,pandas.merge(how='left_anti'),how,'left_anti',repeated left key,returned,"DataFrame(1, 3) int64, int64, float64",,examples/trials.py#L117
+pandas.merge,pandas.merge(how='outer'),how,'outer',repeated left key,returned,"DataFrame(4, 3) int64, float64, float64",,examples/trials.py#L117
+pandas.merge,pandas.merge(how='right'),how,'right',repeated left key,returned,"DataFrame(3, 3) int64, float64, int64",,examples/trials.py#L117
+pandas.merge,pandas.merge(how='right_anti'),how,'right_anti',repeated left key,returned,"DataFrame(1, 3) int64, float64, int64",,examples/trials.py#L117
+pandas.merge,pandas.merge(validate='1:1'),validate,'1:1',repeated left key,exception,MergeError,,examples/trials.py#L133
+pandas.merge,pandas.merge(validate='1:m'),validate,'1:m',repeated left key,exception,MergeError,,examples/trials.py#L133
+pandas.merge,pandas.merge(validate='m:1'),validate,'m:1',repeated left key,returned,"DataFrame(2, 3) int64, int64, int64",,examples/trials.py#L133
+pandas.merge,pandas.merge(validate='m:m'),validate,'m:m',repeated left key,returned,"DataFrame(2, 3) int64, int64, int64",,examples/trials.py#L133
+pandas.merge,pandas.merge(validate='many_to_many'),validate,'many_to_many',repeated left key,returned,"DataFrame(2, 3) int64, int64, int64",,examples/trials.py#L133
+pandas.merge,pandas.merge(validate='many_to_one'),validate,'many_to_one',repeated left key,returned,"DataFrame(2, 3) int64, int64, int64",,examples/trials.py#L133
+pandas.merge,pandas.merge(validate='one_to_many'),validate,'one_to_many',repeated left key,exception,MergeError,,examples/trials.py#L133
+pandas.merge,pandas.merge(validate='one_to_one'),validate,'one_to_one',repeated left key,exception,MergeError,,examples/trials.py#L133
+pandas.merge_asof,pandas.merge_asof(direction='backward'),direction,'backward',sorted keys and a midpoint,returned,"DataFrame(3, 3) int64, int64, int64",,examples/trials.py#L140
+pandas.merge_asof,pandas.merge_asof(direction='forward'),direction,'forward',sorted keys and a midpoint,returned,"DataFrame(3, 3) int64, int64, int64",,examples/trials.py#L140
+pandas.merge_asof,pandas.merge_asof(direction='nearest'),direction,'nearest',sorted keys and a midpoint,returned,"DataFrame(3, 3) int64, int64, int64",,examples/trials.py#L140
+pandas.read_csv,pandas.read_csv(dtype_backend='numpy_nullable'),dtype_backend,'numpy_nullable',in-memory source,returned,"DataFrame(2, 2) Int64, string",,examples/trials.py#L74
+pandas.read_csv,pandas.read_csv(dtype_backend='pyarrow'),dtype_backend,'pyarrow',in-memory source,returned,"DataFrame(2, 2) int64[pyarrow], string[pyarrow]",,examples/trials.py#L74
+pandas.read_csv,pandas.read_csv(engine='c'),engine,'c',CSV,returned,"DataFrame(2, 2) int64, str",,examples/trials.py#L68
+pandas.read_csv,pandas.read_csv(engine='c'),engine,'c',CSV with nrows=1,returned,"DataFrame(1, 2) int64, str",,examples/trials.py#L68
+pandas.read_csv,pandas.read_csv(engine='c'),engine,'c',CSV with skipfooter=1,exception,ValueError,,examples/trials.py#L68
+pandas.read_csv,pandas.read_csv(engine='pyarrow'),engine,'pyarrow',CSV,returned,"DataFrame(2, 2) int64, str",,examples/trials.py#L68
+pandas.read_csv,pandas.read_csv(engine='pyarrow'),engine,'pyarrow',CSV with nrows=1,exception,ValueError,,examples/trials.py#L68
+pandas.read_csv,pandas.read_csv(engine='pyarrow'),engine,'pyarrow',CSV with skipfooter=1,exception,ValueError,,examples/trials.py#L68
+pandas.read_csv,pandas.read_csv(engine='python'),engine,'python',CSV,returned,"DataFrame(2, 2) int64, str",,examples/trials.py#L68
+pandas.read_csv,pandas.read_csv(engine='python'),engine,'python',CSV with nrows=1,returned,"DataFrame(1, 2) int64, str",,examples/trials.py#L68
+pandas.read_csv,pandas.read_csv(engine='python'),engine,'python',CSV with skipfooter=1,returned,"DataFrame(1, 2) int64, str",,examples/trials.py#L68
+pandas.read_csv,pandas.read_csv(engine='python-fwf'),engine,'python-fwf',CSV,returned,"DataFrame(2, 1) str",,examples/trials.py#L68
+pandas.read_csv,pandas.read_csv(engine='python-fwf'),engine,'python-fwf',CSV with nrows=1,returned,"DataFrame(1, 1) str",,examples/trials.py#L68
+pandas.read_csv,pandas.read_csv(engine='python-fwf'),engine,'python-fwf',CSV with skipfooter=1,returned,"DataFrame(1, 1) str",,examples/trials.py#L68
+pandas.read_csv,pandas.read_csv(engine=None),engine,None,CSV,returned,"DataFrame(2, 2) int64, str",,examples/trials.py#L68
+pandas.read_csv,pandas.read_csv(engine=None),engine,None,CSV with nrows=1,returned,"DataFrame(1, 2) int64, str",,examples/trials.py#L68
+pandas.read_csv,pandas.read_csv(engine=None),engine,None,CSV with skipfooter=1,returned,"DataFrame(1, 2) int64, str",ParserWarning,examples/trials.py#L68
+pandas.read_json,pandas.read_json(dtype_backend='numpy_nullable'),dtype_backend,'numpy_nullable',in-memory source,returned,"DataFrame(2, 1) Int64",,examples/trials.py#L75
+pandas.read_json,pandas.read_json(dtype_backend='pyarrow'),dtype_backend,'pyarrow',in-memory source,returned,"DataFrame(2, 1) int64[pyarrow]",,examples/trials.py#L75
+pandas.read_json,pandas.read_json(engine='pyarrow'),engine,'pyarrow',JSON with lines=False,exception,ValueError,,examples/trials.py#L99
+pandas.read_json,pandas.read_json(engine='pyarrow'),engine,'pyarrow',JSON with lines=True,returned,"DataFrame(2, 1) int64",,examples/trials.py#L99
+pandas.read_json,pandas.read_json(engine='ujson'),engine,'ujson',JSON with lines=False,returned,"DataFrame(2, 1) int64",,examples/trials.py#L99
+pandas.read_json,pandas.read_json(engine='ujson'),engine,'ujson',JSON with lines=True,returned,"DataFrame(2, 1) int64",,examples/trials.py#L99
+pandas.read_parquet,pandas.read_parquet(dtype_backend='numpy_nullable'),dtype_backend,'numpy_nullable',in-memory source,returned,"DataFrame(3, 1) Float64",,examples/trials.py#L78
+pandas.read_parquet,pandas.read_parquet(dtype_backend='pyarrow'),dtype_backend,'pyarrow',in-memory source,returned,"DataFrame(3, 1) double[pyarrow]",,examples/trials.py#L78
+pandas.read_parquet,pandas.read_parquet(engine='auto'),engine,'auto',Arrow-written Parquet,returned,"DataFrame(3, 1) float64",Pandas4Warning,examples/trials.py#L108
+pandas.read_parquet,pandas.read_parquet(engine='fastparquet'),engine,'fastparquet',Arrow-written Parquet,exception,ImportError,Pandas4Warning,examples/trials.py#L108
+pandas.read_parquet,pandas.read_parquet(engine='pyarrow'),engine,'pyarrow',Arrow-written Parquet,returned,"DataFrame(3, 1) float64",,examples/trials.py#L108

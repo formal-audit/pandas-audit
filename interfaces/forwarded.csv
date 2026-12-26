@@ -1,0 +1,139 @@
+symbol,condition,provider,parameter,kind,default,annotation,source
+pandas.DataFrame.eval,keywords,pandas.eval,engine,POSITIONAL_OR_KEYWORD,None,str | None,pandas/core/computation/eval.py#L201
+pandas.DataFrame.eval,keywords,pandas.eval,global_dict,POSITIONAL_OR_KEYWORD,None,,pandas/core/computation/eval.py#L201
+pandas.DataFrame.eval,keywords,pandas.eval,level,POSITIONAL_OR_KEYWORD,0,int,pandas/core/computation/eval.py#L201
+pandas.DataFrame.eval,keywords,pandas.eval,local_dict,POSITIONAL_OR_KEYWORD,None,,pandas/core/computation/eval.py#L201
+pandas.DataFrame.eval,keywords,pandas.eval,parser,POSITIONAL_OR_KEYWORD,'pandas',str,pandas/core/computation/eval.py#L201
+pandas.DataFrame.eval,keywords,pandas.eval,resolvers,POSITIONAL_OR_KEYWORD,(),,pandas/core/computation/eval.py#L201
+pandas.DataFrame.eval,keywords,pandas.eval,target,POSITIONAL_OR_KEYWORD,None,,pandas/core/computation/eval.py#L201
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,ax,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1066
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,colormap,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1086
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,figsize,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1071
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,fontsize,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1085
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,grid,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1074
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,kind,POSITIONAL_OR_KEYWORD,'line',,pandas/plotting/_core.py#L1065
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,layout,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1070
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,legend,POSITIONAL_OR_KEYWORD,True,,pandas/plotting/_core.py#L1075
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,loglog,POSITIONAL_OR_KEYWORD,False,,pandas/plotting/_core.py#L1079
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,logx,POSITIONAL_OR_KEYWORD,False,,pandas/plotting/_core.py#L1077
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,logy,POSITIONAL_OR_KEYWORD,False,,pandas/plotting/_core.py#L1078
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,rot,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1084
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,secondary_y,POSITIONAL_OR_KEYWORD,False,,pandas/plotting/_core.py#L1090
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,sharex,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1068
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,sharey,POSITIONAL_OR_KEYWORD,False,,pandas/plotting/_core.py#L1069
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,style,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1076
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,subplots,POSITIONAL_OR_KEYWORD,False,,pandas/plotting/_core.py#L1067
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,table,POSITIONAL_OR_KEYWORD,False,,pandas/plotting/_core.py#L1087
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,title,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1073
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,use_index,POSITIONAL_OR_KEYWORD,True,,pandas/plotting/_core.py#L1072
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,x,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1063
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,xerr,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1089
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,xlabel,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1091
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,xlim,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1082
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,xticks,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1080
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,y,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1064
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,yerr,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1088
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,ylabel,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1092
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,ylim,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1083
+pandas.DataFrame.plot,matplotlib,PlotAccessor._get_call_args,yticks,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1081
+pandas.Grouper,with freq,TimeGrouper.__init__,closed,POSITIONAL_OR_KEYWORD,None,"Literal['left', 'right'] | None",pandas/core/resample.py#L2429
+pandas.Grouper,with freq,TimeGrouper.__init__,convention,POSITIONAL_OR_KEYWORD,None,"Literal['start', 'end', 'e', 's'] | None",pandas/core/resample.py#L2429
+pandas.Grouper,with freq,TimeGrouper.__init__,fill_method,POSITIONAL_OR_KEYWORD,None,,pandas/core/resample.py#L2429
+pandas.Grouper,with freq,TimeGrouper.__init__,freq,POSITIONAL_OR_KEYWORD,'Min',Frequency,pandas/core/resample.py#L2429
+pandas.Grouper,with freq,TimeGrouper.__init__,group_keys,POSITIONAL_OR_KEYWORD,False,bool,pandas/core/resample.py#L2429
+pandas.Grouper,with freq,TimeGrouper.__init__,how,POSITIONAL_OR_KEYWORD,'mean',str,pandas/core/resample.py#L2429
+pandas.Grouper,with freq,TimeGrouper.__init__,key,POSITIONAL_OR_KEYWORD,None,str | None,pandas/core/resample.py#L2429
+pandas.Grouper,with freq,TimeGrouper.__init__,label,POSITIONAL_OR_KEYWORD,None,"Literal['left', 'right'] | None",pandas/core/resample.py#L2429
+pandas.Grouper,with freq,TimeGrouper.__init__,limit,POSITIONAL_OR_KEYWORD,None,int | None,pandas/core/resample.py#L2429
+pandas.Grouper,with freq,TimeGrouper.__init__,obj,POSITIONAL_OR_KEYWORD,None,Grouper | None,pandas/core/resample.py#L2429
+pandas.Grouper,with freq,TimeGrouper.__init__,offset,POSITIONAL_OR_KEYWORD,None,TimedeltaConvertibleTypes | None,pandas/core/resample.py#L2429
+pandas.Grouper,with freq,TimeGrouper.__init__,origin,POSITIONAL_OR_KEYWORD,'start_day',"Literal['epoch', 'start', 'start_day', 'end', 'end_day'] | TimestampConvertibleTypes",pandas/core/resample.py#L2429
+pandas.Grouper,without freq,Grouper.__init__,dropna,POSITIONAL_OR_KEYWORD,True,bool,pandas/core/groupby/grouper.py#L277
+pandas.Grouper,without freq,Grouper.__init__,freq,POSITIONAL_OR_KEYWORD,None,,pandas/core/groupby/grouper.py#L277
+pandas.Grouper,without freq,Grouper.__init__,key,POSITIONAL_OR_KEYWORD,None,,pandas/core/groupby/grouper.py#L277
+pandas.Grouper,without freq,Grouper.__init__,level,POSITIONAL_OR_KEYWORD,None,,pandas/core/groupby/grouper.py#L277
+pandas.Grouper,without freq,Grouper.__init__,sort,POSITIONAL_OR_KEYWORD,False,bool,pandas/core/groupby/grouper.py#L277
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,ax,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1036
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,colormap,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1052
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,figsize,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1037
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,fontsize,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1051
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,grid,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1040
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,kind,KEYWORD_ONLY,'line',,pandas/plotting/_core.py#L1035
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,label,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1056
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,legend,KEYWORD_ONLY,False,,pandas/plotting/_core.py#L1041
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,loglog,KEYWORD_ONLY,False,,pandas/plotting/_core.py#L1045
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,logx,KEYWORD_ONLY,False,,pandas/plotting/_core.py#L1043
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,logy,KEYWORD_ONLY,False,,pandas/plotting/_core.py#L1044
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,rot,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1050
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,secondary_y,KEYWORD_ONLY,False,,pandas/plotting/_core.py#L1057
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,style,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1042
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,table,KEYWORD_ONLY,False,,pandas/plotting/_core.py#L1053
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,title,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1039
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,use_index,KEYWORD_ONLY,True,,pandas/plotting/_core.py#L1038
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,xerr,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1055
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,xlabel,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1058
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,xlim,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1048
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,xticks,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1046
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,yerr,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1054
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,ylabel,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1059
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,ylim,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1049
+pandas.Series.plot,matplotlib,PlotAccessor._get_call_args,yticks,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1047
+pandas.api.typing.DataFrameGroupBy.nth,call,GroupByNthSelector.__call__,dropna,POSITIONAL_OR_KEYWORD,None,"Literal['any', 'all'] | None",pandas/core/groupby/indexing.py#L374
+pandas.api.typing.DataFrameGroupBy.nth,call,GroupByNthSelector.__call__,n,POSITIONAL_OR_KEYWORD,,PositionalIndexer | tuple,pandas/core/groupby/indexing.py#L374
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,ax,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1066
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,colormap,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1086
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,figsize,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1071
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,fontsize,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1085
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,grid,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1074
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,kind,POSITIONAL_OR_KEYWORD,'line',,pandas/plotting/_core.py#L1065
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,layout,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1070
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,legend,POSITIONAL_OR_KEYWORD,True,,pandas/plotting/_core.py#L1075
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,loglog,POSITIONAL_OR_KEYWORD,False,,pandas/plotting/_core.py#L1079
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,logx,POSITIONAL_OR_KEYWORD,False,,pandas/plotting/_core.py#L1077
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,logy,POSITIONAL_OR_KEYWORD,False,,pandas/plotting/_core.py#L1078
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,rot,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1084
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,secondary_y,POSITIONAL_OR_KEYWORD,False,,pandas/plotting/_core.py#L1090
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,sharex,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1068
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,sharey,POSITIONAL_OR_KEYWORD,False,,pandas/plotting/_core.py#L1069
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,style,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1076
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,subplots,POSITIONAL_OR_KEYWORD,False,,pandas/plotting/_core.py#L1067
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,table,POSITIONAL_OR_KEYWORD,False,,pandas/plotting/_core.py#L1087
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,title,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1073
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,use_index,POSITIONAL_OR_KEYWORD,True,,pandas/plotting/_core.py#L1072
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,x,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1063
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,xerr,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1089
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,xlabel,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1091
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,xlim,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1082
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,xticks,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1080
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,y,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1064
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,yerr,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1088
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,ylabel,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1092
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,ylim,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1083
+pandas.api.typing.DataFrameGroupBy.plot,matplotlib,PlotAccessor._get_call_args,yticks,POSITIONAL_OR_KEYWORD,None,,pandas/plotting/_core.py#L1081
+pandas.api.typing.SeriesGroupBy.nth,call,GroupByNthSelector.__call__,dropna,POSITIONAL_OR_KEYWORD,None,"Literal['any', 'all'] | None",pandas/core/groupby/indexing.py#L374
+pandas.api.typing.SeriesGroupBy.nth,call,GroupByNthSelector.__call__,n,POSITIONAL_OR_KEYWORD,,PositionalIndexer | tuple,pandas/core/groupby/indexing.py#L374
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,ax,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1036
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,colormap,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1052
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,figsize,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1037
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,fontsize,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1051
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,grid,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1040
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,kind,KEYWORD_ONLY,'line',,pandas/plotting/_core.py#L1035
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,label,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1056
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,legend,KEYWORD_ONLY,False,,pandas/plotting/_core.py#L1041
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,loglog,KEYWORD_ONLY,False,,pandas/plotting/_core.py#L1045
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,logx,KEYWORD_ONLY,False,,pandas/plotting/_core.py#L1043
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,logy,KEYWORD_ONLY,False,,pandas/plotting/_core.py#L1044
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,rot,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1050
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,secondary_y,KEYWORD_ONLY,False,,pandas/plotting/_core.py#L1057
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,style,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1042
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,table,KEYWORD_ONLY,False,,pandas/plotting/_core.py#L1053
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,title,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1039
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,use_index,KEYWORD_ONLY,True,,pandas/plotting/_core.py#L1038
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,xerr,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1055
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,xlabel,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1058
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,xlim,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1048
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,xticks,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1046
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,yerr,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1054
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,ylabel,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1059
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,ylim,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1049
+pandas.api.typing.SeriesGroupBy.plot,matplotlib,PlotAccessor._get_call_args,yticks,KEYWORD_ONLY,None,,pandas/plotting/_core.py#L1047

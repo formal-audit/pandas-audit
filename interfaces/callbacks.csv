@@ -1,0 +1,229 @@
+symbol,parameter,evidence
+pandas.Categorical.map,mapper,docstring manual
+pandas.Categorical.rename_categories,new_categories,docstring manual
+pandas.CategoricalIndex.map,mapper,annotation docstring manual
+pandas.CategoricalIndex.rename_categories,new_categories,docstring manual
+pandas.CategoricalIndex.sort_values,key,annotation docstring
+pandas.CategoricalIndex.str.replace,repl,annotation docstring
+pandas.DataFrame.agg,func,docstring manual
+pandas.DataFrame.aggregate,func,docstring manual
+pandas.DataFrame.apply,engine,annotation
+pandas.DataFrame.apply,func,annotation docstring manual
+pandas.DataFrame.assign,kwargs,docstring manual
+pandas.DataFrame.combine,func,annotation docstring manual
+pandas.DataFrame.corr,method,docstring manual
+pandas.DataFrame.corrwith,method,docstring manual
+pandas.DataFrame.filter,arg,docstring manual
+pandas.DataFrame.filter,cond,docstring manual
+pandas.DataFrame.groupby,by,docstring manual
+pandas.DataFrame.map,func,docstring manual
+pandas.DataFrame.mask,cond,docstring manual
+pandas.DataFrame.mask,other,docstring manual
+pandas.DataFrame.pipe,func,annotation docstring manual
+pandas.DataFrame.pivot_table,aggfunc,annotation docstring manual
+pandas.DataFrame.plot.density,bw_method,annotation docstring manual
+pandas.DataFrame.plot.hexbin,reduce_C_function,annotation docstring manual
+pandas.DataFrame.plot.kde,bw_method,annotation docstring manual
+pandas.DataFrame.rename,columns,docstring manual
+pandas.DataFrame.rename,index,docstring manual
+pandas.DataFrame.rename,mapper,docstring manual
+pandas.DataFrame.rename_axis,columns,docstring manual
+pandas.DataFrame.rename_axis,index,docstring manual
+pandas.DataFrame.select,kwargs,docstring manual
+pandas.DataFrame.sort_index,key,docstring manual
+pandas.DataFrame.sort_values,key,docstring manual
+pandas.DataFrame.to_csv,float_format,annotation docstring manual
+pandas.DataFrame.to_html,float_format,docstring manual
+pandas.DataFrame.to_json,default_handler,annotation docstring manual
+pandas.DataFrame.to_latex,float_format,docstring manual
+pandas.DataFrame.to_latex,formatters,docstring manual
+pandas.DataFrame.to_sql,method,annotation docstring manual
+pandas.DataFrame.to_string,float_format,docstring manual
+pandas.DataFrame.transform,func,annotation docstring manual
+pandas.DataFrame.update,filter_func,docstring manual
+pandas.DataFrame.where,cond,docstring manual
+pandas.DataFrame.where,other,docstring manual
+pandas.DatetimeIndex.map,mapper,annotation docstring
+pandas.DatetimeIndex.sort_values,key,annotation docstring
+pandas.ExcelFile.parse,skiprows,docstring manual
+pandas.ExcelFile.parse,usecols,docstring manual
+pandas.Index.map,mapper,annotation docstring manual
+pandas.Index.sort_values,key,annotation docstring manual
+pandas.Index.str.replace,repl,annotation docstring
+pandas.IntervalIndex.map,mapper,annotation docstring
+pandas.IntervalIndex.sort_values,key,annotation docstring
+pandas.MultiIndex.map,mapper,annotation docstring
+pandas.MultiIndex.sort_values,key,annotation docstring
+pandas.NamedAgg,aggfunc,annotation docstring manual
+pandas.NamedFunc,aggfunc,annotation docstring
+pandas.PeriodIndex.map,mapper,annotation docstring
+pandas.PeriodIndex.sort_values,key,annotation docstring
+pandas.RangeIndex.map,mapper,annotation docstring
+pandas.RangeIndex.sort_values,key,annotation docstring
+pandas.Series.agg,func,docstring manual
+pandas.Series.aggregate,func,docstring manual
+pandas.Series.apply,func,annotation docstring manual
+pandas.Series.cat.rename_categories,new_categories,docstring manual
+pandas.Series.combine,func,annotation docstring manual
+pandas.Series.corr,method,docstring manual
+pandas.Series.filter,arg,docstring manual
+pandas.Series.filter,cond,docstring manual
+pandas.Series.groupby,by,docstring manual
+pandas.Series.map,engine,annotation
+pandas.Series.map,func,annotation docstring manual
+pandas.Series.mask,cond,docstring manual
+pandas.Series.mask,other,docstring manual
+pandas.Series.pipe,func,annotation docstring manual
+pandas.Series.plot.density,bw_method,annotation docstring manual
+pandas.Series.plot.hexbin,reduce_C_function,annotation docstring
+pandas.Series.plot.kde,bw_method,annotation docstring manual
+pandas.Series.reindex,index,docstring manual
+pandas.Series.rename,index,docstring manual
+pandas.Series.rename_axis,index,docstring manual
+pandas.Series.sort_index,key,docstring manual
+pandas.Series.sort_values,key,docstring manual
+pandas.Series.str.replace,repl,annotation docstring manual
+pandas.Series.to_csv,float_format,annotation docstring manual
+pandas.Series.to_json,default_handler,annotation docstring manual
+pandas.Series.to_latex,float_format,docstring manual
+pandas.Series.to_latex,formatters,docstring manual
+pandas.Series.to_sql,method,annotation docstring manual
+pandas.Series.to_string,float_format,docstring manual
+pandas.Series.transform,func,annotation docstring manual
+pandas.Series.where,cond,docstring manual
+pandas.Series.where,other,docstring manual
+pandas.TimedeltaIndex.map,mapper,annotation docstring
+pandas.TimedeltaIndex.sort_values,key,annotation docstring
+pandas.api.executors.BaseExecutionEngine.apply,decorator,annotation docstring
+pandas.api.executors.BaseExecutionEngine.apply,func,annotation docstring
+pandas.api.executors.BaseExecutionEngine.map,decorator,annotation docstring
+pandas.api.executors.BaseExecutionEngine.map,func,annotation docstring
+pandas.api.extensions.ExtensionArray.map,mapper,docstring
+pandas.api.typing.DataFrameGroupBy.agg,func,docstring manual
+pandas.api.typing.DataFrameGroupBy.aggregate,func,docstring manual
+pandas.api.typing.DataFrameGroupBy.apply,func,docstring manual
+pandas.api.typing.DataFrameGroupBy.corr,method,annotation docstring manual
+pandas.api.typing.DataFrameGroupBy.corrwith,method,docstring manual
+pandas.api.typing.DataFrameGroupBy.filter,func,docstring manual
+pandas.api.typing.DataFrameGroupBy.pipe,func,annotation docstring manual
+pandas.api.typing.DataFrameGroupBy.transform,func,docstring manual
+pandas.api.typing.DatetimeIndexResamplerGroupBy.agg,func,docstring
+pandas.api.typing.DatetimeIndexResamplerGroupBy.aggregate,func,docstring
+pandas.api.typing.DatetimeIndexResamplerGroupBy.apply,func,docstring
+pandas.api.typing.DatetimeIndexResamplerGroupBy.pipe,func,annotation docstring
+pandas.api.typing.DatetimeIndexResamplerGroupBy.transform,arg,docstring
+pandas.api.typing.Expanding.agg,func,docstring
+pandas.api.typing.Expanding.aggregate,func,docstring manual
+pandas.api.typing.Expanding.apply,func,annotation docstring manual
+pandas.api.typing.Expanding.pipe,func,annotation docstring manual
+pandas.api.typing.ExpandingGroupBy.agg,func,docstring
+pandas.api.typing.ExpandingGroupBy.aggregate,func,docstring
+pandas.api.typing.ExpandingGroupBy.apply,func,annotation docstring
+pandas.api.typing.ExpandingGroupBy.pipe,func,annotation docstring
+pandas.api.typing.ExponentialMovingWindow.agg,func,docstring
+pandas.api.typing.ExponentialMovingWindow.aggregate,func,docstring
+pandas.api.typing.ExponentialMovingWindowGroupBy.agg,func,docstring
+pandas.api.typing.ExponentialMovingWindowGroupBy.aggregate,func,docstring
+pandas.api.typing.Expression,func,annotation
+pandas.api.typing.Expression.__array_ufunc__,ufunc,annotation
+pandas.api.typing.PeriodIndexResamplerGroupBy.agg,func,docstring
+pandas.api.typing.PeriodIndexResamplerGroupBy.aggregate,func,docstring
+pandas.api.typing.PeriodIndexResamplerGroupBy.apply,func,docstring
+pandas.api.typing.PeriodIndexResamplerGroupBy.pipe,func,annotation docstring
+pandas.api.typing.PeriodIndexResamplerGroupBy.transform,arg,docstring
+pandas.api.typing.Resampler.agg,func,docstring
+pandas.api.typing.Resampler.aggregate,func,docstring manual
+pandas.api.typing.Resampler.apply,func,docstring manual
+pandas.api.typing.Resampler.pipe,func,annotation docstring manual
+pandas.api.typing.Resampler.transform,arg,docstring manual
+pandas.api.typing.Rolling.agg,func,docstring
+pandas.api.typing.Rolling.aggregate,func,docstring manual
+pandas.api.typing.Rolling.apply,func,annotation docstring manual
+pandas.api.typing.Rolling.pipe,func,annotation docstring manual
+pandas.api.typing.RollingGroupBy.agg,func,docstring
+pandas.api.typing.RollingGroupBy.aggregate,func,docstring
+pandas.api.typing.RollingGroupBy.apply,func,annotation docstring
+pandas.api.typing.RollingGroupBy.pipe,func,annotation docstring
+pandas.api.typing.SeriesGroupBy.agg,func,docstring manual
+pandas.api.typing.SeriesGroupBy.aggregate,func,docstring manual
+pandas.api.typing.SeriesGroupBy.apply,func,docstring manual
+pandas.api.typing.SeriesGroupBy.filter,func,docstring manual
+pandas.api.typing.SeriesGroupBy.hist,backend,docstring manual
+pandas.api.typing.SeriesGroupBy.pipe,func,annotation docstring manual
+pandas.api.typing.SeriesGroupBy.transform,func,docstring manual
+pandas.api.typing.TimedeltaIndexResamplerGroupBy.agg,func,docstring
+pandas.api.typing.TimedeltaIndexResamplerGroupBy.aggregate,func,docstring
+pandas.api.typing.TimedeltaIndexResamplerGroupBy.apply,func,docstring
+pandas.api.typing.TimedeltaIndexResamplerGroupBy.pipe,func,annotation docstring
+pandas.api.typing.TimedeltaIndexResamplerGroupBy.transform,arg,docstring
+pandas.api.typing.Window.agg,func,docstring
+pandas.api.typing.Window.aggregate,func,docstring
+pandas.arrays.ArrowExtensionArray.map,mapper,docstring
+pandas.arrays.ArrowStringArray.map,mapper,docstring
+pandas.arrays.BooleanArray.map,mapper,docstring
+pandas.arrays.DatetimeArray.map,mapper,docstring
+pandas.arrays.FloatingArray.map,mapper,docstring
+pandas.arrays.IntegerArray.map,mapper,docstring
+pandas.arrays.IntervalArray.map,mapper,docstring
+pandas.arrays.NumpyExtensionArray.map,mapper,docstring
+pandas.arrays.PeriodArray.map,mapper,docstring
+pandas.arrays.SparseArray.map,mapper,docstring
+pandas.arrays.StringArray.map,mapper,docstring
+pandas.arrays.TimedeltaArray.map,mapper,docstring
+pandas.crosstab,aggfunc,docstring manual
+pandas.io.api.read_csv,converters,docstring
+pandas.io.api.read_csv,on_bad_lines,docstring
+pandas.io.api.read_csv,skiprows,docstring
+pandas.io.api.read_csv,usecols,docstring
+pandas.io.api.read_excel,skiprows,docstring
+pandas.io.api.read_excel,usecols,annotation docstring
+pandas.io.api.read_table,converters,docstring
+pandas.io.api.read_table,on_bad_lines,docstring
+pandas.io.api.read_table,skiprows,docstring
+pandas.io.api.read_table,usecols,docstring
+pandas.io.excel.read_excel,skiprows,docstring
+pandas.io.excel.read_excel,usecols,annotation docstring
+pandas.io.formats.excel.CssExcelCell,css_converter,annotation
+pandas.io.formats.excel.ExcelFormatter,style_converter,annotation
+pandas.io.formats.format.format_array,fallback_formatter,annotation
+pandas.io.formats.format.format_array,formatter,annotation
+pandas.io.formats.printing.format_object_summary,formatter,annotation
+pandas.io.formats.style.Styler,formatter,docstring manual
+pandas.io.formats.style.Styler.apply,func,annotation docstring manual
+pandas.io.formats.style.Styler.apply_index,func,annotation docstring manual
+pandas.io.formats.style.Styler.bar,align,annotation docstring manual
+pandas.io.formats.style.Styler.format,formatter,docstring manual
+pandas.io.formats.style.Styler.format_index,formatter,docstring manual
+pandas.io.formats.style.Styler.format_index_names,formatter,docstring manual
+pandas.io.formats.style.Styler.map,func,annotation docstring manual
+pandas.io.formats.style.Styler.map_index,func,annotation docstring manual
+pandas.io.formats.style.Styler.pipe,func,annotation docstring manual
+pandas.io.json.to_json,default_handler,annotation
+pandas.io.parsers.base_parser.evaluate_callable_usecols,usecols,annotation
+pandas.io.parsers.c_parser_wrapper.evaluate_callable_usecols,usecols,annotation
+pandas.io.parsers.python_parser.evaluate_callable_usecols,usecols,annotation
+pandas.io.parsers.read_csv,converters,docstring
+pandas.io.parsers.read_csv,on_bad_lines,docstring
+pandas.io.parsers.read_csv,skiprows,docstring
+pandas.io.parsers.read_csv,usecols,docstring
+pandas.io.parsers.read_table,converters,docstring
+pandas.io.parsers.read_table,on_bad_lines,docstring
+pandas.io.parsers.read_table,skiprows,docstring
+pandas.io.parsers.read_table,usecols,docstring
+pandas.io.sql.SQLTable.insert,method,annotation
+pandas.io.sql.to_sql,method,annotation
+pandas.pivot_table,aggfunc,annotation docstring manual
+pandas.plotting.PlotAccessor.density,bw_method,annotation docstring
+pandas.plotting.PlotAccessor.hexbin,reduce_C_function,annotation docstring
+pandas.plotting.PlotAccessor.kde,bw_method,annotation docstring
+pandas.read_csv,converters,docstring manual
+pandas.read_csv,on_bad_lines,docstring manual
+pandas.read_csv,skiprows,docstring manual
+pandas.read_csv,usecols,docstring manual
+pandas.read_excel,skiprows,docstring manual
+pandas.read_excel,usecols,annotation docstring manual
+pandas.read_table,converters,docstring manual
+pandas.read_table,on_bad_lines,docstring manual
+pandas.read_table,skiprows,docstring manual
+pandas.read_table,usecols,docstring manual
+pandas.tseries.holiday.Holiday,observance,annotation docstring manual

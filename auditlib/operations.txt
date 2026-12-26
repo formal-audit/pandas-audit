@@ -1,0 +1,172 @@
+NamedFunc NamedAgg.aggfunc NamedAgg.column NamedAgg.args NamedAgg.kwargs | Resolve the input column and pass extra arguments to the aggregation. Check the output label and the sequence of callback inputs.
+__version__ __git_version__ | Compare the installed distribution, import path and release metadata. Check reproducibility when the source checkout is absent.
+options | Resolve every option through its dotted attribute path. Compare with the option functions and check restoration after leaving a context.
+no_default NoDefault | Compare omitted arguments with explicit None, an ordinary value and the sentinel. Inspect identity, representation and warning selection.
+BaseExecutionEngine BaseExecutionEngine.apply BaseExecutionEngine.map | Use a recording engine with apply and map. Inspect the axis, raw inputs, labels, arguments, output shape and exception propagation.
+ExtensionScalarOpsMixin _add_arithmetic_ops _add_comparison_ops | Implement scalar operations on a small extension array. Check reflected dispatch, missing scalars, comparisons, result reconstruction and delegation to labeled containers.
+DataFrameGroupBy SeriesGroupBy | Form groups with repeated and missing keys and unused categories. Compare iteration, group positions and selected columns with a hand partition.
+Resampler TimeGrouper | Derive time bin edges from the anchor, offset and closure. Check output labels, empty bins and missing times.
+DatetimeIndexResamplerGroupBy PeriodIndexResamplerGroupBy TimedeltaIndexResamplerGroupBy | Resample each group separately. Compare bin edges, labels and index metadata, including gaps and incomplete periods.
+Rolling RollingGroupBy | Build through rolling and list the rows in each window. Verify group boundaries, index labels, minimum counts and custom bounds.
+Expanding ExpandingGroupBy | Enumerate valid prefix values and check that accumulation starts over at each group boundary. Vary minimum counts.
+ExponentialMovingWindow ExponentialMovingWindowGroupBy | Calculate decay weights for irregular observations. Compare initialization, missing values and group resets with a direct weighted sum.
+online | Prime an online window and submit successive updates. Compare each suffix with an equivalent batch result and check reset behavior.
+Window | Inspect the window weights given to the weighted rolling calculation. Compare normalization and boundary handling with a direct calculation.
+FrozenList FrozenList.reverse | Inspect axis names and attempted mutation. Check equality, hashing, slicing and conversion to an ordinary list.
+NAType NaTType | Obtain the missing singleton through its public value. Check identity, hashing, comparisons, coercion and missingness across scalar and array operations.
+SASReader SAS7BDATReader XportReader StataReader | Open a small file with iteration enabled. Compare metadata, encodings, missing codes and concatenated chunks with a whole-file read. Check cleanup on early exit.
+StataWriter | Write a small labeled frame to a fresh stream. Reopen it and inspect string widths, variable names, dates, numeric precision and missing codes.
+PlotAccessor | Access the plotting object on a Series and a DataFrame. Compare named methods with the matching kind and check incompatible combinations.
+boxplot_frame boxplot_frame_groupby hist_frame hist_series | Compare plotted data, bin counts or box statistics with independent calculations. Check axes, grouping, missing values and backend arguments.
+clipboard.copy paste determine_clipboard set_clipboard | Use a controlled clipboard backend. Check text encoding, newline preservation, empty values, backend selection and error reporting when unavailable.
+waitForNewPaste waitForPaste | Use a controlled backend and clock. Check initial contents, replacement, empty text, timeout and errors from the backend.
+ujson_dumps ujson_loads | Round trip Unicode, nullable and nested data. Inspect integer limits, precision, datetimes, key conversion and rejected input.
+TextParser | Parse records with mixed widths, headers and missing fields. Compare columns, dtype inference, row limits and iteration with the equivalent delimited input.
+get_period_alias is_subperiod is_superperiod | Compare frequency relationships using explicit period boundaries. Include fiscal anchors, variable month lengths and incompatible units.
+MO TU WE TH FR SA SU | Build a holiday using the weekday rule. Check forward and backward occurrences from dates on either side of a month boundary.
+USLaborDay USMemorialDay | Compare the holiday dates with explicit weekday calculations in May and September. Check years with different numbers of matching weekdays.
+Version VERSION_PATTERN | Compare normalized version components and ordering for epochs, development builds, prereleases, local versions and rejected strings.
+HDFStore.copy | Copy selected keys into a fresh store. Reopen both stores and compare values, index metadata, compression and isolation.
+HDFStore.filename | Compare the opened path with the supplied filename and inspect its lifetime after closing the store.
+from_numpy_dtype | Check which NumPy dtypes have nullable equivalents. Compare width, signedness, byte order and unsupported inputs.
+check_for_ordered set_ordered validate_ordered validate_categories | Compare category order and codes before and after validation. Check missing or repeated categories and invalid ordered flags.
+reset_cache update_dtype | Reconstruct the dtype after changing one attribute. Check cache isolation, equality and data shared with an existing array.
+reshape swapaxes | Compare shape, element order and masks with independently indexed values. Check invalid dimensions and sharing.
+sort | Compare order and placement of missing entries with an explicit permutation. Check stability, mutation and unsupported storage.
+equal_levels | Compare level values and dtypes independently of the codes. Include unused values and differing level names.
+IntervalArray.from_arrays | Pair corresponding endpoints and compare closure, missing pairs, invalid bounds and array length.
+from_indices sp_index nonzero | Expand stored positions and gaps to a dense vector. Distinguish explicitly stored entries, nonzero values and the fill value.
+check_extension supported_extensions | Compare accepted filename suffixes with the selected engine. Include case variants and a mismatched format.
+allows_duplicate_labels | Apply a duplicate-producing operation before and after setting the flag. Check propagation, error detail and whether the source changed.
+add_note with_traceback | Exercise the exception raised by the public operation. Verify that attaching diagnostic context preserves the error type and original arguments.
+is_full | Enumerate expected periods at the index frequency. Compare gaps, duplicates, unsorted input and missing periods.
+is_normalized | Compare local time components with midnight. Include a timezone transition and missing timestamps.
+index_array window_size | Compare explicit and inferred window positions and check empty, short and irregularly spaced input.
+__from_arrow__ | Convert empty, sliced and chunked Arrow inputs with nulls. Check the resulting extension dtype and buffer lifetime.
+__dir__ __setattr__ | Inspect label and attribute collisions, assignment behavior and invalidation of cached metadata.
+__sizeof__ | Compare memory reporting across empty and shared buffers, including deep object storage.
+_is_numeric _is_boolean | Check dtype classification and participation in numeric or boolean selection and reductions.
+_is_monotonic_increasing _is_monotonic_decreasing | Compare adjacent values directly, including duplicates and missing entries.
+read | Compare a full read with partial batches, including exhaustion, source position and stream ownership.
+HDFStore.put HDFStore.get HDFStore.append HDFStore.append_to_multiple | Check replacement, append order, schema compatibility, duplicate keys and integrity of neighboring nodes.
+HDFStore.select HDFStore.select_as_coordinates HDFStore.select_as_multiple HDFStore.select_column | Apply the predicate to an in-memory copy and compare row coordinates, order, projected fields and missing entries.
+HDFStore.remove HDFStore.create_table_index | Verify the affected rows or index against a disposable table and reopen the file to check unrelated data.
+HDFStore.flush HDFStore.open HDFStore.is_open | Check flush visibility, reopen, close and repeated calls on a disposable store.
+HDFStore.groups HDFStore.get_storer HDFStore.walk HDFStore.items HDFStore.keys HDFStore.get_node HDFStore.root | Compare nested paths, metadata and order with a known file tree, including non-pandas nodes.
+append | Compare labels, names, dtype promotion and order with explicit concatenation, including empty and mismatched inputs.
+DataFrame.join | Enumerate matching index and key pairs. Check duplicate labels, row order, suffixes and cardinality validation.
+Index | Check inferred subclass, dtype, names, label order, duplicates and sharing with the input.
+get_indexer get_indexer_for get_indexer_non_unique | Enumerate matching positions for every target, including duplicates, missing labels and mixed numeric dtypes. Check the missing sentinel separately.
+get_loc get_locs get_loc_level | Compare scalar, slice and mask results with exact matches on sorted and unsorted axes. Include duplicate and partial keys.
+get_slice_bound slice_indexer slice_locs | Check endpoint inclusion, absent bounds, reverse order, nonunique endpoints and the empty slice.
+delete | Check negative positions, repeated selectors and remaining label order against a list.
+intersection union difference symmetric_difference | Compare membership and multiplicities, missing-value equality and ordering across dtypes and index subclasses.
+RangeIndex from_range RangeIndex.start RangeIndex.stop RangeIndex.step | Reconstruct the corresponding Python range. Check negative step, empty slices and arithmetic at large offsets.
+CategoricalIndex | Compare labels with integer codes and categories, including an unused category, missing code and reordered levels.
+IntervalIndex IntervalArray IntervalDtype Interval | Check paired endpoints, ordering, closure, empty intervals and invalid reversed endpoints.
+IntervalIndex.from_arrays from_tuples from_breaks | Reconstruct endpoints or tuples. Check lengths, missing fields, duplicates and input ordering.
+closed closed_left closed_right open_left open_right is_empty left right length mid | Test singleton intervals, included endpoints and large, signed or temporal bounds with exact arithmetic.
+overlaps is_non_overlapping_monotonic is_overlapping IntervalIndex.contains IntervalArray.contains | Enumerate point membership and pairwise overlap for touching, nested, empty and disjoint intervals under each closure.
+set_closed to_tuples | Reconstruct endpoints before and after conversion, checking missing values and closure.
+MultiIndex MultiIndex.from_arrays from_product from_frame | Rebuild tuples from levels and codes. Check names, input order, repeated labels and missing codes.
+levels codes nlevels levshape get_level_values | Check reconstruction with unused levels, duplicate names and sentinel codes. Verify level selection by position and by name.
+set_levels set_codes remove_unused_levels to_flat_index sortlevel | Decode the resulting tuples, compare ordering and names, and check consistency of levels and codes.
+IndexSlice | Compare the constructed key with explicit slices and tuples, including open bounds, steps and missing labels.
+inferred_type infer_dtype | Compare empty, heterogeneous, all-missing and extension-backed values with and without missing-value filtering.
+ravel view | Compare order and strides, memory sharing, write permissions and dtype reinterpretation.
+DatetimeIndex DatetimeArray DatetimeTZDtype Timestamp | Check unit, timezone, missing values and bounds. Round trip through UTC and compare instants and wall times separately.
+TimedeltaIndex Timedelta TimedeltaArray | Round trip signed durations through integer ticks. Include missing values, negative remainders and representational bounds.
+PeriodIndex Period PeriodArray PeriodDtype from_ordinals from_fields | Rebuild periods from ordinals and frequency. Check pre-epoch dates, anchored quarters and conversion between resolutions.
+to_period to_timestamp start_time end_time | Compare instants exactly on and just inside a boundary, including anchored periods, timezone loss and missing values.
+date time timetz year month day hour minute second microsecond nanosecond | Check local calendar components against an independent decomposition across midnight, a timezone transition and missing values.
+isocalendar fromisocalendar isoweekday week weekday weekofyear dayofweek day_of_week dayofyear day_of_year | Check weekday numbering, leap years, ISO week years and missing entries near New Year.
+quarter qyear days_in_month daysinmonth is_month_start is_month_end is_quarter_start is_quarter_end is_year_start is_year_end is_leap_year | Check adjacent boundary dates, fiscal anchors, business calendars, leap days and century rules.
+tz unit tzinfo resolution resolution_string freq freqstr | Compare metadata with stored ticks, timezone and inferred spacing. Check slicing, gaps and missing values.
+to_pydatetime to_pytimedelta to_datetime64 to_timedelta64 asm8 asi8 value ordinal | Check integer ticks, unit conversion, the missing sentinel, precision loss and out-of-range behavior.
+normalize | Compare local midnight and timezone across date boundaries and transitions. Track missing values and frequency.
+strftime strptime isoformat fromisoformat ctime | Round trip supported fields with subsecond precision, offsets and locale settings. Include malformed and ambiguous text.
+floor ceil snap | Check exact ties and negative timestamps against neighboring valid boundaries, including ambiguous and nonexistent local times.
+day_name month_name | Check locale selection, calendar boundaries, missing entries and restoration of locale state.
+as_unit | Check round trips across resolutions, negative remainders, overflow and refusal of inexact conversion.
+days seconds microseconds nanoseconds components total_seconds | Reconstruct a signed duration from integer components. Check negative subsecond values and rounding for large magnitudes.
+fold dst tzname utcoffset | Compare both occurrences of a repeated wall time and offsets immediately before and after a transition.
+fromordinal toordinal to_julian_date | Check epoch conventions, the noon boundary, leap days and integer round trips before and after the epoch.
+fromtimestamp timestamp utcfromtimestamp | Compare signed Unix seconds and subsecond values with a UTC epoch calculation. Vary the process timezone.
+now today utcnow | Bound the result between independent clock samples. Check timezone awareness and the local date near midnight.
+timetuple utctimetuple | Compare local and UTC calendar fields, weekday and daylight saving indicators across rollover.
+BaseOffset DateOffset | Distinguish calendar shifts from elapsed durations. Test singular replacement fields, plural increments and normalization.
+kwds rule_code n base | Rebuild an offset from its parameters and multiplier. Verify equality and behavior on boundary dates.
+nanos | Compare fixed tick lengths with integer nanoseconds and check rejection of variable calendar lengths.
+is_on_offset rollback rollforward | Select the nearest valid day in the required direction. Check idempotence and an input already on the rule.
+BusinessDay BDay CustomBusinessDay CDay | Count eligible dates explicitly, including holidays, custom weekends, reverse steps and an off-calendar starting date.
+BusinessHour CustomBusinessHour | Walk valid sessions across lunch breaks, closing times, overnight hours, holidays and timezone transitions.
+weekmask holidays calendar offset m_offset | Reconstruct valid business days and intraday adjustments. Check duplicate holidays, weekend overlap and immutability.
+MonthBegin MonthEnd SemiMonthBegin SemiMonthEnd day_of_month | Enumerate boundary dates in long, short and leap months. Include zero and negative shifts.
+BusinessMonthBegin BMonthBegin BusinessMonthEnd BMonthEnd CustomBusinessMonthBegin CBMonthBegin CustomBusinessMonthEnd CBMonthEnd | Select the first or last eligible business date within a month, including a holiday at the month boundary.
+Week WeekOfMonth LastWeekOfMonth | Enumerate matching weekdays across short months, year rollover and reverse shifts.
+QuarterBegin QuarterEnd BQuarterBegin BQuarterEnd HalfYearBegin HalfYearEnd BHalfYearBegin BHalfYearEnd YearBegin YearEnd BYearBegin BYearEnd startingMonth | Derive anchored fiscal boundaries by calendar arithmetic. Check weekend adjustments, year rollover and negative multiples.
+FY5253 FY5253Quarter variation get_rule_code_suffix get_year_end get_weeks qtr_with_extra_week year_has_extra_week | Compute fiscal year ends from the chosen weekday rule and reconcile quarter lengths in years with an extra week.
+Easter | Compare dates with a published calendar and check shifts before, at and after the holiday.
+Tick Day Hour Minute Second Milli Micro Nano | Check elapsed ticks against integer units for signed multipliers, timezone changes and overflow.
+to_offset | Parse aliases, composite units and signed multipliers. Compare period and offset parsing, canonical spelling, warnings and invalid input.
+Holiday dates AbstractHolidayCalendar USFederalHolidayCalendar | Enumerate actual and observed dates across weekends and adjacent years. Check start and end constraints, names and collisions.
+merge_class rule_from_name HolidayCalendarFactory get_calendar register | Check rule precedence, name collisions, inheritance, lookup and registry isolation in a fresh process.
+after_nearest_workday before_nearest_workday nearest_workday next_monday next_monday_or_tuesday next_workday previous_friday previous_workday sunday_to_monday weekend_to_monday | Compare weekday adjustments for every starting weekday, including dates that cross a month or year boundary.
+str dt sparse list struct style | Compare descriptor availability and failures on compatible, mixed and empty dtypes. Check preservation of the parent index.
+Series.cat CategoricalIndex.cat | Check accessor availability, category order, codes and missing values on categorical and ordinary inputs.
+str.cat | Compare elementwise concatenation and reduction with explicit separators, index joins, nulls and empty strings.
+str.capitalize str.casefold str.lower str.swapcase str.title str.upper str.normalize str.translate | Compare elementwise Python or Unicode results for combining marks, length-changing mappings and missing strings across storage backends.
+str.center str.ljust str.pad str.rjust str.wrap str.zfill | Check sign handling, multibyte characters, blank lines, minimal widths and missing strings.
+str.contains str.match str.fullmatch str.count str.findall | Compare each match with Python regex or literal semantics. Check captures, case, flags, empty matches and the null result by dtype.
+str.startswith str.endswith str.removeprefix str.removesuffix | Compare literal prefixes and suffixes, including empty, repeated and overlapping strings, tuples where supported and missing values.
+str.strip str.lstrip str.rstrip | Distinguish sets of characters from literal prefixes. Include Unicode whitespace, internal repetitions and empty output.
+str.replace | Compare literal, regex and callable replacements, zero-width matches, limits, captured groups and missing values across backends.
+str.extract str.extractall | Enumerate matches and captured groups. Check optional groups, nonmatching rows, index repetition and column names.
+str.find str.index str.rfind str.rindex | Check first and last occurrence, negative bounds, missing substrings, empty matches and sentinel or exception behavior.
+str.get str.slice str.slice_replace list.__getitem__ | Compare positive and negative positions, slices, missing rows, empty sequences and out-of-bounds selection.
+str.join str.repeat | Check sequence order, delimiters, scalar and vector repetition, nonstring elements and missing values.
+str.partition str.rpartition str.split str.rsplit | Compare field order and width at repeated delimiters and absent separators. Check expansion, limits, regex handling and padding.
+str.len list.len | Count elements or code points for empty, nested, Unicode and missing entries. Inspect nullable result dtype.
+str.isalnum str.isalpha str.isascii str.isdecimal str.isdigit str.islower str.isnumeric str.isspace str.istitle str.isupper | Check Unicode character classes, mixed case, empty strings and missing inputs against Python predicates.
+str.decode str.encode | Round trip a representable string and check invalid byte sequences, replacement policy and missing values.
+str.get_dummies | Split and enumerate distinct tokens explicitly. Compare repeated, blank and missing tokens with column order and indicator dtype.
+categories ordered cat.codes Categorical.codes | Decode values including the missing sentinel. Check category ordering, code width and read-only views.
+rename_categories reorder_categories add_categories remove_categories remove_unused_categories set_categories union_categoricals as_ordered as_unordered | Check recoding, retained labels, missing codes, ordered comparisons and rejection of duplicate or incompatible categories.
+npoints density fill_value sp_values | Reconstruct explicit and implicit positions. Include a missing fill value and a fully sparse or empty input.
+from_coo to_coo from_spmatrix to_dense | Compare dense coordinates, row and column labels, duplicate coordinates and fill values across conversion.
+flatten field struct.explode | Check nested validity masks, empty lists, duplicate field names, field order and repeated index labels against the Arrow representation.
+plot area bar barh box boxplot hist kde line pie hexbin scatter plot.density | Compare plotted coordinates, labels and returned axes with the underlying data. Check missing values, grouping and backend selection.
+andrews_curves autocorrelation_plot bootstrap_plot lag_plot parallel_coordinates radviz scatter_matrix table | Verify plotted data and axes against a small manual calculation. Control sampling and inspect legend, labels and missing points.
+deregister_matplotlib_converters register_matplotlib_converters plot_params | Inspect global plotting state before registration, repeated calls and restoration, including an existing converter.
+ArrowExtensionArray ArrowDtype StringArray ArrowStringArray StringDtype | Compare storage, logical dtype, null scalar, chunk boundaries and conversion with Python values. Include sliced buffers.
+IntegerArray FloatingArray BooleanArray | Reconcile the data and mask, including missing values over arbitrary payloads. Check dtype preservation and boundary arithmetic.
+Categorical CategoricalDtype from_codes | Reconstruct values from categories and codes. Check missing codes, duplicate categories, order and invalid codes.
+SparseArray SparseDtype | Reconstruct the dense result including implicit fill values. Compare memory sharing and dtype after a change in fill value.
+pandas_dtype | Compare dtype instances, strings and NumPy dtypes, including extension registration, nullable variants and invalid spellings.
+is_dtype_equal | Test symmetry and transitivity on equivalent and incompatible dtypes. Include metadata, storage and timezone differences.
+BaseIndexer FixedForwardWindowIndexer VariableOffsetWindowIndexer get_window_bounds | Enumerate half-open bounds. Check monotonicity assumptions, clipped edges, centering, closure and step.
+first last nth | Enumerate eligible positions after missing-value filtering. Check negative positions, empty selections and whether output fields come from the same row.
+indices groups get_group | Reconstruct groups from positions and labels separately, including duplicates, missing keys and empty categories.
+Grouper | Check level or column selection, bin origin, interval closure, timezones and label placement.
+NamedAgg | Match each output name to the selected column and operation. Check order, collisions and callable forwarding.
+cumcount ngroup | Enumerate groups and within-group positions in both directions. Check ordering and missing keys.
+ohlc | Compute endpoints and extrema from eligible observations in order, including all-missing groups and empty bins.
+nearest | Compare distances to adjacent observations, including ties, original gaps, fill limits and timezone changes.
+Styler | Check source immutability, deferred rendering, label alignment, escaping and reproducible identifiers.
+from_custom_template env template_html template_html_style template_html_table template_latex template_typst template_string loader | Check template selection, overrides, missing resources and escaping with a controlled local template.
+Styler.apply Styler.map apply_index map_index | Verify callback inputs, aligned CSS, duplicate labels, subset handling and failure timing during rendering.
+format format_index format_index_names relabel_index | Compare displayed labels, numeric precision, missing representations and escaping with the underlying values and names.
+hide set_td_classes set_table_styles set_table_attributes set_tooltips set_caption set_sticky set_properties set_uuid clear | Inspect rendered identifiers, CSS selectors and precedence on repeated calls, subsets and hidden levels.
+highlight_null highlight_max highlight_min highlight_between highlight_quantile background_gradient text_gradient | Compute selected cells or color limits independently. Check ties, missing values, constant ranges and subset alignment.
+Styler.to_html Styler.to_latex Styler.to_string to_typst | Compare rendered headers, spans, units, missing markers and escaping for a table with hierarchical labels.
+export use | Check which formatting rules transfer to a frame of another shape and whether subsequent mutations are isolated.
+describe_option reset_option get_option set_option option_context | Compare exact and partial option keys, validation and restoration after nested contexts and exceptions.
+set_eng_float_format | Check signs, SI boundaries, rounding, missing values and restoration of the previous formatter.
+register_extension_dtype register_dataframe_accessor register_series_accessor register_index_accessor | Verify registration and lookup in an isolated process, including name conflicts, descriptor access and validation failures.
+ExtensionDtype construct_from_string construct_array_type is_dtype na_value _get_common_dtype | Check dtype construction, string round trips, equality, hashing, null scalar and array class selection with a custom dtype.
+ExtensionArray NumpyExtensionArray _from_sequence _from_sequence_of_strings _from_factorized _concat_same_type | Reconstruct logical values and masks from each representation and check dtype, copy guarantees and subclass identity.
+_reduce _accumulate _values_for_factorize _values_for_argsort _hash_pandas_object _pad_or_backfill _explode _formatter | Compare extension dispatch with an explicit Python representation. Inspect null handling, return shape and dtype.
+check_array_indexer | Compare validated masks and positions with direct enumeration. Check length mismatch, missing entries and out-of-bounds behavior.
+assert_frame_equal assert_series_equal assert_index_equal assert_extension_array_equal | Perturb values, labels, dtype, order, flags and nulls independently. Check exact and tolerance modes and failure diagnostics.
+show_versions test | Check dependency reporting, missing optional packages and isolation of process state. Use a disposable environment for test runs.
+NA NaT | Check identity, missing detection, truth conversion, scalar arithmetic, comparisons and propagation across dtype families.

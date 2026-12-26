@@ -1,0 +1,13 @@
+profile,variant,python,free_threaded,os,machine,pandas,numpy
+default,default,3.14.10,False,linux,x86_64,3.1.2,2.5.5
+upcoming,upcoming,3.14.10,False,linux,x86_64,3.1.2,2.5.5
+legacy,legacy,3.14.10,False,linux,x86_64,3.1.2,2.5.5
+scalars,scalars,3.14.10,False,linux,x86_64,3.1.2,2.5.5
+copy-off,copy-off,3.14.10,False,linux,x86_64,3.1.2,2.5.5
+cp311,default,3.11.18,False,linux,x86_64,3.1.2,2.4.6
+cp312,default,3.12.16,False,linux,x86_64,3.1.2,2.5.5
+cp313,default,3.13.18,False,linux,x86_64,3.1.2,2.5.5
+cp314,default,3.14.10,False,linux,x86_64,3.1.2,2.5.5
+cp314t,default,3.14.11,True,linux,x86_64,3.1.2,2.5.5
+cp315,default,3.15.3,False,linux,x86_64,3.1.2,2.5.5
+cp315t,default,3.15.3,True,linux,x86_64,3.1.2,2.5.5

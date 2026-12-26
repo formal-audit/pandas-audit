@@ -1,0 +1,10 @@
+suffix,method
+.bz2,bz2
+.gz,gzip
+.tar,tar
+.tar.bz2,tar
+.tar.gz,tar
+.tar.xz,tar
+.xz,xz
+.zip,zip
+.zst,zstd

@@ -1,0 +1,180 @@
+read_pickle to_pickle | Round trip a trusted local object with extension dtypes, a named index and missing values. Check protocol and compression compatibility.
+read_csv read_table | Vary quoting, delimiters, embedded newlines and missing tokens. Compare engines and concatenate chunks before checking values, dtypes and row numbers.
+read_fwf | Place adjacent fields at their exact character boundaries. Compare explicit widths, inferred columns and short final rows.
+to_csv | Round trip delimiters, embedded quotes, line breaks, empty strings and missing values. Check headers and index labels on append.
+TextFileReader JsonReader | Check the requested batch size, the final partial batch and the lifetime of a caller-owned stream.
+TextFileReader.read JsonReader.read | Read after a partial iteration. Account for the consumed prefix and index positions.
+get_chunk | Compare adjacent chunks with a full read and check exhaustion after the last row.
+close | Check repeated close, failed operations and the lifetime of a borrowed handle.
+read_clipboard to_clipboard | Use a controlled clipboard provider. Verify separators, quoting, Unicode and failure when no backend is available.
+ExcelFile | Match engine selection to file content, sheet ordering and the lifetime of a borrowed buffer.
+ExcelWriter | Compare create, append, overlay and replacement on an existing sheet. Verify close and engine-specific formatting.
+book | Check provider type, lifetime and the visibility of workbook edits.
+sheet_names | Compare returned sheet names and order with the workbook, including hidden sheets.
+parse read_excel | Compare name and position selection, multi-sheet output, blank cells, formulas, date systems and merged headers.
+to_excel | Inspect worksheet cells, index offsets, merged cells and freeze panes in an independent reader.
+read_json | Exercise each orientation with row labels, ISO timestamps and nullable columns. Check line-delimited and chunked input separately.
+json_normalize | Reconstruct the parent of each exploded record. Test empty lists, missing metadata and colliding flattened paths.
+to_json | Check field names, nulls, date units and numeric precision with an independent JSON parser before reading the result back.
+build_table_schema | Compare fields, primary keys and timezone metadata with the actual table and a decoded round trip.
+read_html | Isolate headers, row and column spans, hidden cells and links in a local document. Compare parser results.
+to_html | Parse the generated table and compare labels, cell counts and escaping of literal markup.
+read_xml | Check namespaces, attribute selection, repeated elements and empty nodes against a local tree traversal.
+to_xml | Parse the output and verify node names, namespaces, escaping, missing values and index layout.
+to_latex | Check escaping, multilevel headers, alignment, missing text and the span of each merged cell.
+read_hdf to_hdf | Compare fixed and table layouts, key selection, filters, compression and index metadata on a local store.
+HDFStore | Verify key paths, store modes, locking and cleanup on failure using independent scratch stores.
+read_feather to_feather | Compare Arrow fields, projected columns, null masks, chunk boundaries and index representation.
+read_parquet to_parquet | Read a partitioned table with predicates and projected columns. Compare the result with filtering the full data and inspect index metadata.
+read_iceberg to_iceberg | Check field IDs, schema evolution and snapshot visibility in an isolated catalog. Verify cleanup on a failed write.
+read_orc to_orc | Check column order, nulls, timestamp precision, stripe selection and index preservation against the Arrow schema.
+read_sas | Compare character decoding, date offsets, user-defined missing values and chunk offsets with the source records.
+read_spss | Compare value labels and user-defined missing codes with the raw numeric columns.
+read_sql read_sql_query read_sql_table | Compare an ordered query with direct cursor results. Verify parameter binding, nullable integers, dates and chunk boundaries.
+to_sql | Use an isolated transaction. Check identifier quoting, type mapping, index columns, conflict handling and rollback.
+read_stata to_stata write_file | Round trip labels, extended missing codes, time units and strings across supported Stata formats.
+value_labels data_label variable_labels | Match labels to the original variables and codes, including unnamed and repeated labels.
+melt | Pair each value with its source row and column. Check retained identifiers, duplicate labels and index repetition.
+pivot | Reconstruct each cell by its row and column keys. Duplicate coordinates must follow the documented error policy.
+pivot_table | Enumerate groups independently, including missing keys and unused categories. Recompute margins from the source rows.
+crosstab | Count combinations directly and compare row, column and global normalization. Check margins with empty categories.
+cut | Check points below, on and above every boundary. Verify endpoint coverage and the returned bin edges.
+qcut | Compare empirical quantiles with returned edges. Exercise tied cuts, duplicate removal and the lowest observation.
+merge | Enumerate equal-key pairs and unmatched rows, including missing and repeated keys. Verify validation, suffixes and output order.
+merge_ordered | Compare sorted keys and forward fills within each group. Distinguish missing input cells from newly inserted rows.
+merge_asof | Enumerate eligible neighbors by group. Check direction, equal-distance ties, strict matches and the tolerance boundary.
+concat | Track source labels through axis alignment, key levels and dtype promotion. Test empty pieces and integrity checks.
+get_dummies | Compare indicator columns with category membership. Include missing values, an unused category and a dropped reference level.
+from_dummies | Decode rows with no indicator, conflicting indicators and explicit reference categories. Check the inverse encoding.
+factorize | Rebuild nonmissing values by taking the returned uniques at their codes. Verify the missing sentinel and ordering.
+unique | Keep the first occurrence of each equivalence class. Check order, missing values and extension dtype.
+lreshape wide_to_long | Rebuild the source rows from identifier and suffix pairs. Check uneven groups, suffix parsing and omitted missing rows.
+isna isnull notna notnull | Compare the mask with scalar missingness on each dtype, including empty strings, infinities, NaT and nullable values.
+to_numeric | Compare exact decimal inputs, invalid tokens and overflow under each error policy. Check the chosen width and nullable backend.
+to_datetime | Compare instants across formats, units, origins and timezone offsets. Inspect mixed input, coercion and cache behavior.
+to_timedelta | Check the unit multiplier and negative fractional values. Exercise ambiguous units, missing input and overflow.
+date_range timedelta_range | Generate expected positions from the step. Check endpoint inclusion, negative steps and requested resolution.
+bdate_range | Enumerate weekdays with the chosen holiday calendar and weekmask. Check a start or end date on a holiday.
+period_range | Compare ordinals and endpoints after frequency conversion, including fiscal year boundaries.
+infer_freq inferred_freq | Remove, duplicate and reverse sample points. Check the inferred unit, anchor, ordering and insufficient-data error.
+interval_range | Reconstruct boundaries from the specified endpoints, periods and frequency. Verify the final edge and closure.
+col Expression | Change the input frame between construction and evaluation. Check column lookup, precedence and repeated use.
+eval query | Compare against explicitly parenthesized pandas operations on fixed expressions. Check local bindings, backtick names and engine selection.
+guess_datetime_format | Parse back the proposed format and compare the input components under each day-first policy.
+hash_array hash_pandas_object | Check length, index inclusion, encoding and repeatability across equal categories with different codes.
+from_dataframe __dataframe__ | Inspect null representation, dtype, chunks, ownership and behavior when copying is disallowed.
+Series DataFrame | Reconstruct the labeled data from the input. Check index alignment, ragged input, dtype inference and mutation through shared buffers.
+index columns axes | Compare axis order and names against the source. Test replacement with a length mismatch and duplicate labels.
+array values to_numpy __array__ | Verify element order, dtype, missing representation, writability and sharing with the source after conversion.
+dtype dtypes | Check per-column and scalar types for mixed, missing and empty input. Compare extension metadata.
+shape size ndim empty | Compare dimensions with the axis lengths. Distinguish an empty axis from rows containing only missing values.
+info nbytes memory_usage | Account separately for index, values, masks and referenced objects. Compare shallow and deep measurements.
+T transpose | Verify transposed labels and cells, common dtype on mixed inputs and the effect of transposing twice.
+hasnans | Compare with the missing-value mask before and after data replacement.
+name names | Verify name propagation through selection, arithmetic and reconstruction. Include unnamed and tuple labels.
+flags Flags set_flags | Test duplicate-label enforcement on both axes and propagation through copies and joins.
+attrs | Check metadata ownership and propagation when combining objects with agreeing or conflicting metadata.
+select_dtypes | Partition columns by actual dtype and check overlapping include and exclude sets.
+astype | Compare round trips on representable values. Test overflow, missing values, per-column mappings and failed casts.
+convert_dtypes infer_objects | Check inferred dtype, missing scalar and stability under repetition, including empty and mixed columns.
+copy __copy__ __deepcopy__ | Mutate each copy and its source independently. Check nested Python objects separately from array buffers.
+to_list tolist | Compare scalar types and missing values with direct iteration, including timezone and extension scalars.
+get | Compare existing and absent labels, including duplicate keys and a value equal to the supplied default.
+at iat | Verify scalar read and write on both axes. Exercise repeated labels, negative positions and out-of-bounds keys.
+loc | Check inclusive label slices, aligned boolean masks and assignment with permuted labels. Test duplicate and absent keys.
+iloc | Check half-open positional slices, negative positions, bounds and assignment independent of input labels.
+__iter__ items keys | Compare iteration order, labels and values with direct indexing, including duplicates and empty input.
+iterrows | Compare each row with its source columns. Check mixed-dtype coercion and whether writes propagate.
+itertuples | Check tuple order, index inclusion and field renaming for duplicate or invalid column names.
+pop | Verify the returned selection and remaining labels. Check mutation on absent or repeated keys.
+item | Check scalar conversion at length one and failure for empty or longer arrays.
+xs | Resolve the requested level and axis by hand and check whether the selected levels remain in the result.
+add sub subtract mul multiply div divide truediv floordiv mod divmod pow radd rsub rmul rdiv rtruediv rfloordiv rmod rdivmod rpow | Match operands by label. Test reversed operands, broadcasting, fill values and positions missing on both sides.
+combine combine_first | Trace the union of labels and operand order. Check left precedence and cells missing on either side.
+round | Compare halfway cases, negative precision and signed zero with exact decimal arithmetic. Check dtype limits.
+lt gt le ge ne eq | Check label alignment, incomparable values and missing truth values separately from ordinary scalar comparisons.
+product prod | Multiply valid values directly. Include empty and all-missing inputs, a zero, minimum counts and overflow.
+dot __matmul__ | Permute the contracted labels and compare with a hand-computed sum of products. Reject incompatible axes.
+__invert__ | Compare boolean negation with integer bit inversion and test propagation of missing values.
+apply | Log the inputs received by the callback. Verify axis, labels, raw arrays, result expansion and empty input.
+agg aggregate | Compare named and callable aggregations. Check output columns, repeated function names and the shape of each reduction.
+transform | Compare output positions with input labels after a shuffled callback result. Exercise scalar broadcasting and shape errors.
+map | Check missing keys, dictionary defaults, callable order and the distinction between an absent key and a missing mapped value.
+groupby | Enumerate row membership with missing keys and unused categories. Check group order, index placement and within-group order.
+rolling | Enumerate each window from its bounds. Check closure, centering, step, minimum observations and irregular timestamps.
+expanding | Compare every prefix with a direct calculation over valid entries. Check the first eligible output.
+ewm | Compute the weights explicitly. Compare adjusted and recursive updates across gaps, irregular times and missing observations.
+pipe | Trace the argument receiving the object. Check positional, keyword and conflicting target forms.
+abs | Test signed minima, complex magnitudes, timedeltas and missing-data propagation.
+all any | Enumerate truth tables with missing values. Include empty input, nullable booleans and each skip policy.
+autocorr | Pair each observation with its lagged partner. Check negative lags, missing pairs and constant data.
+between | Check all combinations of inclusive endpoints, missing values and elementwise limits.
+clip | Compare each result with its aligned bounds. Check absent bounds, missing thresholds and integer promotion.
+corr corrwith | Recompute pairwise coefficients on the jointly valid rows. Check alignment, constant columns and positive rescaling.
+count | Count the nonmissing cells on the selected axis. Compare with total size on all-missing input.
+cov | Center paired valid observations before taking products. Check the denominator, degrees of freedom and symmetry.
+cummax cummin cumprod cumsum | Compare each prefix with a direct reduction, including values on either side of a missing observation.
+describe | Recompute each reported statistic from the source column. Vary percentiles, type selection and constant data.
+diff | Subtract the correctly lagged observations and check leading gaps, negative periods, unsigned arithmetic and boolean changes.
+kurt kurtosis skew | Compare centered moments and finite-sample corrections. Exercise insufficient observations and zero variance.
+min max | Recover the extremum from valid values. Include ties, infinities, ordered categories and empty selections.
+mean | Check the exact sum and valid denominator, the range of the result and the unit of temporal data.
+median | Order valid values by hand and inspect the central pair. Compare odd and even sizes and constant inputs.
+mode | Count frequencies directly. Check ties, missing categories, sortability and the result shape.
+nlargest nsmallest | Compare with a full stable sort at the cutoff, including tied keys, missing entries and secondary columns.
+pct_change | Compute the fractional change from the specified lag. Check zero denominators, missing values and frequency shifts.
+quantile | Compare sorted order statistics and interpolation weights. Check endpoints, repetition and a vector of probabilities.
+rank | Order the valid observations and reconstruct tie ranks. Test missing placement, descending order and percentile scaling.
+sem std var | Compare centered sums of squares and effective degrees of freedom. Test translation invariance and insufficient samples.
+sum | Compare totals with exact or compensated accumulation. Check dtype widening, empty input, cancellation and minimum counts.
+nunique | Count distinct values directly and compare the treatment of each missing sentinel with factorization.
+is_unique has_duplicates duplicated drop_duplicates | Partition rows by the selected keys. Check first, last and all-duplicate policies and retained labels.
+is_monotonic_increasing is_monotonic_decreasing | Compare adjacent pairs, equal neighbors and missing positions. Test empty and singleton inputs.
+value_counts | Recompute frequencies, ordering and normalized totals. Check missing values, categorical levels and bin endpoints.
+align reindex reindex_like | Trace source positions for each requested label. Check duplicate targets, filled gaps, tolerance and both axes.
+case_when | Overlap predicates and compare the first applicable replacement at each position. Inspect dtype and alignment.
+drop | Check removed labels, missing keys, level selection and whether failures leave the source intact.
+droplevel | Verify the remaining level order, labels and type. Test removing the last level.
+equals identical is_ | Contrast equal values with differences in labels, dtype, order, identity and aligned missing values.
+head tail | Compare with a positional slice for negative, zero and excessive sizes.
+idxmax idxmin | Check the label of the first extremum and behavior with all missing values, repeated labels or an empty axis.
+isin | Compare set membership element by element. Test signed and unsigned keys, missing values and aligned mappings.
+rename rename_axis set_axis set_names | Distinguish labels from axis names. Verify level selection, missing keys, collisions and length checks.
+reset_index set_index | Round trip index levels through columns. Check name collisions, uniqueness and column order.
+sample | Check output size, source membership, repeatability, replacement and alignment of nonnegative weights.
+take | Compare positions with direct indexing and distinguish negative indexing from a missing-value fill sentinel.
+truncate | Verify both inclusive bounds on increasing and decreasing indexes. Check unsorted input.
+where mask putmask | Align conditions and replacements independently. Check missing conditions, dtype promotion and write isolation.
+add_prefix add_suffix | Check the axis, string conversion and level structure of every renamed label.
+filter | Compare selected labels with literal, substring and regular-expression matches. Test non-string labels.
+bfill ffill | Track the source position used for each fill. Test gaps at the edges, limits and separated groups.
+dropna | Count valid entries over the selected subset and compare threshold, axis and label retention rules.
+fillna | Align replacements by label. Check the limit, dtype preservation and unchanged valid entries.
+interpolate | Compute weights from the actual coordinates. Vary gaps, boundaries, time resolution and missing-value limits.
+replace | Test simultaneous replacements, regular expressions, missing matches and promotion when a replacement exceeds the dtype.
+argsort sort_values sort_index | Compare the ordering with a stable reference permutation. Exercise ties, missing placement, descending order and key functions.
+argmin argmax | Verify the first extremal position and distinguish it from the axis label. Test missing and empty input.
+swaplevel reorder_levels | Apply the inverse level permutation and compare labels, codes, names and sortedness.
+unstack stack | Reconstruct cells across the moved level. Test duplicate keys, absent combinations and missing input cells.
+explode | Count output rows per source entry. Include empty sequences, scalars, missing values and unequal list lengths.
+searchsorted | Verify the left and right partition inequalities on a sorted input with ties and boundary keys.
+repeat | Check per-element multiplicity and index repetition. Include zero repeats and invalid lengths.
+squeeze | Verify precisely which singleton axis disappears and the type of the resulting object.
+compare | Align equal labels and inspect differences, matching nulls and the effects of retaining equal cells.
+update | Verify alignment and mutation in the caller. Test conflicting nonmissing cells and missing input values.
+asfreq asof asof_locs | Trace the selected timestamps and distinguish existing missing values from gaps introduced by alignment.
+shift | Compare shifts of data with shifts of the index. Check negative periods, fill values and date offsets.
+first_valid_index last_valid_index | Scan by position for a valid entry and return its label. Test repeated labels and entirely missing data.
+resample | List bin members by hand and compare labels, closure, origin, empty bins and changes of timezone offset.
+tz_convert astimezone | Track the same instant across timezones and compare UTC values, local dates and repeated wall times.
+tz_localize | Test both sides of a daylight saving gap and fold. Verify resolution of ambiguous and nonexistent local times.
+between_time at_time indexer_at_time indexer_between_time | Check local clock boundaries, overnight ranges, repeated times and endpoint inclusion.
+insert isetitem assign | Track column order, overlapping assignments, alignment and duplicate labels. Verify source mutation rules.
+select | Evaluate each selector against mixed dtypes and duplicate column names. Check order and empty selections.
+from_dict from_records | Check field ordering, missing keys, orientation, supplied index and dtype inference.
+to_dict | Reconstruct values and labels from each orientation. Check duplicate keys, missing scalars and precision.
+to_frame to_series | Check the new axis, name, index alignment and sharing of the underlying values.
+to_records | Compare record fields, order, index inclusion and per-field dtype with source columns.
+to_xarray | Reconstruct labeled dimensions, coordinates and values, including nonrectangular hierarchical indexes.
+to_string to_markdown | Check truncation boundaries, alignment, formatting callbacks, missing markers and buffer output.
+from_arrow __arrow_array__ __arrow_c_stream__ | Check Arrow schema, chunk order, validity bits, timezone metadata and buffer lifetime.

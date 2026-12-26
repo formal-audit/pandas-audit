@@ -1,0 +1,13 @@
+variable,source
+DISPLAY,pandas/io/clipboard/__init__.py#L77
+LANG,pandas/util/_print_versions.py#L52
+LC_ALL,pandas/util/_print_versions.py#L51
+PANDAS_COPY_ON_WRITE,pandas/core/config_init.py#L433
+PANDAS_COPY_ON_WRITE,pandas/core/config_init.py#L434
+PANDAS_FUTURE,pandas/core/config_init.py#L928
+PANDAS_FUTURE_DISTINGUISH_NAN_AND_NA,pandas/core/config_init.py#L963
+PANDAS_FUTURE_INFER_FREQ_RETURNS_OFFSET,pandas/core/config_init.py#L963
+PANDAS_FUTURE_INFER_STRING,pandas/core/config_init.py#L963
+PANDAS_FUTURE_PYTHON_SCALARS,pandas/core/config_init.py#L963
+TZ,pandas/_testing/contexts.py#L90
+WAYLAND_DISPLAY,pandas/io/clipboard/__init__.py#L578

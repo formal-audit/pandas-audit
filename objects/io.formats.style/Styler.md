@@ -1,0 +1,97 @@
+# `pandas.io.formats.style.Styler`
+
+[All topics](../../README.md) · [Owner](../../reference/style.md#io-formats-style-styler) · [Object index](../README.md) · [Audit guide](../../guide.md)
+
+Check source immutability, deferred rendering, label alignment, escaping and reproducible identifiers.
+
+[Manual entries](#section-manual-entries) · [Properties and attributes](#section-properties-and-attributes) · [Protocols and hooks](#section-protocols-and-hooks)
+
+<a id="section-manual-entries"></a>
+
+## Manual entries
+
+- [`pandas.io.formats.style.Styler.apply`](../../reference/style.md#io-formats-style-styler-apply)
+- [`pandas.io.formats.style.Styler.apply_index`](../../reference/style.md#io-formats-style-styler-apply-index)
+- [`pandas.io.formats.style.Styler.background_gradient`](../../reference/style.md#io-formats-style-styler-background-gradient)
+- [`pandas.io.formats.style.Styler.bar`](../../reference/style.md#io-formats-style-styler-bar)
+- [`pandas.io.formats.style.Styler.clear`](../../reference/style.md#io-formats-style-styler-clear)
+- [`pandas.io.formats.style.Styler.concat`](../../reference/style.md#io-formats-style-styler-concat)
+- [`pandas.io.formats.style.Styler.env`](../../reference/style.md#io-formats-style-styler-env)
+- [`pandas.io.formats.style.Styler.export`](../../reference/style.md#io-formats-style-styler-export)
+- [`pandas.io.formats.style.Styler.format`](../../reference/style.md#io-formats-style-styler-format)
+- [`pandas.io.formats.style.Styler.format_index`](../../reference/style.md#io-formats-style-styler-format-index)
+- [`pandas.io.formats.style.Styler.format_index_names`](../../reference/style.md#io-formats-style-styler-format-index-names)
+- [`pandas.io.formats.style.Styler.from_custom_template`](../../reference/style.md#io-formats-style-styler-from-custom-template)
+- [`pandas.io.formats.style.Styler.hide`](../../reference/style.md#io-formats-style-styler-hide)
+- [`pandas.io.formats.style.Styler.highlight_between`](../../reference/style.md#io-formats-style-styler-highlight-between)
+- [`pandas.io.formats.style.Styler.highlight_max`](../../reference/style.md#io-formats-style-styler-highlight-max)
+- [`pandas.io.formats.style.Styler.highlight_min`](../../reference/style.md#io-formats-style-styler-highlight-min)
+- [`pandas.io.formats.style.Styler.highlight_null`](../../reference/style.md#io-formats-style-styler-highlight-null)
+- [`pandas.io.formats.style.Styler.highlight_quantile`](../../reference/style.md#io-formats-style-styler-highlight-quantile)
+- [`pandas.io.formats.style.Styler.loader`](../../reference/style.md#io-formats-style-styler-loader)
+- [`pandas.io.formats.style.Styler.map`](../../reference/style.md#io-formats-style-styler-map)
+- [`pandas.io.formats.style.Styler.map_index`](../../reference/style.md#io-formats-style-styler-map-index)
+- [`pandas.io.formats.style.Styler.pipe`](../../reference/style.md#io-formats-style-styler-pipe)
+- [`pandas.io.formats.style.Styler.relabel_index`](../../reference/style.md#io-formats-style-styler-relabel-index)
+- [`pandas.io.formats.style.Styler.set_caption`](../../reference/style.md#io-formats-style-styler-set-caption)
+- [`pandas.io.formats.style.Styler.set_properties`](../../reference/style.md#io-formats-style-styler-set-properties)
+- [`pandas.io.formats.style.Styler.set_sticky`](../../reference/style.md#io-formats-style-styler-set-sticky)
+- [`pandas.io.formats.style.Styler.set_table_attributes`](../../reference/style.md#io-formats-style-styler-set-table-attributes)
+- [`pandas.io.formats.style.Styler.set_table_styles`](../../reference/style.md#io-formats-style-styler-set-table-styles)
+- [`pandas.io.formats.style.Styler.set_td_classes`](../../reference/style.md#io-formats-style-styler-set-td-classes)
+- [`pandas.io.formats.style.Styler.set_tooltips`](../../reference/style.md#io-formats-style-styler-set-tooltips)
+- [`pandas.io.formats.style.Styler.set_uuid`](../../reference/style.md#io-formats-style-styler-set-uuid)
+- [ ] <a id="io-formats-style-styler-template-dir"></a>[`pandas.io.formats.style.Styler.template_dir`](https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.io.formats.style.Styler.html#pandas.io.formats.style.Styler) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Source](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style_render.py#L75) · [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_format.py#L192)
+- [`pandas.io.formats.style.Styler.template_html`](../../reference/style.md#io-formats-style-styler-template-html)
+- [`pandas.io.formats.style.Styler.template_html_style`](../../reference/style.md#io-formats-style-styler-template-html-style)
+- [`pandas.io.formats.style.Styler.template_html_table`](../../reference/style.md#io-formats-style-styler-template-html-table)
+- [`pandas.io.formats.style.Styler.template_latex`](../../reference/style.md#io-formats-style-styler-template-latex)
+- [`pandas.io.formats.style.Styler.template_string`](../../reference/style.md#io-formats-style-styler-template-string)
+- [`pandas.io.formats.style.Styler.template_typst`](../../reference/style.md#io-formats-style-styler-template-typst)
+- [`pandas.io.formats.style.Styler.text_gradient`](../../reference/style.md#io-formats-style-styler-text-gradient)
+- [ ] <a id="io-formats-style-styler-this-dir"></a>[`pandas.io.formats.style.Styler.this_dir`](https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.io.formats.style.Styler.html#pandas.io.formats.style.Styler) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Source](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style_render.py#L74) · [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_format.py#L192)
+- [`pandas.io.formats.style.Styler.to_excel`](../../reference/io.md#io-formats-style-styler-to-excel)
+- [`pandas.io.formats.style.Styler.to_html`](../../reference/io.md#io-formats-style-styler-to-html)
+- [`pandas.io.formats.style.Styler.to_latex`](../../reference/io.md#io-formats-style-styler-to-latex)
+- [`pandas.io.formats.style.Styler.to_string`](../../reference/style.md#io-formats-style-styler-to-string)
+- [`pandas.io.formats.style.Styler.to_typst`](../../reference/style.md#io-formats-style-styler-to-typst)
+- [`pandas.io.formats.style.Styler.use`](../../reference/style.md#io-formats-style-styler-use)
+
+<a id="section-properties-and-attributes"></a>
+
+## Properties and attributes
+
+- [ ] <a id="io-formats-style-styler-caption"></a>[`pandas.io.formats.style.Styler.caption`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style.py#L2601) (observed) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_style.py#L815)
+- [ ] <a id="io-formats-style-styler-cell-context"></a>[`pandas.io.formats.style.Styler.cell_context`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style_render.py#L136) (observed) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_format.py#L192)
+- [ ] <a id="io-formats-style-styler-cell-ids"></a>[`pandas.io.formats.style.Styler.cell_ids`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style_render.py#L111) (observed) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_html.py#L444)
+- [ ] <a id="io-formats-style-styler-cellstyle-map"></a>[`pandas.io.formats.style.Styler.cellstyle_map`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style_render.py#L393) (observed) Trace the assignment condition through the provider. Compare availability before and after that operation, the stored value and invalidation on reuse. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_format.py#L192)
+- [ ] <a id="io-formats-style-styler-cellstyle-map-columns"></a>[`pandas.io.formats.style.Styler.cellstyle_map_columns`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style_render.py#L381) (observed) Trace the assignment condition through the provider. Compare availability before and after that operation, the stored value and invalidation on reuse. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_format.py#L192)
+- [ ] <a id="io-formats-style-styler-cellstyle-map-index"></a>[`pandas.io.formats.style.Styler.cellstyle_map_index`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style_render.py#L396) (observed) Trace the assignment condition through the provider. Compare availability before and after that operation, the stored value and invalidation on reuse. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_format.py#L192)
+- [ ] <a id="io-formats-style-styler-columns"></a>[`pandas.io.formats.style.Styler.columns`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style_render.py#L103) (observed) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_to_typst.py#L121)
+- [ ] <a id="io-formats-style-styler-concatenated"></a>[`pandas.io.formats.style.Styler.concatenated`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style_render.py#L125) (observed) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_format.py#L192)
+- [ ] <a id="io-formats-style-styler-css"></a>[`pandas.io.formats.style.Styler.css`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style.py#L2502) (observed) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_html.py#L485)
+- [ ] <a id="io-formats-style-styler-ctx"></a>[`pandas.io.formats.style.Styler.ctx`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style_render.py#L133) (observed) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_style.py#L496)
+- [ ] <a id="io-formats-style-styler-ctx-columns"></a>[`pandas.io.formats.style.Styler.ctx_columns`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style_render.py#L135) (observed) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_format.py#L192)
+- [ ] <a id="io-formats-style-styler-ctx-index"></a>[`pandas.io.formats.style.Styler.ctx_index`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style_render.py#L134) (observed) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_format.py#L192)
+- [ ] <a id="io-formats-style-styler-data"></a>[`pandas.io.formats.style.Styler.data`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style_render.py#L101) (observed) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_html.py#L838)
+- [ ] <a id="io-formats-style-styler-hidden-columns"></a>[`pandas.io.formats.style.Styler.hidden_columns`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style_render.py#L132) (observed) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_format.py#L192)
+- [ ] <a id="io-formats-style-styler-hidden-rows"></a>[`pandas.io.formats.style.Styler.hidden_rows`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style_render.py#L131) (observed) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_format.py#L192)
+- [ ] <a id="io-formats-style-styler-hide-column-names"></a>[`pandas.io.formats.style.Styler.hide_column_names`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style.py#L2500) (observed) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_format.py#L192)
+- [ ] <a id="io-formats-style-styler-hide-columns"></a>[`pandas.io.formats.style.Styler.hide_columns_`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style_render.py#L130) (observed) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_format.py#L192)
+- [ ] <a id="io-formats-style-styler-hide-index"></a>[`pandas.io.formats.style.Styler.hide_index_`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style_render.py#L129) (observed) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_format.py#L192)
+- [ ] <a id="io-formats-style-styler-hide-index-names"></a>[`pandas.io.formats.style.Styler.hide_index_names`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style.py#L2499) (observed) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_format.py#L192)
+- [ ] <a id="io-formats-style-styler-index"></a>[`pandas.io.formats.style.Styler.index`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style_render.py#L102) (observed) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_html.py#L311)
+- [ ] <a id="io-formats-style-styler-table-attributes"></a>[`pandas.io.formats.style.Styler.table_attributes`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style.py#L2375) (observed) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_style.py#L905)
+- [ ] <a id="io-formats-style-styler-table-styles"></a>[`pandas.io.formats.style.Styler.table_styles`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style.py#L2901) (observed) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_non_unique.py#L58)
+- [ ] <a id="io-formats-style-styler-tooltips"></a>[`pandas.io.formats.style.Styler.tooltips`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style.py#L504) (observed) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_non_unique.py#L77)
+- [ ] <a id="io-formats-style-styler-uuid"></a>[`pandas.io.formats.style.Styler.uuid`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style.py#L2552) (observed) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_style.py#L825)
+- [ ] <a id="io-formats-style-styler-uuid-len"></a>[`pandas.io.formats.style.Styler.uuid_len`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style_render.py#L107) (observed) Trace this setting to a rendered table. Compare empty and populated subsets, repeated formatting and independence between style objects. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_style.py#L263)
+
+<a id="section-protocols-and-hooks"></a>
+
+## Protocols and hooks
+
+- [ ] <a id="io-formats-style-styler-copy"></a>[`pandas.io.formats.style.Styler.__copy__`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style.py#L1906) Mutate each copy and its source independently. Check nested Python objects separately from array buffers. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_format.py#L192)
+- [ ] <a id="io-formats-style-styler-deepcopy"></a>[`pandas.io.formats.style.Styler.__deepcopy__`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style.py#L1909) Mutate each copy and its source independently. Check nested Python objects separately from array buffers. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_format.py#L192)
+- [ ] <a id="io-formats-style-styler-repr-html"></a>[`pandas.io.formats.style.Styler._repr_html_`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style.py#L374) Check truncation, escaping, Unicode labels, missing values and the influence of display settings. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_style.py#L482)
+- [ ] <a id="io-formats-style-styler-repr-latex"></a>[`pandas.io.formats.style.Styler._repr_latex_`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/formats/style.py#L383) Check truncation, escaping, Unicode labels, missing values and the influence of display settings. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/io/formats/style/test_to_latex.py#L775)

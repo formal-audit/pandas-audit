@@ -1,0 +1,1441 @@
+module,file,policy
+pandas,pandas/__init__.py,namespace
+pandas._config,pandas/_config/__init__.py,underscored
+pandas._config.config,pandas/_config/config.py,underscored
+pandas._config.dates,pandas/_config/dates.py,underscored
+pandas._config.display,pandas/_config/display.py,underscored
+pandas._config.localization,pandas/_config/localization.py,underscored
+pandas._libs,pandas/_libs/__init__.py,underscored
+pandas._libs.tslibs,pandas/_libs/tslibs/__init__.py,underscored
+pandas._libs.window,pandas/_libs/window/__init__.py,underscored
+pandas._testing,pandas/_testing/__init__.py,underscored
+pandas._testing._io,pandas/_testing/_io.py,underscored
+pandas._testing._warnings,pandas/_testing/_warnings.py,underscored
+pandas._testing.asserters,pandas/_testing/asserters.py,underscored
+pandas._testing.compat,pandas/_testing/compat.py,private namespace
+pandas._testing.contexts,pandas/_testing/contexts.py,underscored
+pandas._typing,pandas/_typing.py,underscored
+pandas._version_meson,pandas/_version_meson.py,underscored
+pandas.api,pandas/api/__init__.py,namespace
+pandas.api.executors,pandas/api/executors/__init__.py,exports
+pandas.api.extensions,pandas/api/extensions/__init__.py,namespace
+pandas.api.indexers,pandas/api/indexers/__init__.py,namespace
+pandas.api.interchange,pandas/api/interchange/__init__.py,namespace
+pandas.api.internals,pandas/api/internals.py,selected
+pandas.api.types,pandas/api/types/__init__.py,namespace
+pandas.api.typing,pandas/api/typing/__init__.py,namespace
+pandas.api.typing.aliases,pandas/api/typing/aliases.py,namespace
+pandas.arrays,pandas/arrays/__init__.py,exports
+pandas.compat,pandas/compat/__init__.py,private namespace
+pandas.compat._constants,pandas/compat/_constants.py,private namespace
+pandas.compat._cpu,pandas/compat/_cpu.py,private namespace
+pandas.compat._optional,pandas/compat/_optional.py,private namespace
+pandas.compat.numpy,pandas/compat/numpy/__init__.py,private namespace
+pandas.compat.numpy.function,pandas/compat/numpy/function.py,private namespace
+pandas.compat.pickle_compat,pandas/compat/pickle_compat.py,private namespace
+pandas.compat.pyarrow,pandas/compat/pyarrow.py,private namespace
+pandas.conftest,pandas/conftest.py,tests
+pandas.core,pandas/core/__init__.py,private namespace
+pandas.core._numba,pandas/core/_numba/__init__.py,private namespace
+pandas.core._numba.executor,pandas/core/_numba/executor.py,private namespace
+pandas.core._numba.extensions,pandas/core/_numba/extensions.py,private namespace
+pandas.core._numba.kernels,pandas/core/_numba/kernels/__init__.py,private namespace
+pandas.core._numba.kernels.mean_,pandas/core/_numba/kernels/mean_.py,private namespace
+pandas.core._numba.kernels.min_max_,pandas/core/_numba/kernels/min_max_.py,private namespace
+pandas.core._numba.kernels.shared,pandas/core/_numba/kernels/shared.py,private namespace
+pandas.core._numba.kernels.sum_,pandas/core/_numba/kernels/sum_.py,private namespace
+pandas.core._numba.kernels.var_,pandas/core/_numba/kernels/var_.py,private namespace
+pandas.core.accessor,pandas/core/accessor.py,private namespace
+pandas.core.algorithms,pandas/core/algorithms.py,private namespace
+pandas.core.api,pandas/core/api.py,private namespace
+pandas.core.apply,pandas/core/apply.py,private namespace
+pandas.core.array_algos,pandas/core/array_algos/__init__.py,private namespace
+pandas.core.array_algos.datetimelike_accumulations,pandas/core/array_algos/datetimelike_accumulations.py,private namespace
+pandas.core.array_algos.masked_accumulations,pandas/core/array_algos/masked_accumulations.py,private namespace
+pandas.core.array_algos.masked_reductions,pandas/core/array_algos/masked_reductions.py,private namespace
+pandas.core.array_algos.putmask,pandas/core/array_algos/putmask.py,private namespace
+pandas.core.array_algos.quantile,pandas/core/array_algos/quantile.py,private namespace
+pandas.core.array_algos.replace,pandas/core/array_algos/replace.py,private namespace
+pandas.core.array_algos.take,pandas/core/array_algos/take.py,private namespace
+pandas.core.array_algos.transforms,pandas/core/array_algos/transforms.py,private namespace
+pandas.core.arraylike,pandas/core/arraylike.py,private namespace
+pandas.core.arrays,pandas/core/arrays/__init__.py,private namespace
+pandas.core.arrays._arrow_string_mixins,pandas/core/arrays/_arrow_string_mixins.py,private namespace
+pandas.core.arrays._mixins,pandas/core/arrays/_mixins.py,private namespace
+pandas.core.arrays._ranges,pandas/core/arrays/_ranges.py,private namespace
+pandas.core.arrays._utils,pandas/core/arrays/_utils.py,private namespace
+pandas.core.arrays.arrow,pandas/core/arrays/arrow/__init__.py,private namespace
+pandas.core.arrays.arrow._arrow_utils,pandas/core/arrays/arrow/_arrow_utils.py,private namespace
+pandas.core.arrays.arrow.accessors,pandas/core/arrays/arrow/accessors.py,private namespace
+pandas.core.arrays.arrow.array,pandas/core/arrays/arrow/array.py,private namespace
+pandas.core.arrays.arrow.extension_types,pandas/core/arrays/arrow/extension_types.py,private namespace
+pandas.core.arrays.base,pandas/core/arrays/base.py,private namespace
+pandas.core.arrays.boolean,pandas/core/arrays/boolean.py,private namespace
+pandas.core.arrays.categorical,pandas/core/arrays/categorical.py,private namespace
+pandas.core.arrays.datetimelike,pandas/core/arrays/datetimelike.py,private namespace
+pandas.core.arrays.datetimes,pandas/core/arrays/datetimes.py,private namespace
+pandas.core.arrays.floating,pandas/core/arrays/floating.py,private namespace
+pandas.core.arrays.integer,pandas/core/arrays/integer.py,private namespace
+pandas.core.arrays.interval,pandas/core/arrays/interval.py,private namespace
+pandas.core.arrays.masked,pandas/core/arrays/masked.py,private namespace
+pandas.core.arrays.numeric,pandas/core/arrays/numeric.py,private namespace
+pandas.core.arrays.numpy_,pandas/core/arrays/numpy_.py,private namespace
+pandas.core.arrays.period,pandas/core/arrays/period.py,private namespace
+pandas.core.arrays.sparse,pandas/core/arrays/sparse/__init__.py,private namespace
+pandas.core.arrays.sparse.accessor,pandas/core/arrays/sparse/accessor.py,private namespace
+pandas.core.arrays.sparse.array,pandas/core/arrays/sparse/array.py,private namespace
+pandas.core.arrays.sparse.scipy_sparse,pandas/core/arrays/sparse/scipy_sparse.py,private namespace
+pandas.core.arrays.string_,pandas/core/arrays/string_.py,private namespace
+pandas.core.arrays.string_arrow,pandas/core/arrays/string_arrow.py,private namespace
+pandas.core.arrays.timedeltas,pandas/core/arrays/timedeltas.py,private namespace
+pandas.core.base,pandas/core/base.py,private namespace
+pandas.core.col,pandas/core/col.py,private namespace
+pandas.core.common,pandas/core/common.py,private namespace
+pandas.core.computation,pandas/core/computation/__init__.py,private namespace
+pandas.core.computation.align,pandas/core/computation/align.py,private namespace
+pandas.core.computation.api,pandas/core/computation/api.py,private namespace
+pandas.core.computation.check,pandas/core/computation/check.py,private namespace
+pandas.core.computation.common,pandas/core/computation/common.py,private namespace
+pandas.core.computation.engines,pandas/core/computation/engines.py,private namespace
+pandas.core.computation.eval,pandas/core/computation/eval.py,private namespace
+pandas.core.computation.expr,pandas/core/computation/expr.py,private namespace
+pandas.core.computation.expressions,pandas/core/computation/expressions.py,private namespace
+pandas.core.computation.ops,pandas/core/computation/ops.py,private namespace
+pandas.core.computation.parsing,pandas/core/computation/parsing.py,private namespace
+pandas.core.computation.pytables,pandas/core/computation/pytables.py,private namespace
+pandas.core.computation.scope,pandas/core/computation/scope.py,private namespace
+pandas.core.config_init,pandas/core/config_init.py,private namespace
+pandas.core.construction,pandas/core/construction.py,private namespace
+pandas.core.dtypes,pandas/core/dtypes/__init__.py,private namespace
+pandas.core.dtypes.api,pandas/core/dtypes/api.py,private namespace
+pandas.core.dtypes.astype,pandas/core/dtypes/astype.py,private namespace
+pandas.core.dtypes.base,pandas/core/dtypes/base.py,private namespace
+pandas.core.dtypes.cast,pandas/core/dtypes/cast.py,private namespace
+pandas.core.dtypes.common,pandas/core/dtypes/common.py,private namespace
+pandas.core.dtypes.concat,pandas/core/dtypes/concat.py,private namespace
+pandas.core.dtypes.dtypes,pandas/core/dtypes/dtypes.py,private namespace
+pandas.core.dtypes.generic,pandas/core/dtypes/generic.py,private namespace
+pandas.core.dtypes.inference,pandas/core/dtypes/inference.py,private namespace
+pandas.core.dtypes.missing,pandas/core/dtypes/missing.py,private namespace
+pandas.core.flags,pandas/core/flags.py,private namespace
+pandas.core.frame,pandas/core/frame.py,private namespace
+pandas.core.generic,pandas/core/generic.py,private namespace
+pandas.core.groupby,pandas/core/groupby/__init__.py,private namespace
+pandas.core.groupby.base,pandas/core/groupby/base.py,private namespace
+pandas.core.groupby.categorical,pandas/core/groupby/categorical.py,private namespace
+pandas.core.groupby.generic,pandas/core/groupby/generic.py,private namespace
+pandas.core.groupby.groupby,pandas/core/groupby/groupby.py,private namespace
+pandas.core.groupby.grouper,pandas/core/groupby/grouper.py,private namespace
+pandas.core.groupby.indexing,pandas/core/groupby/indexing.py,private namespace
+pandas.core.groupby.numba_,pandas/core/groupby/numba_.py,private namespace
+pandas.core.groupby.ops,pandas/core/groupby/ops.py,private namespace
+pandas.core.indexers,pandas/core/indexers/__init__.py,private namespace
+pandas.core.indexers.objects,pandas/core/indexers/objects.py,private namespace
+pandas.core.indexers.utils,pandas/core/indexers/utils.py,private namespace
+pandas.core.indexes,pandas/core/indexes/__init__.py,private namespace
+pandas.core.indexes.accessors,pandas/core/indexes/accessors.py,private namespace
+pandas.core.indexes.api,pandas/core/indexes/api.py,private namespace
+pandas.core.indexes.base,pandas/core/indexes/base.py,private namespace
+pandas.core.indexes.category,pandas/core/indexes/category.py,private namespace
+pandas.core.indexes.datetimelike,pandas/core/indexes/datetimelike.py,private namespace
+pandas.core.indexes.datetimes,pandas/core/indexes/datetimes.py,private namespace
+pandas.core.indexes.extension,pandas/core/indexes/extension.py,private namespace
+pandas.core.indexes.frozen,pandas/core/indexes/frozen.py,private namespace
+pandas.core.indexes.interval,pandas/core/indexes/interval.py,private namespace
+pandas.core.indexes.multi,pandas/core/indexes/multi.py,private namespace
+pandas.core.indexes.period,pandas/core/indexes/period.py,private namespace
+pandas.core.indexes.range,pandas/core/indexes/range.py,private namespace
+pandas.core.indexes.timedeltas,pandas/core/indexes/timedeltas.py,private namespace
+pandas.core.indexing,pandas/core/indexing.py,private namespace
+pandas.core.interchange,pandas/core/interchange/__init__.py,private namespace
+pandas.core.interchange.buffer,pandas/core/interchange/buffer.py,private namespace
+pandas.core.interchange.column,pandas/core/interchange/column.py,private namespace
+pandas.core.interchange.dataframe,pandas/core/interchange/dataframe.py,private namespace
+pandas.core.interchange.dataframe_protocol,pandas/core/interchange/dataframe_protocol.py,private namespace
+pandas.core.interchange.from_dataframe,pandas/core/interchange/from_dataframe.py,private namespace
+pandas.core.interchange.utils,pandas/core/interchange/utils.py,private namespace
+pandas.core.internals,pandas/core/internals/__init__.py,private namespace
+pandas.core.internals.api,pandas/core/internals/api.py,private namespace
+pandas.core.internals.blocks,pandas/core/internals/blocks.py,private namespace
+pandas.core.internals.concat,pandas/core/internals/concat.py,private namespace
+pandas.core.internals.construction,pandas/core/internals/construction.py,private namespace
+pandas.core.internals.managers,pandas/core/internals/managers.py,private namespace
+pandas.core.internals.ops,pandas/core/internals/ops.py,private namespace
+pandas.core.methods,pandas/core/methods/__init__.py,private namespace
+pandas.core.methods.describe,pandas/core/methods/describe.py,private namespace
+pandas.core.methods.filter,pandas/core/methods/filter.py,private namespace
+pandas.core.methods.select,pandas/core/methods/select.py,private namespace
+pandas.core.methods.selectn,pandas/core/methods/selectn.py,private namespace
+pandas.core.methods.to_dict,pandas/core/methods/to_dict.py,private namespace
+pandas.core.missing,pandas/core/missing.py,private namespace
+pandas.core.nanops,pandas/core/nanops.py,private namespace
+pandas.core.ops,pandas/core/ops/__init__.py,private namespace
+pandas.core.ops.array_ops,pandas/core/ops/array_ops.py,private namespace
+pandas.core.ops.common,pandas/core/ops/common.py,private namespace
+pandas.core.ops.dispatch,pandas/core/ops/dispatch.py,private namespace
+pandas.core.ops.invalid,pandas/core/ops/invalid.py,private namespace
+pandas.core.ops.mask_ops,pandas/core/ops/mask_ops.py,private namespace
+pandas.core.ops.missing,pandas/core/ops/missing.py,private namespace
+pandas.core.resample,pandas/core/resample.py,private namespace
+pandas.core.reshape,pandas/core/reshape/__init__.py,private namespace
+pandas.core.reshape.api,pandas/core/reshape/api.py,private namespace
+pandas.core.reshape.concat,pandas/core/reshape/concat.py,private namespace
+pandas.core.reshape.encoding,pandas/core/reshape/encoding.py,private namespace
+pandas.core.reshape.melt,pandas/core/reshape/melt.py,private namespace
+pandas.core.reshape.merge,pandas/core/reshape/merge.py,private namespace
+pandas.core.reshape.pivot,pandas/core/reshape/pivot.py,private namespace
+pandas.core.reshape.reshape,pandas/core/reshape/reshape.py,private namespace
+pandas.core.reshape.tile,pandas/core/reshape/tile.py,private namespace
+pandas.core.roperator,pandas/core/roperator.py,private namespace
+pandas.core.sample,pandas/core/sample.py,private namespace
+pandas.core.series,pandas/core/series.py,private namespace
+pandas.core.sorting,pandas/core/sorting.py,private namespace
+pandas.core.sparse,pandas/core/sparse/__init__.py,private namespace
+pandas.core.sparse.api,pandas/core/sparse/api.py,private namespace
+pandas.core.strings,pandas/core/strings/__init__.py,private namespace
+pandas.core.strings.accessor,pandas/core/strings/accessor.py,private namespace
+pandas.core.strings.object_array,pandas/core/strings/object_array.py,private namespace
+pandas.core.tools,pandas/core/tools/__init__.py,private namespace
+pandas.core.tools.datetimes,pandas/core/tools/datetimes.py,private namespace
+pandas.core.tools.numeric,pandas/core/tools/numeric.py,private namespace
+pandas.core.tools.timedeltas,pandas/core/tools/timedeltas.py,private namespace
+pandas.core.tools.times,pandas/core/tools/times.py,private namespace
+pandas.core.util,pandas/core/util/__init__.py,private namespace
+pandas.core.util.hashing,pandas/core/util/hashing.py,private namespace
+pandas.core.util.numba_,pandas/core/util/numba_.py,private namespace
+pandas.core.window,pandas/core/window/__init__.py,private namespace
+pandas.core.window.common,pandas/core/window/common.py,private namespace
+pandas.core.window.ewm,pandas/core/window/ewm.py,private namespace
+pandas.core.window.expanding,pandas/core/window/expanding.py,private namespace
+pandas.core.window.numba_,pandas/core/window/numba_.py,private namespace
+pandas.core.window.online,pandas/core/window/online.py,private namespace
+pandas.core.window.rolling,pandas/core/window/rolling.py,private namespace
+pandas.errors,pandas/errors/__init__.py,namespace
+pandas.errors.cow,pandas/errors/cow.py,visible
+pandas.io,pandas/io/__init__.py,selected
+pandas.io._util,pandas/io/_util.py,underscored
+pandas.io.api,pandas/io/api.py,selected
+pandas.io.clipboard,pandas/io/clipboard/__init__.py,selected
+pandas.io.clipboards,pandas/io/clipboards.py,visible
+pandas.io.common,pandas/io/common.py,visible
+pandas.io.excel,pandas/io/excel/__init__.py,selected
+pandas.io.excel._base,pandas/io/excel/_base.py,underscored
+pandas.io.excel._calamine,pandas/io/excel/_calamine.py,underscored
+pandas.io.excel._odfreader,pandas/io/excel/_odfreader.py,underscored
+pandas.io.excel._odswriter,pandas/io/excel/_odswriter.py,underscored
+pandas.io.excel._openpyxl,pandas/io/excel/_openpyxl.py,underscored
+pandas.io.excel._pyxlsb,pandas/io/excel/_pyxlsb.py,underscored
+pandas.io.excel._util,pandas/io/excel/_util.py,underscored
+pandas.io.excel._xlrd,pandas/io/excel/_xlrd.py,underscored
+pandas.io.excel._xlsxwriter,pandas/io/excel/_xlsxwriter.py,underscored
+pandas.io.feather_format,pandas/io/feather_format.py,visible
+pandas.io.formats,pandas/io/formats/__init__.py,selected
+pandas.io.formats._color_data,pandas/io/formats/_color_data.py,underscored
+pandas.io.formats.console,pandas/io/formats/console.py,visible
+pandas.io.formats.css,pandas/io/formats/css.py,visible
+pandas.io.formats.csvs,pandas/io/formats/csvs.py,visible
+pandas.io.formats.excel,pandas/io/formats/excel.py,visible
+pandas.io.formats.format,pandas/io/formats/format.py,visible
+pandas.io.formats.html,pandas/io/formats/html.py,visible
+pandas.io.formats.info,pandas/io/formats/info.py,visible
+pandas.io.formats.printing,pandas/io/formats/printing.py,visible
+pandas.io.formats.string,pandas/io/formats/string.py,visible
+pandas.io.formats.style,pandas/io/formats/style.py,selected
+pandas.io.formats.style_render,pandas/io/formats/style_render.py,visible
+pandas.io.formats.xml,pandas/io/formats/xml.py,visible
+pandas.io.html,pandas/io/html.py,visible
+pandas.io.iceberg,pandas/io/iceberg.py,visible
+pandas.io.json,pandas/io/json/__init__.py,selected
+pandas.io.json._json,pandas/io/json/_json.py,underscored
+pandas.io.json._normalize,pandas/io/json/_normalize.py,underscored
+pandas.io.json._table_schema,pandas/io/json/_table_schema.py,underscored
+pandas.io.orc,pandas/io/orc.py,visible
+pandas.io.parquet,pandas/io/parquet.py,visible
+pandas.io.parsers,pandas/io/parsers/__init__.py,selected
+pandas.io.parsers.arrow_parser_wrapper,pandas/io/parsers/arrow_parser_wrapper.py,visible
+pandas.io.parsers.base_parser,pandas/io/parsers/base_parser.py,visible
+pandas.io.parsers.c_parser_wrapper,pandas/io/parsers/c_parser_wrapper.py,visible
+pandas.io.parsers.python_parser,pandas/io/parsers/python_parser.py,visible
+pandas.io.parsers.readers,pandas/io/parsers/readers.py,selected
+pandas.io.pickle,pandas/io/pickle.py,visible
+pandas.io.pytables,pandas/io/pytables.py,selected
+pandas.io.sas,pandas/io/sas/__init__.py,selected
+pandas.io.sas.sas7bdat,pandas/io/sas/sas7bdat.py,visible
+pandas.io.sas.sas_constants,pandas/io/sas/sas_constants.py,visible
+pandas.io.sas.sas_xport,pandas/io/sas/sas_xport.py,visible
+pandas.io.sas.sasreader,pandas/io/sas/sasreader.py,visible
+pandas.io.spss,pandas/io/spss.py,visible
+pandas.io.sql,pandas/io/sql.py,selected
+pandas.io.stata,pandas/io/stata.py,selected
+pandas.io.xml,pandas/io/xml.py,visible
+pandas.plotting,pandas/plotting/__init__.py,namespace
+pandas.plotting._core,pandas/plotting/_core.py,underscored
+pandas.plotting._matplotlib,pandas/plotting/_matplotlib/__init__.py,underscored
+pandas.plotting._matplotlib.boxplot,pandas/plotting/_matplotlib/boxplot.py,underscored
+pandas.plotting._matplotlib.converter,pandas/plotting/_matplotlib/converter.py,underscored
+pandas.plotting._matplotlib.core,pandas/plotting/_matplotlib/core.py,private namespace
+pandas.plotting._matplotlib.groupby,pandas/plotting/_matplotlib/groupby.py,underscored
+pandas.plotting._matplotlib.hist,pandas/plotting/_matplotlib/hist.py,underscored
+pandas.plotting._matplotlib.misc,pandas/plotting/_matplotlib/misc.py,underscored
+pandas.plotting._matplotlib.style,pandas/plotting/_matplotlib/style.py,underscored
+pandas.plotting._matplotlib.timeseries,pandas/plotting/_matplotlib/timeseries.py,underscored
+pandas.plotting._matplotlib.tools,pandas/plotting/_matplotlib/tools.py,underscored
+pandas.plotting._misc,pandas/plotting/_misc.py,underscored
+pandas.testing,pandas/testing.py,namespace
+pandas.tests,pandas/tests/__init__.py,tests
+pandas.tests.api,pandas/tests/api/__init__.py,tests
+pandas.tests.api.test_api,pandas/tests/api/test_api.py,tests
+pandas.tests.api.test_types,pandas/tests/api/test_types.py,tests
+pandas.tests.apply,pandas/tests/apply/__init__.py,tests
+pandas.tests.apply.common,pandas/tests/apply/common.py,tests
+pandas.tests.apply.conftest,pandas/tests/apply/conftest.py,tests
+pandas.tests.apply.test_frame_apply,pandas/tests/apply/test_frame_apply.py,tests
+pandas.tests.apply.test_frame_apply_relabeling,pandas/tests/apply/test_frame_apply_relabeling.py,tests
+pandas.tests.apply.test_frame_transform,pandas/tests/apply/test_frame_transform.py,tests
+pandas.tests.apply.test_invalid_arg,pandas/tests/apply/test_invalid_arg.py,tests
+pandas.tests.apply.test_numba,pandas/tests/apply/test_numba.py,tests
+pandas.tests.apply.test_series_apply,pandas/tests/apply/test_series_apply.py,tests
+pandas.tests.apply.test_series_apply_relabeling,pandas/tests/apply/test_series_apply_relabeling.py,tests
+pandas.tests.apply.test_series_transform,pandas/tests/apply/test_series_transform.py,tests
+pandas.tests.apply.test_str,pandas/tests/apply/test_str.py,tests
+pandas.tests.arithmetic,pandas/tests/arithmetic/__init__.py,tests
+pandas.tests.arithmetic.common,pandas/tests/arithmetic/common.py,tests
+pandas.tests.arithmetic.conftest,pandas/tests/arithmetic/conftest.py,tests
+pandas.tests.arithmetic.test_array_ops,pandas/tests/arithmetic/test_array_ops.py,tests
+pandas.tests.arithmetic.test_bool,pandas/tests/arithmetic/test_bool.py,tests
+pandas.tests.arithmetic.test_categorical,pandas/tests/arithmetic/test_categorical.py,tests
+pandas.tests.arithmetic.test_datetime64,pandas/tests/arithmetic/test_datetime64.py,tests
+pandas.tests.arithmetic.test_interval,pandas/tests/arithmetic/test_interval.py,tests
+pandas.tests.arithmetic.test_numeric,pandas/tests/arithmetic/test_numeric.py,tests
+pandas.tests.arithmetic.test_object,pandas/tests/arithmetic/test_object.py,tests
+pandas.tests.arithmetic.test_period,pandas/tests/arithmetic/test_period.py,tests
+pandas.tests.arithmetic.test_string,pandas/tests/arithmetic/test_string.py,tests
+pandas.tests.arithmetic.test_timedelta64,pandas/tests/arithmetic/test_timedelta64.py,tests
+pandas.tests.arrays,pandas/tests/arrays/__init__.py,tests
+pandas.tests.arrays.arrow,pandas/tests/arrays/arrow/__init__.py,tests
+pandas.tests.arrays.arrow.common,pandas/tests/arrays/arrow/common.py,tests
+pandas.tests.arrays.arrow.conftest,pandas/tests/arrays/arrow/conftest.py,tests
+pandas.tests.arrays.arrow.test_concat,pandas/tests/arrays/arrow/test_concat.py,tests
+pandas.tests.arrays.arrow.test_conversion,pandas/tests/arrays/arrow/test_conversion.py,tests
+pandas.tests.arrays.arrow.test_datetimelike,pandas/tests/arrays/arrow/test_datetimelike.py,tests
+pandas.tests.arrays.arrow.test_dtype,pandas/tests/arrays/arrow/test_dtype.py,tests
+pandas.tests.arrays.arrow.test_function,pandas/tests/arrays/arrow/test_function.py,tests
+pandas.tests.arrays.arrow.test_groupby,pandas/tests/arrays/arrow/test_groupby.py,tests
+pandas.tests.arrays.arrow.test_indexing,pandas/tests/arrays/arrow/test_indexing.py,tests
+pandas.tests.arrays.arrow.test_ops,pandas/tests/arrays/arrow/test_ops.py,tests
+pandas.tests.arrays.arrow.test_pickle,pandas/tests/arrays/arrow/test_pickle.py,tests
+pandas.tests.arrays.arrow.test_reductions,pandas/tests/arrays/arrow/test_reductions.py,tests
+pandas.tests.arrays.arrow.test_string,pandas/tests/arrays/arrow/test_string.py,tests
+pandas.tests.arrays.boolean,pandas/tests/arrays/boolean/__init__.py,tests
+pandas.tests.arrays.boolean.test_arithmetic,pandas/tests/arrays/boolean/test_arithmetic.py,tests
+pandas.tests.arrays.boolean.test_astype,pandas/tests/arrays/boolean/test_astype.py,tests
+pandas.tests.arrays.boolean.test_comparison,pandas/tests/arrays/boolean/test_comparison.py,tests
+pandas.tests.arrays.boolean.test_construction,pandas/tests/arrays/boolean/test_construction.py,tests
+pandas.tests.arrays.boolean.test_function,pandas/tests/arrays/boolean/test_function.py,tests
+pandas.tests.arrays.boolean.test_indexing,pandas/tests/arrays/boolean/test_indexing.py,tests
+pandas.tests.arrays.boolean.test_logical,pandas/tests/arrays/boolean/test_logical.py,tests
+pandas.tests.arrays.boolean.test_ops,pandas/tests/arrays/boolean/test_ops.py,tests
+pandas.tests.arrays.boolean.test_reduction,pandas/tests/arrays/boolean/test_reduction.py,tests
+pandas.tests.arrays.boolean.test_repr,pandas/tests/arrays/boolean/test_repr.py,tests
+pandas.tests.arrays.categorical,pandas/tests/arrays/categorical/__init__.py,tests
+pandas.tests.arrays.categorical.test_algos,pandas/tests/arrays/categorical/test_algos.py,tests
+pandas.tests.arrays.categorical.test_analytics,pandas/tests/arrays/categorical/test_analytics.py,tests
+pandas.tests.arrays.categorical.test_api,pandas/tests/arrays/categorical/test_api.py,tests
+pandas.tests.arrays.categorical.test_astype,pandas/tests/arrays/categorical/test_astype.py,tests
+pandas.tests.arrays.categorical.test_constructors,pandas/tests/arrays/categorical/test_constructors.py,tests
+pandas.tests.arrays.categorical.test_dtypes,pandas/tests/arrays/categorical/test_dtypes.py,tests
+pandas.tests.arrays.categorical.test_indexing,pandas/tests/arrays/categorical/test_indexing.py,tests
+pandas.tests.arrays.categorical.test_map,pandas/tests/arrays/categorical/test_map.py,tests
+pandas.tests.arrays.categorical.test_missing,pandas/tests/arrays/categorical/test_missing.py,tests
+pandas.tests.arrays.categorical.test_operators,pandas/tests/arrays/categorical/test_operators.py,tests
+pandas.tests.arrays.categorical.test_replace,pandas/tests/arrays/categorical/test_replace.py,tests
+pandas.tests.arrays.categorical.test_repr,pandas/tests/arrays/categorical/test_repr.py,tests
+pandas.tests.arrays.categorical.test_sorting,pandas/tests/arrays/categorical/test_sorting.py,tests
+pandas.tests.arrays.categorical.test_subclass,pandas/tests/arrays/categorical/test_subclass.py,tests
+pandas.tests.arrays.categorical.test_take,pandas/tests/arrays/categorical/test_take.py,tests
+pandas.tests.arrays.categorical.test_warnings,pandas/tests/arrays/categorical/test_warnings.py,tests
+pandas.tests.arrays.datetimes,pandas/tests/arrays/datetimes/__init__.py,tests
+pandas.tests.arrays.datetimes.test_constructors,pandas/tests/arrays/datetimes/test_constructors.py,tests
+pandas.tests.arrays.datetimes.test_cumulative,pandas/tests/arrays/datetimes/test_cumulative.py,tests
+pandas.tests.arrays.datetimes.test_reductions,pandas/tests/arrays/datetimes/test_reductions.py,tests
+pandas.tests.arrays.floating,pandas/tests/arrays/floating/__init__.py,tests
+pandas.tests.arrays.floating.conftest,pandas/tests/arrays/floating/conftest.py,tests
+pandas.tests.arrays.floating.test_arithmetic,pandas/tests/arrays/floating/test_arithmetic.py,tests
+pandas.tests.arrays.floating.test_astype,pandas/tests/arrays/floating/test_astype.py,tests
+pandas.tests.arrays.floating.test_comparison,pandas/tests/arrays/floating/test_comparison.py,tests
+pandas.tests.arrays.floating.test_concat,pandas/tests/arrays/floating/test_concat.py,tests
+pandas.tests.arrays.floating.test_construction,pandas/tests/arrays/floating/test_construction.py,tests
+pandas.tests.arrays.floating.test_contains,pandas/tests/arrays/floating/test_contains.py,tests
+pandas.tests.arrays.floating.test_function,pandas/tests/arrays/floating/test_function.py,tests
+pandas.tests.arrays.floating.test_repr,pandas/tests/arrays/floating/test_repr.py,tests
+pandas.tests.arrays.floating.test_to_numpy,pandas/tests/arrays/floating/test_to_numpy.py,tests
+pandas.tests.arrays.integer,pandas/tests/arrays/integer/__init__.py,tests
+pandas.tests.arrays.integer.conftest,pandas/tests/arrays/integer/conftest.py,tests
+pandas.tests.arrays.integer.test_arithmetic,pandas/tests/arrays/integer/test_arithmetic.py,tests
+pandas.tests.arrays.integer.test_comparison,pandas/tests/arrays/integer/test_comparison.py,tests
+pandas.tests.arrays.integer.test_concat,pandas/tests/arrays/integer/test_concat.py,tests
+pandas.tests.arrays.integer.test_construction,pandas/tests/arrays/integer/test_construction.py,tests
+pandas.tests.arrays.integer.test_dtypes,pandas/tests/arrays/integer/test_dtypes.py,tests
+pandas.tests.arrays.integer.test_function,pandas/tests/arrays/integer/test_function.py,tests
+pandas.tests.arrays.integer.test_indexing,pandas/tests/arrays/integer/test_indexing.py,tests
+pandas.tests.arrays.integer.test_reduction,pandas/tests/arrays/integer/test_reduction.py,tests
+pandas.tests.arrays.integer.test_repr,pandas/tests/arrays/integer/test_repr.py,tests
+pandas.tests.arrays.interval,pandas/tests/arrays/interval/__init__.py,tests
+pandas.tests.arrays.interval.test_astype,pandas/tests/arrays/interval/test_astype.py,tests
+pandas.tests.arrays.interval.test_formats,pandas/tests/arrays/interval/test_formats.py,tests
+pandas.tests.arrays.interval.test_interval,pandas/tests/arrays/interval/test_interval.py,tests
+pandas.tests.arrays.interval.test_interval_pyarrow,pandas/tests/arrays/interval/test_interval_pyarrow.py,tests
+pandas.tests.arrays.interval.test_overlaps,pandas/tests/arrays/interval/test_overlaps.py,tests
+pandas.tests.arrays.masked,pandas/tests/arrays/masked/__init__.py,tests
+pandas.tests.arrays.masked.test_arithmetic,pandas/tests/arrays/masked/test_arithmetic.py,tests
+pandas.tests.arrays.masked.test_arrow_compat,pandas/tests/arrays/masked/test_arrow_compat.py,tests
+pandas.tests.arrays.masked.test_function,pandas/tests/arrays/masked/test_function.py,tests
+pandas.tests.arrays.masked.test_indexing,pandas/tests/arrays/masked/test_indexing.py,tests
+pandas.tests.arrays.masked_shared,pandas/tests/arrays/masked_shared.py,tests
+pandas.tests.arrays.numpy_,pandas/tests/arrays/numpy_/__init__.py,tests
+pandas.tests.arrays.numpy_.test_indexing,pandas/tests/arrays/numpy_/test_indexing.py,tests
+pandas.tests.arrays.numpy_.test_numpy,pandas/tests/arrays/numpy_/test_numpy.py,tests
+pandas.tests.arrays.period,pandas/tests/arrays/period/__init__.py,tests
+pandas.tests.arrays.period.test_arrow_compat,pandas/tests/arrays/period/test_arrow_compat.py,tests
+pandas.tests.arrays.period.test_astype,pandas/tests/arrays/period/test_astype.py,tests
+pandas.tests.arrays.period.test_constructors,pandas/tests/arrays/period/test_constructors.py,tests
+pandas.tests.arrays.period.test_reductions,pandas/tests/arrays/period/test_reductions.py,tests
+pandas.tests.arrays.sparse,pandas/tests/arrays/sparse/__init__.py,tests
+pandas.tests.arrays.sparse.test_accessor,pandas/tests/arrays/sparse/test_accessor.py,tests
+pandas.tests.arrays.sparse.test_arithmetics,pandas/tests/arrays/sparse/test_arithmetics.py,tests
+pandas.tests.arrays.sparse.test_array,pandas/tests/arrays/sparse/test_array.py,tests
+pandas.tests.arrays.sparse.test_astype,pandas/tests/arrays/sparse/test_astype.py,tests
+pandas.tests.arrays.sparse.test_combine_concat,pandas/tests/arrays/sparse/test_combine_concat.py,tests
+pandas.tests.arrays.sparse.test_constructors,pandas/tests/arrays/sparse/test_constructors.py,tests
+pandas.tests.arrays.sparse.test_dtype,pandas/tests/arrays/sparse/test_dtype.py,tests
+pandas.tests.arrays.sparse.test_indexing,pandas/tests/arrays/sparse/test_indexing.py,tests
+pandas.tests.arrays.sparse.test_libsparse,pandas/tests/arrays/sparse/test_libsparse.py,tests
+pandas.tests.arrays.sparse.test_reductions,pandas/tests/arrays/sparse/test_reductions.py,tests
+pandas.tests.arrays.sparse.test_unary,pandas/tests/arrays/sparse/test_unary.py,tests
+pandas.tests.arrays.string_,pandas/tests/arrays/string_/__init__.py,tests
+pandas.tests.arrays.string_.test_concat,pandas/tests/arrays/string_/test_concat.py,tests
+pandas.tests.arrays.string_.test_string,pandas/tests/arrays/string_/test_string.py,tests
+pandas.tests.arrays.string_.test_string_arrow,pandas/tests/arrays/string_/test_string_arrow.py,tests
+pandas.tests.arrays.test_array,pandas/tests/arrays/test_array.py,tests
+pandas.tests.arrays.test_datetimelike,pandas/tests/arrays/test_datetimelike.py,tests
+pandas.tests.arrays.test_datetimes,pandas/tests/arrays/test_datetimes.py,tests
+pandas.tests.arrays.test_ndarray_backed,pandas/tests/arrays/test_ndarray_backed.py,tests
+pandas.tests.arrays.test_period,pandas/tests/arrays/test_period.py,tests
+pandas.tests.arrays.test_timedeltas,pandas/tests/arrays/test_timedeltas.py,tests
+pandas.tests.arrays.timedeltas,pandas/tests/arrays/timedeltas/__init__.py,tests
+pandas.tests.arrays.timedeltas.test_constructors,pandas/tests/arrays/timedeltas/test_constructors.py,tests
+pandas.tests.arrays.timedeltas.test_cumulative,pandas/tests/arrays/timedeltas/test_cumulative.py,tests
+pandas.tests.arrays.timedeltas.test_reductions,pandas/tests/arrays/timedeltas/test_reductions.py,tests
+pandas.tests.base,pandas/tests/base/__init__.py,tests
+pandas.tests.base.common,pandas/tests/base/common.py,tests
+pandas.tests.base.test_constructors,pandas/tests/base/test_constructors.py,tests
+pandas.tests.base.test_conversion,pandas/tests/base/test_conversion.py,tests
+pandas.tests.base.test_fillna,pandas/tests/base/test_fillna.py,tests
+pandas.tests.base.test_misc,pandas/tests/base/test_misc.py,tests
+pandas.tests.base.test_transpose,pandas/tests/base/test_transpose.py,tests
+pandas.tests.base.test_unique,pandas/tests/base/test_unique.py,tests
+pandas.tests.base.test_value_counts,pandas/tests/base/test_value_counts.py,tests
+pandas.tests.computation,pandas/tests/computation/__init__.py,tests
+pandas.tests.computation.test_compat,pandas/tests/computation/test_compat.py,tests
+pandas.tests.computation.test_eval,pandas/tests/computation/test_eval.py,tests
+pandas.tests.config,pandas/tests/config/__init__.py,tests
+pandas.tests.config.test_config,pandas/tests/config/test_config.py,tests
+pandas.tests.config.test_localization,pandas/tests/config/test_localization.py,tests
+pandas.tests.construction,pandas/tests/construction/__init__.py,tests
+pandas.tests.construction.test_extract_array,pandas/tests/construction/test_extract_array.py,tests
+pandas.tests.copy_view,pandas/tests/copy_view/__init__.py,tests
+pandas.tests.copy_view.index,pandas/tests/copy_view/index/__init__.py,tests
+pandas.tests.copy_view.index.test_datetimeindex,pandas/tests/copy_view/index/test_datetimeindex.py,tests
+pandas.tests.copy_view.index.test_index,pandas/tests/copy_view/index/test_index.py,tests
+pandas.tests.copy_view.index.test_intervalindex,pandas/tests/copy_view/index/test_intervalindex.py,tests
+pandas.tests.copy_view.index.test_periodindex,pandas/tests/copy_view/index/test_periodindex.py,tests
+pandas.tests.copy_view.index.test_timedeltaindex,pandas/tests/copy_view/index/test_timedeltaindex.py,tests
+pandas.tests.copy_view.test_array,pandas/tests/copy_view/test_array.py,tests
+pandas.tests.copy_view.test_astype,pandas/tests/copy_view/test_astype.py,tests
+pandas.tests.copy_view.test_chained_assignment_deprecation,pandas/tests/copy_view/test_chained_assignment_deprecation.py,tests
+pandas.tests.copy_view.test_clip,pandas/tests/copy_view/test_clip.py,tests
+pandas.tests.copy_view.test_constructors,pandas/tests/copy_view/test_constructors.py,tests
+pandas.tests.copy_view.test_copy_deprecation,pandas/tests/copy_view/test_copy_deprecation.py,tests
+pandas.tests.copy_view.test_core_functionalities,pandas/tests/copy_view/test_core_functionalities.py,tests
+pandas.tests.copy_view.test_functions,pandas/tests/copy_view/test_functions.py,tests
+pandas.tests.copy_view.test_indexing,pandas/tests/copy_view/test_indexing.py,tests
+pandas.tests.copy_view.test_internals,pandas/tests/copy_view/test_internals.py,tests
+pandas.tests.copy_view.test_interp_fillna,pandas/tests/copy_view/test_interp_fillna.py,tests
+pandas.tests.copy_view.test_methods,pandas/tests/copy_view/test_methods.py,tests
+pandas.tests.copy_view.test_replace,pandas/tests/copy_view/test_replace.py,tests
+pandas.tests.copy_view.test_setitem,pandas/tests/copy_view/test_setitem.py,tests
+pandas.tests.copy_view.test_util,pandas/tests/copy_view/test_util.py,tests
+pandas.tests.copy_view.util,pandas/tests/copy_view/util.py,tests
+pandas.tests.dtypes,pandas/tests/dtypes/__init__.py,tests
+pandas.tests.dtypes.cast,pandas/tests/dtypes/cast/__init__.py,tests
+pandas.tests.dtypes.cast.test_box_unbox,pandas/tests/dtypes/cast/test_box_unbox.py,tests
+pandas.tests.dtypes.cast.test_can_hold_element,pandas/tests/dtypes/cast/test_can_hold_element.py,tests
+pandas.tests.dtypes.cast.test_construct_from_scalar,pandas/tests/dtypes/cast/test_construct_from_scalar.py,tests
+pandas.tests.dtypes.cast.test_construct_ndarray,pandas/tests/dtypes/cast/test_construct_ndarray.py,tests
+pandas.tests.dtypes.cast.test_construct_object_arr,pandas/tests/dtypes/cast/test_construct_object_arr.py,tests
+pandas.tests.dtypes.cast.test_dict_compat,pandas/tests/dtypes/cast/test_dict_compat.py,tests
+pandas.tests.dtypes.cast.test_downcast,pandas/tests/dtypes/cast/test_downcast.py,tests
+pandas.tests.dtypes.cast.test_find_common_type,pandas/tests/dtypes/cast/test_find_common_type.py,tests
+pandas.tests.dtypes.cast.test_infer_datetimelike,pandas/tests/dtypes/cast/test_infer_datetimelike.py,tests
+pandas.tests.dtypes.cast.test_infer_dtype,pandas/tests/dtypes/cast/test_infer_dtype.py,tests
+pandas.tests.dtypes.cast.test_promote,pandas/tests/dtypes/cast/test_promote.py,tests
+pandas.tests.dtypes.test_common,pandas/tests/dtypes/test_common.py,tests
+pandas.tests.dtypes.test_concat,pandas/tests/dtypes/test_concat.py,tests
+pandas.tests.dtypes.test_dtypes,pandas/tests/dtypes/test_dtypes.py,tests
+pandas.tests.dtypes.test_generic,pandas/tests/dtypes/test_generic.py,tests
+pandas.tests.dtypes.test_inference,pandas/tests/dtypes/test_inference.py,tests
+pandas.tests.dtypes.test_missing,pandas/tests/dtypes/test_missing.py,tests
+pandas.tests.extension,pandas/tests/extension/__init__.py,tests
+pandas.tests.extension.array_with_attr,pandas/tests/extension/array_with_attr/__init__.py,tests
+pandas.tests.extension.array_with_attr.array,pandas/tests/extension/array_with_attr/array.py,tests
+pandas.tests.extension.array_with_attr.test_array_with_attr,pandas/tests/extension/array_with_attr/test_array_with_attr.py,tests
+pandas.tests.extension.base,pandas/tests/extension/base/__init__.py,tests
+pandas.tests.extension.base.accumulate,pandas/tests/extension/base/accumulate.py,tests
+pandas.tests.extension.base.base,pandas/tests/extension/base/base.py,tests
+pandas.tests.extension.base.casting,pandas/tests/extension/base/casting.py,tests
+pandas.tests.extension.base.constructors,pandas/tests/extension/base/constructors.py,tests
+pandas.tests.extension.base.dim2,pandas/tests/extension/base/dim2.py,tests
+pandas.tests.extension.base.dtype,pandas/tests/extension/base/dtype.py,tests
+pandas.tests.extension.base.getitem,pandas/tests/extension/base/getitem.py,tests
+pandas.tests.extension.base.groupby,pandas/tests/extension/base/groupby.py,tests
+pandas.tests.extension.base.index,pandas/tests/extension/base/index.py,tests
+pandas.tests.extension.base.interface,pandas/tests/extension/base/interface.py,tests
+pandas.tests.extension.base.io,pandas/tests/extension/base/io.py,tests
+pandas.tests.extension.base.methods,pandas/tests/extension/base/methods.py,tests
+pandas.tests.extension.base.missing,pandas/tests/extension/base/missing.py,tests
+pandas.tests.extension.base.ops,pandas/tests/extension/base/ops.py,tests
+pandas.tests.extension.base.plotting,pandas/tests/extension/base/plotting.py,tests
+pandas.tests.extension.base.printing,pandas/tests/extension/base/printing.py,tests
+pandas.tests.extension.base.reduce,pandas/tests/extension/base/reduce.py,tests
+pandas.tests.extension.base.reshaping,pandas/tests/extension/base/reshaping.py,tests
+pandas.tests.extension.base.setitem,pandas/tests/extension/base/setitem.py,tests
+pandas.tests.extension.conftest,pandas/tests/extension/conftest.py,tests
+pandas.tests.extension.date,pandas/tests/extension/date/__init__.py,tests
+pandas.tests.extension.date.array,pandas/tests/extension/date/array.py,tests
+pandas.tests.extension.decimal,pandas/tests/extension/decimal/__init__.py,tests
+pandas.tests.extension.decimal.array,pandas/tests/extension/decimal/array.py,tests
+pandas.tests.extension.decimal.test_decimal,pandas/tests/extension/decimal/test_decimal.py,tests
+pandas.tests.extension.json,pandas/tests/extension/json/__init__.py,tests
+pandas.tests.extension.json.array,pandas/tests/extension/json/array.py,tests
+pandas.tests.extension.json.test_json,pandas/tests/extension/json/test_json.py,tests
+pandas.tests.extension.list,pandas/tests/extension/list/__init__.py,tests
+pandas.tests.extension.list.array,pandas/tests/extension/list/array.py,tests
+pandas.tests.extension.list.test_list,pandas/tests/extension/list/test_list.py,tests
+pandas.tests.extension.test_arrow,pandas/tests/extension/test_arrow.py,tests
+pandas.tests.extension.test_categorical,pandas/tests/extension/test_categorical.py,tests
+pandas.tests.extension.test_common,pandas/tests/extension/test_common.py,tests
+pandas.tests.extension.test_datetime,pandas/tests/extension/test_datetime.py,tests
+pandas.tests.extension.test_extension,pandas/tests/extension/test_extension.py,tests
+pandas.tests.extension.test_interval,pandas/tests/extension/test_interval.py,tests
+pandas.tests.extension.test_masked,pandas/tests/extension/test_masked.py,tests
+pandas.tests.extension.test_numpy,pandas/tests/extension/test_numpy.py,tests
+pandas.tests.extension.test_period,pandas/tests/extension/test_period.py,tests
+pandas.tests.extension.test_sparse,pandas/tests/extension/test_sparse.py,tests
+pandas.tests.extension.test_string,pandas/tests/extension/test_string.py,tests
+pandas.tests.extension.uuid,pandas/tests/extension/uuid/__init__.py,tests
+pandas.tests.extension.uuid.test_uuid,pandas/tests/extension/uuid/test_uuid.py,tests
+pandas.tests.frame,pandas/tests/frame/__init__.py,tests
+pandas.tests.frame.common,pandas/tests/frame/common.py,tests
+pandas.tests.frame.conftest,pandas/tests/frame/conftest.py,tests
+pandas.tests.frame.constructors,pandas/tests/frame/constructors/__init__.py,tests
+pandas.tests.frame.constructors.test_from_dict,pandas/tests/frame/constructors/test_from_dict.py,tests
+pandas.tests.frame.constructors.test_from_records,pandas/tests/frame/constructors/test_from_records.py,tests
+pandas.tests.frame.indexing,pandas/tests/frame/indexing/__init__.py,tests
+pandas.tests.frame.indexing.test_coercion,pandas/tests/frame/indexing/test_coercion.py,tests
+pandas.tests.frame.indexing.test_delitem,pandas/tests/frame/indexing/test_delitem.py,tests
+pandas.tests.frame.indexing.test_get,pandas/tests/frame/indexing/test_get.py,tests
+pandas.tests.frame.indexing.test_get_value,pandas/tests/frame/indexing/test_get_value.py,tests
+pandas.tests.frame.indexing.test_getitem,pandas/tests/frame/indexing/test_getitem.py,tests
+pandas.tests.frame.indexing.test_indexing,pandas/tests/frame/indexing/test_indexing.py,tests
+pandas.tests.frame.indexing.test_insert,pandas/tests/frame/indexing/test_insert.py,tests
+pandas.tests.frame.indexing.test_mask,pandas/tests/frame/indexing/test_mask.py,tests
+pandas.tests.frame.indexing.test_set_value,pandas/tests/frame/indexing/test_set_value.py,tests
+pandas.tests.frame.indexing.test_setitem,pandas/tests/frame/indexing/test_setitem.py,tests
+pandas.tests.frame.indexing.test_take,pandas/tests/frame/indexing/test_take.py,tests
+pandas.tests.frame.indexing.test_where,pandas/tests/frame/indexing/test_where.py,tests
+pandas.tests.frame.indexing.test_xs,pandas/tests/frame/indexing/test_xs.py,tests
+pandas.tests.frame.methods,pandas/tests/frame/methods/__init__.py,tests
+pandas.tests.frame.methods.test_add_prefix_suffix,pandas/tests/frame/methods/test_add_prefix_suffix.py,tests
+pandas.tests.frame.methods.test_align,pandas/tests/frame/methods/test_align.py,tests
+pandas.tests.frame.methods.test_asfreq,pandas/tests/frame/methods/test_asfreq.py,tests
+pandas.tests.frame.methods.test_asof,pandas/tests/frame/methods/test_asof.py,tests
+pandas.tests.frame.methods.test_assign,pandas/tests/frame/methods/test_assign.py,tests
+pandas.tests.frame.methods.test_astype,pandas/tests/frame/methods/test_astype.py,tests
+pandas.tests.frame.methods.test_at_time,pandas/tests/frame/methods/test_at_time.py,tests
+pandas.tests.frame.methods.test_between_time,pandas/tests/frame/methods/test_between_time.py,tests
+pandas.tests.frame.methods.test_clip,pandas/tests/frame/methods/test_clip.py,tests
+pandas.tests.frame.methods.test_combine,pandas/tests/frame/methods/test_combine.py,tests
+pandas.tests.frame.methods.test_combine_first,pandas/tests/frame/methods/test_combine_first.py,tests
+pandas.tests.frame.methods.test_compare,pandas/tests/frame/methods/test_compare.py,tests
+pandas.tests.frame.methods.test_convert_dtypes,pandas/tests/frame/methods/test_convert_dtypes.py,tests
+pandas.tests.frame.methods.test_copy,pandas/tests/frame/methods/test_copy.py,tests
+pandas.tests.frame.methods.test_count,pandas/tests/frame/methods/test_count.py,tests
+pandas.tests.frame.methods.test_cov_corr,pandas/tests/frame/methods/test_cov_corr.py,tests
+pandas.tests.frame.methods.test_describe,pandas/tests/frame/methods/test_describe.py,tests
+pandas.tests.frame.methods.test_diff,pandas/tests/frame/methods/test_diff.py,tests
+pandas.tests.frame.methods.test_dot,pandas/tests/frame/methods/test_dot.py,tests
+pandas.tests.frame.methods.test_drop,pandas/tests/frame/methods/test_drop.py,tests
+pandas.tests.frame.methods.test_drop_duplicates,pandas/tests/frame/methods/test_drop_duplicates.py,tests
+pandas.tests.frame.methods.test_droplevel,pandas/tests/frame/methods/test_droplevel.py,tests
+pandas.tests.frame.methods.test_dropna,pandas/tests/frame/methods/test_dropna.py,tests
+pandas.tests.frame.methods.test_dtypes,pandas/tests/frame/methods/test_dtypes.py,tests
+pandas.tests.frame.methods.test_duplicated,pandas/tests/frame/methods/test_duplicated.py,tests
+pandas.tests.frame.methods.test_equals,pandas/tests/frame/methods/test_equals.py,tests
+pandas.tests.frame.methods.test_explode,pandas/tests/frame/methods/test_explode.py,tests
+pandas.tests.frame.methods.test_fillna,pandas/tests/frame/methods/test_fillna.py,tests
+pandas.tests.frame.methods.test_filter,pandas/tests/frame/methods/test_filter.py,tests
+pandas.tests.frame.methods.test_first_valid_index,pandas/tests/frame/methods/test_first_valid_index.py,tests
+pandas.tests.frame.methods.test_get_numeric_data,pandas/tests/frame/methods/test_get_numeric_data.py,tests
+pandas.tests.frame.methods.test_head_tail,pandas/tests/frame/methods/test_head_tail.py,tests
+pandas.tests.frame.methods.test_infer_objects,pandas/tests/frame/methods/test_infer_objects.py,tests
+pandas.tests.frame.methods.test_info,pandas/tests/frame/methods/test_info.py,tests
+pandas.tests.frame.methods.test_interpolate,pandas/tests/frame/methods/test_interpolate.py,tests
+pandas.tests.frame.methods.test_is_homogeneous_dtype,pandas/tests/frame/methods/test_is_homogeneous_dtype.py,tests
+pandas.tests.frame.methods.test_isetitem,pandas/tests/frame/methods/test_isetitem.py,tests
+pandas.tests.frame.methods.test_isin,pandas/tests/frame/methods/test_isin.py,tests
+pandas.tests.frame.methods.test_iterrows,pandas/tests/frame/methods/test_iterrows.py,tests
+pandas.tests.frame.methods.test_join,pandas/tests/frame/methods/test_join.py,tests
+pandas.tests.frame.methods.test_map,pandas/tests/frame/methods/test_map.py,tests
+pandas.tests.frame.methods.test_matmul,pandas/tests/frame/methods/test_matmul.py,tests
+pandas.tests.frame.methods.test_nlargest,pandas/tests/frame/methods/test_nlargest.py,tests
+pandas.tests.frame.methods.test_pct_change,pandas/tests/frame/methods/test_pct_change.py,tests
+pandas.tests.frame.methods.test_pipe,pandas/tests/frame/methods/test_pipe.py,tests
+pandas.tests.frame.methods.test_pop,pandas/tests/frame/methods/test_pop.py,tests
+pandas.tests.frame.methods.test_quantile,pandas/tests/frame/methods/test_quantile.py,tests
+pandas.tests.frame.methods.test_rank,pandas/tests/frame/methods/test_rank.py,tests
+pandas.tests.frame.methods.test_reindex,pandas/tests/frame/methods/test_reindex.py,tests
+pandas.tests.frame.methods.test_reindex_like,pandas/tests/frame/methods/test_reindex_like.py,tests
+pandas.tests.frame.methods.test_rename,pandas/tests/frame/methods/test_rename.py,tests
+pandas.tests.frame.methods.test_rename_axis,pandas/tests/frame/methods/test_rename_axis.py,tests
+pandas.tests.frame.methods.test_reorder_levels,pandas/tests/frame/methods/test_reorder_levels.py,tests
+pandas.tests.frame.methods.test_replace,pandas/tests/frame/methods/test_replace.py,tests
+pandas.tests.frame.methods.test_reset_index,pandas/tests/frame/methods/test_reset_index.py,tests
+pandas.tests.frame.methods.test_round,pandas/tests/frame/methods/test_round.py,tests
+pandas.tests.frame.methods.test_sample,pandas/tests/frame/methods/test_sample.py,tests
+pandas.tests.frame.methods.test_select,pandas/tests/frame/methods/test_select.py,tests
+pandas.tests.frame.methods.test_select_dtypes,pandas/tests/frame/methods/test_select_dtypes.py,tests
+pandas.tests.frame.methods.test_set_axis,pandas/tests/frame/methods/test_set_axis.py,tests
+pandas.tests.frame.methods.test_set_index,pandas/tests/frame/methods/test_set_index.py,tests
+pandas.tests.frame.methods.test_shift,pandas/tests/frame/methods/test_shift.py,tests
+pandas.tests.frame.methods.test_size,pandas/tests/frame/methods/test_size.py,tests
+pandas.tests.frame.methods.test_sort_index,pandas/tests/frame/methods/test_sort_index.py,tests
+pandas.tests.frame.methods.test_sort_values,pandas/tests/frame/methods/test_sort_values.py,tests
+pandas.tests.frame.methods.test_swaplevel,pandas/tests/frame/methods/test_swaplevel.py,tests
+pandas.tests.frame.methods.test_to_csv,pandas/tests/frame/methods/test_to_csv.py,tests
+pandas.tests.frame.methods.test_to_dict,pandas/tests/frame/methods/test_to_dict.py,tests
+pandas.tests.frame.methods.test_to_dict_of_blocks,pandas/tests/frame/methods/test_to_dict_of_blocks.py,tests
+pandas.tests.frame.methods.test_to_numpy,pandas/tests/frame/methods/test_to_numpy.py,tests
+pandas.tests.frame.methods.test_to_period,pandas/tests/frame/methods/test_to_period.py,tests
+pandas.tests.frame.methods.test_to_records,pandas/tests/frame/methods/test_to_records.py,tests
+pandas.tests.frame.methods.test_to_timestamp,pandas/tests/frame/methods/test_to_timestamp.py,tests
+pandas.tests.frame.methods.test_transpose,pandas/tests/frame/methods/test_transpose.py,tests
+pandas.tests.frame.methods.test_truncate,pandas/tests/frame/methods/test_truncate.py,tests
+pandas.tests.frame.methods.test_tz_convert,pandas/tests/frame/methods/test_tz_convert.py,tests
+pandas.tests.frame.methods.test_tz_localize,pandas/tests/frame/methods/test_tz_localize.py,tests
+pandas.tests.frame.methods.test_update,pandas/tests/frame/methods/test_update.py,tests
+pandas.tests.frame.methods.test_value_counts,pandas/tests/frame/methods/test_value_counts.py,tests
+pandas.tests.frame.methods.test_values,pandas/tests/frame/methods/test_values.py,tests
+pandas.tests.frame.test_alter_axes,pandas/tests/frame/test_alter_axes.py,tests
+pandas.tests.frame.test_api,pandas/tests/frame/test_api.py,tests
+pandas.tests.frame.test_arithmetic,pandas/tests/frame/test_arithmetic.py,tests
+pandas.tests.frame.test_arrow_interface,pandas/tests/frame/test_arrow_interface.py,tests
+pandas.tests.frame.test_block_internals,pandas/tests/frame/test_block_internals.py,tests
+pandas.tests.frame.test_constructors,pandas/tests/frame/test_constructors.py,tests
+pandas.tests.frame.test_cumulative,pandas/tests/frame/test_cumulative.py,tests
+pandas.tests.frame.test_iteration,pandas/tests/frame/test_iteration.py,tests
+pandas.tests.frame.test_logical_ops,pandas/tests/frame/test_logical_ops.py,tests
+pandas.tests.frame.test_nonunique_indexes,pandas/tests/frame/test_nonunique_indexes.py,tests
+pandas.tests.frame.test_npfuncs,pandas/tests/frame/test_npfuncs.py,tests
+pandas.tests.frame.test_query_eval,pandas/tests/frame/test_query_eval.py,tests
+pandas.tests.frame.test_reductions,pandas/tests/frame/test_reductions.py,tests
+pandas.tests.frame.test_repr,pandas/tests/frame/test_repr.py,tests
+pandas.tests.frame.test_stack_unstack,pandas/tests/frame/test_stack_unstack.py,tests
+pandas.tests.frame.test_subclass,pandas/tests/frame/test_subclass.py,tests
+pandas.tests.frame.test_ufunc,pandas/tests/frame/test_ufunc.py,tests
+pandas.tests.frame.test_unary,pandas/tests/frame/test_unary.py,tests
+pandas.tests.frame.test_validate,pandas/tests/frame/test_validate.py,tests
+pandas.tests.generic,pandas/tests/generic/__init__.py,tests
+pandas.tests.generic.test_duplicate_labels,pandas/tests/generic/test_duplicate_labels.py,tests
+pandas.tests.generic.test_finalize,pandas/tests/generic/test_finalize.py,tests
+pandas.tests.generic.test_frame,pandas/tests/generic/test_frame.py,tests
+pandas.tests.generic.test_generic,pandas/tests/generic/test_generic.py,tests
+pandas.tests.generic.test_label_or_level_utils,pandas/tests/generic/test_label_or_level_utils.py,tests
+pandas.tests.generic.test_series,pandas/tests/generic/test_series.py,tests
+pandas.tests.generic.test_to_xarray,pandas/tests/generic/test_to_xarray.py,tests
+pandas.tests.groupby,pandas/tests/groupby/__init__.py,tests
+pandas.tests.groupby.aggregate,pandas/tests/groupby/aggregate/__init__.py,tests
+pandas.tests.groupby.aggregate.test_aggregate,pandas/tests/groupby/aggregate/test_aggregate.py,tests
+pandas.tests.groupby.aggregate.test_cython,pandas/tests/groupby/aggregate/test_cython.py,tests
+pandas.tests.groupby.aggregate.test_numba,pandas/tests/groupby/aggregate/test_numba.py,tests
+pandas.tests.groupby.aggregate.test_other,pandas/tests/groupby/aggregate/test_other.py,tests
+pandas.tests.groupby.conftest,pandas/tests/groupby/conftest.py,tests
+pandas.tests.groupby.methods,pandas/tests/groupby/methods/__init__.py,tests
+pandas.tests.groupby.methods.test_describe,pandas/tests/groupby/methods/test_describe.py,tests
+pandas.tests.groupby.methods.test_groupby_shift_diff,pandas/tests/groupby/methods/test_groupby_shift_diff.py,tests
+pandas.tests.groupby.methods.test_is_monotonic,pandas/tests/groupby/methods/test_is_monotonic.py,tests
+pandas.tests.groupby.methods.test_kurt,pandas/tests/groupby/methods/test_kurt.py,tests
+pandas.tests.groupby.methods.test_nlargest_nsmallest,pandas/tests/groupby/methods/test_nlargest_nsmallest.py,tests
+pandas.tests.groupby.methods.test_nth,pandas/tests/groupby/methods/test_nth.py,tests
+pandas.tests.groupby.methods.test_quantile,pandas/tests/groupby/methods/test_quantile.py,tests
+pandas.tests.groupby.methods.test_rank,pandas/tests/groupby/methods/test_rank.py,tests
+pandas.tests.groupby.methods.test_sample,pandas/tests/groupby/methods/test_sample.py,tests
+pandas.tests.groupby.methods.test_size,pandas/tests/groupby/methods/test_size.py,tests
+pandas.tests.groupby.methods.test_skew,pandas/tests/groupby/methods/test_skew.py,tests
+pandas.tests.groupby.methods.test_value_counts,pandas/tests/groupby/methods/test_value_counts.py,tests
+pandas.tests.groupby.test_all_methods,pandas/tests/groupby/test_all_methods.py,tests
+pandas.tests.groupby.test_api,pandas/tests/groupby/test_api.py,tests
+pandas.tests.groupby.test_apply,pandas/tests/groupby/test_apply.py,tests
+pandas.tests.groupby.test_bin_groupby,pandas/tests/groupby/test_bin_groupby.py,tests
+pandas.tests.groupby.test_categorical,pandas/tests/groupby/test_categorical.py,tests
+pandas.tests.groupby.test_counting,pandas/tests/groupby/test_counting.py,tests
+pandas.tests.groupby.test_cumulative,pandas/tests/groupby/test_cumulative.py,tests
+pandas.tests.groupby.test_filters,pandas/tests/groupby/test_filters.py,tests
+pandas.tests.groupby.test_groupby,pandas/tests/groupby/test_groupby.py,tests
+pandas.tests.groupby.test_groupby_dropna,pandas/tests/groupby/test_groupby_dropna.py,tests
+pandas.tests.groupby.test_groupby_subclass,pandas/tests/groupby/test_groupby_subclass.py,tests
+pandas.tests.groupby.test_grouping,pandas/tests/groupby/test_grouping.py,tests
+pandas.tests.groupby.test_index_as_string,pandas/tests/groupby/test_index_as_string.py,tests
+pandas.tests.groupby.test_indexing,pandas/tests/groupby/test_indexing.py,tests
+pandas.tests.groupby.test_libgroupby,pandas/tests/groupby/test_libgroupby.py,tests
+pandas.tests.groupby.test_missing,pandas/tests/groupby/test_missing.py,tests
+pandas.tests.groupby.test_numba,pandas/tests/groupby/test_numba.py,tests
+pandas.tests.groupby.test_numeric_only,pandas/tests/groupby/test_numeric_only.py,tests
+pandas.tests.groupby.test_pipe,pandas/tests/groupby/test_pipe.py,tests
+pandas.tests.groupby.test_raises,pandas/tests/groupby/test_raises.py,tests
+pandas.tests.groupby.test_reductions,pandas/tests/groupby/test_reductions.py,tests
+pandas.tests.groupby.test_sparse,pandas/tests/groupby/test_sparse.py,tests
+pandas.tests.groupby.test_timegrouper,pandas/tests/groupby/test_timegrouper.py,tests
+pandas.tests.groupby.transform,pandas/tests/groupby/transform/__init__.py,tests
+pandas.tests.groupby.transform.test_numba,pandas/tests/groupby/transform/test_numba.py,tests
+pandas.tests.groupby.transform.test_transform,pandas/tests/groupby/transform/test_transform.py,tests
+pandas.tests.indexes,pandas/tests/indexes/__init__.py,tests
+pandas.tests.indexes.base_class,pandas/tests/indexes/base_class/__init__.py,tests
+pandas.tests.indexes.base_class.test_constructors,pandas/tests/indexes/base_class/test_constructors.py,tests
+pandas.tests.indexes.base_class.test_formats,pandas/tests/indexes/base_class/test_formats.py,tests
+pandas.tests.indexes.base_class.test_indexing,pandas/tests/indexes/base_class/test_indexing.py,tests
+pandas.tests.indexes.base_class.test_pickle,pandas/tests/indexes/base_class/test_pickle.py,tests
+pandas.tests.indexes.base_class.test_reshape,pandas/tests/indexes/base_class/test_reshape.py,tests
+pandas.tests.indexes.base_class.test_setops,pandas/tests/indexes/base_class/test_setops.py,tests
+pandas.tests.indexes.base_class.test_where,pandas/tests/indexes/base_class/test_where.py,tests
+pandas.tests.indexes.categorical,pandas/tests/indexes/categorical/__init__.py,tests
+pandas.tests.indexes.categorical.test_append,pandas/tests/indexes/categorical/test_append.py,tests
+pandas.tests.indexes.categorical.test_astype,pandas/tests/indexes/categorical/test_astype.py,tests
+pandas.tests.indexes.categorical.test_category,pandas/tests/indexes/categorical/test_category.py,tests
+pandas.tests.indexes.categorical.test_constructors,pandas/tests/indexes/categorical/test_constructors.py,tests
+pandas.tests.indexes.categorical.test_equals,pandas/tests/indexes/categorical/test_equals.py,tests
+pandas.tests.indexes.categorical.test_fillna,pandas/tests/indexes/categorical/test_fillna.py,tests
+pandas.tests.indexes.categorical.test_formats,pandas/tests/indexes/categorical/test_formats.py,tests
+pandas.tests.indexes.categorical.test_indexing,pandas/tests/indexes/categorical/test_indexing.py,tests
+pandas.tests.indexes.categorical.test_map,pandas/tests/indexes/categorical/test_map.py,tests
+pandas.tests.indexes.categorical.test_reindex,pandas/tests/indexes/categorical/test_reindex.py,tests
+pandas.tests.indexes.categorical.test_setops,pandas/tests/indexes/categorical/test_setops.py,tests
+pandas.tests.indexes.conftest,pandas/tests/indexes/conftest.py,tests
+pandas.tests.indexes.datetimelike_,pandas/tests/indexes/datetimelike_/__init__.py,tests
+pandas.tests.indexes.datetimelike_.test_drop_duplicates,pandas/tests/indexes/datetimelike_/test_drop_duplicates.py,tests
+pandas.tests.indexes.datetimelike_.test_equals,pandas/tests/indexes/datetimelike_/test_equals.py,tests
+pandas.tests.indexes.datetimelike_.test_indexing,pandas/tests/indexes/datetimelike_/test_indexing.py,tests
+pandas.tests.indexes.datetimelike_.test_is_monotonic,pandas/tests/indexes/datetimelike_/test_is_monotonic.py,tests
+pandas.tests.indexes.datetimelike_.test_nat,pandas/tests/indexes/datetimelike_/test_nat.py,tests
+pandas.tests.indexes.datetimelike_.test_sort_values,pandas/tests/indexes/datetimelike_/test_sort_values.py,tests
+pandas.tests.indexes.datetimelike_.test_value_counts,pandas/tests/indexes/datetimelike_/test_value_counts.py,tests
+pandas.tests.indexes.datetimes,pandas/tests/indexes/datetimes/__init__.py,tests
+pandas.tests.indexes.datetimes.methods,pandas/tests/indexes/datetimes/methods/__init__.py,tests
+pandas.tests.indexes.datetimes.methods.test_asof,pandas/tests/indexes/datetimes/methods/test_asof.py,tests
+pandas.tests.indexes.datetimes.methods.test_astype,pandas/tests/indexes/datetimes/methods/test_astype.py,tests
+pandas.tests.indexes.datetimes.methods.test_delete,pandas/tests/indexes/datetimes/methods/test_delete.py,tests
+pandas.tests.indexes.datetimes.methods.test_factorize,pandas/tests/indexes/datetimes/methods/test_factorize.py,tests
+pandas.tests.indexes.datetimes.methods.test_fillna,pandas/tests/indexes/datetimes/methods/test_fillna.py,tests
+pandas.tests.indexes.datetimes.methods.test_insert,pandas/tests/indexes/datetimes/methods/test_insert.py,tests
+pandas.tests.indexes.datetimes.methods.test_isocalendar,pandas/tests/indexes/datetimes/methods/test_isocalendar.py,tests
+pandas.tests.indexes.datetimes.methods.test_map,pandas/tests/indexes/datetimes/methods/test_map.py,tests
+pandas.tests.indexes.datetimes.methods.test_normalize,pandas/tests/indexes/datetimes/methods/test_normalize.py,tests
+pandas.tests.indexes.datetimes.methods.test_repeat,pandas/tests/indexes/datetimes/methods/test_repeat.py,tests
+pandas.tests.indexes.datetimes.methods.test_resolution,pandas/tests/indexes/datetimes/methods/test_resolution.py,tests
+pandas.tests.indexes.datetimes.methods.test_round,pandas/tests/indexes/datetimes/methods/test_round.py,tests
+pandas.tests.indexes.datetimes.methods.test_shift,pandas/tests/indexes/datetimes/methods/test_shift.py,tests
+pandas.tests.indexes.datetimes.methods.test_snap,pandas/tests/indexes/datetimes/methods/test_snap.py,tests
+pandas.tests.indexes.datetimes.methods.test_to_frame,pandas/tests/indexes/datetimes/methods/test_to_frame.py,tests
+pandas.tests.indexes.datetimes.methods.test_to_julian_date,pandas/tests/indexes/datetimes/methods/test_to_julian_date.py,tests
+pandas.tests.indexes.datetimes.methods.test_to_period,pandas/tests/indexes/datetimes/methods/test_to_period.py,tests
+pandas.tests.indexes.datetimes.methods.test_to_pydatetime,pandas/tests/indexes/datetimes/methods/test_to_pydatetime.py,tests
+pandas.tests.indexes.datetimes.methods.test_to_series,pandas/tests/indexes/datetimes/methods/test_to_series.py,tests
+pandas.tests.indexes.datetimes.methods.test_tz_convert,pandas/tests/indexes/datetimes/methods/test_tz_convert.py,tests
+pandas.tests.indexes.datetimes.methods.test_tz_localize,pandas/tests/indexes/datetimes/methods/test_tz_localize.py,tests
+pandas.tests.indexes.datetimes.methods.test_unique,pandas/tests/indexes/datetimes/methods/test_unique.py,tests
+pandas.tests.indexes.datetimes.test_arithmetic,pandas/tests/indexes/datetimes/test_arithmetic.py,tests
+pandas.tests.indexes.datetimes.test_constructors,pandas/tests/indexes/datetimes/test_constructors.py,tests
+pandas.tests.indexes.datetimes.test_date_range,pandas/tests/indexes/datetimes/test_date_range.py,tests
+pandas.tests.indexes.datetimes.test_datetime,pandas/tests/indexes/datetimes/test_datetime.py,tests
+pandas.tests.indexes.datetimes.test_formats,pandas/tests/indexes/datetimes/test_formats.py,tests
+pandas.tests.indexes.datetimes.test_freq_attr,pandas/tests/indexes/datetimes/test_freq_attr.py,tests
+pandas.tests.indexes.datetimes.test_indexing,pandas/tests/indexes/datetimes/test_indexing.py,tests
+pandas.tests.indexes.datetimes.test_iter,pandas/tests/indexes/datetimes/test_iter.py,tests
+pandas.tests.indexes.datetimes.test_join,pandas/tests/indexes/datetimes/test_join.py,tests
+pandas.tests.indexes.datetimes.test_npfuncs,pandas/tests/indexes/datetimes/test_npfuncs.py,tests
+pandas.tests.indexes.datetimes.test_ops,pandas/tests/indexes/datetimes/test_ops.py,tests
+pandas.tests.indexes.datetimes.test_partial_slicing,pandas/tests/indexes/datetimes/test_partial_slicing.py,tests
+pandas.tests.indexes.datetimes.test_pickle,pandas/tests/indexes/datetimes/test_pickle.py,tests
+pandas.tests.indexes.datetimes.test_reindex,pandas/tests/indexes/datetimes/test_reindex.py,tests
+pandas.tests.indexes.datetimes.test_scalar_compat,pandas/tests/indexes/datetimes/test_scalar_compat.py,tests
+pandas.tests.indexes.datetimes.test_setops,pandas/tests/indexes/datetimes/test_setops.py,tests
+pandas.tests.indexes.datetimes.test_timezones,pandas/tests/indexes/datetimes/test_timezones.py,tests
+pandas.tests.indexes.interval,pandas/tests/indexes/interval/__init__.py,tests
+pandas.tests.indexes.interval.test_astype,pandas/tests/indexes/interval/test_astype.py,tests
+pandas.tests.indexes.interval.test_constructors,pandas/tests/indexes/interval/test_constructors.py,tests
+pandas.tests.indexes.interval.test_equals,pandas/tests/indexes/interval/test_equals.py,tests
+pandas.tests.indexes.interval.test_formats,pandas/tests/indexes/interval/test_formats.py,tests
+pandas.tests.indexes.interval.test_indexing,pandas/tests/indexes/interval/test_indexing.py,tests
+pandas.tests.indexes.interval.test_interval,pandas/tests/indexes/interval/test_interval.py,tests
+pandas.tests.indexes.interval.test_interval_range,pandas/tests/indexes/interval/test_interval_range.py,tests
+pandas.tests.indexes.interval.test_interval_tree,pandas/tests/indexes/interval/test_interval_tree.py,tests
+pandas.tests.indexes.interval.test_join,pandas/tests/indexes/interval/test_join.py,tests
+pandas.tests.indexes.interval.test_pickle,pandas/tests/indexes/interval/test_pickle.py,tests
+pandas.tests.indexes.interval.test_setops,pandas/tests/indexes/interval/test_setops.py,tests
+pandas.tests.indexes.multi,pandas/tests/indexes/multi/__init__.py,tests
+pandas.tests.indexes.multi.conftest,pandas/tests/indexes/multi/conftest.py,tests
+pandas.tests.indexes.multi.test_analytics,pandas/tests/indexes/multi/test_analytics.py,tests
+pandas.tests.indexes.multi.test_astype,pandas/tests/indexes/multi/test_astype.py,tests
+pandas.tests.indexes.multi.test_compat,pandas/tests/indexes/multi/test_compat.py,tests
+pandas.tests.indexes.multi.test_constructors,pandas/tests/indexes/multi/test_constructors.py,tests
+pandas.tests.indexes.multi.test_conversion,pandas/tests/indexes/multi/test_conversion.py,tests
+pandas.tests.indexes.multi.test_copy,pandas/tests/indexes/multi/test_copy.py,tests
+pandas.tests.indexes.multi.test_drop,pandas/tests/indexes/multi/test_drop.py,tests
+pandas.tests.indexes.multi.test_duplicates,pandas/tests/indexes/multi/test_duplicates.py,tests
+pandas.tests.indexes.multi.test_equivalence,pandas/tests/indexes/multi/test_equivalence.py,tests
+pandas.tests.indexes.multi.test_formats,pandas/tests/indexes/multi/test_formats.py,tests
+pandas.tests.indexes.multi.test_get_level_values,pandas/tests/indexes/multi/test_get_level_values.py,tests
+pandas.tests.indexes.multi.test_get_set,pandas/tests/indexes/multi/test_get_set.py,tests
+pandas.tests.indexes.multi.test_indexing,pandas/tests/indexes/multi/test_indexing.py,tests
+pandas.tests.indexes.multi.test_integrity,pandas/tests/indexes/multi/test_integrity.py,tests
+pandas.tests.indexes.multi.test_isin,pandas/tests/indexes/multi/test_isin.py,tests
+pandas.tests.indexes.multi.test_join,pandas/tests/indexes/multi/test_join.py,tests
+pandas.tests.indexes.multi.test_lexsort,pandas/tests/indexes/multi/test_lexsort.py,tests
+pandas.tests.indexes.multi.test_missing,pandas/tests/indexes/multi/test_missing.py,tests
+pandas.tests.indexes.multi.test_monotonic,pandas/tests/indexes/multi/test_monotonic.py,tests
+pandas.tests.indexes.multi.test_names,pandas/tests/indexes/multi/test_names.py,tests
+pandas.tests.indexes.multi.test_partial_indexing,pandas/tests/indexes/multi/test_partial_indexing.py,tests
+pandas.tests.indexes.multi.test_pickle,pandas/tests/indexes/multi/test_pickle.py,tests
+pandas.tests.indexes.multi.test_reindex,pandas/tests/indexes/multi/test_reindex.py,tests
+pandas.tests.indexes.multi.test_reshape,pandas/tests/indexes/multi/test_reshape.py,tests
+pandas.tests.indexes.multi.test_setops,pandas/tests/indexes/multi/test_setops.py,tests
+pandas.tests.indexes.multi.test_sorting,pandas/tests/indexes/multi/test_sorting.py,tests
+pandas.tests.indexes.multi.test_take,pandas/tests/indexes/multi/test_take.py,tests
+pandas.tests.indexes.multi.test_util,pandas/tests/indexes/multi/test_util.py,tests
+pandas.tests.indexes.numeric,pandas/tests/indexes/numeric/__init__.py,tests
+pandas.tests.indexes.numeric.test_astype,pandas/tests/indexes/numeric/test_astype.py,tests
+pandas.tests.indexes.numeric.test_indexing,pandas/tests/indexes/numeric/test_indexing.py,tests
+pandas.tests.indexes.numeric.test_join,pandas/tests/indexes/numeric/test_join.py,tests
+pandas.tests.indexes.numeric.test_numeric,pandas/tests/indexes/numeric/test_numeric.py,tests
+pandas.tests.indexes.numeric.test_setops,pandas/tests/indexes/numeric/test_setops.py,tests
+pandas.tests.indexes.object,pandas/tests/indexes/object/__init__.py,tests
+pandas.tests.indexes.object.test_astype,pandas/tests/indexes/object/test_astype.py,tests
+pandas.tests.indexes.object.test_indexing,pandas/tests/indexes/object/test_indexing.py,tests
+pandas.tests.indexes.period,pandas/tests/indexes/period/__init__.py,tests
+pandas.tests.indexes.period.methods,pandas/tests/indexes/period/methods/__init__.py,tests
+pandas.tests.indexes.period.methods.test_asfreq,pandas/tests/indexes/period/methods/test_asfreq.py,tests
+pandas.tests.indexes.period.methods.test_astype,pandas/tests/indexes/period/methods/test_astype.py,tests
+pandas.tests.indexes.period.methods.test_factorize,pandas/tests/indexes/period/methods/test_factorize.py,tests
+pandas.tests.indexes.period.methods.test_fillna,pandas/tests/indexes/period/methods/test_fillna.py,tests
+pandas.tests.indexes.period.methods.test_insert,pandas/tests/indexes/period/methods/test_insert.py,tests
+pandas.tests.indexes.period.methods.test_is_full,pandas/tests/indexes/period/methods/test_is_full.py,tests
+pandas.tests.indexes.period.methods.test_repeat,pandas/tests/indexes/period/methods/test_repeat.py,tests
+pandas.tests.indexes.period.methods.test_shift,pandas/tests/indexes/period/methods/test_shift.py,tests
+pandas.tests.indexes.period.methods.test_to_timestamp,pandas/tests/indexes/period/methods/test_to_timestamp.py,tests
+pandas.tests.indexes.period.test_constructors,pandas/tests/indexes/period/test_constructors.py,tests
+pandas.tests.indexes.period.test_formats,pandas/tests/indexes/period/test_formats.py,tests
+pandas.tests.indexes.period.test_freq_attr,pandas/tests/indexes/period/test_freq_attr.py,tests
+pandas.tests.indexes.period.test_indexing,pandas/tests/indexes/period/test_indexing.py,tests
+pandas.tests.indexes.period.test_join,pandas/tests/indexes/period/test_join.py,tests
+pandas.tests.indexes.period.test_monotonic,pandas/tests/indexes/period/test_monotonic.py,tests
+pandas.tests.indexes.period.test_partial_slicing,pandas/tests/indexes/period/test_partial_slicing.py,tests
+pandas.tests.indexes.period.test_period,pandas/tests/indexes/period/test_period.py,tests
+pandas.tests.indexes.period.test_period_range,pandas/tests/indexes/period/test_period_range.py,tests
+pandas.tests.indexes.period.test_pickle,pandas/tests/indexes/period/test_pickle.py,tests
+pandas.tests.indexes.period.test_resolution,pandas/tests/indexes/period/test_resolution.py,tests
+pandas.tests.indexes.period.test_scalar_compat,pandas/tests/indexes/period/test_scalar_compat.py,tests
+pandas.tests.indexes.period.test_searchsorted,pandas/tests/indexes/period/test_searchsorted.py,tests
+pandas.tests.indexes.period.test_setops,pandas/tests/indexes/period/test_setops.py,tests
+pandas.tests.indexes.period.test_tools,pandas/tests/indexes/period/test_tools.py,tests
+pandas.tests.indexes.ranges,pandas/tests/indexes/ranges/__init__.py,tests
+pandas.tests.indexes.ranges.test_constructors,pandas/tests/indexes/ranges/test_constructors.py,tests
+pandas.tests.indexes.ranges.test_indexing,pandas/tests/indexes/ranges/test_indexing.py,tests
+pandas.tests.indexes.ranges.test_join,pandas/tests/indexes/ranges/test_join.py,tests
+pandas.tests.indexes.ranges.test_range,pandas/tests/indexes/ranges/test_range.py,tests
+pandas.tests.indexes.ranges.test_setops,pandas/tests/indexes/ranges/test_setops.py,tests
+pandas.tests.indexes.string,pandas/tests/indexes/string/__init__.py,tests
+pandas.tests.indexes.string.test_astype,pandas/tests/indexes/string/test_astype.py,tests
+pandas.tests.indexes.string.test_indexing,pandas/tests/indexes/string/test_indexing.py,tests
+pandas.tests.indexes.test_any_index,pandas/tests/indexes/test_any_index.py,tests
+pandas.tests.indexes.test_base,pandas/tests/indexes/test_base.py,tests
+pandas.tests.indexes.test_common,pandas/tests/indexes/test_common.py,tests
+pandas.tests.indexes.test_datetimelike,pandas/tests/indexes/test_datetimelike.py,tests
+pandas.tests.indexes.test_engines,pandas/tests/indexes/test_engines.py,tests
+pandas.tests.indexes.test_frozen,pandas/tests/indexes/test_frozen.py,tests
+pandas.tests.indexes.test_index_new,pandas/tests/indexes/test_index_new.py,tests
+pandas.tests.indexes.test_indexing,pandas/tests/indexes/test_indexing.py,tests
+pandas.tests.indexes.test_numpy_compat,pandas/tests/indexes/test_numpy_compat.py,tests
+pandas.tests.indexes.test_old_base,pandas/tests/indexes/test_old_base.py,tests
+pandas.tests.indexes.test_setops,pandas/tests/indexes/test_setops.py,tests
+pandas.tests.indexes.test_subclass,pandas/tests/indexes/test_subclass.py,tests
+pandas.tests.indexes.timedeltas,pandas/tests/indexes/timedeltas/__init__.py,tests
+pandas.tests.indexes.timedeltas.methods,pandas/tests/indexes/timedeltas/methods/__init__.py,tests
+pandas.tests.indexes.timedeltas.methods.test_astype,pandas/tests/indexes/timedeltas/methods/test_astype.py,tests
+pandas.tests.indexes.timedeltas.methods.test_factorize,pandas/tests/indexes/timedeltas/methods/test_factorize.py,tests
+pandas.tests.indexes.timedeltas.methods.test_fillna,pandas/tests/indexes/timedeltas/methods/test_fillna.py,tests
+pandas.tests.indexes.timedeltas.methods.test_insert,pandas/tests/indexes/timedeltas/methods/test_insert.py,tests
+pandas.tests.indexes.timedeltas.methods.test_repeat,pandas/tests/indexes/timedeltas/methods/test_repeat.py,tests
+pandas.tests.indexes.timedeltas.methods.test_resolution,pandas/tests/indexes/timedeltas/methods/test_resolution.py,tests
+pandas.tests.indexes.timedeltas.methods.test_shift,pandas/tests/indexes/timedeltas/methods/test_shift.py,tests
+pandas.tests.indexes.timedeltas.test_arithmetic,pandas/tests/indexes/timedeltas/test_arithmetic.py,tests
+pandas.tests.indexes.timedeltas.test_constructors,pandas/tests/indexes/timedeltas/test_constructors.py,tests
+pandas.tests.indexes.timedeltas.test_delete,pandas/tests/indexes/timedeltas/test_delete.py,tests
+pandas.tests.indexes.timedeltas.test_formats,pandas/tests/indexes/timedeltas/test_formats.py,tests
+pandas.tests.indexes.timedeltas.test_freq_attr,pandas/tests/indexes/timedeltas/test_freq_attr.py,tests
+pandas.tests.indexes.timedeltas.test_indexing,pandas/tests/indexes/timedeltas/test_indexing.py,tests
+pandas.tests.indexes.timedeltas.test_join,pandas/tests/indexes/timedeltas/test_join.py,tests
+pandas.tests.indexes.timedeltas.test_ops,pandas/tests/indexes/timedeltas/test_ops.py,tests
+pandas.tests.indexes.timedeltas.test_pickle,pandas/tests/indexes/timedeltas/test_pickle.py,tests
+pandas.tests.indexes.timedeltas.test_scalar_compat,pandas/tests/indexes/timedeltas/test_scalar_compat.py,tests
+pandas.tests.indexes.timedeltas.test_searchsorted,pandas/tests/indexes/timedeltas/test_searchsorted.py,tests
+pandas.tests.indexes.timedeltas.test_setops,pandas/tests/indexes/timedeltas/test_setops.py,tests
+pandas.tests.indexes.timedeltas.test_timedelta,pandas/tests/indexes/timedeltas/test_timedelta.py,tests
+pandas.tests.indexes.timedeltas.test_timedelta_range,pandas/tests/indexes/timedeltas/test_timedelta_range.py,tests
+pandas.tests.indexing,pandas/tests/indexing/__init__.py,tests
+pandas.tests.indexing.common,pandas/tests/indexing/common.py,tests
+pandas.tests.indexing.interval,pandas/tests/indexing/interval/__init__.py,tests
+pandas.tests.indexing.interval.test_interval,pandas/tests/indexing/interval/test_interval.py,tests
+pandas.tests.indexing.interval.test_interval_new,pandas/tests/indexing/interval/test_interval_new.py,tests
+pandas.tests.indexing.multiindex,pandas/tests/indexing/multiindex/__init__.py,tests
+pandas.tests.indexing.multiindex.test_chaining_and_caching,pandas/tests/indexing/multiindex/test_chaining_and_caching.py,tests
+pandas.tests.indexing.multiindex.test_datetime,pandas/tests/indexing/multiindex/test_datetime.py,tests
+pandas.tests.indexing.multiindex.test_getitem,pandas/tests/indexing/multiindex/test_getitem.py,tests
+pandas.tests.indexing.multiindex.test_iloc,pandas/tests/indexing/multiindex/test_iloc.py,tests
+pandas.tests.indexing.multiindex.test_indexing_slow,pandas/tests/indexing/multiindex/test_indexing_slow.py,tests
+pandas.tests.indexing.multiindex.test_loc,pandas/tests/indexing/multiindex/test_loc.py,tests
+pandas.tests.indexing.multiindex.test_multiindex,pandas/tests/indexing/multiindex/test_multiindex.py,tests
+pandas.tests.indexing.multiindex.test_partial,pandas/tests/indexing/multiindex/test_partial.py,tests
+pandas.tests.indexing.multiindex.test_setitem,pandas/tests/indexing/multiindex/test_setitem.py,tests
+pandas.tests.indexing.multiindex.test_slice,pandas/tests/indexing/multiindex/test_slice.py,tests
+pandas.tests.indexing.multiindex.test_sorted,pandas/tests/indexing/multiindex/test_sorted.py,tests
+pandas.tests.indexing.test_at,pandas/tests/indexing/test_at.py,tests
+pandas.tests.indexing.test_categorical,pandas/tests/indexing/test_categorical.py,tests
+pandas.tests.indexing.test_chaining_and_caching,pandas/tests/indexing/test_chaining_and_caching.py,tests
+pandas.tests.indexing.test_check_indexer,pandas/tests/indexing/test_check_indexer.py,tests
+pandas.tests.indexing.test_coercion,pandas/tests/indexing/test_coercion.py,tests
+pandas.tests.indexing.test_datetime,pandas/tests/indexing/test_datetime.py,tests
+pandas.tests.indexing.test_floats,pandas/tests/indexing/test_floats.py,tests
+pandas.tests.indexing.test_iat,pandas/tests/indexing/test_iat.py,tests
+pandas.tests.indexing.test_iloc,pandas/tests/indexing/test_iloc.py,tests
+pandas.tests.indexing.test_indexers,pandas/tests/indexing/test_indexers.py,tests
+pandas.tests.indexing.test_indexing,pandas/tests/indexing/test_indexing.py,tests
+pandas.tests.indexing.test_loc,pandas/tests/indexing/test_loc.py,tests
+pandas.tests.indexing.test_na_indexing,pandas/tests/indexing/test_na_indexing.py,tests
+pandas.tests.indexing.test_partial,pandas/tests/indexing/test_partial.py,tests
+pandas.tests.indexing.test_scalar,pandas/tests/indexing/test_scalar.py,tests
+pandas.tests.interchange,pandas/tests/interchange/__init__.py,tests
+pandas.tests.interchange.test_impl,pandas/tests/interchange/test_impl.py,tests
+pandas.tests.interchange.test_spec_conformance,pandas/tests/interchange/test_spec_conformance.py,tests
+pandas.tests.interchange.test_utils,pandas/tests/interchange/test_utils.py,tests
+pandas.tests.internals,pandas/tests/internals/__init__.py,tests
+pandas.tests.internals.test_api,pandas/tests/internals/test_api.py,tests
+pandas.tests.internals.test_internals,pandas/tests/internals/test_internals.py,tests
+pandas.tests.io,pandas/tests/io/__init__.py,tests
+pandas.tests.io.conftest,pandas/tests/io/conftest.py,tests
+pandas.tests.io.excel,pandas/tests/io/excel/__init__.py,tests
+pandas.tests.io.excel.test_odf,pandas/tests/io/excel/test_odf.py,tests
+pandas.tests.io.excel.test_odswriter,pandas/tests/io/excel/test_odswriter.py,tests
+pandas.tests.io.excel.test_openpyxl,pandas/tests/io/excel/test_openpyxl.py,tests
+pandas.tests.io.excel.test_readers,pandas/tests/io/excel/test_readers.py,tests
+pandas.tests.io.excel.test_style,pandas/tests/io/excel/test_style.py,tests
+pandas.tests.io.excel.test_writers,pandas/tests/io/excel/test_writers.py,tests
+pandas.tests.io.excel.test_xlrd,pandas/tests/io/excel/test_xlrd.py,tests
+pandas.tests.io.excel.test_xlsxwriter,pandas/tests/io/excel/test_xlsxwriter.py,tests
+pandas.tests.io.formats,pandas/tests/io/formats/__init__.py,tests
+pandas.tests.io.formats.style,pandas/tests/io/formats/style/__init__.py,tests
+pandas.tests.io.formats.style.test_bar,pandas/tests/io/formats/style/test_bar.py,tests
+pandas.tests.io.formats.style.test_exceptions,pandas/tests/io/formats/style/test_exceptions.py,tests
+pandas.tests.io.formats.style.test_format,pandas/tests/io/formats/style/test_format.py,tests
+pandas.tests.io.formats.style.test_highlight,pandas/tests/io/formats/style/test_highlight.py,tests
+pandas.tests.io.formats.style.test_html,pandas/tests/io/formats/style/test_html.py,tests
+pandas.tests.io.formats.style.test_matplotlib,pandas/tests/io/formats/style/test_matplotlib.py,tests
+pandas.tests.io.formats.style.test_non_unique,pandas/tests/io/formats/style/test_non_unique.py,tests
+pandas.tests.io.formats.style.test_style,pandas/tests/io/formats/style/test_style.py,tests
+pandas.tests.io.formats.style.test_to_latex,pandas/tests/io/formats/style/test_to_latex.py,tests
+pandas.tests.io.formats.style.test_to_string,pandas/tests/io/formats/style/test_to_string.py,tests
+pandas.tests.io.formats.style.test_to_typst,pandas/tests/io/formats/style/test_to_typst.py,tests
+pandas.tests.io.formats.style.test_tooltip,pandas/tests/io/formats/style/test_tooltip.py,tests
+pandas.tests.io.formats.test_console,pandas/tests/io/formats/test_console.py,tests
+pandas.tests.io.formats.test_css,pandas/tests/io/formats/test_css.py,tests
+pandas.tests.io.formats.test_eng_formatting,pandas/tests/io/formats/test_eng_formatting.py,tests
+pandas.tests.io.formats.test_format,pandas/tests/io/formats/test_format.py,tests
+pandas.tests.io.formats.test_ipython_compat,pandas/tests/io/formats/test_ipython_compat.py,tests
+pandas.tests.io.formats.test_printing,pandas/tests/io/formats/test_printing.py,tests
+pandas.tests.io.formats.test_to_csv,pandas/tests/io/formats/test_to_csv.py,tests
+pandas.tests.io.formats.test_to_excel,pandas/tests/io/formats/test_to_excel.py,tests
+pandas.tests.io.formats.test_to_html,pandas/tests/io/formats/test_to_html.py,tests
+pandas.tests.io.formats.test_to_latex,pandas/tests/io/formats/test_to_latex.py,tests
+pandas.tests.io.formats.test_to_markdown,pandas/tests/io/formats/test_to_markdown.py,tests
+pandas.tests.io.formats.test_to_string,pandas/tests/io/formats/test_to_string.py,tests
+pandas.tests.io.generate_legacy_storage_files,pandas/tests/io/generate_legacy_storage_files.py,tests
+pandas.tests.io.json,pandas/tests/io/json/__init__.py,tests
+pandas.tests.io.json.conftest,pandas/tests/io/json/conftest.py,tests
+pandas.tests.io.json.test_compression,pandas/tests/io/json/test_compression.py,tests
+pandas.tests.io.json.test_deprecated_kwargs,pandas/tests/io/json/test_deprecated_kwargs.py,tests
+pandas.tests.io.json.test_json_table_schema,pandas/tests/io/json/test_json_table_schema.py,tests
+pandas.tests.io.json.test_json_table_schema_ext_dtype,pandas/tests/io/json/test_json_table_schema_ext_dtype.py,tests
+pandas.tests.io.json.test_normalize,pandas/tests/io/json/test_normalize.py,tests
+pandas.tests.io.json.test_pandas,pandas/tests/io/json/test_pandas.py,tests
+pandas.tests.io.json.test_readlines,pandas/tests/io/json/test_readlines.py,tests
+pandas.tests.io.json.test_ujson,pandas/tests/io/json/test_ujson.py,tests
+pandas.tests.io.parser,pandas/tests/io/parser/__init__.py,tests
+pandas.tests.io.parser.common,pandas/tests/io/parser/common/__init__.py,tests
+pandas.tests.io.parser.common.test_chunksize,pandas/tests/io/parser/common/test_chunksize.py,tests
+pandas.tests.io.parser.common.test_common_basic,pandas/tests/io/parser/common/test_common_basic.py,tests
+pandas.tests.io.parser.common.test_data_list,pandas/tests/io/parser/common/test_data_list.py,tests
+pandas.tests.io.parser.common.test_decimal,pandas/tests/io/parser/common/test_decimal.py,tests
+pandas.tests.io.parser.common.test_file_buffer_url,pandas/tests/io/parser/common/test_file_buffer_url.py,tests
+pandas.tests.io.parser.common.test_float,pandas/tests/io/parser/common/test_float.py,tests
+pandas.tests.io.parser.common.test_index,pandas/tests/io/parser/common/test_index.py,tests
+pandas.tests.io.parser.common.test_inf,pandas/tests/io/parser/common/test_inf.py,tests
+pandas.tests.io.parser.common.test_ints,pandas/tests/io/parser/common/test_ints.py,tests
+pandas.tests.io.parser.common.test_iterator,pandas/tests/io/parser/common/test_iterator.py,tests
+pandas.tests.io.parser.common.test_read_errors,pandas/tests/io/parser/common/test_read_errors.py,tests
+pandas.tests.io.parser.conftest,pandas/tests/io/parser/conftest.py,tests
+pandas.tests.io.parser.dtypes,pandas/tests/io/parser/dtypes/__init__.py,tests
+pandas.tests.io.parser.dtypes.test_categorical,pandas/tests/io/parser/dtypes/test_categorical.py,tests
+pandas.tests.io.parser.dtypes.test_dtypes_basic,pandas/tests/io/parser/dtypes/test_dtypes_basic.py,tests
+pandas.tests.io.parser.dtypes.test_empty,pandas/tests/io/parser/dtypes/test_empty.py,tests
+pandas.tests.io.parser.test_c_parser_only,pandas/tests/io/parser/test_c_parser_only.py,tests
+pandas.tests.io.parser.test_comment,pandas/tests/io/parser/test_comment.py,tests
+pandas.tests.io.parser.test_compression,pandas/tests/io/parser/test_compression.py,tests
+pandas.tests.io.parser.test_concatenate_chunks,pandas/tests/io/parser/test_concatenate_chunks.py,tests
+pandas.tests.io.parser.test_converters,pandas/tests/io/parser/test_converters.py,tests
+pandas.tests.io.parser.test_dialect,pandas/tests/io/parser/test_dialect.py,tests
+pandas.tests.io.parser.test_encoding,pandas/tests/io/parser/test_encoding.py,tests
+pandas.tests.io.parser.test_header,pandas/tests/io/parser/test_header.py,tests
+pandas.tests.io.parser.test_index_col,pandas/tests/io/parser/test_index_col.py,tests
+pandas.tests.io.parser.test_mangle_dupes,pandas/tests/io/parser/test_mangle_dupes.py,tests
+pandas.tests.io.parser.test_multi_thread,pandas/tests/io/parser/test_multi_thread.py,tests
+pandas.tests.io.parser.test_na_values,pandas/tests/io/parser/test_na_values.py,tests
+pandas.tests.io.parser.test_network,pandas/tests/io/parser/test_network.py,tests
+pandas.tests.io.parser.test_parallel_read,pandas/tests/io/parser/test_parallel_read.py,tests
+pandas.tests.io.parser.test_parse_dates,pandas/tests/io/parser/test_parse_dates.py,tests
+pandas.tests.io.parser.test_python_parser_only,pandas/tests/io/parser/test_python_parser_only.py,tests
+pandas.tests.io.parser.test_quoting,pandas/tests/io/parser/test_quoting.py,tests
+pandas.tests.io.parser.test_read_fwf,pandas/tests/io/parser/test_read_fwf.py,tests
+pandas.tests.io.parser.test_skiprows,pandas/tests/io/parser/test_skiprows.py,tests
+pandas.tests.io.parser.test_textreader,pandas/tests/io/parser/test_textreader.py,tests
+pandas.tests.io.parser.test_unsupported,pandas/tests/io/parser/test_unsupported.py,tests
+pandas.tests.io.parser.test_upcast,pandas/tests/io/parser/test_upcast.py,tests
+pandas.tests.io.parser.usecols,pandas/tests/io/parser/usecols/__init__.py,tests
+pandas.tests.io.parser.usecols.test_parse_dates,pandas/tests/io/parser/usecols/test_parse_dates.py,tests
+pandas.tests.io.parser.usecols.test_strings,pandas/tests/io/parser/usecols/test_strings.py,tests
+pandas.tests.io.parser.usecols.test_usecols_basic,pandas/tests/io/parser/usecols/test_usecols_basic.py,tests
+pandas.tests.io.pytables,pandas/tests/io/pytables/__init__.py,tests
+pandas.tests.io.pytables.common,pandas/tests/io/pytables/common.py,tests
+pandas.tests.io.pytables.conftest,pandas/tests/io/pytables/conftest.py,tests
+pandas.tests.io.pytables.test_append,pandas/tests/io/pytables/test_append.py,tests
+pandas.tests.io.pytables.test_categorical,pandas/tests/io/pytables/test_categorical.py,tests
+pandas.tests.io.pytables.test_compat,pandas/tests/io/pytables/test_compat.py,tests
+pandas.tests.io.pytables.test_complex,pandas/tests/io/pytables/test_complex.py,tests
+pandas.tests.io.pytables.test_errors,pandas/tests/io/pytables/test_errors.py,tests
+pandas.tests.io.pytables.test_file_handling,pandas/tests/io/pytables/test_file_handling.py,tests
+pandas.tests.io.pytables.test_keys,pandas/tests/io/pytables/test_keys.py,tests
+pandas.tests.io.pytables.test_put,pandas/tests/io/pytables/test_put.py,tests
+pandas.tests.io.pytables.test_pytables_missing,pandas/tests/io/pytables/test_pytables_missing.py,tests
+pandas.tests.io.pytables.test_read,pandas/tests/io/pytables/test_read.py,tests
+pandas.tests.io.pytables.test_retain_attributes,pandas/tests/io/pytables/test_retain_attributes.py,tests
+pandas.tests.io.pytables.test_round_trip,pandas/tests/io/pytables/test_round_trip.py,tests
+pandas.tests.io.pytables.test_select,pandas/tests/io/pytables/test_select.py,tests
+pandas.tests.io.pytables.test_store,pandas/tests/io/pytables/test_store.py,tests
+pandas.tests.io.pytables.test_subclass,pandas/tests/io/pytables/test_subclass.py,tests
+pandas.tests.io.pytables.test_time_series,pandas/tests/io/pytables/test_time_series.py,tests
+pandas.tests.io.pytables.test_timezones,pandas/tests/io/pytables/test_timezones.py,tests
+pandas.tests.io.sas,pandas/tests/io/sas/__init__.py,tests
+pandas.tests.io.sas.test_byteswap,pandas/tests/io/sas/test_byteswap.py,tests
+pandas.tests.io.sas.test_sas,pandas/tests/io/sas/test_sas.py,tests
+pandas.tests.io.sas.test_sas7bdat,pandas/tests/io/sas/test_sas7bdat.py,tests
+pandas.tests.io.sas.test_xport,pandas/tests/io/sas/test_xport.py,tests
+pandas.tests.io.test_clipboard,pandas/tests/io/test_clipboard.py,tests
+pandas.tests.io.test_common,pandas/tests/io/test_common.py,tests
+pandas.tests.io.test_compression,pandas/tests/io/test_compression.py,tests
+pandas.tests.io.test_feather,pandas/tests/io/test_feather.py,tests
+pandas.tests.io.test_fsspec,pandas/tests/io/test_fsspec.py,tests
+pandas.tests.io.test_gcs,pandas/tests/io/test_gcs.py,tests
+pandas.tests.io.test_html,pandas/tests/io/test_html.py,tests
+pandas.tests.io.test_http_headers,pandas/tests/io/test_http_headers.py,tests
+pandas.tests.io.test_iceberg,pandas/tests/io/test_iceberg.py,tests
+pandas.tests.io.test_orc,pandas/tests/io/test_orc.py,tests
+pandas.tests.io.test_parquet,pandas/tests/io/test_parquet.py,tests
+pandas.tests.io.test_pickle,pandas/tests/io/test_pickle.py,tests
+pandas.tests.io.test_s3,pandas/tests/io/test_s3.py,tests
+pandas.tests.io.test_spss,pandas/tests/io/test_spss.py,tests
+pandas.tests.io.test_sql,pandas/tests/io/test_sql.py,tests
+pandas.tests.io.test_stata,pandas/tests/io/test_stata.py,tests
+pandas.tests.io.test_util,pandas/tests/io/test_util.py,tests
+pandas.tests.io.xml,pandas/tests/io/xml/__init__.py,tests
+pandas.tests.io.xml.conftest,pandas/tests/io/xml/conftest.py,tests
+pandas.tests.io.xml.test_to_xml,pandas/tests/io/xml/test_to_xml.py,tests
+pandas.tests.io.xml.test_xml,pandas/tests/io/xml/test_xml.py,tests
+pandas.tests.io.xml.test_xml_dtypes,pandas/tests/io/xml/test_xml_dtypes.py,tests
+pandas.tests.libs,pandas/tests/libs/__init__.py,tests
+pandas.tests.libs.test_hashtable,pandas/tests/libs/test_hashtable.py,tests
+pandas.tests.libs.test_join,pandas/tests/libs/test_join.py,tests
+pandas.tests.libs.test_lib,pandas/tests/libs/test_lib.py,tests
+pandas.tests.libs.test_libalgos,pandas/tests/libs/test_libalgos.py,tests
+pandas.tests.plotting,pandas/tests/plotting/__init__.py,tests
+pandas.tests.plotting.common,pandas/tests/plotting/common.py,tests
+pandas.tests.plotting.conftest,pandas/tests/plotting/conftest.py,tests
+pandas.tests.plotting.frame,pandas/tests/plotting/frame/__init__.py,tests
+pandas.tests.plotting.frame.test_frame,pandas/tests/plotting/frame/test_frame.py,tests
+pandas.tests.plotting.frame.test_frame_color,pandas/tests/plotting/frame/test_frame_color.py,tests
+pandas.tests.plotting.frame.test_frame_groupby,pandas/tests/plotting/frame/test_frame_groupby.py,tests
+pandas.tests.plotting.frame.test_frame_legend,pandas/tests/plotting/frame/test_frame_legend.py,tests
+pandas.tests.plotting.frame.test_frame_subplots,pandas/tests/plotting/frame/test_frame_subplots.py,tests
+pandas.tests.plotting.frame.test_hist_box_by,pandas/tests/plotting/frame/test_hist_box_by.py,tests
+pandas.tests.plotting.test_backend,pandas/tests/plotting/test_backend.py,tests
+pandas.tests.plotting.test_boxplot_method,pandas/tests/plotting/test_boxplot_method.py,tests
+pandas.tests.plotting.test_common,pandas/tests/plotting/test_common.py,tests
+pandas.tests.plotting.test_converter,pandas/tests/plotting/test_converter.py,tests
+pandas.tests.plotting.test_datetimelike,pandas/tests/plotting/test_datetimelike.py,tests
+pandas.tests.plotting.test_groupby,pandas/tests/plotting/test_groupby.py,tests
+pandas.tests.plotting.test_hist_method,pandas/tests/plotting/test_hist_method.py,tests
+pandas.tests.plotting.test_misc,pandas/tests/plotting/test_misc.py,tests
+pandas.tests.plotting.test_series,pandas/tests/plotting/test_series.py,tests
+pandas.tests.plotting.test_style,pandas/tests/plotting/test_style.py,tests
+pandas.tests.reductions,pandas/tests/reductions/__init__.py,tests
+pandas.tests.reductions.test_reductions,pandas/tests/reductions/test_reductions.py,tests
+pandas.tests.reductions.test_stat_reductions,pandas/tests/reductions/test_stat_reductions.py,tests
+pandas.tests.resample,pandas/tests/resample/__init__.py,tests
+pandas.tests.resample.conftest,pandas/tests/resample/conftest.py,tests
+pandas.tests.resample.test_base,pandas/tests/resample/test_base.py,tests
+pandas.tests.resample.test_datetime_index,pandas/tests/resample/test_datetime_index.py,tests
+pandas.tests.resample.test_period_index,pandas/tests/resample/test_period_index.py,tests
+pandas.tests.resample.test_resample_api,pandas/tests/resample/test_resample_api.py,tests
+pandas.tests.resample.test_resampler_grouper,pandas/tests/resample/test_resampler_grouper.py,tests
+pandas.tests.resample.test_time_grouper,pandas/tests/resample/test_time_grouper.py,tests
+pandas.tests.resample.test_timedelta,pandas/tests/resample/test_timedelta.py,tests
+pandas.tests.reshape,pandas/tests/reshape/__init__.py,tests
+pandas.tests.reshape.concat,pandas/tests/reshape/concat/__init__.py,tests
+pandas.tests.reshape.concat.test_append,pandas/tests/reshape/concat/test_append.py,tests
+pandas.tests.reshape.concat.test_append_common,pandas/tests/reshape/concat/test_append_common.py,tests
+pandas.tests.reshape.concat.test_categorical,pandas/tests/reshape/concat/test_categorical.py,tests
+pandas.tests.reshape.concat.test_concat,pandas/tests/reshape/concat/test_concat.py,tests
+pandas.tests.reshape.concat.test_dataframe,pandas/tests/reshape/concat/test_dataframe.py,tests
+pandas.tests.reshape.concat.test_datetimes,pandas/tests/reshape/concat/test_datetimes.py,tests
+pandas.tests.reshape.concat.test_empty,pandas/tests/reshape/concat/test_empty.py,tests
+pandas.tests.reshape.concat.test_index,pandas/tests/reshape/concat/test_index.py,tests
+pandas.tests.reshape.concat.test_invalid,pandas/tests/reshape/concat/test_invalid.py,tests
+pandas.tests.reshape.concat.test_series,pandas/tests/reshape/concat/test_series.py,tests
+pandas.tests.reshape.concat.test_sort,pandas/tests/reshape/concat/test_sort.py,tests
+pandas.tests.reshape.merge,pandas/tests/reshape/merge/__init__.py,tests
+pandas.tests.reshape.merge.test_join,pandas/tests/reshape/merge/test_join.py,tests
+pandas.tests.reshape.merge.test_merge,pandas/tests/reshape/merge/test_merge.py,tests
+pandas.tests.reshape.merge.test_merge_antijoin,pandas/tests/reshape/merge/test_merge_antijoin.py,tests
+pandas.tests.reshape.merge.test_merge_asof,pandas/tests/reshape/merge/test_merge_asof.py,tests
+pandas.tests.reshape.merge.test_merge_cross,pandas/tests/reshape/merge/test_merge_cross.py,tests
+pandas.tests.reshape.merge.test_merge_index_as_string,pandas/tests/reshape/merge/test_merge_index_as_string.py,tests
+pandas.tests.reshape.merge.test_merge_ordered,pandas/tests/reshape/merge/test_merge_ordered.py,tests
+pandas.tests.reshape.merge.test_multi,pandas/tests/reshape/merge/test_multi.py,tests
+pandas.tests.reshape.test_crosstab,pandas/tests/reshape/test_crosstab.py,tests
+pandas.tests.reshape.test_cut,pandas/tests/reshape/test_cut.py,tests
+pandas.tests.reshape.test_from_dummies,pandas/tests/reshape/test_from_dummies.py,tests
+pandas.tests.reshape.test_get_dummies,pandas/tests/reshape/test_get_dummies.py,tests
+pandas.tests.reshape.test_melt,pandas/tests/reshape/test_melt.py,tests
+pandas.tests.reshape.test_pivot,pandas/tests/reshape/test_pivot.py,tests
+pandas.tests.reshape.test_pivot_multilevel,pandas/tests/reshape/test_pivot_multilevel.py,tests
+pandas.tests.reshape.test_qcut,pandas/tests/reshape/test_qcut.py,tests
+pandas.tests.reshape.test_union_categoricals,pandas/tests/reshape/test_union_categoricals.py,tests
+pandas.tests.scalar,pandas/tests/scalar/__init__.py,tests
+pandas.tests.scalar.interval,pandas/tests/scalar/interval/__init__.py,tests
+pandas.tests.scalar.interval.test_arithmetic,pandas/tests/scalar/interval/test_arithmetic.py,tests
+pandas.tests.scalar.interval.test_constructors,pandas/tests/scalar/interval/test_constructors.py,tests
+pandas.tests.scalar.interval.test_contains,pandas/tests/scalar/interval/test_contains.py,tests
+pandas.tests.scalar.interval.test_formats,pandas/tests/scalar/interval/test_formats.py,tests
+pandas.tests.scalar.interval.test_interval,pandas/tests/scalar/interval/test_interval.py,tests
+pandas.tests.scalar.interval.test_overlaps,pandas/tests/scalar/interval/test_overlaps.py,tests
+pandas.tests.scalar.period,pandas/tests/scalar/period/__init__.py,tests
+pandas.tests.scalar.period.test_arithmetic,pandas/tests/scalar/period/test_arithmetic.py,tests
+pandas.tests.scalar.period.test_asfreq,pandas/tests/scalar/period/test_asfreq.py,tests
+pandas.tests.scalar.period.test_period,pandas/tests/scalar/period/test_period.py,tests
+pandas.tests.scalar.test_na_scalar,pandas/tests/scalar/test_na_scalar.py,tests
+pandas.tests.scalar.test_nat,pandas/tests/scalar/test_nat.py,tests
+pandas.tests.scalar.timedelta,pandas/tests/scalar/timedelta/__init__.py,tests
+pandas.tests.scalar.timedelta.methods,pandas/tests/scalar/timedelta/methods/__init__.py,tests
+pandas.tests.scalar.timedelta.methods.test_as_unit,pandas/tests/scalar/timedelta/methods/test_as_unit.py,tests
+pandas.tests.scalar.timedelta.methods.test_round,pandas/tests/scalar/timedelta/methods/test_round.py,tests
+pandas.tests.scalar.timedelta.test_arithmetic,pandas/tests/scalar/timedelta/test_arithmetic.py,tests
+pandas.tests.scalar.timedelta.test_constructors,pandas/tests/scalar/timedelta/test_constructors.py,tests
+pandas.tests.scalar.timedelta.test_formats,pandas/tests/scalar/timedelta/test_formats.py,tests
+pandas.tests.scalar.timedelta.test_timedelta,pandas/tests/scalar/timedelta/test_timedelta.py,tests
+pandas.tests.scalar.timestamp,pandas/tests/scalar/timestamp/__init__.py,tests
+pandas.tests.scalar.timestamp.methods,pandas/tests/scalar/timestamp/methods/__init__.py,tests
+pandas.tests.scalar.timestamp.methods.test_as_unit,pandas/tests/scalar/timestamp/methods/test_as_unit.py,tests
+pandas.tests.scalar.timestamp.methods.test_normalize,pandas/tests/scalar/timestamp/methods/test_normalize.py,tests
+pandas.tests.scalar.timestamp.methods.test_replace,pandas/tests/scalar/timestamp/methods/test_replace.py,tests
+pandas.tests.scalar.timestamp.methods.test_round,pandas/tests/scalar/timestamp/methods/test_round.py,tests
+pandas.tests.scalar.timestamp.methods.test_timestamp_method,pandas/tests/scalar/timestamp/methods/test_timestamp_method.py,tests
+pandas.tests.scalar.timestamp.methods.test_to_julian_date,pandas/tests/scalar/timestamp/methods/test_to_julian_date.py,tests
+pandas.tests.scalar.timestamp.methods.test_to_pydatetime,pandas/tests/scalar/timestamp/methods/test_to_pydatetime.py,tests
+pandas.tests.scalar.timestamp.methods.test_tz_convert,pandas/tests/scalar/timestamp/methods/test_tz_convert.py,tests
+pandas.tests.scalar.timestamp.methods.test_tz_localize,pandas/tests/scalar/timestamp/methods/test_tz_localize.py,tests
+pandas.tests.scalar.timestamp.test_arithmetic,pandas/tests/scalar/timestamp/test_arithmetic.py,tests
+pandas.tests.scalar.timestamp.test_comparisons,pandas/tests/scalar/timestamp/test_comparisons.py,tests
+pandas.tests.scalar.timestamp.test_constructors,pandas/tests/scalar/timestamp/test_constructors.py,tests
+pandas.tests.scalar.timestamp.test_formats,pandas/tests/scalar/timestamp/test_formats.py,tests
+pandas.tests.scalar.timestamp.test_timestamp,pandas/tests/scalar/timestamp/test_timestamp.py,tests
+pandas.tests.scalar.timestamp.test_timezones,pandas/tests/scalar/timestamp/test_timezones.py,tests
+pandas.tests.series,pandas/tests/series/__init__.py,tests
+pandas.tests.series.accessors,pandas/tests/series/accessors/__init__.py,tests
+pandas.tests.series.accessors.test_cat_accessor,pandas/tests/series/accessors/test_cat_accessor.py,tests
+pandas.tests.series.accessors.test_dt_accessor,pandas/tests/series/accessors/test_dt_accessor.py,tests
+pandas.tests.series.accessors.test_list_accessor,pandas/tests/series/accessors/test_list_accessor.py,tests
+pandas.tests.series.accessors.test_sparse_accessor,pandas/tests/series/accessors/test_sparse_accessor.py,tests
+pandas.tests.series.accessors.test_str_accessor,pandas/tests/series/accessors/test_str_accessor.py,tests
+pandas.tests.series.accessors.test_struct_accessor,pandas/tests/series/accessors/test_struct_accessor.py,tests
+pandas.tests.series.indexing,pandas/tests/series/indexing/__init__.py,tests
+pandas.tests.series.indexing.test_datetime,pandas/tests/series/indexing/test_datetime.py,tests
+pandas.tests.series.indexing.test_delitem,pandas/tests/series/indexing/test_delitem.py,tests
+pandas.tests.series.indexing.test_get,pandas/tests/series/indexing/test_get.py,tests
+pandas.tests.series.indexing.test_getitem,pandas/tests/series/indexing/test_getitem.py,tests
+pandas.tests.series.indexing.test_indexing,pandas/tests/series/indexing/test_indexing.py,tests
+pandas.tests.series.indexing.test_mask,pandas/tests/series/indexing/test_mask.py,tests
+pandas.tests.series.indexing.test_set_value,pandas/tests/series/indexing/test_set_value.py,tests
+pandas.tests.series.indexing.test_setitem,pandas/tests/series/indexing/test_setitem.py,tests
+pandas.tests.series.indexing.test_take,pandas/tests/series/indexing/test_take.py,tests
+pandas.tests.series.indexing.test_where,pandas/tests/series/indexing/test_where.py,tests
+pandas.tests.series.indexing.test_xs,pandas/tests/series/indexing/test_xs.py,tests
+pandas.tests.series.methods,pandas/tests/series/methods/__init__.py,tests
+pandas.tests.series.methods.test_add_prefix_suffix,pandas/tests/series/methods/test_add_prefix_suffix.py,tests
+pandas.tests.series.methods.test_align,pandas/tests/series/methods/test_align.py,tests
+pandas.tests.series.methods.test_argsort,pandas/tests/series/methods/test_argsort.py,tests
+pandas.tests.series.methods.test_asof,pandas/tests/series/methods/test_asof.py,tests
+pandas.tests.series.methods.test_astype,pandas/tests/series/methods/test_astype.py,tests
+pandas.tests.series.methods.test_autocorr,pandas/tests/series/methods/test_autocorr.py,tests
+pandas.tests.series.methods.test_between,pandas/tests/series/methods/test_between.py,tests
+pandas.tests.series.methods.test_case_when,pandas/tests/series/methods/test_case_when.py,tests
+pandas.tests.series.methods.test_clip,pandas/tests/series/methods/test_clip.py,tests
+pandas.tests.series.methods.test_combine,pandas/tests/series/methods/test_combine.py,tests
+pandas.tests.series.methods.test_combine_first,pandas/tests/series/methods/test_combine_first.py,tests
+pandas.tests.series.methods.test_compare,pandas/tests/series/methods/test_compare.py,tests
+pandas.tests.series.methods.test_convert_dtypes,pandas/tests/series/methods/test_convert_dtypes.py,tests
+pandas.tests.series.methods.test_copy,pandas/tests/series/methods/test_copy.py,tests
+pandas.tests.series.methods.test_count,pandas/tests/series/methods/test_count.py,tests
+pandas.tests.series.methods.test_cov_corr,pandas/tests/series/methods/test_cov_corr.py,tests
+pandas.tests.series.methods.test_describe,pandas/tests/series/methods/test_describe.py,tests
+pandas.tests.series.methods.test_diff,pandas/tests/series/methods/test_diff.py,tests
+pandas.tests.series.methods.test_drop,pandas/tests/series/methods/test_drop.py,tests
+pandas.tests.series.methods.test_drop_duplicates,pandas/tests/series/methods/test_drop_duplicates.py,tests
+pandas.tests.series.methods.test_dropna,pandas/tests/series/methods/test_dropna.py,tests
+pandas.tests.series.methods.test_dtypes,pandas/tests/series/methods/test_dtypes.py,tests
+pandas.tests.series.methods.test_duplicated,pandas/tests/series/methods/test_duplicated.py,tests
+pandas.tests.series.methods.test_equals,pandas/tests/series/methods/test_equals.py,tests
+pandas.tests.series.methods.test_explode,pandas/tests/series/methods/test_explode.py,tests
+pandas.tests.series.methods.test_fillna,pandas/tests/series/methods/test_fillna.py,tests
+pandas.tests.series.methods.test_filter,pandas/tests/series/methods/test_filter.py,tests
+pandas.tests.series.methods.test_get_numeric_data,pandas/tests/series/methods/test_get_numeric_data.py,tests
+pandas.tests.series.methods.test_head_tail,pandas/tests/series/methods/test_head_tail.py,tests
+pandas.tests.series.methods.test_infer_objects,pandas/tests/series/methods/test_infer_objects.py,tests
+pandas.tests.series.methods.test_info,pandas/tests/series/methods/test_info.py,tests
+pandas.tests.series.methods.test_interpolate,pandas/tests/series/methods/test_interpolate.py,tests
+pandas.tests.series.methods.test_is_monotonic,pandas/tests/series/methods/test_is_monotonic.py,tests
+pandas.tests.series.methods.test_is_unique,pandas/tests/series/methods/test_is_unique.py,tests
+pandas.tests.series.methods.test_isin,pandas/tests/series/methods/test_isin.py,tests
+pandas.tests.series.methods.test_isna,pandas/tests/series/methods/test_isna.py,tests
+pandas.tests.series.methods.test_item,pandas/tests/series/methods/test_item.py,tests
+pandas.tests.series.methods.test_map,pandas/tests/series/methods/test_map.py,tests
+pandas.tests.series.methods.test_matmul,pandas/tests/series/methods/test_matmul.py,tests
+pandas.tests.series.methods.test_nlargest,pandas/tests/series/methods/test_nlargest.py,tests
+pandas.tests.series.methods.test_nunique,pandas/tests/series/methods/test_nunique.py,tests
+pandas.tests.series.methods.test_pct_change,pandas/tests/series/methods/test_pct_change.py,tests
+pandas.tests.series.methods.test_pop,pandas/tests/series/methods/test_pop.py,tests
+pandas.tests.series.methods.test_quantile,pandas/tests/series/methods/test_quantile.py,tests
+pandas.tests.series.methods.test_rank,pandas/tests/series/methods/test_rank.py,tests
+pandas.tests.series.methods.test_reindex,pandas/tests/series/methods/test_reindex.py,tests
+pandas.tests.series.methods.test_reindex_like,pandas/tests/series/methods/test_reindex_like.py,tests
+pandas.tests.series.methods.test_rename,pandas/tests/series/methods/test_rename.py,tests
+pandas.tests.series.methods.test_rename_axis,pandas/tests/series/methods/test_rename_axis.py,tests
+pandas.tests.series.methods.test_repeat,pandas/tests/series/methods/test_repeat.py,tests
+pandas.tests.series.methods.test_replace,pandas/tests/series/methods/test_replace.py,tests
+pandas.tests.series.methods.test_reset_index,pandas/tests/series/methods/test_reset_index.py,tests
+pandas.tests.series.methods.test_round,pandas/tests/series/methods/test_round.py,tests
+pandas.tests.series.methods.test_searchsorted,pandas/tests/series/methods/test_searchsorted.py,tests
+pandas.tests.series.methods.test_set_name,pandas/tests/series/methods/test_set_name.py,tests
+pandas.tests.series.methods.test_size,pandas/tests/series/methods/test_size.py,tests
+pandas.tests.series.methods.test_sort_index,pandas/tests/series/methods/test_sort_index.py,tests
+pandas.tests.series.methods.test_sort_values,pandas/tests/series/methods/test_sort_values.py,tests
+pandas.tests.series.methods.test_to_csv,pandas/tests/series/methods/test_to_csv.py,tests
+pandas.tests.series.methods.test_to_dict,pandas/tests/series/methods/test_to_dict.py,tests
+pandas.tests.series.methods.test_to_frame,pandas/tests/series/methods/test_to_frame.py,tests
+pandas.tests.series.methods.test_to_numpy,pandas/tests/series/methods/test_to_numpy.py,tests
+pandas.tests.series.methods.test_tolist,pandas/tests/series/methods/test_tolist.py,tests
+pandas.tests.series.methods.test_truncate,pandas/tests/series/methods/test_truncate.py,tests
+pandas.tests.series.methods.test_tz_localize,pandas/tests/series/methods/test_tz_localize.py,tests
+pandas.tests.series.methods.test_unique,pandas/tests/series/methods/test_unique.py,tests
+pandas.tests.series.methods.test_unstack,pandas/tests/series/methods/test_unstack.py,tests
+pandas.tests.series.methods.test_update,pandas/tests/series/methods/test_update.py,tests
+pandas.tests.series.methods.test_value_counts,pandas/tests/series/methods/test_value_counts.py,tests
+pandas.tests.series.methods.test_values,pandas/tests/series/methods/test_values.py,tests
+pandas.tests.series.test_api,pandas/tests/series/test_api.py,tests
+pandas.tests.series.test_arithmetic,pandas/tests/series/test_arithmetic.py,tests
+pandas.tests.series.test_arrow_interface,pandas/tests/series/test_arrow_interface.py,tests
+pandas.tests.series.test_constructors,pandas/tests/series/test_constructors.py,tests
+pandas.tests.series.test_cumulative,pandas/tests/series/test_cumulative.py,tests
+pandas.tests.series.test_formats,pandas/tests/series/test_formats.py,tests
+pandas.tests.series.test_iteration,pandas/tests/series/test_iteration.py,tests
+pandas.tests.series.test_logical_ops,pandas/tests/series/test_logical_ops.py,tests
+pandas.tests.series.test_missing,pandas/tests/series/test_missing.py,tests
+pandas.tests.series.test_npfuncs,pandas/tests/series/test_npfuncs.py,tests
+pandas.tests.series.test_reductions,pandas/tests/series/test_reductions.py,tests
+pandas.tests.series.test_subclass,pandas/tests/series/test_subclass.py,tests
+pandas.tests.series.test_ufunc,pandas/tests/series/test_ufunc.py,tests
+pandas.tests.series.test_unary,pandas/tests/series/test_unary.py,tests
+pandas.tests.series.test_validate,pandas/tests/series/test_validate.py,tests
+pandas.tests.strings,pandas/tests/strings/__init__.py,tests
+pandas.tests.strings.conftest,pandas/tests/strings/conftest.py,tests
+pandas.tests.strings.test_api,pandas/tests/strings/test_api.py,tests
+pandas.tests.strings.test_case_justify,pandas/tests/strings/test_case_justify.py,tests
+pandas.tests.strings.test_cat,pandas/tests/strings/test_cat.py,tests
+pandas.tests.strings.test_extract,pandas/tests/strings/test_extract.py,tests
+pandas.tests.strings.test_find_replace,pandas/tests/strings/test_find_replace.py,tests
+pandas.tests.strings.test_get_dummies,pandas/tests/strings/test_get_dummies.py,tests
+pandas.tests.strings.test_split_partition,pandas/tests/strings/test_split_partition.py,tests
+pandas.tests.strings.test_string_array,pandas/tests/strings/test_string_array.py,tests
+pandas.tests.strings.test_strings,pandas/tests/strings/test_strings.py,tests
+pandas.tests.test_aggregation,pandas/tests/test_aggregation.py,tests
+pandas.tests.test_algos,pandas/tests/test_algos.py,tests
+pandas.tests.test_col,pandas/tests/test_col.py,tests
+pandas.tests.test_common,pandas/tests/test_common.py,tests
+pandas.tests.test_cpu,pandas/tests/test_cpu.py,tests
+pandas.tests.test_downstream,pandas/tests/test_downstream.py,tests
+pandas.tests.test_errors,pandas/tests/test_errors.py,tests
+pandas.tests.test_expressions,pandas/tests/test_expressions.py,tests
+pandas.tests.test_flags,pandas/tests/test_flags.py,tests
+pandas.tests.test_multilevel,pandas/tests/test_multilevel.py,tests
+pandas.tests.test_nanops,pandas/tests/test_nanops.py,tests
+pandas.tests.test_optional_dependency,pandas/tests/test_optional_dependency.py,tests
+pandas.tests.test_register_accessor,pandas/tests/test_register_accessor.py,tests
+pandas.tests.test_sorting,pandas/tests/test_sorting.py,tests
+pandas.tests.test_take,pandas/tests/test_take.py,tests
+pandas.tests.tools,pandas/tests/tools/__init__.py,tests
+pandas.tests.tools.test_to_datetime,pandas/tests/tools/test_to_datetime.py,tests
+pandas.tests.tools.test_to_numeric,pandas/tests/tools/test_to_numeric.py,tests
+pandas.tests.tools.test_to_time,pandas/tests/tools/test_to_time.py,tests
+pandas.tests.tools.test_to_timedelta,pandas/tests/tools/test_to_timedelta.py,tests
+pandas.tests.tseries,pandas/tests/tseries/__init__.py,tests
+pandas.tests.tseries.frequencies,pandas/tests/tseries/frequencies/__init__.py,tests
+pandas.tests.tseries.frequencies.test_freq_code,pandas/tests/tseries/frequencies/test_freq_code.py,tests
+pandas.tests.tseries.frequencies.test_frequencies,pandas/tests/tseries/frequencies/test_frequencies.py,tests
+pandas.tests.tseries.frequencies.test_inference,pandas/tests/tseries/frequencies/test_inference.py,tests
+pandas.tests.tseries.holiday,pandas/tests/tseries/holiday/__init__.py,tests
+pandas.tests.tseries.holiday.test_calendar,pandas/tests/tseries/holiday/test_calendar.py,tests
+pandas.tests.tseries.holiday.test_federal,pandas/tests/tseries/holiday/test_federal.py,tests
+pandas.tests.tseries.holiday.test_holiday,pandas/tests/tseries/holiday/test_holiday.py,tests
+pandas.tests.tseries.holiday.test_observance,pandas/tests/tseries/holiday/test_observance.py,tests
+pandas.tests.tseries.offsets,pandas/tests/tseries/offsets/__init__.py,tests
+pandas.tests.tseries.offsets.common,pandas/tests/tseries/offsets/common.py,tests
+pandas.tests.tseries.offsets.test_business_day,pandas/tests/tseries/offsets/test_business_day.py,tests
+pandas.tests.tseries.offsets.test_business_halfyear,pandas/tests/tseries/offsets/test_business_halfyear.py,tests
+pandas.tests.tseries.offsets.test_business_hour,pandas/tests/tseries/offsets/test_business_hour.py,tests
+pandas.tests.tseries.offsets.test_business_month,pandas/tests/tseries/offsets/test_business_month.py,tests
+pandas.tests.tseries.offsets.test_business_quarter,pandas/tests/tseries/offsets/test_business_quarter.py,tests
+pandas.tests.tseries.offsets.test_business_year,pandas/tests/tseries/offsets/test_business_year.py,tests
+pandas.tests.tseries.offsets.test_common,pandas/tests/tseries/offsets/test_common.py,tests
+pandas.tests.tseries.offsets.test_custom_business_day,pandas/tests/tseries/offsets/test_custom_business_day.py,tests
+pandas.tests.tseries.offsets.test_custom_business_hour,pandas/tests/tseries/offsets/test_custom_business_hour.py,tests
+pandas.tests.tseries.offsets.test_custom_business_month,pandas/tests/tseries/offsets/test_custom_business_month.py,tests
+pandas.tests.tseries.offsets.test_dst,pandas/tests/tseries/offsets/test_dst.py,tests
+pandas.tests.tseries.offsets.test_easter,pandas/tests/tseries/offsets/test_easter.py,tests
+pandas.tests.tseries.offsets.test_fiscal,pandas/tests/tseries/offsets/test_fiscal.py,tests
+pandas.tests.tseries.offsets.test_halfyear,pandas/tests/tseries/offsets/test_halfyear.py,tests
+pandas.tests.tseries.offsets.test_index,pandas/tests/tseries/offsets/test_index.py,tests
+pandas.tests.tseries.offsets.test_month,pandas/tests/tseries/offsets/test_month.py,tests
+pandas.tests.tseries.offsets.test_offsets,pandas/tests/tseries/offsets/test_offsets.py,tests
+pandas.tests.tseries.offsets.test_offsets_properties,pandas/tests/tseries/offsets/test_offsets_properties.py,tests
+pandas.tests.tseries.offsets.test_quarter,pandas/tests/tseries/offsets/test_quarter.py,tests
+pandas.tests.tseries.offsets.test_ticks,pandas/tests/tseries/offsets/test_ticks.py,tests
+pandas.tests.tseries.offsets.test_week,pandas/tests/tseries/offsets/test_week.py,tests
+pandas.tests.tseries.offsets.test_year,pandas/tests/tseries/offsets/test_year.py,tests
+pandas.tests.tslibs,pandas/tests/tslibs/__init__.py,tests
+pandas.tests.tslibs.test_api,pandas/tests/tslibs/test_api.py,tests
+pandas.tests.tslibs.test_array_to_datetime,pandas/tests/tslibs/test_array_to_datetime.py,tests
+pandas.tests.tslibs.test_ccalendar,pandas/tests/tslibs/test_ccalendar.py,tests
+pandas.tests.tslibs.test_conversion,pandas/tests/tslibs/test_conversion.py,tests
+pandas.tests.tslibs.test_fields,pandas/tests/tslibs/test_fields.py,tests
+pandas.tests.tslibs.test_libfrequencies,pandas/tests/tslibs/test_libfrequencies.py,tests
+pandas.tests.tslibs.test_liboffsets,pandas/tests/tslibs/test_liboffsets.py,tests
+pandas.tests.tslibs.test_np_datetime,pandas/tests/tslibs/test_np_datetime.py,tests
+pandas.tests.tslibs.test_npy_units,pandas/tests/tslibs/test_npy_units.py,tests
+pandas.tests.tslibs.test_parse_iso8601,pandas/tests/tslibs/test_parse_iso8601.py,tests
+pandas.tests.tslibs.test_parsing,pandas/tests/tslibs/test_parsing.py,tests
+pandas.tests.tslibs.test_period,pandas/tests/tslibs/test_period.py,tests
+pandas.tests.tslibs.test_resolution,pandas/tests/tslibs/test_resolution.py,tests
+pandas.tests.tslibs.test_strptime,pandas/tests/tslibs/test_strptime.py,tests
+pandas.tests.tslibs.test_timedeltas,pandas/tests/tslibs/test_timedeltas.py,tests
+pandas.tests.tslibs.test_timezones,pandas/tests/tslibs/test_timezones.py,tests
+pandas.tests.tslibs.test_to_offset,pandas/tests/tslibs/test_to_offset.py,tests
+pandas.tests.tslibs.test_tzconversion,pandas/tests/tslibs/test_tzconversion.py,tests
+pandas.tests.util,pandas/tests/util/__init__.py,tests
+pandas.tests.util.conftest,pandas/tests/util/conftest.py,tests
+pandas.tests.util.test_assert_almost_equal,pandas/tests/util/test_assert_almost_equal.py,tests
+pandas.tests.util.test_assert_attr_equal,pandas/tests/util/test_assert_attr_equal.py,tests
+pandas.tests.util.test_assert_categorical_equal,pandas/tests/util/test_assert_categorical_equal.py,tests
+pandas.tests.util.test_assert_extension_array_equal,pandas/tests/util/test_assert_extension_array_equal.py,tests
+pandas.tests.util.test_assert_frame_equal,pandas/tests/util/test_assert_frame_equal.py,tests
+pandas.tests.util.test_assert_index_equal,pandas/tests/util/test_assert_index_equal.py,tests
+pandas.tests.util.test_assert_interval_array_equal,pandas/tests/util/test_assert_interval_array_equal.py,tests
+pandas.tests.util.test_assert_numpy_array_equal,pandas/tests/util/test_assert_numpy_array_equal.py,tests
+pandas.tests.util.test_assert_produces_warning,pandas/tests/util/test_assert_produces_warning.py,tests
+pandas.tests.util.test_assert_series_equal,pandas/tests/util/test_assert_series_equal.py,tests
+pandas.tests.util.test_deprecate,pandas/tests/util/test_deprecate.py,tests
+pandas.tests.util.test_deprecate_kwarg,pandas/tests/util/test_deprecate_kwarg.py,tests
+pandas.tests.util.test_deprecate_nonkeyword_arguments,pandas/tests/util/test_deprecate_nonkeyword_arguments.py,tests
+pandas.tests.util.test_find_stack_level,pandas/tests/util/test_find_stack_level.py,tests
+pandas.tests.util.test_hashing,pandas/tests/util/test_hashing.py,tests
+pandas.tests.util.test_numba,pandas/tests/util/test_numba.py,tests
+pandas.tests.util.test_rewrite_warning,pandas/tests/util/test_rewrite_warning.py,tests
+pandas.tests.util.test_shares_memory,pandas/tests/util/test_shares_memory.py,tests
+pandas.tests.util.test_show_versions,pandas/tests/util/test_show_versions.py,tests
+pandas.tests.util.test_util,pandas/tests/util/test_util.py,tests
+pandas.tests.util.test_validate_args,pandas/tests/util/test_validate_args.py,tests
+pandas.tests.util.test_validate_args_and_kwargs,pandas/tests/util/test_validate_args_and_kwargs.py,tests
+pandas.tests.util.test_validate_inclusive,pandas/tests/util/test_validate_inclusive.py,tests
+pandas.tests.util.test_validate_kwargs,pandas/tests/util/test_validate_kwargs.py,tests
+pandas.tests.window,pandas/tests/window/__init__.py,tests
+pandas.tests.window.conftest,pandas/tests/window/conftest.py,tests
+pandas.tests.window.moments,pandas/tests/window/moments/__init__.py,tests
+pandas.tests.window.moments.conftest,pandas/tests/window/moments/conftest.py,tests
+pandas.tests.window.moments.test_moments_consistency_ewm,pandas/tests/window/moments/test_moments_consistency_ewm.py,tests
+pandas.tests.window.moments.test_moments_consistency_expanding,pandas/tests/window/moments/test_moments_consistency_expanding.py,tests
+pandas.tests.window.moments.test_moments_consistency_rolling,pandas/tests/window/moments/test_moments_consistency_rolling.py,tests
+pandas.tests.window.test_api,pandas/tests/window/test_api.py,tests
+pandas.tests.window.test_apply,pandas/tests/window/test_apply.py,tests
+pandas.tests.window.test_base_indexer,pandas/tests/window/test_base_indexer.py,tests
+pandas.tests.window.test_cython_aggregations,pandas/tests/window/test_cython_aggregations.py,tests
+pandas.tests.window.test_dtypes,pandas/tests/window/test_dtypes.py,tests
+pandas.tests.window.test_ewm,pandas/tests/window/test_ewm.py,tests
+pandas.tests.window.test_expanding,pandas/tests/window/test_expanding.py,tests
+pandas.tests.window.test_groupby,pandas/tests/window/test_groupby.py,tests
+pandas.tests.window.test_numba,pandas/tests/window/test_numba.py,tests
+pandas.tests.window.test_online,pandas/tests/window/test_online.py,tests
+pandas.tests.window.test_pairwise,pandas/tests/window/test_pairwise.py,tests
+pandas.tests.window.test_rolling,pandas/tests/window/test_rolling.py,tests
+pandas.tests.window.test_rolling_functions,pandas/tests/window/test_rolling_functions.py,tests
+pandas.tests.window.test_rolling_quantile,pandas/tests/window/test_rolling_quantile.py,tests
+pandas.tests.window.test_rolling_skew_kurt,pandas/tests/window/test_rolling_skew_kurt.py,tests
+pandas.tests.window.test_timeseries_window,pandas/tests/window/test_timeseries_window.py,tests
+pandas.tests.window.test_win_type,pandas/tests/window/test_win_type.py,tests
+pandas.tseries,pandas/tseries/__init__.py,selected
+pandas.tseries.api,pandas/tseries/api.py,selected
+pandas.tseries.frequencies,pandas/tseries/frequencies.py,selected
+pandas.tseries.holiday,pandas/tseries/holiday.py,selected
+pandas.tseries.offsets,pandas/tseries/offsets.py,exports
+pandas.util,pandas/util/__init__.py,selected
+pandas.util._decorators,pandas/util/_decorators.py,underscored
+pandas.util._doctools,pandas/util/_doctools.py,underscored
+pandas.util._exceptions,pandas/util/_exceptions.py,underscored
+pandas.util._print_versions,pandas/util/_print_versions.py,underscored
+pandas.util._test_decorators,pandas/util/_test_decorators.py,underscored
+pandas.util._tester,pandas/util/_tester.py,underscored
+pandas.util._validators,pandas/util/_validators.py,underscored
+pandas.util.version,pandas/util/version/__init__.py,selected

@@ -1,0 +1,47 @@
+axis | Use a nonsquare object with disjoint row and column labels. Compare named and positional axes and check the surviving labels.
+skipna | Check mixed and all-missing slices, including extension-backed nulls. Verify the identity or propagation rule.
+copy deep | Mutate each result and source separately. Check shared buffers, nested objects, write permissions and warnings.
+inplace | Check return value, parent and view after a successful operation and after a failure.
+numeric_only | Include booleans, nullable numbers, temporal values and text. Check selected labels, coercion and errors.
+engine backend | Compare values, dtypes, unsupported options, fallback and missing dependency behavior with another implementation.
+engine_kwargs | Check forwarding, conflicts with explicit arguments and unsupported backend settings.
+compression | Round trip a small stream. Inspect format markers, suffix inference, archive members and ownership.
+sort ascending sort_remaining | Compare order with explicit keys, repeated labels, missing values and tie order.
+dtype dtype_backend | Check scalar types, missing sentinels, precision at conversion boundaries and storage after round trip.
+kind | Inspect the selected implementation and verify its documented guarantees on ties and boundary inputs.
+ambiguous nonexistent | Include repeated and skipped local times. Verify UTC instants, missing values and exceptions around the transition.
+normalize | Check the normalization rule on empty data, missing values and a nontrivial scale or timezone.
+keep | Track each occurrence of a duplicate or tie, including the first and last position and missing labels.
+dropna | Count missing keys and values separately. Compare surviving groups, labels and denominators.
+how join | Enumerate selected rows or keys, including duplicates, missing entries and disjoint inputs. Verify order.
+closed inclusive | Place observations on each endpoint, just inside, just outside and in a zero-width interval.
+level | Vary integer and named levels, repeated names and unused levels. Compare the resulting axis.
+limit limit_area limit_direction | Put short and long gaps at both ends and inside a run. Check exact cutoff positions.
+unit | Round trip integer ticks. Test negative fractions, representable limits and inexact conversion.
+errors | Mix valid and invalid inputs. Check which entries survive, which become missing and when an error is raised.
+side | Enumerate the boundary positions on exact ties, outside the data and in an empty input.
+keepdims | Compare shape, axis order, dtype and singleton behavior before and after reduction.
+na_action | Record callback inputs, positions of skipped entries and the output missing representation.
+use_na_sentinel | Decode every code back to its source value and check whether missing values occur in the uniques.
+na_position | Check relative order and stability of missing and tied entries in both sort directions.
+allow_fill | Compare negative positions with the fill sentinel. Include invalid positions and a dtype-changing fill value.
+interpolation | Use adjacent ordered values and an exact fractional position. Test ties, extreme magnitudes and dtype limits.
+regex case | Contrast literal metacharacters with patterns, Unicode case behavior, missing strings and empty matches.
+pairwise | Compare each pair on its own common valid observations. Check duplicate column labels and the resulting index.
+orient | Reconstruct row labels, column labels and values from the chosen representation. Check duplicate keys and missing entries.
+ignore_index | Check resulting labels against the original order and the expected range, including empty partitions.
+validate | Try each side with unique and repeated keys. Check cardinality after type conversion and missing-key matching.
+parse_dates dayfirst yearfirst | Include an ambiguous date, an invalid calendar date and mixed timezone offsets. Compare inferred and explicit formats.
+expand | Check resulting object type, width, padding, field names and index alignment on ragged and empty inputs.
+iterator chunksize | Reassemble consecutive chunks including the final short chunk. Check inference, exhaustion and file ownership.
+header index index_col columns | Compare identifiers and positions with duplicate labels, blank names, a hierarchical axis and missing fields.
+encoding encoding_errors | Round trip non-ASCII text. Check malformed input, replacement policy and buffer type.
+order | Compare positions, strides and memory sharing with a nonsquare noncontiguous input.
+step | Enumerate selected positions, final partial intervals and result labels at the requested stride.
+observed | Include unused categories and missing keys. Check which combinations occur, in what order and with which reduction identity.
+as_index group_keys | Compare key placement, index levels, names and row alignment after grouping.
+min_periods | Count eligible values explicitly and check the threshold on both sides of a gap.
+direction allow_exact_matches | Enumerate sorted candidates within tolerance. Check equal keys, equidistant matches and absent groups.
+raw result_type by_row | Record the callback argument class, labels and shape. Check expansion, broadcasting and empty inputs.
+adjust ignore_na | Reconstruct decay weights across a gap and compare normalized results at each step.
+storage_options | Check which filesystem receives the options and the treatment of unsupported arguments on a local fixture.

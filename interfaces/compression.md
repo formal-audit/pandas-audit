@@ -1,0 +1,19 @@
+# File suffixes and compression
+
+[All topics](../README.md) · [Index](README.md) · [Evidence](compression.csv) · [Audit guide](../guide.md)
+
+Check inference from file names separately from the explicit compression option.
+
+<a id="section-path-inference"></a>
+
+## Path inference
+
+- [ ] <a id="read-csv-path-data-tar"></a>[`pandas.read_csv(path='data.tar')`](https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.read_csv.html#pandas.read_csv) Compare inferred compression with the explicit method, a file handle and incorrectly labelled data. Check archive member selection. [Source](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L531)
+- [ ] <a id="read-csv-path-data-tar-gz"></a>[`pandas.read_csv(path='data.tar.gz')`](https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.read_csv.html#pandas.read_csv) Compare inferred compression with the explicit method, a file handle and incorrectly labelled data. Check archive member selection. [Source](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L531)
+- [ ] <a id="read-csv-path-data-tar-bz2"></a>[`pandas.read_csv(path='data.tar.bz2')`](https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.read_csv.html#pandas.read_csv) Compare inferred compression with the explicit method, a file handle and incorrectly labelled data. Check archive member selection. [Source](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L531)
+- [ ] <a id="read-csv-path-data-tar-xz"></a>[`pandas.read_csv(path='data.tar.xz')`](https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.read_csv.html#pandas.read_csv) Compare inferred compression with the explicit method, a file handle and incorrectly labelled data. Check archive member selection. [Source](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L531)
+- [ ] <a id="read-csv-path-data-gz"></a>[`pandas.read_csv(path='data.gz')`](https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.read_csv.html#pandas.read_csv) Compare inferred compression with the explicit method, a file handle and incorrectly labelled data. Check archive member selection. [Source](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L531)
+- [ ] <a id="read-csv-path-data-bz2"></a>[`pandas.read_csv(path='data.bz2')`](https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.read_csv.html#pandas.read_csv) Compare inferred compression with the explicit method, a file handle and incorrectly labelled data. Check archive member selection. [Source](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L531)
+- [ ] <a id="read-csv-path-data-zip"></a>[`pandas.read_csv(path='data.zip')`](https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.read_csv.html#pandas.read_csv) Compare inferred compression with the explicit method, a file handle and incorrectly labelled data. Check archive member selection. [Source](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L531)
+- [ ] <a id="read-csv-path-data-xz"></a>[`pandas.read_csv(path='data.xz')`](https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.read_csv.html#pandas.read_csv) Compare inferred compression with the explicit method, a file handle and incorrectly labelled data. Check archive member selection. [Source](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L531)
+- [ ] <a id="read-csv-path-data-zst"></a>[`pandas.read_csv(path='data.zst')`](https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.read_csv.html#pandas.read_csv) Compare inferred compression with the explicit method, a file handle and incorrectly labelled data. Check archive member selection. [Source](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/io/common.py#L531)

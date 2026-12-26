@@ -1,0 +1,9 @@
+symbol,engine,provider
+pandas.ExcelFile,calamine,pandas.io.excel._calamine.CalamineReader
+pandas.ExcelFile,odf,pandas.io.excel._odfreader.ODFReader
+pandas.ExcelFile,openpyxl,pandas.io.excel._openpyxl.OpenpyxlReader
+pandas.ExcelFile,pyxlsb,pandas.io.excel._pyxlsb.PyxlsbReader
+pandas.ExcelFile,xlrd,pandas.io.excel._xlrd.XlrdReader
+pandas.ExcelWriter,odf,pandas.io.excel._odswriter.ODSWriter
+pandas.ExcelWriter,openpyxl,pandas.io.excel._openpyxl.OpenpyxlWriter
+pandas.ExcelWriter,xlsxwriter,pandas.io.excel._xlsxwriter.XlsxWriter

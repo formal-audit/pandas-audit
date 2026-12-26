@@ -1,0 +1,488 @@
+symbol,module,kind,scope
+pandas.ArrowDtype,pandas,class,public
+pandas.BooleanDtype,pandas,class,public
+pandas.Categorical,pandas,class,public
+pandas.CategoricalDtype,pandas,class,public
+pandas.CategoricalIndex,pandas,class,public
+pandas.DataFrame,pandas,class,public
+pandas.DateOffset,pandas,class,public
+pandas.DatetimeIndex,pandas,class,public
+pandas.DatetimeTZDtype,pandas,class,public
+pandas.ExcelFile,pandas,class,public
+pandas.ExcelWriter,pandas,class,public
+pandas.Flags,pandas,class,public
+pandas.Float32Dtype,pandas,class,public
+pandas.Float64Dtype,pandas,class,public
+pandas.Grouper,pandas,class,public
+pandas.HDFStore,pandas,class,public
+pandas.Index,pandas,class,public
+pandas.IndexSlice,pandas,data,public
+pandas.Int16Dtype,pandas,class,public
+pandas.Int32Dtype,pandas,class,public
+pandas.Int64Dtype,pandas,class,public
+pandas.Int8Dtype,pandas,class,public
+pandas.Interval,pandas,class,public
+pandas.IntervalDtype,pandas,class,public
+pandas.IntervalIndex,pandas,class,public
+pandas.MultiIndex,pandas,class,public
+pandas.NA,pandas,data,public
+pandas.NaT,pandas,data,public
+pandas.NamedAgg,pandas,class,public
+pandas.NamedFunc,pandas,class,public
+pandas.Period,pandas,class,public
+pandas.PeriodDtype,pandas,class,public
+pandas.PeriodIndex,pandas,class,public
+pandas.RangeIndex,pandas,class,public
+pandas.Series,pandas,class,public
+pandas.SparseDtype,pandas,class,public
+pandas.StringDtype,pandas,class,public
+pandas.Timedelta,pandas,class,public
+pandas.TimedeltaIndex,pandas,class,public
+pandas.Timestamp,pandas,class,public
+pandas.UInt16Dtype,pandas,class,public
+pandas.UInt32Dtype,pandas,class,public
+pandas.UInt64Dtype,pandas,class,public
+pandas.UInt8Dtype,pandas,class,public
+pandas.__git_version__,pandas,data,public
+pandas.__version__,pandas,data,public
+pandas.api,pandas,module,public
+pandas.api.executors,pandas.api,module,public
+pandas.api.executors.BaseExecutionEngine,pandas.api.executors,class,public
+pandas.api.extensions,pandas.api,module,public
+pandas.api.extensions.ExtensionArray,pandas.api.extensions,class,public
+pandas.api.extensions.ExtensionDtype,pandas.api.extensions,class,public
+pandas.api.extensions.ExtensionScalarOpsMixin,pandas.api.extensions,class,public
+pandas.api.extensions.no_default,pandas.api.extensions,data,public
+pandas.api.extensions.register_dataframe_accessor,pandas.api.extensions,function,public
+pandas.api.extensions.register_extension_dtype,pandas.api.extensions,function,public
+pandas.api.extensions.register_index_accessor,pandas.api.extensions,function,public
+pandas.api.extensions.register_series_accessor,pandas.api.extensions,function,public
+pandas.api.extensions.take,pandas.api.extensions,function,public
+pandas.api.indexers,pandas.api,module,public
+pandas.api.indexers.BaseIndexer,pandas.api.indexers,class,public
+pandas.api.indexers.FixedForwardWindowIndexer,pandas.api.indexers,class,public
+pandas.api.indexers.VariableOffsetWindowIndexer,pandas.api.indexers,class,public
+pandas.api.indexers.check_array_indexer,pandas.api.indexers,function,public
+pandas.api.interchange,pandas.api,module,public
+pandas.api.interchange.DataFrame,pandas.api.interchange,class,public
+pandas.api.interchange.from_dataframe,pandas.api.interchange,function,public
+pandas.api.internals,pandas.api,module,public
+pandas.api.types,pandas.api,module,public
+pandas.api.types.CategoricalDtype,pandas.api.types,class,public
+pandas.api.types.DatetimeTZDtype,pandas.api.types,class,public
+pandas.api.types.IntervalDtype,pandas.api.types,class,public
+pandas.api.types.PeriodDtype,pandas.api.types,class,public
+pandas.api.types.infer_dtype,pandas.api.types,function,public
+pandas.api.types.union_categoricals,pandas.api.types,function,public
+pandas.api.typing,pandas.api,module,public
+pandas.api.typing.DataFrameGroupBy,pandas.api.typing,class,public
+pandas.api.typing.DatetimeIndexResamplerGroupBy,pandas.api.typing,class,public
+pandas.api.typing.Expanding,pandas.api.typing,class,public
+pandas.api.typing.ExpandingGroupBy,pandas.api.typing,class,public
+pandas.api.typing.ExponentialMovingWindow,pandas.api.typing,class,public
+pandas.api.typing.ExponentialMovingWindowGroupBy,pandas.api.typing,class,public
+pandas.api.typing.Expression,pandas.api.typing,class,public
+pandas.api.typing.FrozenList,pandas.api.typing,class,public
+pandas.api.typing.JsonReader,pandas.api.typing,class,public
+pandas.api.typing.NAType,pandas.api.typing,class,public
+pandas.api.typing.NaTType,pandas.api.typing,class,public
+pandas.api.typing.NoDefault,pandas.api.typing,data,public
+pandas.api.typing.PeriodIndexResamplerGroupBy,pandas.api.typing,class,public
+pandas.api.typing.Resampler,pandas.api.typing,class,public
+pandas.api.typing.Rolling,pandas.api.typing,class,public
+pandas.api.typing.RollingGroupBy,pandas.api.typing,class,public
+pandas.api.typing.SASReader,pandas.api.typing,class,public
+pandas.api.typing.SeriesGroupBy,pandas.api.typing,class,public
+pandas.api.typing.StataReader,pandas.api.typing,class,public
+pandas.api.typing.TimeGrouper,pandas.api.typing,class,public
+pandas.api.typing.TimedeltaIndexResamplerGroupBy,pandas.api.typing,class,public
+pandas.api.typing.Window,pandas.api.typing,class,public
+pandas.api.typing.aliases.AggFuncType,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.AlignJoin,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.AnyAll,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.AnyArrayLike,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.ArrayLike,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.AstypeArg,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.Axes,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.Axis,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.CSVEngine,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.ColspaceArgType,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.CompressionOptions,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.CorrelationMethod,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.DropKeep,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.Dtype,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.DtypeArg,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.DtypeBackend,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.DtypeObj,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.ExcelWriterIfSheetExists,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.ExcelWriterMergeCells,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.FilePath,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.FillnaOptions,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.FloatFormatType,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.FormattersType,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.FromDictOrient,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.HTMLFlavors,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.IgnoreRaise,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.IndexLabel,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.InterpolateOptions,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.IntervalClosedType,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.IntervalLeftRight,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.JSONEngine,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.JSONSerializable,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.JoinHow,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.JoinValidate,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.ListLike,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.MergeHow,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.MergeValidate,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.NaPosition,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.NsmallestNlargestKeep,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.OpenFileErrors,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.Ordered,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.ParquetCompressionOptions,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.QuantileInterpolation,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.ReadBuffer,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.ReadCsvBuffer,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.ReadPickleBuffer,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.ReindexMethod,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.Scalar,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.ScalarIndexer,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.SequenceIndexer,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.SequenceNotStr,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.SliceType,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.SortKind,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.StorageOptions,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.Suffixes,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.TakeIndexer,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.TimeAmbiguous,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.TimeGrouperOrigin,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.TimeNonexistent,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.TimeUnit,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.TimedeltaConvertibleTypes,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.TimestampConvertibleTypes,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.ToStataByteorder,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.ToTimestampHow,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.UpdateJoin,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.UsecolsArgType,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.WindowingRankType,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.WriteBuffer,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.WriteExcelBuffer,pandas.api.typing.aliases,type alias,public
+pandas.api.typing.aliases.XMLParsers,pandas.api.typing.aliases,type alias,public
+pandas.array,pandas,function,public
+pandas.arrays,pandas,module,public
+pandas.arrays.ArrowExtensionArray,pandas.arrays,class,public
+pandas.arrays.ArrowStringArray,pandas.arrays,class,public
+pandas.arrays.BooleanArray,pandas.arrays,class,public
+pandas.arrays.Categorical,pandas.arrays,class,public
+pandas.arrays.DatetimeArray,pandas.arrays,class,public
+pandas.arrays.FloatingArray,pandas.arrays,class,public
+pandas.arrays.IntegerArray,pandas.arrays,class,public
+pandas.arrays.IntervalArray,pandas.arrays,class,public
+pandas.arrays.NumpyExtensionArray,pandas.arrays,class,public
+pandas.arrays.PeriodArray,pandas.arrays,class,public
+pandas.arrays.SparseArray,pandas.arrays,class,public
+pandas.arrays.StringArray,pandas.arrays,class,public
+pandas.arrays.TimedeltaArray,pandas.arrays,class,public
+pandas.bdate_range,pandas,function,public
+pandas.col,pandas,function,public
+pandas.concat,pandas,function,public
+pandas.crosstab,pandas,function,public
+pandas.cut,pandas,function,public
+pandas.date_range,pandas,function,public
+pandas.describe_option,pandas,function,public
+pandas.errors,pandas,module,public
+pandas.errors.AbstractMethodError,pandas.errors,exception,public
+pandas.errors.AttributeConflictWarning,pandas.errors,exception,public
+pandas.errors.CSSWarning,pandas.errors,exception,public
+pandas.errors.CategoricalConversionWarning,pandas.errors,exception,public
+pandas.errors.ChainedAssignmentError,pandas.errors,exception,public
+pandas.errors.ClosedFileError,pandas.errors,exception,public
+pandas.errors.DataError,pandas.errors,exception,public
+pandas.errors.DatabaseError,pandas.errors,exception,public
+pandas.errors.DtypeWarning,pandas.errors,exception,public
+pandas.errors.DuplicateLabelError,pandas.errors,exception,public
+pandas.errors.EmptyDataError,pandas.errors,exception,public
+pandas.errors.IncompatibilityWarning,pandas.errors,exception,public
+pandas.errors.IncompatibleFrequency,pandas.errors,exception,public
+pandas.errors.IndexingError,pandas.errors,exception,public
+pandas.errors.IntCastingNaNError,pandas.errors,exception,public
+pandas.errors.InvalidColumnName,pandas.errors,exception,public
+pandas.errors.InvalidComparison,pandas.errors,exception,public
+pandas.errors.InvalidIndexError,pandas.errors,exception,public
+pandas.errors.InvalidVersion,pandas.errors,exception,public
+pandas.errors.LossySetitemError,pandas.errors,exception,public
+pandas.errors.MergeError,pandas.errors,exception,public
+pandas.errors.NoBufferPresent,pandas.errors,exception,public
+pandas.errors.NullFrequencyError,pandas.errors,exception,public
+pandas.errors.NumExprClobberingError,pandas.errors,exception,public
+pandas.errors.NumbaUtilError,pandas.errors,exception,public
+pandas.errors.OptionError,pandas.errors,exception,public
+pandas.errors.OutOfBoundsDatetime,pandas.errors,exception,public
+pandas.errors.OutOfBoundsTimedelta,pandas.errors,exception,public
+pandas.errors.Pandas4Warning,pandas.errors,exception,public
+pandas.errors.Pandas5Warning,pandas.errors,exception,public
+pandas.errors.PandasChangeWarning,pandas.errors,exception,public
+pandas.errors.PandasDeprecationWarning,pandas.errors,exception,public
+pandas.errors.PandasFutureWarning,pandas.errors,exception,public
+pandas.errors.PandasPendingDeprecationWarning,pandas.errors,exception,public
+pandas.errors.ParserError,pandas.errors,exception,public
+pandas.errors.ParserWarning,pandas.errors,exception,public
+pandas.errors.PerformanceWarning,pandas.errors,exception,public
+pandas.errors.PossibleDataLossError,pandas.errors,exception,public
+pandas.errors.PossiblePrecisionLoss,pandas.errors,exception,public
+pandas.errors.PyperclipException,pandas.errors,exception,public
+pandas.errors.PyperclipWindowsException,pandas.errors,exception,public
+pandas.errors.SpecificationError,pandas.errors,exception,public
+pandas.errors.UndefinedVariableError,pandas.errors,exception,public
+pandas.errors.UnsortedIndexError,pandas.errors,exception,public
+pandas.errors.UnsupportedFunctionCall,pandas.errors,exception,public
+pandas.errors.ValueLabelTypeMismatch,pandas.errors,exception,public
+pandas.eval,pandas,function,public
+pandas.factorize,pandas,function,public
+pandas.from_dummies,pandas,function,public
+pandas.get_dummies,pandas,function,public
+pandas.get_option,pandas,function,public
+pandas.infer_freq,pandas,function,public
+pandas.interval_range,pandas,function,public
+pandas.io,pandas,module,public
+pandas.io.api.ExcelFile,pandas.io.api,class,exported
+pandas.io.api.ExcelWriter,pandas.io.api,class,exported
+pandas.io.api.HDFStore,pandas.io.api,class,exported
+pandas.io.api.read_clipboard,pandas.io.api,function,exported
+pandas.io.api.read_csv,pandas.io.api,function,exported
+pandas.io.api.read_excel,pandas.io.api,function,exported
+pandas.io.api.read_feather,pandas.io.api,function,exported
+pandas.io.api.read_fwf,pandas.io.api,function,exported
+pandas.io.api.read_hdf,pandas.io.api,function,exported
+pandas.io.api.read_html,pandas.io.api,function,exported
+pandas.io.api.read_iceberg,pandas.io.api,function,exported
+pandas.io.api.read_json,pandas.io.api,function,exported
+pandas.io.api.read_orc,pandas.io.api,function,exported
+pandas.io.api.read_parquet,pandas.io.api,function,exported
+pandas.io.api.read_pickle,pandas.io.api,function,exported
+pandas.io.api.read_sas,pandas.io.api,function,exported
+pandas.io.api.read_spss,pandas.io.api,function,exported
+pandas.io.api.read_sql,pandas.io.api,function,exported
+pandas.io.api.read_sql_query,pandas.io.api,function,exported
+pandas.io.api.read_sql_table,pandas.io.api,function,exported
+pandas.io.api.read_stata,pandas.io.api,function,exported
+pandas.io.api.read_table,pandas.io.api,function,exported
+pandas.io.api.read_xml,pandas.io.api,function,exported
+pandas.io.api.to_pickle,pandas.io.api,function,exported
+pandas.io.clipboard.copy,pandas.io.clipboard,function,exported
+pandas.io.clipboard.determine_clipboard,pandas.io.clipboard,function,exported
+pandas.io.clipboard.paste,pandas.io.clipboard,function,exported
+pandas.io.clipboard.set_clipboard,pandas.io.clipboard,function,exported
+pandas.io.clipboard.waitForNewPaste,pandas.io.clipboard,function,exported
+pandas.io.clipboard.waitForPaste,pandas.io.clipboard,function,exported
+pandas.io.excel.ExcelFile,pandas.io.excel,class,exported
+pandas.io.excel.ExcelWriter,pandas.io.excel,class,exported
+pandas.io.excel.read_excel,pandas.io.excel,function,exported
+pandas.io.json.build_table_schema,pandas.io.json,function,public
+pandas.io.json.read_json,pandas.io.json,function,exported
+pandas.io.json.to_json,pandas.io.json,function,exported
+pandas.io.json.ujson_dumps,pandas.io.json,function,exported
+pandas.io.json.ujson_loads,pandas.io.json,function,exported
+pandas.io.parsers.TextFileReader,pandas.io.parsers,class,public
+pandas.io.parsers.TextParser,pandas.io.parsers,function,exported
+pandas.io.parsers.read_csv,pandas.io.parsers,function,documented
+pandas.io.parsers.read_fwf,pandas.io.parsers,function,exported
+pandas.io.parsers.read_table,pandas.io.parsers,function,exported
+pandas.io.sas.read_sas,pandas.io.sas,function,exported
+pandas.isna,pandas,function,public
+pandas.isnull,pandas,function,public
+pandas.json_normalize,pandas,function,public
+pandas.lreshape,pandas,function,public
+pandas.melt,pandas,function,public
+pandas.merge,pandas,function,public
+pandas.merge_asof,pandas,function,public
+pandas.merge_ordered,pandas,function,public
+pandas.notna,pandas,function,public
+pandas.notnull,pandas,function,public
+pandas.offsets,pandas,module,public
+pandas.offsets.BDay,pandas.offsets,class,public
+pandas.offsets.BHalfYearBegin,pandas.offsets,class,public
+pandas.offsets.BHalfYearEnd,pandas.offsets,class,public
+pandas.offsets.BMonthBegin,pandas.offsets,class,public
+pandas.offsets.BMonthEnd,pandas.offsets,class,public
+pandas.offsets.BQuarterBegin,pandas.offsets,class,public
+pandas.offsets.BQuarterEnd,pandas.offsets,class,public
+pandas.offsets.BYearBegin,pandas.offsets,class,public
+pandas.offsets.BYearEnd,pandas.offsets,class,public
+pandas.offsets.BaseOffset,pandas.offsets,class,public
+pandas.offsets.BusinessDay,pandas.offsets,class,public
+pandas.offsets.BusinessHour,pandas.offsets,class,public
+pandas.offsets.BusinessMonthBegin,pandas.offsets,class,public
+pandas.offsets.BusinessMonthEnd,pandas.offsets,class,public
+pandas.offsets.CBMonthBegin,pandas.offsets,class,public
+pandas.offsets.CBMonthEnd,pandas.offsets,class,public
+pandas.offsets.CDay,pandas.offsets,class,public
+pandas.offsets.CustomBusinessDay,pandas.offsets,class,public
+pandas.offsets.CustomBusinessHour,pandas.offsets,class,public
+pandas.offsets.CustomBusinessMonthBegin,pandas.offsets,class,public
+pandas.offsets.CustomBusinessMonthEnd,pandas.offsets,class,public
+pandas.offsets.DateOffset,pandas.offsets,class,public
+pandas.offsets.Day,pandas.offsets,class,public
+pandas.offsets.Easter,pandas.offsets,class,public
+pandas.offsets.FY5253,pandas.offsets,class,public
+pandas.offsets.FY5253Quarter,pandas.offsets,class,public
+pandas.offsets.HalfYearBegin,pandas.offsets,class,public
+pandas.offsets.HalfYearEnd,pandas.offsets,class,public
+pandas.offsets.Hour,pandas.offsets,class,public
+pandas.offsets.LastWeekOfMonth,pandas.offsets,class,public
+pandas.offsets.Micro,pandas.offsets,class,public
+pandas.offsets.Milli,pandas.offsets,class,public
+pandas.offsets.Minute,pandas.offsets,class,public
+pandas.offsets.MonthBegin,pandas.offsets,class,public
+pandas.offsets.MonthEnd,pandas.offsets,class,public
+pandas.offsets.Nano,pandas.offsets,class,public
+pandas.offsets.QuarterBegin,pandas.offsets,class,public
+pandas.offsets.QuarterEnd,pandas.offsets,class,public
+pandas.offsets.Second,pandas.offsets,class,public
+pandas.offsets.SemiMonthBegin,pandas.offsets,class,public
+pandas.offsets.SemiMonthEnd,pandas.offsets,class,public
+pandas.offsets.Tick,pandas.offsets,class,public
+pandas.offsets.Week,pandas.offsets,class,public
+pandas.offsets.WeekOfMonth,pandas.offsets,class,public
+pandas.offsets.YearBegin,pandas.offsets,class,public
+pandas.offsets.YearEnd,pandas.offsets,class,public
+pandas.option_context,pandas,function,public
+pandas.options,pandas,data,public
+pandas.period_range,pandas,function,public
+pandas.pivot,pandas,function,public
+pandas.pivot_table,pandas,function,public
+pandas.plotting,pandas,module,public
+pandas.plotting.PlotAccessor,pandas.plotting,class,public
+pandas.plotting.andrews_curves,pandas.plotting,function,public
+pandas.plotting.autocorrelation_plot,pandas.plotting,function,public
+pandas.plotting.bootstrap_plot,pandas.plotting,function,public
+pandas.plotting.boxplot,pandas.plotting,function,public
+pandas.plotting.boxplot_frame,pandas.plotting,function,public
+pandas.plotting.boxplot_frame_groupby,pandas.plotting,function,public
+pandas.plotting.deregister_matplotlib_converters,pandas.plotting,function,public
+pandas.plotting.hist_frame,pandas.plotting,function,public
+pandas.plotting.hist_series,pandas.plotting,function,public
+pandas.plotting.lag_plot,pandas.plotting,function,public
+pandas.plotting.parallel_coordinates,pandas.plotting,function,public
+pandas.plotting.plot_params,pandas.plotting,data,public
+pandas.plotting.radviz,pandas.plotting,function,public
+pandas.plotting.register_matplotlib_converters,pandas.plotting,function,public
+pandas.plotting.scatter_matrix,pandas.plotting,function,public
+pandas.plotting.table,pandas.plotting,function,public
+pandas.qcut,pandas,function,public
+pandas.read_clipboard,pandas,function,public
+pandas.read_csv,pandas,function,public
+pandas.read_excel,pandas,function,public
+pandas.read_feather,pandas,function,public
+pandas.read_fwf,pandas,function,public
+pandas.read_hdf,pandas,function,public
+pandas.read_html,pandas,function,public
+pandas.read_iceberg,pandas,function,public
+pandas.read_json,pandas,function,public
+pandas.read_orc,pandas,function,public
+pandas.read_parquet,pandas,function,public
+pandas.read_pickle,pandas,function,public
+pandas.read_sas,pandas,function,public
+pandas.read_spss,pandas,function,public
+pandas.read_sql,pandas,function,public
+pandas.read_sql_query,pandas,function,public
+pandas.read_sql_table,pandas,function,public
+pandas.read_stata,pandas,function,public
+pandas.read_table,pandas,function,public
+pandas.read_xml,pandas,function,public
+pandas.reset_option,pandas,function,public
+pandas.set_eng_float_format,pandas,function,public
+pandas.set_option,pandas,function,public
+pandas.show_versions,pandas,function,public
+pandas.test,pandas,function,public
+pandas.testing,pandas,module,public
+pandas.testing.assert_extension_array_equal,pandas.testing,function,public
+pandas.testing.assert_frame_equal,pandas.testing,function,public
+pandas.testing.assert_index_equal,pandas.testing,function,public
+pandas.testing.assert_series_equal,pandas.testing,function,public
+pandas.timedelta_range,pandas,function,public
+pandas.to_datetime,pandas,function,public
+pandas.to_numeric,pandas,function,public
+pandas.to_pickle,pandas,function,public
+pandas.to_timedelta,pandas,function,public
+pandas.tseries,pandas,module,public
+pandas.tseries.api.guess_datetime_format,pandas.tseries.api,function,public
+pandas.tseries.api.infer_freq,pandas.tseries.api,function,exported
+pandas.tseries.api.offsets,pandas.tseries.api,module,exported
+pandas.tseries.frequencies.Day,pandas.tseries.frequencies,class,exported
+pandas.tseries.frequencies.get_period_alias,pandas.tseries.frequencies,function,exported
+pandas.tseries.frequencies.infer_freq,pandas.tseries.frequencies,function,exported
+pandas.tseries.frequencies.is_subperiod,pandas.tseries.frequencies,function,exported
+pandas.tseries.frequencies.is_superperiod,pandas.tseries.frequencies,function,exported
+pandas.tseries.frequencies.to_offset,pandas.tseries.frequencies,function,public
+pandas.tseries.holiday.FR,pandas.tseries.holiday,data,exported
+pandas.tseries.holiday.HolidayCalendarFactory,pandas.tseries.holiday,function,public
+pandas.tseries.holiday.MO,pandas.tseries.holiday,data,documented
+pandas.tseries.holiday.SA,pandas.tseries.holiday,data,exported
+pandas.tseries.holiday.SU,pandas.tseries.holiday,data,exported
+pandas.tseries.holiday.TH,pandas.tseries.holiday,data,exported
+pandas.tseries.holiday.TU,pandas.tseries.holiday,data,exported
+pandas.tseries.holiday.WE,pandas.tseries.holiday,data,exported
+pandas.tseries.holiday.after_nearest_workday,pandas.tseries.holiday,function,public
+pandas.tseries.holiday.before_nearest_workday,pandas.tseries.holiday,function,public
+pandas.tseries.holiday.get_calendar,pandas.tseries.holiday,function,public
+pandas.tseries.holiday.nearest_workday,pandas.tseries.holiday,function,public
+pandas.tseries.holiday.next_monday,pandas.tseries.holiday,function,public
+pandas.tseries.holiday.next_monday_or_tuesday,pandas.tseries.holiday,function,public
+pandas.tseries.holiday.next_workday,pandas.tseries.holiday,function,public
+pandas.tseries.holiday.previous_friday,pandas.tseries.holiday,function,public
+pandas.tseries.holiday.previous_workday,pandas.tseries.holiday,function,public
+pandas.tseries.holiday.register,pandas.tseries.holiday,function,public
+pandas.tseries.holiday.sunday_to_monday,pandas.tseries.holiday,function,public
+pandas.tseries.holiday.weekend_to_monday,pandas.tseries.holiday,function,public
+pandas.tseries.offsets.BDay,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.BHalfYearBegin,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.BHalfYearEnd,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.BMonthBegin,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.BMonthEnd,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.BQuarterBegin,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.BQuarterEnd,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.BYearBegin,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.BYearEnd,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.BaseOffset,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.BusinessDay,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.BusinessHour,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.BusinessMonthBegin,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.BusinessMonthEnd,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.CBMonthBegin,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.CBMonthEnd,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.CDay,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.CustomBusinessDay,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.CustomBusinessHour,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.CustomBusinessMonthBegin,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.CustomBusinessMonthEnd,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.DateOffset,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.Day,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.Easter,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.FY5253,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.FY5253Quarter,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.HalfYearBegin,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.HalfYearEnd,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.Hour,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.LastWeekOfMonth,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.Micro,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.Milli,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.Minute,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.MonthBegin,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.MonthEnd,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.Nano,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.QuarterBegin,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.QuarterEnd,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.Second,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.SemiMonthBegin,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.SemiMonthEnd,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.Tick,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.Week,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.WeekOfMonth,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.YearBegin,pandas.tseries.offsets,class,public
+pandas.tseries.offsets.YearEnd,pandas.tseries.offsets,class,public
+pandas.unique,pandas,function,public
+pandas.util.version.InvalidVersion,pandas.util.version,exception,exported
+pandas.util.version.VERSION_PATTERN,pandas.util.version,data,exported
+pandas.util.version.Version,pandas.util.version,class,exported
+pandas.util.version.parse,pandas.util.version,function,exported
+pandas.wide_to_long,pandas,function,public

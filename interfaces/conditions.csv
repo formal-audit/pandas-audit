@@ -1,0 +1,16 @@
+symbol,contract,relation,target
+pandas.DataFrame.rolling,pandas.DataFrame.rolling(win_type=...),result,pandas.api.typing.Window
+pandas.Series.rolling,pandas.Series.rolling(win_type=...),result,pandas.api.typing.Window
+pandas.Series.str.extract,pandas.Series.str.extract(expand=True),result,pandas.DataFrame
+pandas.Series.str.partition,pandas.Series.str.partition(expand=True),result,pandas.DataFrame
+pandas.Series.str.split,pandas.Series.str.split(expand=True),result,pandas.DataFrame
+pandas.read_csv,pandas.read_csv(chunksize=...),result,pandas.io.parsers.TextFileReader
+pandas.read_excel,pandas.read_excel(sheet_name=None),mapping value,pandas.DataFrame
+pandas.read_fwf,pandas.read_fwf(chunksize=...),result,pandas.io.parsers.TextFileReader
+pandas.read_json,pandas.read_json(chunksize=...),result,pandas.api.typing.JsonReader
+pandas.read_sas,pandas.read_sas(chunksize=...),result,pandas.api.typing.SASReader
+pandas.read_sql,pandas.read_sql(chunksize=...),iterator element,pandas.DataFrame
+pandas.read_sql_query,pandas.read_sql_query(chunksize=...),iterator element,pandas.DataFrame
+pandas.read_sql_table,pandas.read_sql_table(chunksize=...),iterator element,pandas.DataFrame
+pandas.read_stata,pandas.read_stata(chunksize=...),result,pandas.io.stata.StataReader
+pandas.read_table,pandas.read_table(chunksize=...),result,pandas.io.parsers.TextFileReader

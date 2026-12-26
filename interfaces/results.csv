@@ -1,0 +1,48 @@
+symbol,contract,category,position,field,declaration,condition
+pandas.DataFrame.align,pandas.DataFrame.align()[0],Returns,0,left,,
+pandas.DataFrame.align,pandas.DataFrame.align()[1],Returns,1,right,,
+pandas.DataFrame.items,next(pandas.DataFrame.items())[0],Yields,0,label,object,
+pandas.DataFrame.items,next(pandas.DataFrame.items())[1],Yields,1,content,Series,
+pandas.DataFrame.iterrows,next(pandas.DataFrame.iterrows())[0],Yields,0,index,label or tuple of label,
+pandas.DataFrame.iterrows,next(pandas.DataFrame.iterrows())[1],Yields,1,data,Series,
+pandas.HDFStore.walk,next(pandas.HDFStore.walk())[0],Yields,0,path,str,
+pandas.HDFStore.walk,next(pandas.HDFStore.walk())[1],Yields,1,groups,list,
+pandas.HDFStore.walk,next(pandas.HDFStore.walk())[2],Yields,2,leaves,list,
+pandas.Index.factorize,pandas.Index.factorize()[0],Returns,0,codes,ndarray,
+pandas.Index.factorize,pandas.Index.factorize()[1],Returns,1,uniques,"ndarray, Index, or Categorical",
+pandas.Index.get_indexer_non_unique,pandas.Index.get_indexer_non_unique()[0],Returns,0,indexer,np.ndarray[np.intp],
+pandas.Index.get_indexer_non_unique,pandas.Index.get_indexer_non_unique()[1],Returns,1,missing,np.ndarray[np.intp],
+pandas.Index.join,pandas.Index.join(return_indexers=True)[0],Returns,0,index,,return_indexers=True
+pandas.Index.join,pandas.Index.join(return_indexers=True)[1],Returns,1,left positions,,return_indexers=True
+pandas.Index.join,pandas.Index.join(return_indexers=True)[2],Returns,2,right positions,,return_indexers=True
+pandas.Index.reindex,pandas.Index.reindex()[0],Returns,0,new_index,pd.Index,
+pandas.Index.reindex,pandas.Index.reindex()[1],Returns,1,indexer,np.ndarray[np.intp] or None,
+pandas.Index.sort_values,pandas.Index.sort_values(return_indexer=True)[0],Returns,0,sorted_index,pandas.Index,return_indexer=True
+pandas.Index.sort_values,pandas.Index.sort_values(return_indexer=True)[1],Returns,1,indexer,"numpy.ndarray, optional",return_indexer=True
+pandas.MultiIndex.get_loc_level,pandas.MultiIndex.get_loc_level()[0],Returns,0,positions,,
+pandas.MultiIndex.get_loc_level,pandas.MultiIndex.get_loc_level()[1],Returns,1,reduced index,,
+pandas.MultiIndex.sortlevel,pandas.MultiIndex.sortlevel()[0],Returns,0,sorted_index,pd.MultiIndex,
+pandas.MultiIndex.sortlevel,pandas.MultiIndex.sortlevel()[1],Returns,1,indexer,np.ndarray[np.intp],
+pandas.Series.align,pandas.Series.align()[0],Returns,0,left,,
+pandas.Series.align,pandas.Series.align()[1],Returns,1,right,,
+pandas.Series.divmod,pandas.Series.divmod()[0],Returns,0,quotient,,
+pandas.Series.divmod,pandas.Series.divmod()[1],Returns,1,remainder,,
+pandas.Series.factorize,pandas.Series.factorize()[0],Returns,0,codes,ndarray,
+pandas.Series.factorize,pandas.Series.factorize()[1],Returns,1,uniques,"ndarray, Index, or Categorical",
+pandas.Series.rdivmod,pandas.Series.rdivmod()[0],Returns,0,quotient,,
+pandas.Series.rdivmod,pandas.Series.rdivmod()[1],Returns,1,remainder,,
+pandas.Series.sparse.to_coo,pandas.Series.sparse.to_coo()[0],Returns,0,y,scipy.sparse.coo_matrix,
+pandas.Series.sparse.to_coo,pandas.Series.sparse.to_coo()[1],Returns,1,rows,list (row labels),
+pandas.Series.sparse.to_coo,pandas.Series.sparse.to_coo()[2],Returns,2,columns,list (column labels),
+pandas.api.extensions.ExtensionArray._explode,pandas.api.extensions.ExtensionArray._explode()[0],Returns,0,values,ExtensionArray,
+pandas.api.extensions.ExtensionArray._explode,pandas.api.extensions.ExtensionArray._explode()[1],Returns,1,counts,np.ndarray[uint64],
+pandas.api.extensions.ExtensionArray._values_for_factorize,pandas.api.extensions.ExtensionArray._values_for_factorize()[0],Returns,0,values,ndarray,
+pandas.api.extensions.ExtensionArray._values_for_factorize,pandas.api.extensions.ExtensionArray._values_for_factorize()[1],Returns,1,na_value,object,
+pandas.api.extensions.ExtensionArray.factorize,pandas.api.extensions.ExtensionArray.factorize()[0],Returns,0,codes,ndarray,
+pandas.api.extensions.ExtensionArray.factorize,pandas.api.extensions.ExtensionArray.factorize()[1],Returns,1,uniques,ExtensionArray,
+pandas.cut,pandas.cut(retbins=True)[0],Returns,0,out,"Categorical, Series, or ndarray",retbins=True
+pandas.cut,pandas.cut(retbins=True)[1],Returns,1,bins,numpy.ndarray or IntervalIndex.,retbins=True
+pandas.factorize,pandas.factorize()[0],Returns,0,codes,ndarray,
+pandas.factorize,pandas.factorize()[1],Returns,1,uniques,"ndarray, Index, or Categorical",
+pandas.qcut,pandas.qcut(retbins=True)[0],Returns,0,out,Categorical or Series or array of integers if labels is False,retbins=True
+pandas.qcut,pandas.qcut(retbins=True)[1],Returns,1,bins,ndarray of floats,retbins=True

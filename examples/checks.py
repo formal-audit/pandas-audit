@@ -1,0 +1,357 @@
+"""Deterministic audit examples with independent expected results and local data."""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import inspect
+import sqlite3
+import sys
+from contextlib import closing
+from datetime import UTC, datetime, timedelta
+from io import BytesIO, StringIO
+from itertools import product
+from statistics import variance
+
+import numpy as np
+import pandas as pd
+
+CASES = []
+
+
+def case(*symbols, optional=False):
+    def register(fn):
+        CASES.append((fn, optional, symbols))
+        return fn
+
+    return register
+
+
+def check(condition, actual):
+    if not condition:
+        raise AssertionError(actual)
+
+
+@case("merge", "DataFrame.merge", "errors.MergeError")
+def joins():
+    """Compare duplicate and null matches with explicit position pairs."""
+    lkeys = [3, None, 3, 7]
+    rkeys = [None, 3, 3, 4]
+    left = pd.DataFrame({"k": pd.array(lkeys, dtype="Int64"), "l": range(len(lkeys))})
+    right = pd.DataFrame({"k": pd.array(rkeys, dtype="Int64"), "r": range(len(rkeys))})
+    pairs = [
+        (i, j)
+        for i, j in product(range(len(lkeys)), range(len(rkeys)))
+        if lkeys[i] == rkeys[j]
+    ]
+    inner = pd.merge(left, right, on="k", how="inner", sort=False)
+    check(list(zip(inner.l, inner.r)) == pairs, inner)
+    anti = left.merge(right, on="k", how="left_anti")
+    check(anti.l.tolist() == [i for i, k in enumerate(lkeys) if k not in rkeys], anti)
+    try:
+        pd.merge(left, right, on="k", validate="one_to_one")
+    except pd.errors.MergeError:
+        return
+    raise AssertionError("Nonunique keys passed validation")
+
+
+@case("Series.align", "Series.add", "Series.reindex", "Index.get_indexer_non_unique")
+def alignment():
+    """Align distinct labels and enumerate repeated and absent matches."""
+    left = pd.Series([10, 20], index=["b", "a"], dtype="Int64")
+    right = pd.Series([1, 2], index=["c", "b"], dtype="Int64")
+    a, b = left.align(right, join="outer")
+    check(a.index.tolist() == b.index.tolist() == ["a", "b", "c"], (a, b))
+    pd.testing.assert_series_equal(
+        left.add(right, fill_value=0),
+        pd.Series([20, 12, 1], index=["a", "b", "c"], dtype="Int64"),
+    )
+    pd.testing.assert_series_equal(
+        left.reindex(["b", "c", "b"]),
+        pd.Series([10, None, 10], index=["b", "c", "b"], dtype="Int64"),
+    )
+    matches, missing = pd.Index(["b", "a", "b"]).get_indexer_non_unique(["b", "c", "a"])
+    check(
+        matches.tolist() == [0, 2, -1, 1] and missing.tolist() == [1],
+        (matches, missing),
+    )
+
+
+@case(
+    "DataFrame.copy",
+    "DataFrame.loc",
+    "DataFrame.iloc",
+    "DataFrame.__getitem__",
+    "Series.to_numpy",
+)
+def isolated_writes():
+    """Check writes through row positions, label alignment and a shared buffer."""
+    d = pd.DataFrame({"x": [8, 4, 2]}, index=["p", "q", "r"])
+    col = d["x"]
+    sibling = d.copy(deep=False)
+    d.loc[["p", "r"], "x"] = pd.Series([1, 3], index=["r", "p"])
+    sibling.iloc[1, 0] = 7
+    check(
+        d.x.tolist() == [3, 4, 1]
+        and sibling.x.tolist() == [8, 7, 2]
+        and col.tolist() == [8, 4, 2],
+        (d, sibling, col),
+    )
+    check(not d.x.to_numpy(copy=False).flags.writeable, d.x)
+
+
+@case("NA", "arrays.BooleanArray", "Series.__and__", "Series.__or__", "Series.loc")
+def nullable():
+    """Compare three-valued logic and boolean selection with a truth table."""
+    s = pd.Series([True, False, None], dtype="boolean")
+    for op, other, values in [
+        ("and", False, [False] * 3),
+        ("and", True, [True, False, None]),
+        ("or", False, [True, False, None]),
+        ("or", True, [True] * 3),
+    ]:
+        result = s & other if op == "and" else s | other
+        pd.testing.assert_series_equal(result, pd.Series(values, dtype="boolean"))
+    check(s.loc[s].index.tolist() == [0], s.loc[s])
+
+
+@case(
+    "DataFrame.groupby",
+    "api.typing.DataFrameGroupBy.sum",
+    "api.typing.SeriesGroupBy.transform",
+    "Categorical",
+)
+def groups():
+    """Reconstruct sums and row-aligned output with an unused category."""
+    frame = pd.DataFrame(
+        {
+            "k": pd.Categorical(["b", "a", "b", None], categories=["a", "b", "z"]),
+            "v": pd.array([5, 1, 2, 4], dtype="Int64"),
+        }
+    )
+    grouped = frame.groupby("k", dropna=False, observed=False)
+    total = grouped.sum(min_count=1)
+    check(
+        total.index[:3].tolist() == ["a", "b", "z"] and pd.isna(total.index[-1]), total
+    )
+    expected = pd.array([1, 7, None, 4], dtype="Int64")
+    pd.testing.assert_extension_array_equal(total["v"].array, expected)
+    pd.testing.assert_series_equal(
+        grouped["v"].transform("sum"), pd.Series([7, 1, 7, 4], name="v", dtype="Int64")
+    )
+
+
+@case(
+    "Series.rolling",
+    "api.typing.Rolling.var",
+    "api.typing.Rolling.sum",
+    "api.indexers.FixedForwardWindowIndexer",
+)
+def windows():
+    """Compare trailing variance and forward sums with direct slices."""
+    data = [4, 2, None, 6, 8, 7]
+    s = pd.Series(data)
+    expected = []
+    for i in range(len(data)):
+        eligible = [x for x in data[max(0, i - 2) : i + 1] if x is not None]
+        expected.append(variance(eligible) if len(eligible) > 1 else np.nan)
+    np.testing.assert_allclose(
+        s.rolling(3, min_periods=2).var(), expected, rtol=1e-13, atol=0, equal_nan=True
+    )
+    window = pd.api.indexers.FixedForwardWindowIndexer(window_size=2)
+    np.testing.assert_array_equal(
+        s.rolling(window, min_periods=1).sum(), [6, 2, 6, 14, 15, 7]
+    )
+
+
+@case(
+    "date_range",
+    "to_datetime",
+    "DatetimeIndex.tz_localize",
+    "DatetimeIndex.tz_convert",
+    "Series.resample",
+    "api.typing.Resampler.sum",
+)
+def wall_times():
+    """Compare both folds of a New York clock and bins that meet at midnight."""
+    local = pd.to_datetime(["2024-11-03 01:30"] * 2).tz_localize(
+        "America/New_York", ambiguous=[True, False]
+    )
+    utc = local.tz_convert("UTC").to_pydatetime().tolist()
+    base = datetime(2024, 11, 3, 5, 30, tzinfo=UTC)
+    check(utc == [base, base + timedelta(hours=1)], utc)
+    ticks = pd.date_range("2024-02-28 23:30", periods=4, freq="30min")
+    bins = (
+        pd.Series([1, 2, 4, 8], index=ticks)
+        .resample("1h", closed="left", label="left")
+        .sum()
+    )
+    check(bins.tolist() == [1, 6, 8] and bins.index.hour.tolist() == [23, 0, 1], bins)
+
+
+@case("cut", "factorize", "Series.value_counts", "Series.cat.codes")
+def bin_edges():
+    """Reconstruct codes and frequencies at included, excluded and missing edges."""
+    s = pd.Series([0, 1, 2, 3, None])
+    values, edges = pd.cut(s, [0, 1, 3], include_lowest=False, right=True, retbins=True)
+    check(values.cat.codes.tolist() == [-1, 0, 1, 1, -1], values)
+    check(edges.tolist() == [0, 1, 3], edges)
+    codes, unique = pd.factorize(values)
+    check(codes.tolist() == [-1, 0, 1, 1, -1] and len(unique) == 2, (codes, unique))
+    check(values.value_counts(sort=False, dropna=False).tolist() == [1, 2, 2], values)
+
+
+@case(
+    "read_csv",
+    "DataFrame.to_csv",
+    "concat",
+    "io.parsers.TextFileReader.get_chunk",
+    "DataFrame.to_json",
+    "read_json",
+)
+def text():
+    """Preserve embedded separators and newlines across chunks and JSON lines."""
+    data = pd.DataFrame({"s": ["x,y", "a\nb", 'a"b'], "n": [3, 5, 7]})
+    source = StringIO(data.to_csv(index=False))
+    with pd.read_csv(source, chunksize=2) as it:
+        pieces = [it.get_chunk(), it.get_chunk()]
+    check([len(q) for q in pieces] == [2, 1] and not source.closed, pieces)
+    pd.testing.assert_frame_equal(pd.concat(pieces), data)
+    encoded = data.to_json(orient="records", lines=True)
+    pd.testing.assert_frame_equal(pd.read_json(StringIO(encoded), lines=True), data)
+
+
+@case("DataFrame.to_sql", "read_sql_query")
+def sql():
+    """Compare parameterized SQLite selection with a local list of rows."""
+    data = pd.DataFrame({"k": [3, 1, 2], "label": ["x", "y", "z"]})
+    with closing(sqlite3.connect(":memory:")) as db:
+        data.to_sql("data", db, index=False)
+        result = pd.read_sql_query(
+            "SELECT k, label FROM data WHERE k > ? ORDER BY k", db, params=(1,)
+        )
+    check(
+        list(result.itertuples(index=False, name=None)) == [(2, "z"), (3, "x")], result
+    )
+
+
+@case("get_option", "option_context", "set_option")
+def option_restore():
+    """Verify restoration on normal and exceptional exit from nested contexts."""
+    name = "display.max_rows"
+    original = pd.get_option(name)
+    with pd.option_context(name, 7):
+        try:
+            with pd.option_context(name, 11):
+                pd.set_option(name, 15)
+                check(pd.get_option(name) == 15, pd.get_option(name))
+                raise RuntimeError("example")
+        except RuntimeError as err:
+            if err.args != ("example",):
+                raise
+        check(pd.get_option(name) == 7, pd.get_option(name))
+    check(pd.get_option(name) == original, pd.get_option(name))
+
+
+@case(
+    "DataFrame.to_parquet",
+    "read_parquet",
+    "DataFrame.to_feather",
+    "read_feather",
+    "ArrowDtype",
+    "Series.list.flatten",
+    optional=True,
+)
+def arrow():
+    """Compare validity, column names and nested list order across Arrow formats."""
+    import pyarrow as pa
+
+    data = pd.DataFrame(
+        {
+            "n": pd.array([1, None, 3], dtype="Int64"),
+            "text": pd.array(["a", "b", None], dtype="string"),
+        }
+    )
+    for writer, reader in [
+        (data.to_parquet, pd.read_parquet),
+        (data.to_feather, pd.read_feather),
+    ]:
+        f = BytesIO()
+        writer(f)
+        f.seek(0)
+        read = reader(f, dtype_backend="pyarrow")
+        check(
+            pa.Table.from_pandas(read, preserve_index=False).to_pylist()
+            == [
+                {"n": 1, "text": "a"},
+                {"n": None, "text": "b"},
+                {"n": 3, "text": None},
+            ],
+            read,
+        )
+    lists = pd.Series(
+        [[1, 2], None, [], [3]], dtype=pd.ArrowDtype(pa.list_(pa.int64()))
+    )
+    check(lists.list.flatten().tolist() == [1, 2, 3], lists)
+
+
+@case("DataFrame.to_excel", "read_excel", "ExcelWriter", "ExcelFile", optional=True)
+def excel():
+    """Compare named worksheets across independent writers and readers."""
+    data = pd.DataFrame({"x": [1, 2], "s": ["a", "b"]})
+    file = BytesIO()
+    with pd.ExcelWriter(file, engine="xlsxwriter") as writer:
+        data.to_excel(writer, index=False, sheet_name="tab")
+    for engine in ("openpyxl", "calamine"):
+        file.seek(0)
+        with pd.ExcelFile(file, engine=engine) as book:
+            check(book.sheet_names == ["tab"], book.sheet_names)
+            pd.testing.assert_frame_equal(pd.read_excel(book, sheet_name="tab"), data)
+
+
+@case(
+    "DataFrame.style",
+    "io.formats.style.Styler.to_html",
+    "Series.plot.line",
+    optional=True,
+)
+def rendering():
+    """Check table text and plotted coordinates using an in-memory backend."""
+    from matplotlib import pyplot as plt
+
+    data = pd.DataFrame({"x": [1, 2], "s": ["<a>", "b"]})
+    html = data.style.set_uuid("sample").format(escape="html").to_html()
+    check("&lt;a&gt;" in html and 'id="T_sample"' in html, html)
+    fig, ax = plt.subplots()
+    try:
+        data.x.plot.line(ax=ax)
+        np.testing.assert_array_equal(ax.lines[0].get_ydata(), [1, 2])
+    finally:
+        plt.close(fig)
+
+
+def run(extended):
+    for fn, optional, symbols in CASES:
+        if optional and not extended:
+            continue
+        fn()
+        for name in symbols:
+            yield (
+                "pandas." + name,
+                fn.__name__,
+                "extended" if optional else "core",
+                "examples/checks.py#L" + str(inspect.getsourcelines(fn)[1]),
+                fn.__doc__,
+            )
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--extended",
+        action="store_true",
+        help="Exercise the optional dependencies in requirements.txt",
+    )
+    writer = csv.writer(sys.stdout, lineterminator="\n")
+    writer.writerow(["symbol", "case", "profile", "example", "check"])
+    writer.writerows(run(parser.parse_args().extended))

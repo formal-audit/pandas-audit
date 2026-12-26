@@ -1,0 +1,107 @@
+# `pandas.api.typing.SeriesGroupBy`
+
+[All topics](../../README.md) · [Owner](../../modules/pandas.api.typing.md#api-typing-seriesgroupby) · [Object index](../README.md) · [Audit guide](../../guide.md)
+
+Form groups with repeated and missing keys and unused categories. Compare iteration, group positions and selected columns with a hand partition.
+
+[Manual entries](#section-manual-entries) · [Properties and attributes](#section-properties-and-attributes) · [Protocols and hooks](#section-protocols-and-hooks)
+
+<a id="section-manual-entries"></a>
+
+## Manual entries
+
+- [`pandas.api.typing.SeriesGroupBy.agg`](../../reference/groupby.md#api-typing-seriesgroupby-agg)
+- [`pandas.api.typing.SeriesGroupBy.aggregate`](../../reference/groupby.md#api-typing-seriesgroupby-aggregate)
+- [`pandas.api.typing.SeriesGroupBy.all`](../../reference/groupby.md#api-typing-seriesgroupby-all)
+- [`pandas.api.typing.SeriesGroupBy.any`](../../reference/groupby.md#api-typing-seriesgroupby-any)
+- [`pandas.api.typing.SeriesGroupBy.apply`](../../reference/groupby.md#api-typing-seriesgroupby-apply)
+- [`pandas.api.typing.SeriesGroupBy.bfill`](../../reference/groupby.md#api-typing-seriesgroupby-bfill)
+- [`pandas.api.typing.SeriesGroupBy.corr`](../../reference/groupby.md#api-typing-seriesgroupby-corr)
+- [`pandas.api.typing.SeriesGroupBy.count`](../../reference/groupby.md#api-typing-seriesgroupby-count)
+- [`pandas.api.typing.SeriesGroupBy.cov`](../../reference/groupby.md#api-typing-seriesgroupby-cov)
+- [`pandas.api.typing.SeriesGroupBy.cumcount`](../../reference/groupby.md#api-typing-seriesgroupby-cumcount)
+- [`pandas.api.typing.SeriesGroupBy.cummax`](../../reference/groupby.md#api-typing-seriesgroupby-cummax)
+- [`pandas.api.typing.SeriesGroupBy.cummin`](../../reference/groupby.md#api-typing-seriesgroupby-cummin)
+- [`pandas.api.typing.SeriesGroupBy.cumprod`](../../reference/groupby.md#api-typing-seriesgroupby-cumprod)
+- [`pandas.api.typing.SeriesGroupBy.cumsum`](../../reference/groupby.md#api-typing-seriesgroupby-cumsum)
+- [`pandas.api.typing.SeriesGroupBy.describe`](../../reference/groupby.md#api-typing-seriesgroupby-describe)
+- [`pandas.api.typing.SeriesGroupBy.diff`](../../reference/groupby.md#api-typing-seriesgroupby-diff)
+- [`pandas.api.typing.SeriesGroupBy.ewm`](../../reference/groupby.md#api-typing-seriesgroupby-ewm)
+- [`pandas.api.typing.SeriesGroupBy.expanding`](../../reference/groupby.md#api-typing-seriesgroupby-expanding)
+- [`pandas.api.typing.SeriesGroupBy.ffill`](../../reference/groupby.md#api-typing-seriesgroupby-ffill)
+- [`pandas.api.typing.SeriesGroupBy.filter`](../../reference/groupby.md#api-typing-seriesgroupby-filter)
+- [`pandas.api.typing.SeriesGroupBy.first`](../../reference/groupby.md#api-typing-seriesgroupby-first)
+- [`pandas.api.typing.SeriesGroupBy.get_group`](../../reference/groupby.md#api-typing-seriesgroupby-get-group)
+- [`pandas.api.typing.SeriesGroupBy.groups`](../../reference/groupby.md#api-typing-seriesgroupby-groups)
+- [`pandas.api.typing.SeriesGroupBy.head`](../../reference/groupby.md#api-typing-seriesgroupby-head)
+- [`pandas.api.typing.SeriesGroupBy.hist`](../../reference/groupby.md#api-typing-seriesgroupby-hist)
+- [`pandas.api.typing.SeriesGroupBy.idxmax`](../../reference/groupby.md#api-typing-seriesgroupby-idxmax)
+- [`pandas.api.typing.SeriesGroupBy.idxmin`](../../reference/groupby.md#api-typing-seriesgroupby-idxmin)
+- [`pandas.api.typing.SeriesGroupBy.indices`](../../reference/groupby.md#api-typing-seriesgroupby-indices)
+- [`pandas.api.typing.SeriesGroupBy.is_monotonic_decreasing`](../../reference/groupby.md#api-typing-seriesgroupby-is-monotonic-decreasing)
+- [`pandas.api.typing.SeriesGroupBy.is_monotonic_increasing`](../../reference/groupby.md#api-typing-seriesgroupby-is-monotonic-increasing)
+- [`pandas.api.typing.SeriesGroupBy.kurt`](../../reference/groupby.md#api-typing-seriesgroupby-kurt)
+- [`pandas.api.typing.SeriesGroupBy.last`](../../reference/groupby.md#api-typing-seriesgroupby-last)
+- [`pandas.api.typing.SeriesGroupBy.max`](../../reference/groupby.md#api-typing-seriesgroupby-max)
+- [`pandas.api.typing.SeriesGroupBy.mean`](../../reference/groupby.md#api-typing-seriesgroupby-mean)
+- [`pandas.api.typing.SeriesGroupBy.median`](../../reference/groupby.md#api-typing-seriesgroupby-median)
+- [`pandas.api.typing.SeriesGroupBy.min`](../../reference/groupby.md#api-typing-seriesgroupby-min)
+- [`pandas.api.typing.SeriesGroupBy.ngroup`](../../reference/groupby.md#api-typing-seriesgroupby-ngroup)
+- [`pandas.api.typing.SeriesGroupBy.nlargest`](../../reference/groupby.md#api-typing-seriesgroupby-nlargest)
+- [`pandas.api.typing.SeriesGroupBy.nsmallest`](../../reference/groupby.md#api-typing-seriesgroupby-nsmallest)
+- [`pandas.api.typing.SeriesGroupBy.nth`](../../reference/groupby.md#api-typing-seriesgroupby-nth)
+- [`pandas.api.typing.SeriesGroupBy.nunique`](../../reference/groupby.md#api-typing-seriesgroupby-nunique)
+- [`pandas.api.typing.SeriesGroupBy.ohlc`](../../reference/groupby.md#api-typing-seriesgroupby-ohlc)
+- [`pandas.api.typing.SeriesGroupBy.pct_change`](../../reference/groupby.md#api-typing-seriesgroupby-pct-change)
+- [`pandas.api.typing.SeriesGroupBy.pipe`](../../reference/groupby.md#api-typing-seriesgroupby-pipe)
+- [`pandas.api.typing.SeriesGroupBy.plot`](../../reference/groupby.md#api-typing-seriesgroupby-plot)
+- [`pandas.api.typing.SeriesGroupBy.prod`](../../reference/groupby.md#api-typing-seriesgroupby-prod)
+- [`pandas.api.typing.SeriesGroupBy.quantile`](../../reference/groupby.md#api-typing-seriesgroupby-quantile)
+- [`pandas.api.typing.SeriesGroupBy.rank`](../../reference/groupby.md#api-typing-seriesgroupby-rank)
+- [`pandas.api.typing.SeriesGroupBy.resample`](../../reference/groupby.md#api-typing-seriesgroupby-resample)
+- [`pandas.api.typing.SeriesGroupBy.rolling`](../../reference/groupby.md#api-typing-seriesgroupby-rolling)
+- [`pandas.api.typing.SeriesGroupBy.sample`](../../reference/groupby.md#api-typing-seriesgroupby-sample)
+- [`pandas.api.typing.SeriesGroupBy.sem`](../../reference/groupby.md#api-typing-seriesgroupby-sem)
+- [`pandas.api.typing.SeriesGroupBy.shift`](../../reference/groupby.md#api-typing-seriesgroupby-shift)
+- [`pandas.api.typing.SeriesGroupBy.size`](../../reference/groupby.md#api-typing-seriesgroupby-size)
+- [`pandas.api.typing.SeriesGroupBy.skew`](../../reference/groupby.md#api-typing-seriesgroupby-skew)
+- [`pandas.api.typing.SeriesGroupBy.std`](../../reference/groupby.md#api-typing-seriesgroupby-std)
+- [`pandas.api.typing.SeriesGroupBy.sum`](../../reference/groupby.md#api-typing-seriesgroupby-sum)
+- [`pandas.api.typing.SeriesGroupBy.tail`](../../reference/groupby.md#api-typing-seriesgroupby-tail)
+- [`pandas.api.typing.SeriesGroupBy.take`](../../reference/groupby.md#api-typing-seriesgroupby-take)
+- [`pandas.api.typing.SeriesGroupBy.transform`](../../reference/groupby.md#api-typing-seriesgroupby-transform)
+- [`pandas.api.typing.SeriesGroupBy.unique`](../../reference/groupby.md#api-typing-seriesgroupby-unique)
+- [`pandas.api.typing.SeriesGroupBy.value_counts`](../../reference/groupby.md#api-typing-seriesgroupby-value-counts)
+- [`pandas.api.typing.SeriesGroupBy.var`](../../reference/groupby.md#api-typing-seriesgroupby-var)
+
+<a id="section-properties-and-attributes"></a>
+
+## Properties and attributes
+
+- [ ] <a id="api-typing-seriesgroupby-as-index"></a>[`pandas.api.typing.SeriesGroupBy.as_index`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/groupby/groupby.py#L820) (observed) Compare the effective grouping settings with iteration and output labels. Check unsorted keys, missing entries, unused categories and index levels. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/groupby/aggregate/test_aggregate.py#L1092)
+- [ ] <a id="api-typing-seriesgroupby-dropna"></a>[`pandas.api.typing.SeriesGroupBy.dropna`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/groupby/groupby.py#L846) (observed) Count valid entries over the selected subset and compare threshold, axis and label retention rules. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/groupby/methods/test_nth.py#L783)
+- [ ] <a id="api-typing-seriesgroupby-dtype"></a>[`pandas.api.typing.SeriesGroupBy.dtype`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/groupby/generic.py#L2013) Check per-column and scalar types for mixed, missing and empty input. Compare extension metadata. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/groupby/aggregate/test_aggregate.py#L115)
+- [ ] <a id="api-typing-seriesgroupby-exclusions"></a>[`pandas.api.typing.SeriesGroupBy.exclusions`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/groupby/groupby.py#L861) (observed) Enumerate partitions, keys and labels. Compare missing-key membership, empty groups, row counts and input order. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/groupby/test_groupby.py#L2718)
+- [ ] <a id="api-typing-seriesgroupby-group-keys"></a>[`pandas.api.typing.SeriesGroupBy.group_keys`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/groupby/groupby.py#L845) (observed) Compare the effective grouping settings with iteration and output labels. Check unsorted keys, missing entries, unused categories and index levels. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/groupby/test_apply.py#L1069)
+- [ ] <a id="api-typing-seriesgroupby-keys"></a>[`pandas.api.typing.SeriesGroupBy.keys`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/groupby/groupby.py#L213) Enumerate partitions, keys and labels. Compare missing-key membership, empty groups, row counts and input order. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/groupby/test_apply.py#L1069)
+- [ ] <a id="api-typing-seriesgroupby-level"></a>[`pandas.api.typing.SeriesGroupBy.level`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/groupby/groupby.py#L214) Enumerate partitions, keys and labels. Compare missing-key membership, empty groups, row counts and input order. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/groupby/aggregate/test_aggregate.py#L865)
+- [ ] <a id="api-typing-seriesgroupby-ndim"></a>[`pandas.api.typing.SeriesGroupBy.ndim`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/base.py#L203) Enumerate partitions, keys and labels. Compare missing-key membership, empty groups, row counts and input order. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/groupby/test_groupby_dropna.py#L633)
+- [ ] <a id="api-typing-seriesgroupby-ngroups"></a>[`pandas.api.typing.SeriesGroupBy.ngroups`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/groupby/groupby.py#L305) Enumerate partitions, keys and labels. Compare missing-key membership, empty groups, row counts and input order. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/resample/test_datetime_index.py#L68)
+- [ ] <a id="api-typing-seriesgroupby-obj"></a>[`pandas.api.typing.SeriesGroupBy.obj`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/groupby/groupby.py#L859) (observed) Enumerate partitions, keys and labels. Compare missing-key membership, empty groups, row counts and input order. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/groupby/transform/test_transform.py#L1010)
+- [ ] <a id="api-typing-seriesgroupby-observed"></a>[`pandas.api.typing.SeriesGroupBy.observed`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/groupby/groupby.py#L858) (observed) Compare the effective grouping settings with iteration and output labels. Check unsorted keys, missing entries, unused categories and index levels. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/groupby/methods/test_value_counts.py#L547)
+- [ ] <a id="api-typing-seriesgroupby-sort"></a>[`pandas.api.typing.SeriesGroupBy.sort`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/groupby/groupby.py#L844) (observed) Compare the effective grouping settings with iteration and output labels. Check unsorted keys, missing entries, unused categories and index levels. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/groupby/methods/test_quantile.py#L99)
+
+<a id="section-protocols-and-hooks"></a>
+
+## Protocols and hooks
+
+- [ ] <a id="api-typing-seriesgroupby-dir"></a>[`pandas.api.typing.SeriesGroupBy.__dir__`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/accessor.py#L49) Inspect label and attribute collisions, assignment behavior and invalidation of cached metadata. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/groupby/methods/test_value_counts.py#L264)
+- [ ] <a id="api-typing-seriesgroupby-getattr"></a>[`pandas.api.typing.SeriesGroupBy.__getattr__`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/groupby/groupby.py#L863) Check forwarding, name collisions and exceptions when an argument or attribute is absent. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/groupby/methods/test_value_counts.py#L264)
+- [ ] <a id="api-typing-seriesgroupby-getitem"></a>[`pandas.api.typing.SeriesGroupBy.__getitem__`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/base.py#L220) Check position and label semantics, slices, masks, repeated keys and the effect on any object sharing the data. [Indexing](../../interfaces/indexing.md#api-typing-seriesgroupby-key) · [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/groupby/test_groupby.py#L621)
+- [`pandas.api.typing.SeriesGroupBy.__iter__`](../../reference/groupby.md#api-typing-seriesgroupby-iter)
+- [ ] <a id="api-typing-seriesgroupby-len"></a>[`pandas.api.typing.SeriesGroupBy.__len__`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/groupby/groupby.py#L218) Check the Python protocol on empty, missing and boundary inputs. Verify return type and exception behavior. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/groupby/methods/test_value_counts.py#L264)
+- [ ] <a id="api-typing-seriesgroupby-repr"></a>[`pandas.api.typing.SeriesGroupBy.__repr__`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/groupby/groupby.py#L222) Check truncation, escaping, Unicode labels, missing values and the influence of display settings. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/groupby/methods/test_value_counts.py#L264)
+- [ ] <a id="api-typing-seriesgroupby-sizeof"></a>[`pandas.api.typing.SeriesGroupBy.__sizeof__`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/base.py#L125) Compare memory reporting across empty and shared buffers, including deep object storage. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/groupby/methods/test_value_counts.py#L264)
+- [ ] <a id="api-typing-seriesgroupby-constructor"></a>[`pandas.api.typing.SeriesGroupBy._constructor`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/base.py#L101) Exercise a subclass across slicing and reshaping. Inspect the constructed type, metadata propagation and sharing. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/groupby/methods/test_value_counts.py#L264)
+- [ ] <a id="api-typing-seriesgroupby-internal-names"></a>[`pandas.api.typing.SeriesGroupBy._internal_names`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/base.py#L182) Exercise the hook through its caller. Check argument order, return type, ownership and fallback behavior. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/groupby/methods/test_value_counts.py#L264)
+- [ ] <a id="api-typing-seriesgroupby-internal-names-set"></a>[`pandas.api.typing.SeriesGroupBy._internal_names_set`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/base.py#L183) Exercise the hook through its caller. Check argument order, return type, ownership and fallback behavior. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/groupby/methods/test_value_counts.py#L264)

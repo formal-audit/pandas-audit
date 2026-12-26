@@ -1,0 +1,17 @@
+key,profile,value
+distinguish_nan_and_na,default,False
+distinguish_nan_and_na,enrolled,False
+distinguish_nan_and_na,legacy,False
+distinguish_nan_and_na,upcoming,True
+infer_freq_returns_offset,default,None
+infer_freq_returns_offset,enrolled,False
+infer_freq_returns_offset,legacy,False
+infer_freq_returns_offset,upcoming,True
+infer_string,default,True
+infer_string,enrolled,True
+infer_string,legacy,False
+infer_string,upcoming,True
+python_scalars,default,False
+python_scalars,enrolled,True
+python_scalars,legacy,False
+python_scalars,upcoming,True

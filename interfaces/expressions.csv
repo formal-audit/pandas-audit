@@ -1,0 +1,269 @@
+symbol,contract,parameter,family,token,parser,engine,outcome,result,warnings,example
+pandas.DataFrame.eval,pandas.DataFrame.eval('`two words` + y'),expr,syntax,quoted name,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.DataFrame.eval,pandas.DataFrame.eval('`two words` + y'),expr,syntax,quoted name,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.DataFrame.eval,pandas.DataFrame.eval('`two words` + y'),expr,syntax,quoted name,python,numexpr,rejected,SyntaxError,,examples/expressions.py
+pandas.DataFrame.eval,pandas.DataFrame.eval('`two words` + y'),expr,syntax,quoted name,python,python,rejected,SyntaxError,,examples/expressions.py
+pandas.DataFrame.eval,pandas.DataFrame.eval('x + @limit'),expr,syntax,external name,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.DataFrame.eval,pandas.DataFrame.eval('x + @limit'),expr,syntax,external name,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.DataFrame.eval,pandas.DataFrame.eval('x + @limit'),expr,syntax,external name,python,numexpr,rejected,SyntaxError,,examples/expressions.py
+pandas.DataFrame.eval,pandas.DataFrame.eval('x + @limit'),expr,syntax,external name,python,python,rejected,SyntaxError,,examples/expressions.py
+pandas.DataFrame.eval,pandas.DataFrame.eval('x + y'),expr,syntax,column,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.DataFrame.eval,pandas.DataFrame.eval('x + y'),expr,syntax,column,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.DataFrame.eval,pandas.DataFrame.eval('x + y'),expr,syntax,column,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.DataFrame.eval,pandas.DataFrame.eval('x + y'),expr,syntax,column,python,python,returned,Series[float64],,examples/expressions.py
+pandas.DataFrame.eval,pandas.DataFrame.eval('z = x + y'),expr,syntax,assignment,pandas,numexpr,returned,DataFrame,,examples/expressions.py
+pandas.DataFrame.eval,pandas.DataFrame.eval('z = x + y'),expr,syntax,assignment,pandas,python,returned,DataFrame,,examples/expressions.py
+pandas.DataFrame.eval,pandas.DataFrame.eval('z = x + y'),expr,syntax,assignment,python,numexpr,returned,DataFrame,,examples/expressions.py
+pandas.DataFrame.eval,pandas.DataFrame.eval('z = x + y'),expr,syntax,assignment,python,python,returned,DataFrame,,examples/expressions.py
+pandas.DataFrame.eval,pandas.DataFrame.eval('z = x + y\nw = z / 2'),expr,syntax,multiple assignments,pandas,numexpr,returned,DataFrame,,examples/expressions.py
+pandas.DataFrame.eval,pandas.DataFrame.eval('z = x + y\nw = z / 2'),expr,syntax,multiple assignments,pandas,python,returned,DataFrame,,examples/expressions.py
+pandas.DataFrame.eval,pandas.DataFrame.eval('z = x + y\nw = z / 2'),expr,syntax,multiple assignments,python,numexpr,returned,DataFrame,,examples/expressions.py
+pandas.DataFrame.eval,pandas.DataFrame.eval('z = x + y\nw = z / 2'),expr,syntax,multiple assignments,python,python,returned,DataFrame,,examples/expressions.py
+pandas.DataFrame.query,pandas.DataFrame.query('0.25 <= x < 0.75'),expr,syntax,chained comparison,pandas,numexpr,returned,DataFrame,,examples/expressions.py
+pandas.DataFrame.query,pandas.DataFrame.query('0.25 <= x < 0.75'),expr,syntax,chained comparison,pandas,python,returned,DataFrame,,examples/expressions.py
+pandas.DataFrame.query,pandas.DataFrame.query('0.25 <= x < 0.75'),expr,syntax,chained comparison,python,numexpr,rejected,NotImplementedError,,examples/expressions.py
+pandas.DataFrame.query,pandas.DataFrame.query('0.25 <= x < 0.75'),expr,syntax,chained comparison,python,python,rejected,NotImplementedError,,examples/expressions.py
+pandas.DataFrame.query,pandas.DataFrame.query('`two words` > y'),expr,syntax,quoted name,pandas,numexpr,returned,DataFrame,,examples/expressions.py
+pandas.DataFrame.query,pandas.DataFrame.query('`two words` > y'),expr,syntax,quoted name,pandas,python,returned,DataFrame,,examples/expressions.py
+pandas.DataFrame.query,pandas.DataFrame.query('`two words` > y'),expr,syntax,quoted name,python,numexpr,rejected,SyntaxError,,examples/expressions.py
+pandas.DataFrame.query,pandas.DataFrame.query('`two words` > y'),expr,syntax,quoted name,python,python,rejected,SyntaxError,,examples/expressions.py
+pandas.DataFrame.query,pandas.DataFrame.query('index > 0'),expr,syntax,index,pandas,numexpr,returned,DataFrame,,examples/expressions.py
+pandas.DataFrame.query,pandas.DataFrame.query('index > 0'),expr,syntax,index,pandas,python,returned,DataFrame,,examples/expressions.py
+pandas.DataFrame.query,pandas.DataFrame.query('index > 0'),expr,syntax,index,python,numexpr,returned,DataFrame,,examples/expressions.py
+pandas.DataFrame.query,pandas.DataFrame.query('index > 0'),expr,syntax,index,python,python,returned,DataFrame,,examples/expressions.py
+pandas.DataFrame.query,pandas.DataFrame.query('x > 0.25 & y < 1'),expr,syntax,precedence,pandas,numexpr,returned,DataFrame,,examples/expressions.py
+pandas.DataFrame.query,pandas.DataFrame.query('x > 0.25 & y < 1'),expr,syntax,precedence,pandas,python,returned,DataFrame,,examples/expressions.py
+pandas.DataFrame.query,pandas.DataFrame.query('x > 0.25 & y < 1'),expr,syntax,precedence,python,numexpr,rejected,NotImplementedError,,examples/expressions.py
+pandas.DataFrame.query,pandas.DataFrame.query('x > 0.25 & y < 1'),expr,syntax,precedence,python,python,rejected,NotImplementedError,,examples/expressions.py
+pandas.DataFrame.query,pandas.DataFrame.query('x > @limit'),expr,syntax,external name,pandas,numexpr,returned,DataFrame,,examples/expressions.py
+pandas.DataFrame.query,pandas.DataFrame.query('x > @limit'),expr,syntax,external name,pandas,python,returned,DataFrame,,examples/expressions.py
+pandas.DataFrame.query,pandas.DataFrame.query('x > @limit'),expr,syntax,external name,python,numexpr,rejected,SyntaxError,,examples/expressions.py
+pandas.DataFrame.query,pandas.DataFrame.query('x > @limit'),expr,syntax,external name,python,python,rejected,SyntaxError,,examples/expressions.py
+pandas.DataFrame.query,"pandas.DataFrame.query('x in [0.25, 0.75]')",expr,syntax,membership,pandas,numexpr,returned,DataFrame,,examples/expressions.py
+pandas.DataFrame.query,"pandas.DataFrame.query('x in [0.25, 0.75]')",expr,syntax,membership,pandas,python,returned,DataFrame,,examples/expressions.py
+pandas.DataFrame.query,"pandas.DataFrame.query('x in [0.25, 0.75]')",expr,syntax,membership,python,numexpr,rejected,NotImplementedError,,examples/expressions.py
+pandas.DataFrame.query,"pandas.DataFrame.query('x in [0.25, 0.75]')",expr,syntax,membership,python,python,rejected,NotImplementedError,,examples/expressions.py
+pandas.eval,"pandas.eval(""Timestamp('2024-02-29')"")",expr,default name,Timestamp,pandas,numexpr,rejected,ValueError,,examples/expressions.py
+pandas.eval,"pandas.eval(""Timestamp('2024-02-29')"")",expr,default name,Timestamp,pandas,python,returned,Timestamp,,examples/expressions.py
+pandas.eval,"pandas.eval(""Timestamp('2024-02-29')"")",expr,default name,Timestamp,python,numexpr,rejected,ValueError,,examples/expressions.py
+pandas.eval,"pandas.eval(""Timestamp('2024-02-29')"")",expr,default name,Timestamp,python,python,returned,Timestamp,,examples/expressions.py
+pandas.eval,pandas.eval('+ x'),expr,unary,+,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('+ x'),expr,unary,+,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('+ x'),expr,unary,+,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('+ x'),expr,unary,+,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('- x'),expr,unary,-,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('- x'),expr,unary,-,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('- x'),expr,unary,-,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('- x'),expr,unary,-,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('0 < x < 1'),expr,syntax,chained comparison,pandas,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('0 < x < 1'),expr,syntax,chained comparison,pandas,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('0 < x < 1'),expr,syntax,chained comparison,python,numexpr,rejected,NotImplementedError,,examples/expressions.py
+pandas.eval,pandas.eval('0 < x < 1'),expr,syntax,chained comparison,python,python,rejected,NotImplementedError,,examples/expressions.py
+pandas.eval,pandas.eval('a & b'),expr,boolean,&,pandas,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('a & b'),expr,boolean,&,pandas,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('a & b'),expr,boolean,&,python,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('a & b'),expr,boolean,&,python,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('a == False'),expr,default name,False,pandas,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('a == False'),expr,default name,False,pandas,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('a == False'),expr,default name,False,python,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('a == False'),expr,default name,False,python,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('a == True'),expr,default name,True,pandas,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('a == True'),expr,default name,True,pandas,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('a == True'),expr,default name,True,python,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('a == True'),expr,default name,True,python,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('a and b'),expr,boolean,and,pandas,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('a and b'),expr,boolean,and,pandas,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('a and b'),expr,boolean,and,python,numexpr,rejected,NotImplementedError,,examples/expressions.py
+pandas.eval,pandas.eval('a and b'),expr,boolean,and,python,python,rejected,NotImplementedError,,examples/expressions.py
+pandas.eval,pandas.eval('a or b'),expr,boolean,or,pandas,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('a or b'),expr,boolean,or,pandas,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('a or b'),expr,boolean,or,python,numexpr,rejected,NotImplementedError,,examples/expressions.py
+pandas.eval,pandas.eval('a or b'),expr,boolean,or,python,python,rejected,NotImplementedError,,examples/expressions.py
+pandas.eval,pandas.eval('a | b'),expr,boolean,|,pandas,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('a | b'),expr,boolean,|,pandas,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('a | b'),expr,boolean,|,python,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('a | b'),expr,boolean,|,python,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('abs(x)'),expr,math,abs,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('abs(x)'),expr,math,abs,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('abs(x)'),expr,math,abs,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('abs(x)'),expr,math,abs,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arccos(x)'),expr,math,arccos,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arccos(x)'),expr,math,arccos,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arccos(x)'),expr,math,arccos,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arccos(x)'),expr,math,arccos,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arccosh(x + 1)'),expr,math,arccosh,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arccosh(x + 1)'),expr,math,arccosh,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arccosh(x + 1)'),expr,math,arccosh,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arccosh(x + 1)'),expr,math,arccosh,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arcsin(x)'),expr,math,arcsin,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arcsin(x)'),expr,math,arcsin,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arcsin(x)'),expr,math,arcsin,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arcsin(x)'),expr,math,arcsin,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arcsinh(x)'),expr,math,arcsinh,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arcsinh(x)'),expr,math,arcsinh,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arcsinh(x)'),expr,math,arcsinh,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arcsinh(x)'),expr,math,arcsinh,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arctan(x)'),expr,math,arctan,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arctan(x)'),expr,math,arctan,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arctan(x)'),expr,math,arctan,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arctan(x)'),expr,math,arctan,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,"pandas.eval('arctan2(x, y)')",expr,math,arctan2,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,"pandas.eval('arctan2(x, y)')",expr,math,arctan2,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,"pandas.eval('arctan2(x, y)')",expr,math,arctan2,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,"pandas.eval('arctan2(x, y)')",expr,math,arctan2,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arctanh(x)'),expr,math,arctanh,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arctanh(x)'),expr,math,arctanh,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arctanh(x)'),expr,math,arctanh,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('arctanh(x)'),expr,math,arctanh,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('ceil(x)'),expr,math,ceil,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('ceil(x)'),expr,math,ceil,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('ceil(x)'),expr,math,ceil,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('ceil(x)'),expr,math,ceil,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('cos(x)'),expr,math,cos,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('cos(x)'),expr,math,cos,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('cos(x)'),expr,math,cos,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('cos(x)'),expr,math,cos,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('cosh(x)'),expr,math,cosh,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('cosh(x)'),expr,math,cosh,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('cosh(x)'),expr,math,cosh,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('cosh(x)'),expr,math,cosh,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,"pandas.eval('datetime(2024, 2, 29)')",expr,default name,datetime,pandas,numexpr,rejected,ValueError,,examples/expressions.py
+pandas.eval,"pandas.eval('datetime(2024, 2, 29)')",expr,default name,datetime,pandas,python,returned,datetime,,examples/expressions.py
+pandas.eval,"pandas.eval('datetime(2024, 2, 29)')",expr,default name,datetime,python,numexpr,rejected,ValueError,,examples/expressions.py
+pandas.eval,"pandas.eval('datetime(2024, 2, 29)')",expr,default name,datetime,python,python,returned,datetime,,examples/expressions.py
+pandas.eval,pandas.eval('exp(x)'),expr,math,exp,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('exp(x)'),expr,math,exp,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('exp(x)'),expr,math,exp,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('exp(x)'),expr,math,exp,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('expm1(x)'),expr,math,expm1,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('expm1(x)'),expr,math,expm1,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('expm1(x)'),expr,math,expm1,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('expm1(x)'),expr,math,expm1,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('floor(x)'),expr,math,floor,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('floor(x)'),expr,math,floor,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('floor(x)'),expr,math,floor,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('floor(x)'),expr,math,floor,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,"pandas.eval('list([1, 2])')",expr,default name,list,pandas,numexpr,returned,ndarray,,examples/expressions.py
+pandas.eval,"pandas.eval('list([1, 2])')",expr,default name,list,pandas,python,returned,list,,examples/expressions.py
+pandas.eval,"pandas.eval('list([1, 2])')",expr,default name,list,python,numexpr,returned,ndarray,,examples/expressions.py
+pandas.eval,"pandas.eval('list([1, 2])')",expr,default name,list,python,python,returned,list,,examples/expressions.py
+pandas.eval,pandas.eval('log(x)'),expr,math,log,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('log(x)'),expr,math,log,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('log(x)'),expr,math,log,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('log(x)'),expr,math,log,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('log10(x)'),expr,math,log10,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('log10(x)'),expr,math,log10,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('log10(x)'),expr,math,log10,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('log10(x)'),expr,math,log10,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('log1p(x)'),expr,math,log1p,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('log1p(x)'),expr,math,log1p,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('log1p(x)'),expr,math,log1p,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('log1p(x)'),expr,math,log1p,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('not a'),expr,unary,not,pandas,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('not a'),expr,unary,not,pandas,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('not a'),expr,unary,not,python,numexpr,rejected,NotImplementedError,,examples/expressions.py
+pandas.eval,pandas.eval('not a'),expr,unary,not,python,python,rejected,NotImplementedError,,examples/expressions.py
+pandas.eval,pandas.eval('sin(x)'),expr,math,sin,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('sin(x)'),expr,math,sin,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('sin(x)'),expr,math,sin,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('sin(x)'),expr,math,sin,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('sinh(x)'),expr,math,sinh,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('sinh(x)'),expr,math,sinh,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('sinh(x)'),expr,math,sinh,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('sinh(x)'),expr,math,sinh,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('sqrt(x)'),expr,math,sqrt,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('sqrt(x)'),expr,math,sqrt,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('sqrt(x)'),expr,math,sqrt,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('sqrt(x)'),expr,math,sqrt,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('tan(x)'),expr,math,tan,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('tan(x)'),expr,math,tan,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('tan(x)'),expr,math,tan,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('tan(x)'),expr,math,tan,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('tanh(x)'),expr,math,tanh,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('tanh(x)'),expr,math,tanh,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('tanh(x)'),expr,math,tanh,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('tanh(x)'),expr,math,tanh,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,"pandas.eval('tuple([1, 2])')",expr,default name,tuple,pandas,numexpr,returned,ndarray,,examples/expressions.py
+pandas.eval,"pandas.eval('tuple([1, 2])')",expr,default name,tuple,pandas,python,returned,tuple,,examples/expressions.py
+pandas.eval,"pandas.eval('tuple([1, 2])')",expr,default name,tuple,python,numexpr,returned,ndarray,,examples/expressions.py
+pandas.eval,"pandas.eval('tuple([1, 2])')",expr,default name,tuple,python,python,returned,tuple,,examples/expressions.py
+pandas.eval,pandas.eval('x != y'),expr,comparison,!=,pandas,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x != y'),expr,comparison,!=,pandas,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x != y'),expr,comparison,!=,python,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x != y'),expr,comparison,!=,python,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x % y'),expr,arithmetic,%,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x % y'),expr,arithmetic,%,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x % y'),expr,arithmetic,%,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x % y'),expr,arithmetic,%,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x * y'),expr,arithmetic,*,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x * y'),expr,arithmetic,*,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x * y'),expr,arithmetic,*,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x * y'),expr,arithmetic,*,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x ** y'),expr,arithmetic,**,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x ** y'),expr,arithmetic,**,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x ** y'),expr,arithmetic,**,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x ** y'),expr,arithmetic,**,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x + y'),expr,arithmetic,+,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x + y'),expr,arithmetic,+,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x + y'),expr,arithmetic,+,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x + y'),expr,arithmetic,+,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x - y'),expr,arithmetic,-,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x - y'),expr,arithmetic,-,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x - y'),expr,arithmetic,-,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x - y'),expr,arithmetic,-,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x / y'),expr,arithmetic,/,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x / y'),expr,arithmetic,/,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x / y'),expr,arithmetic,/,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x / y'),expr,arithmetic,/,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x // y'),expr,arithmetic,//,pandas,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x // y'),expr,arithmetic,//,pandas,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x // y'),expr,arithmetic,//,python,numexpr,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x // y'),expr,arithmetic,//,python,python,returned,Series[float64],,examples/expressions.py
+pandas.eval,pandas.eval('x < Inf'),expr,default name,Inf,pandas,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x < Inf'),expr,default name,Inf,pandas,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x < Inf'),expr,default name,Inf,python,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x < Inf'),expr,default name,Inf,python,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x < inf'),expr,default name,inf,pandas,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x < inf'),expr,default name,inf,pandas,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x < inf'),expr,default name,inf,python,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x < inf'),expr,default name,inf,python,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x < y'),expr,comparison,<,pandas,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x < y'),expr,comparison,<,pandas,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x < y'),expr,comparison,<,python,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x < y'),expr,comparison,<,python,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x <= y'),expr,comparison,<=,pandas,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x <= y'),expr,comparison,<=,pandas,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x <= y'),expr,comparison,<=,python,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x <= y'),expr,comparison,<=,python,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x == y'),expr,comparison,==,pandas,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x == y'),expr,comparison,==,pandas,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x == y'),expr,comparison,==,python,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x == y'),expr,comparison,==,python,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x > y'),expr,comparison,>,pandas,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x > y'),expr,comparison,>,pandas,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x > y'),expr,comparison,>,python,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x > y'),expr,comparison,>,python,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x >= y'),expr,comparison,>=,pandas,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x >= y'),expr,comparison,>=,pandas,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x >= y'),expr,comparison,>=,python,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x >= y'),expr,comparison,>=,python,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x in y'),expr,comparison,in,pandas,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x in y'),expr,comparison,in,pandas,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x in y'),expr,comparison,in,python,numexpr,rejected,NotImplementedError,,examples/expressions.py
+pandas.eval,pandas.eval('x in y'),expr,comparison,in,python,python,rejected,NotImplementedError,,examples/expressions.py
+pandas.eval,pandas.eval('x not in y'),expr,comparison,not in,pandas,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x not in y'),expr,comparison,not in,pandas,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('x not in y'),expr,comparison,not in,python,numexpr,rejected,NotImplementedError,,examples/expressions.py
+pandas.eval,pandas.eval('x not in y'),expr,comparison,not in,python,python,rejected,NotImplementedError,,examples/expressions.py
+pandas.eval,pandas.eval('x.index'),expr,syntax,attribute,pandas,numexpr,returned,ndarray,,examples/expressions.py
+pandas.eval,pandas.eval('x.index'),expr,syntax,attribute,pandas,python,returned,RangeIndex,,examples/expressions.py
+pandas.eval,pandas.eval('x.index'),expr,syntax,attribute,python,numexpr,returned,ndarray,,examples/expressions.py
+pandas.eval,pandas.eval('x.index'),expr,syntax,attribute,python,python,returned,RangeIndex,,examples/expressions.py
+pandas.eval,pandas.eval('x[1]'),expr,syntax,subscript,pandas,numexpr,returned,float64,,examples/expressions.py
+pandas.eval,pandas.eval('x[1]'),expr,syntax,subscript,pandas,python,returned,float64,,examples/expressions.py
+pandas.eval,pandas.eval('x[1]'),expr,syntax,subscript,python,numexpr,returned,float64,,examples/expressions.py
+pandas.eval,pandas.eval('x[1]'),expr,syntax,subscript,python,python,returned,float64,,examples/expressions.py
+pandas.eval,pandas.eval('~ a'),expr,unary,~,pandas,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('~ a'),expr,unary,~,pandas,python,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('~ a'),expr,unary,~,python,numexpr,returned,Series[bool],,examples/expressions.py
+pandas.eval,pandas.eval('~ a'),expr,unary,~,python,python,returned,Series[bool],,examples/expressions.py

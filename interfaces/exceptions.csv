@@ -1,0 +1,164 @@
+symbol,category,name,declaration,reference
+pandas.Categorical,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Categorical.html#pandas.Categorical
+pandas.Categorical,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Categorical.html#pandas.Categorical
+pandas.Categorical.add_categories,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Categorical.add_categories.html#pandas.Categorical.add_categories
+pandas.Categorical.categories,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Categorical.categories.html#pandas.Categorical.categories
+pandas.Categorical.remove_categories,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Categorical.remove_categories.html#pandas.Categorical.remove_categories
+pandas.Categorical.rename_categories,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Categorical.rename_categories.html#pandas.Categorical.rename_categories
+pandas.Categorical.reorder_categories,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Categorical.reorder_categories.html#pandas.Categorical.reorder_categories
+pandas.Categorical.set_categories,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Categorical.set_categories.html#pandas.Categorical.set_categories
+pandas.CategoricalIndex,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.CategoricalIndex.html#pandas.CategoricalIndex
+pandas.CategoricalIndex,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.CategoricalIndex.html#pandas.CategoricalIndex
+pandas.CategoricalIndex.add_categories,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.CategoricalIndex.add_categories.html#pandas.CategoricalIndex.add_categories
+pandas.CategoricalIndex.remove_categories,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.CategoricalIndex.remove_categories.html#pandas.CategoricalIndex.remove_categories
+pandas.CategoricalIndex.rename_categories,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.CategoricalIndex.rename_categories.html#pandas.CategoricalIndex.rename_categories
+pandas.CategoricalIndex.reorder_categories,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.CategoricalIndex.reorder_categories.html#pandas.CategoricalIndex.reorder_categories
+pandas.CategoricalIndex.set_categories,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.CategoricalIndex.set_categories.html#pandas.CategoricalIndex.set_categories
+pandas.DataFrame.at,Raises,,KeyError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.at.html#pandas.DataFrame.at
+pandas.DataFrame.at,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.at.html#pandas.DataFrame.at
+pandas.DataFrame.at_time,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.at_time.html#pandas.DataFrame.at_time
+pandas.DataFrame.between_time,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.between_time.html#pandas.DataFrame.between_time
+pandas.DataFrame.compare,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.compare.html#pandas.DataFrame.compare
+pandas.DataFrame.drop,Raises,,KeyError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.drop.html#pandas.DataFrame.drop
+pandas.DataFrame.explode,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.explode.html#pandas.DataFrame.explode
+pandas.DataFrame.filter,Raises,,IndexError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.filter.html#pandas.DataFrame.filter
+pandas.DataFrame.filter,Raises,,IndexingError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.filter.html#pandas.DataFrame.filter
+pandas.DataFrame.filter,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.filter.html#pandas.DataFrame.filter
+pandas.DataFrame.filter,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.filter.html#pandas.DataFrame.filter
+pandas.DataFrame.filter,Warns,,UserWarning,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.filter.html#pandas.DataFrame.filter
+pandas.DataFrame.iat,Raises,,IndexError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.iat.html#pandas.DataFrame.iat
+pandas.DataFrame.idxmax,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.idxmax.html#pandas.DataFrame.idxmax
+pandas.DataFrame.idxmin,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.idxmin.html#pandas.DataFrame.idxmin
+pandas.DataFrame.loc,Raises,,IndexingError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.loc.html#pandas.DataFrame.loc
+pandas.DataFrame.loc,Raises,,KeyError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.loc.html#pandas.DataFrame.loc
+pandas.DataFrame.pivot,Raises,,ValueError:,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.pivot.html#pandas.DataFrame.pivot
+pandas.DataFrame.query,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.query.html#pandas.DataFrame.query
+pandas.DataFrame.rename,Raises,,KeyError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.rename.html#pandas.DataFrame.rename
+pandas.DataFrame.replace,Raises,,AssertionError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.replace.html#pandas.DataFrame.replace
+pandas.DataFrame.replace,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.replace.html#pandas.DataFrame.replace
+pandas.DataFrame.replace,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.replace.html#pandas.DataFrame.replace
+pandas.DataFrame.select_dtypes,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.select_dtypes.html#pandas.DataFrame.select_dtypes
+pandas.DataFrame.select_dtypes,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.select_dtypes.html#pandas.DataFrame.select_dtypes
+pandas.DataFrame.sparse.to_coo,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.sparse.to_coo.html#pandas.DataFrame.sparse.to_coo
+pandas.DataFrame.to_orc,Raises,,NotImplementedError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.to_orc.html#pandas.DataFrame.to_orc
+pandas.DataFrame.to_orc,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.to_orc.html#pandas.DataFrame.to_orc
+pandas.DataFrame.to_sql,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.to_sql.html#pandas.DataFrame.to_sql
+pandas.DataFrame.to_stata,Raises,,NotImplementedError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.to_stata.html#pandas.DataFrame.to_stata
+pandas.DataFrame.to_stata,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.to_stata.html#pandas.DataFrame.to_stata
+pandas.DataFrame.transform,Raises,ValueError,If the returned DataFrame has a different length than self.,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.transform.html#pandas.DataFrame.transform
+pandas.DataFrame.tz_convert,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.tz_convert.html#pandas.DataFrame.tz_convert
+pandas.DataFrame.tz_localize,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.tz_localize.html#pandas.DataFrame.tz_localize
+pandas.DataFrame.update,Raises,,NotImplementedError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.update.html#pandas.DataFrame.update
+pandas.DataFrame.update,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DataFrame.update.html#pandas.DataFrame.update
+pandas.DatetimeIndex.ceil,Raises,,ValueError if the freq cannot be converted.,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DatetimeIndex.ceil.html#pandas.DatetimeIndex.ceil
+pandas.DatetimeIndex.floor,Raises,,ValueError if the freq cannot be converted.,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DatetimeIndex.floor.html#pandas.DatetimeIndex.floor
+pandas.DatetimeIndex.round,Raises,,ValueError if the freq cannot be converted.,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DatetimeIndex.round.html#pandas.DatetimeIndex.round
+pandas.DatetimeIndex.to_period,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DatetimeIndex.to_period.html#pandas.DatetimeIndex.to_period
+pandas.DatetimeIndex.tz_convert,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DatetimeIndex.tz_convert.html#pandas.DatetimeIndex.tz_convert
+pandas.DatetimeIndex.tz_localize,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DatetimeIndex.tz_localize.html#pandas.DatetimeIndex.tz_localize
+pandas.DatetimeTZDtype,Raises,,ZoneInfoNotFoundError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.DatetimeTZDtype.html#pandas.DatetimeTZDtype
+pandas.HDFStore.create_table_index,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.HDFStore.create_table_index.html#pandas.HDFStore.create_table_index
+pandas.HDFStore.get_storer,Raises,,KeyError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.HDFStore.get_storer.html#pandas.HDFStore.get_storer
+pandas.HDFStore.keys,Raises,,raises ValueError if kind has an illegal value,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.HDFStore.keys.html#pandas.HDFStore.keys
+pandas.HDFStore.remove,Raises,,KeyError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.HDFStore.remove.html#pandas.HDFStore.remove
+pandas.HDFStore.select_as_multiple,Raises,,KeyError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.HDFStore.select_as_multiple.html#pandas.HDFStore.select_as_multiple
+pandas.HDFStore.select_as_multiple,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.HDFStore.select_as_multiple.html#pandas.HDFStore.select_as_multiple
+pandas.HDFStore.select_as_multiple,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.HDFStore.select_as_multiple.html#pandas.HDFStore.select_as_multiple
+pandas.HDFStore.select_column,Raises,,KeyError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.HDFStore.select_column.html#pandas.HDFStore.select_column
+pandas.HDFStore.select_column,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.HDFStore.select_column.html#pandas.HDFStore.select_column
+pandas.Index.drop,Raises,,KeyError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Index.drop.html#pandas.Index.drop
+pandas.Index.item,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Index.item.html#pandas.Index.item
+pandas.Index.reindex,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Index.reindex.html#pandas.Index.reindex
+pandas.Index.reindex,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Index.reindex.html#pandas.Index.reindex
+pandas.Index.slice_indexer,Raises,KeyError,"If key does not exist, or key is not unique and index is",https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Index.slice_indexer.html#pandas.Index.slice_indexer
+pandas.Index.view,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Index.view.html#pandas.Index.view
+pandas.IntervalIndex.from_arrays,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.IntervalIndex.from_arrays.html#pandas.IntervalIndex.from_arrays
+pandas.MultiIndex,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.MultiIndex.html#pandas.MultiIndex
+pandas.PeriodIndex,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.PeriodIndex.html#pandas.PeriodIndex
+pandas.Series.at,Raises,,KeyError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.at.html#pandas.Series.at
+pandas.Series.at,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.at.html#pandas.Series.at
+pandas.Series.at_time,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.at_time.html#pandas.Series.at_time
+pandas.Series.between_time,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.between_time.html#pandas.Series.between_time
+pandas.Series.cat.add_categories,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.cat.add_categories.html#pandas.Series.cat.add_categories
+pandas.Series.cat.categories,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.cat.categories.html#pandas.Series.cat.categories
+pandas.Series.cat.remove_categories,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.cat.remove_categories.html#pandas.Series.cat.remove_categories
+pandas.Series.cat.rename_categories,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.cat.rename_categories.html#pandas.Series.cat.rename_categories
+pandas.Series.cat.reorder_categories,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.cat.reorder_categories.html#pandas.Series.cat.reorder_categories
+pandas.Series.cat.set_categories,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.cat.set_categories.html#pandas.Series.cat.set_categories
+pandas.Series.drop,Raises,,KeyError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.drop.html#pandas.Series.drop
+pandas.Series.dt.ceil,Raises,,ValueError if the freq cannot be converted.,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.dt.ceil.html#pandas.Series.dt.ceil
+pandas.Series.dt.floor,Raises,,ValueError if the freq cannot be converted.,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.dt.floor.html#pandas.Series.dt.floor
+pandas.Series.dt.round,Raises,,ValueError if the freq cannot be converted.,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.dt.round.html#pandas.Series.dt.round
+pandas.Series.dt.to_period,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.dt.to_period.html#pandas.Series.dt.to_period
+pandas.Series.dt.tz_convert,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.dt.tz_convert.html#pandas.Series.dt.tz_convert
+pandas.Series.dt.tz_localize,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.dt.tz_localize.html#pandas.Series.dt.tz_localize
+pandas.Series.filter,Raises,,IndexError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.filter.html#pandas.Series.filter
+pandas.Series.filter,Raises,,IndexingError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.filter.html#pandas.Series.filter
+pandas.Series.filter,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.filter.html#pandas.Series.filter
+pandas.Series.filter,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.filter.html#pandas.Series.filter
+pandas.Series.filter,Warns,,UserWarning,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.filter.html#pandas.Series.filter
+pandas.Series.iat,Raises,,IndexError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.iat.html#pandas.Series.iat
+pandas.Series.idxmax,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.idxmax.html#pandas.Series.idxmax
+pandas.Series.idxmin,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.idxmin.html#pandas.Series.idxmin
+pandas.Series.isin,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.isin.html#pandas.Series.isin
+pandas.Series.item,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.item.html#pandas.Series.item
+pandas.Series.loc,Raises,,IndexingError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.loc.html#pandas.Series.loc
+pandas.Series.loc,Raises,,KeyError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.loc.html#pandas.Series.loc
+pandas.Series.replace,Raises,,AssertionError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.replace.html#pandas.Series.replace
+pandas.Series.replace,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.replace.html#pandas.Series.replace
+pandas.Series.replace,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.replace.html#pandas.Series.replace
+pandas.Series.str.join,Raises,,AttributeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.str.join.html#pandas.Series.str.join
+pandas.Series.str.replace,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.str.replace.html#pandas.Series.str.replace
+pandas.Series.str.split,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.str.split.html#pandas.Series.str.split
+pandas.Series.to_sql,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.to_sql.html#pandas.Series.to_sql
+pandas.Series.transform,Raises,ValueError,If the returned Series has a different length than self.,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.transform.html#pandas.Series.transform
+pandas.Series.tz_convert,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.tz_convert.html#pandas.Series.tz_convert
+pandas.Series.tz_localize,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Series.tz_localize.html#pandas.Series.tz_localize
+pandas.Timedelta.round,Raises,,ValueError if the freq cannot be converted,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Timedelta.round.html#pandas.Timedelta.round
+pandas.TimedeltaIndex.ceil,Raises,,ValueError if the freq cannot be converted.,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.TimedeltaIndex.ceil.html#pandas.TimedeltaIndex.ceil
+pandas.TimedeltaIndex.floor,Raises,,ValueError if the freq cannot be converted.,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.TimedeltaIndex.floor.html#pandas.TimedeltaIndex.floor
+pandas.TimedeltaIndex.round,Raises,,ValueError if the freq cannot be converted.,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.TimedeltaIndex.round.html#pandas.TimedeltaIndex.round
+pandas.Timestamp.astimezone,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Timestamp.astimezone.html#pandas.Timestamp.astimezone
+pandas.Timestamp.ceil,Raises,,ValueError if the freq cannot be converted.,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Timestamp.ceil.html#pandas.Timestamp.ceil
+pandas.Timestamp.floor,Raises,,ValueError if the freq cannot be converted.,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Timestamp.floor.html#pandas.Timestamp.floor
+pandas.Timestamp.round,Raises,,ValueError if the freq cannot be converted,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Timestamp.round.html#pandas.Timestamp.round
+pandas.Timestamp.tz_convert,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Timestamp.tz_convert.html#pandas.Timestamp.tz_convert
+pandas.Timestamp.tz_localize,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.Timestamp.tz_localize.html#pandas.Timestamp.tz_localize
+pandas.api.extensions.ExtensionArray._accumulate,Raises,NotImplementedError,subclass does not define accumulations,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.extensions.ExtensionArray._accumulate.html#pandas.api.extensions.ExtensionArray._accumulate
+pandas.api.extensions.ExtensionArray._reduce,Raises,TypeError,subclass does not define operations,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.extensions.ExtensionArray._reduce.html#pandas.api.extensions.ExtensionArray._reduce
+pandas.api.extensions.ExtensionArray.item,Raises,,IndexError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.extensions.ExtensionArray.item.html#pandas.api.extensions.ExtensionArray.item
+pandas.api.extensions.ExtensionArray.item,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.extensions.ExtensionArray.item.html#pandas.api.extensions.ExtensionArray.item
+pandas.api.extensions.ExtensionArray.take,Raises,,IndexError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.extensions.ExtensionArray.take.html#pandas.api.extensions.ExtensionArray.take
+pandas.api.extensions.ExtensionArray.take,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.extensions.ExtensionArray.take.html#pandas.api.extensions.ExtensionArray.take
+pandas.api.extensions.ExtensionDtype.construct_from_string,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.extensions.ExtensionDtype.construct_from_string.html#pandas.api.extensions.ExtensionDtype.construct_from_string
+pandas.api.indexers.check_array_indexer,Raises,,IndexError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.indexers.check_array_indexer.html#pandas.api.indexers.check_array_indexer
+pandas.api.indexers.check_array_indexer,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.indexers.check_array_indexer.html#pandas.api.indexers.check_array_indexer
+pandas.api.types.infer_dtype,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.types.infer_dtype.html#pandas.api.types.infer_dtype
+pandas.api.types.pandas_dtype,Raises,,TypeError if not a dtype,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.types.pandas_dtype.html#pandas.api.types.pandas_dtype
+pandas.api.types.union_categoricals,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.types.union_categoricals.html#pandas.api.types.union_categoricals
+pandas.api.types.union_categoricals,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.types.union_categoricals.html#pandas.api.types.union_categoricals
+pandas.api.typing.DataFrameGroupBy.idxmax,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.typing.DataFrameGroupBy.idxmax.html#pandas.api.typing.DataFrameGroupBy.idxmax
+pandas.api.typing.DataFrameGroupBy.idxmin,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.typing.DataFrameGroupBy.idxmin.html#pandas.api.typing.DataFrameGroupBy.idxmin
+pandas.api.typing.SeriesGroupBy.idxmax,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.typing.SeriesGroupBy.idxmax.html#pandas.api.typing.SeriesGroupBy.idxmax
+pandas.api.typing.SeriesGroupBy.idxmin,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.typing.SeriesGroupBy.idxmin.html#pandas.api.typing.SeriesGroupBy.idxmin
+pandas.array,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.array.html#pandas.array
+pandas.arrays.IntervalArray.from_arrays,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.arrays.IntervalArray.from_arrays.html#pandas.arrays.IntervalArray.from_arrays
+pandas.eval,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.eval.html#pandas.eval
+pandas.from_dummies,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.from_dummies.html#pandas.from_dummies
+pandas.from_dummies,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.from_dummies.html#pandas.from_dummies
+pandas.get_option,Raises,OptionError,if no such option exists,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.get_option.html#pandas.get_option
+pandas.infer_freq,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.infer_freq.html#pandas.infer_freq
+pandas.infer_freq,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.infer_freq.html#pandas.infer_freq
+pandas.io.formats.style.Styler.format_index_names,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.io.formats.style.Styler.format_index_names.html#pandas.io.formats.style.Styler.format_index_names
+pandas.io.parsers.TextFileReader.get_chunk,Raises,,StopIteration,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.io.parsers.TextFileReader.get_chunk.html#pandas.io.parsers.TextFileReader.get_chunk
+pandas.pivot,Raises,,ValueError:,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.pivot.html#pandas.pivot
+pandas.set_option,Raises,,OptionError if no such option exists,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.set_option.html#pandas.set_option
+pandas.set_option,Raises,,TypeError if keyword arguments are provided,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.set_option.html#pandas.set_option
+pandas.set_option,Raises,,ValueError if odd numbers of non-keyword arguments are provided,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.set_option.html#pandas.set_option
+pandas.to_datetime,Raises,,ParserError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.to_datetime.html#pandas.to_datetime
+pandas.to_datetime,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.to_datetime.html#pandas.to_datetime
+pandas.to_numeric,Raises,,TypeError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.to_numeric.html#pandas.to_numeric
+pandas.to_numeric,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.to_numeric.html#pandas.to_numeric
+pandas.tseries.frequencies.to_offset,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.tseries.frequencies.to_offset.html#pandas.tseries.frequencies.to_offset
+pandas.tseries.holiday.get_calendar,Raises,,KeyError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.tseries.holiday.get_calendar.html#pandas.tseries.holiday.get_calendar
+pandas.tseries.offsets.BaseOffset.nanos,Raises,,ValueError,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.tseries.offsets.BaseOffset.nanos.html#pandas.tseries.offsets.BaseOffset.nanos

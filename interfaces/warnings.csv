@@ -1,0 +1,7 @@
+symbol,category
+pandas.api.typing.DatetimeIndexResamplerGroupby,Pandas4Warning
+pandas.api.typing.ExpandingGroupby,Pandas4Warning
+pandas.api.typing.ExponentialMovingWindowGroupby,Pandas4Warning
+pandas.api.typing.PeriodIndexResamplerGroupby,Pandas4Warning
+pandas.api.typing.RollingGroupby,Pandas4Warning
+pandas.api.typing.TimedeltaIndexResamplerGroupby,Pandas4Warning
