@@ -4,7 +4,7 @@
 
 Each module groups its visible names by scope. The [namespace table](../interfaces/namespaces.csv) records directory, export and lazy lookup evidence. The [module policy](../interfaces/modules.csv) identifies the namespaces searched.
 
-[pandas](#section-pandas) · [api](#section-pandas-api) · [arrays](#section-pandas-arrays) · [errors](#section-pandas-errors) · [plotting](#section-pandas-plotting) · [testing](#section-pandas-testing) · [tseries](#section-pandas-tseries) · [offsets](#section-pandas-offsets) · [util](#section-pandas-util) · [io](#section-pandas-io)
+[pandas](#section-pandas) · [api](#section-pandas-api) · [arrays](#section-pandas-arrays) · [errors](#section-pandas-errors) · [plotting](#section-pandas-plotting) · [testing](#section-pandas-testing) · [tseries](#section-pandas-tseries) · [util](#section-pandas-util) · [io](#section-pandas-io) · [tests](#section-pandas-tests) · [offsets](#section-pandas-offsets)
 
 <a id="section-pandas"></a>
 
@@ -60,12 +60,7 @@ Each module groups its visible names by scope. The [namespace table](../interfac
 - [`pandas.tseries.frequencies`](pandas.tseries.frequencies.md)
 - [`pandas.tseries.holiday`](pandas.tseries.holiday.md)
 - [`pandas.tseries.offsets`](pandas.tseries.offsets.md)
-
-<a id="section-pandas-offsets"></a>
-
-## pandas.offsets
-
-- [`pandas.offsets`](pandas.offsets.md)
+- [`pandas.tseries.api.offsets`](pandas.tseries.api.offsets.md)
 
 <a id="section-pandas-util"></a>
 
@@ -120,3 +115,18 @@ Each module groups its visible names by scope. The [namespace table](../interfac
 - [`pandas.io.sas.sasreader`](pandas.io.sas.sasreader.md)
 - [`pandas.io.spss`](pandas.io.spss.md)
 - [`pandas.io.xml`](pandas.io.xml.md)
+
+<a id="section-pandas-tests"></a>
+
+## pandas.tests
+
+- [`pandas.tests.extension.base`](pandas.tests.extension.base.md)
+- [`pandas.tests.extension.conftest`](pandas.tests.extension.conftest.md)
+- [`pandas.tests.extension`](pandas.tests.extension.md)
+- [`pandas.tests`](pandas.tests.md)
+
+<a id="section-pandas-offsets"></a>
+
+## pandas.offsets
+
+- [`pandas.offsets`](pandas.offsets.md)

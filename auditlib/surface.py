@@ -9,6 +9,7 @@ import warnings
 from collections import defaultdict
 from types import ModuleType
 
+from . import extension_tests
 from .model import API, SCOPES, UNKNOWN
 
 # The reference treats io, util and tseries as containers for selected APIs.
@@ -32,7 +33,6 @@ MODULES = {
     "pandas.tseries.frequencies": "selected",
     "pandas.tseries.holiday": "selected",
     "pandas.tseries.offsets": "exports",
-    "pandas.offsets": "alias",
     "pandas.util": "selected",
     "pandas.io": "selected",
     "pandas.io.formats": "selected",
@@ -48,6 +48,7 @@ MODULES = {
     "pandas.io.excel": "selected",
     "pandas.io.sas": "selected",
     "pandas.util.version": "selected",
+    **extension_tests.MODULES,
 }
 
 HIDDEN = {
@@ -194,6 +195,10 @@ HOOKS = {
     "_is_boolean",
     "_is_monotonic_increasing",
     "_is_monotonic_decreasing",
+    "_HANDLED_TYPES",
+    "_get_plot_converter",
+    "_cast_pointwise_result",
+    "_from_scalars",
     "_add_arithmetic_ops",
     "_add_comparison_ops",
     "_asdict",
@@ -246,9 +251,9 @@ def kind(obj, member=False, raw=None):
     ):
         return "property"
     if inspect.isclass(obj):
-        if issubclass(obj, BaseException):
-            return "exception"
-        return "class" if not member else "attribute"
+        if member:
+            return "attribute"
+        return "exception" if issubclass(obj, BaseException) else "class"
     if inspect.isroutine(obj) or isinstance(raw, (classmethod, staticmethod)):
         return "method" if member else "function"
     return "attribute" if member else "data"
@@ -271,7 +276,9 @@ def wheel_modules():
             continue
         parts = file.with_suffix("").parts
         name = ".".join(parts).removesuffix(".__init__")
-        if "tests" in parts or file.name == "conftest.py":
+        if name in extension_tests.MODULES:
+            reason = extension_tests.MODULES[name]
+        elif "tests" in parts or file.name == "conftest.py":
             reason = "tests"
         elif any(x in {"core", "compat"} for x in name.split(".")):
             reason = "private namespace"
@@ -290,16 +297,47 @@ def module_plan():
     return plan
 
 
+def module_walk(plan, *, optional=False):
+    """Follow exported module attributes even when a spelling is not importable."""
+    pending = [(name, policy, None, ()) for name, policy in plan.items()]
+    known = set(plan)
+    for name, policy, obj, parents in pending:
+        if obj is None:
+            try:
+                obj = importlib.import_module(name)
+            except ImportError as exc:
+                if not optional:
+                    raise
+                yield name, policy, exc
+                continue
+        yield name, policy, obj
+        for leaf in sorted(getattr(obj, "__all__", ())):
+            key = name + "." + leaf
+            if key in known:
+                continue
+            value = getattr(obj, leaf)
+            if (
+                isinstance(value, ModuleType)
+                and value.__name__.startswith("pandas.")
+                and value not in (*parents, obj)
+            ):
+                known.add(key)
+                pending.append((key, "alias", value, (*parents, obj)))
+
+
+def module_scope(rule):
+    if rule == "visible":
+        return "exposed"
+    if rule in {"extension tests", "extension fixtures"}:
+        return "documented"
+    return "public"
+
+
 def namespaces(c):
     rows, warnings_seen, policy, discovery = [], [], [], []
     plan = module_plan()
     c.csv("release/python-modules.csv", "module file policy", wheel_modules())
-    for module, rule in plan.items():
-        mod = (
-            importlib.import_module(module)
-            if rule != "alias"
-            else c.modules["pandas"].offsets
-        )
+    for module, rule, mod in module_walk(plan):
         c.modules[module] = mod
         e = c.add(
             module,
@@ -307,13 +345,13 @@ def namespaces(c):
             obj=mod,
             module=module,
             kind="module",
-            scope="exposed" if rule == "visible" else "public",
+            scope=c[module].scope if rule == "alias" else module_scope(rule),
             reference=API if rule != "visible" else "",
         )
         e.module = module
         e.availability = "attribute" if rule == "alias" else "import"
         if rule == "alias":
-            e.alias = "pandas.tseries.offsets"
+            e.alias = mod.__name__
         exports = set(getattr(mod, "__all__", ()))
         names = {
             x
@@ -334,14 +372,23 @@ def namespaces(c):
             if obj is UNKNOWN:
                 raise ValueError("Missing export " + name)
             category = kind(obj)
-            if name in plan:
-                scope = "exposed" if plan[name] == "visible" else "public"
+            if rule == "alias" and leaf in exports:
+                scope = c[module].scope
+            elif name in plan:
+                scope = module_scope(plan[name])
+            elif (
+                module == extension_tests.BASE
+                and category == "class"
+                or module == extension_tests.FIXTURES
+                and hasattr(obj, "_fixture_function_marker")
+            ):
+                scope = "documented"
             elif "lazy" in tags:
                 scope = "compatibility" if notices else "exposed"
             elif (
                 rule == "namespace"
                 and (module != "pandas" or leaf in exports)
-                or rule in ("alias", "exports")
+                or rule == "exports"
                 and leaf in exports
                 or name in c.entries
                 and c[name].role
@@ -362,7 +409,7 @@ def namespaces(c):
             elif name in {
                 "pandas.io.sas.sas7bdat.SAS7BDATReader",
                 "pandas.io.sas.sas_xport.XportReader",
-            }:
+            } or (module == "pandas.tseries.holiday" and isinstance(obj, mod.Holiday)):
                 scope = "observed"
             elif leaf in exports:
                 scope = "exported"
@@ -384,8 +431,8 @@ def namespaces(c):
                     and not e.role
                 ):
                     e.scope = "compatibility"
-            if name != "pandas" and rule == "alias":
-                e.alias = "pandas.tseries.offsets." + leaf
+            if rule == "alias":
+                e.alias = mod.__name__ + "." + leaf
             if notices:
                 warnings_seen.extend((name, x) for x in notices)
             rows.append(
@@ -463,8 +510,10 @@ def member(c, owner, cls, leaf, inst=UNKNOWN):
     base = declaring(cls, leaf)
     if not known and base is object:
         return
-    if leaf.startswith("_") and not known:
-        if not special(leaf) or raw is None:
+    disabled = leaf == "__hash__" and raw is None
+    suite_hook = owner.module == extension_tests.BASE and leaf in extension_tests.HOOKS
+    if leaf.startswith("_") and not known and not suite_hook:
+        if not special(leaf) or (raw is None and not disabled):
             return
         if base and base.__module__ in {"builtins", "abc", "typing"}:
             return
@@ -503,6 +552,8 @@ def member(c, owner, cls, leaf, inst=UNKNOWN):
         scope = "protocol"
     elif known and value is UNKNOWN:
         scope = "compatibility" if c[symbol].origins == {"redirect"} else "documented"
+    elif owner.module == extension_tests.BASE:
+        scope = "documented"
     elif via == "instance" and not known:
         scope = "observed"
     else:
@@ -521,7 +572,7 @@ def member(c, owner, cls, leaf, inst=UNKNOWN):
         scope=scope,
     )
     e.scope = scope
-    e.availability = via
+    e.availability = "disabled" if disabled else via
     provider = owner
     while provider.alias and provider.kind != "accessor":
         provider = c[provider.alias]
@@ -571,16 +622,33 @@ def members(c, samples):
             if e and e.kind == "accessor" and owner.symbol in ACCESSORS:
                 owners.append(e)
 
-    for name in (
-        "pandas.NA",
-        "pandas.NaT",
-        "pandas.IndexSlice",
-        "pandas.plotting.plot_params",
-    ):
-        owner = c[name]
+    extension_tests.share_inherited(c)
+    singletons = []
+    for owner in tuple(c.entries.values()):
+        if (
+            not owner.public
+            or owner.owner
+            or owner.kind != "data"
+            or owner.symbol == "pandas.options"
+        ):
+            continue
         cls = type(owner.obj)
         provider = qualified(cls)
-        for leaf in sorted(dir(cls)):
+        if (
+            not provider.startswith("pandas.")
+            and provider != "dateutil._common.weekday"
+        ):
+            continue
+        names = {leaf for leaf in dir(owner.obj) if not leaf.startswith("_")}
+        if provider.startswith("pandas."):
+            names.update(
+                leaf
+                for leaf in dir(cls)
+                if special(leaf) and declaring(cls, leaf) is not None
+            )
+        elif callable(owner.obj):
+            names.add("__call__")
+        for leaf in sorted(names):
             e = member(c, owner, cls, leaf, owner.obj)
             if e is None:
                 continue
@@ -589,6 +657,12 @@ def members(c, samples):
             if alias in c.entries and alias != e.symbol:
                 e.alias = alias
                 e.progress = c[alias].progress or alias
+            singletons.append(
+                (owner.symbol, provider, leaf, e.symbol, e.progress or e.symbol)
+            )
+    c.csv(
+        "interfaces/singletons.csv", "owner concrete member symbol progress", singletons
+    )
 
     # Catch declarations that have a qualified owner outside the module exports.
     for e in list(c.entries.values()):

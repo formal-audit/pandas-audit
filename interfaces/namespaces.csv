@@ -1591,12 +1591,133 @@ pandas.testing,assert_extension_array_equal,function,public,dir export,pandas.te
 pandas.testing,assert_frame_equal,function,public,dir export,pandas.testing.assert_frame_equal
 pandas.testing,assert_index_equal,function,public,dir export,pandas.testing.assert_index_equal
 pandas.testing,assert_series_equal,function,public,dir export,pandas.testing.assert_series_equal
+pandas.tests,extension,module,documented,dir,pandas.tests.extension
+pandas.tests,plotting,module,exposed,dir,pandas.tests.plotting
+pandas.tests.extension,base,module,documented,dir,pandas.tests.extension.base
+pandas.tests.extension,conftest,module,documented,dir,pandas.tests.extension.conftest
+pandas.tests.extension.base,BaseAccumulateTests,class,documented,dir,pandas.tests.extension.base.accumulate.BaseAccumulateTests
+pandas.tests.extension.base,BaseArithmeticOpsTests,class,documented,dir,pandas.tests.extension.base.ops.BaseArithmeticOpsTests
+pandas.tests.extension.base,BaseCastingTests,class,documented,dir,pandas.tests.extension.base.casting.BaseCastingTests
+pandas.tests.extension.base,BaseComparisonOpsTests,class,documented,dir,pandas.tests.extension.base.ops.BaseComparisonOpsTests
+pandas.tests.extension.base,BaseConstructorsTests,class,documented,dir,pandas.tests.extension.base.constructors.BaseConstructorsTests
+pandas.tests.extension.base,BaseDtypeTests,class,documented,dir,pandas.tests.extension.base.dtype.BaseDtypeTests
+pandas.tests.extension.base,BaseGetitemTests,class,documented,dir,pandas.tests.extension.base.getitem.BaseGetitemTests
+pandas.tests.extension.base,BaseGroupbyTests,class,documented,dir,pandas.tests.extension.base.groupby.BaseGroupbyTests
+pandas.tests.extension.base,BaseIndexTests,class,documented,dir,pandas.tests.extension.base.index.BaseIndexTests
+pandas.tests.extension.base,BaseInterfaceTests,class,documented,dir,pandas.tests.extension.base.interface.BaseInterfaceTests
+pandas.tests.extension.base,BaseMethodsTests,class,documented,dir,pandas.tests.extension.base.methods.BaseMethodsTests
+pandas.tests.extension.base,BaseMissingTests,class,documented,dir,pandas.tests.extension.base.missing.BaseMissingTests
+pandas.tests.extension.base,BaseOpsUtil,class,documented,dir,pandas.tests.extension.base.ops.BaseOpsUtil
+pandas.tests.extension.base,BaseParsingTests,class,documented,dir,pandas.tests.extension.base.io.BaseParsingTests
+pandas.tests.extension.base,BasePlottingTests,class,documented,dir,pandas.tests.extension.base.plotting.BasePlottingTests
+pandas.tests.extension.base,BasePrintingTests,class,documented,dir,pandas.tests.extension.base.printing.BasePrintingTests
+pandas.tests.extension.base,BaseReduceTests,class,documented,dir,pandas.tests.extension.base.reduce.BaseReduceTests
+pandas.tests.extension.base,BaseReshapingTests,class,documented,dir,pandas.tests.extension.base.reshaping.BaseReshapingTests
+pandas.tests.extension.base,BaseSetitemTests,class,documented,dir,pandas.tests.extension.base.setitem.BaseSetitemTests
+pandas.tests.extension.base,BaseUnaryOpsTests,class,documented,dir,pandas.tests.extension.base.ops.BaseUnaryOpsTests
+pandas.tests.extension.base,Dim2CompatTests,class,documented,dir,pandas.tests.extension.base.dim2.Dim2CompatTests
+pandas.tests.extension.base,ExtensionTests,class,documented,dir,pandas.tests.extension.base.ExtensionTests
+pandas.tests.extension.base,NDArrayBacked2DTests,class,documented,dir,pandas.tests.extension.base.dim2.NDArrayBacked2DTests
+pandas.tests.extension.base,accumulate,module,exposed,dir,pandas.tests.extension.base.accumulate
+pandas.tests.extension.base,casting,module,exposed,dir,pandas.tests.extension.base.casting
+pandas.tests.extension.base,constructors,module,exposed,dir,pandas.tests.extension.base.constructors
+pandas.tests.extension.base,dim2,module,exposed,dir,pandas.tests.extension.base.dim2
+pandas.tests.extension.base,dtype,module,exposed,dir,pandas.tests.extension.base.dtype
+pandas.tests.extension.base,getitem,module,exposed,dir,pandas.tests.extension.base.getitem
+pandas.tests.extension.base,groupby,module,exposed,dir,pandas.tests.extension.base.groupby
+pandas.tests.extension.base,index,module,exposed,dir,pandas.tests.extension.base.index
+pandas.tests.extension.base,interface,module,exposed,dir,pandas.tests.extension.base.interface
+pandas.tests.extension.base,io,module,exposed,dir,pandas.tests.extension.base.io
+pandas.tests.extension.base,methods,module,exposed,dir,pandas.tests.extension.base.methods
+pandas.tests.extension.base,missing,module,exposed,dir,pandas.tests.extension.base.missing
+pandas.tests.extension.base,ops,module,exposed,dir,pandas.tests.extension.base.ops
+pandas.tests.extension.base,plotting,module,exposed,dir,pandas.tests.extension.base.plotting
+pandas.tests.extension.base,printing,module,exposed,dir,pandas.tests.extension.base.printing
+pandas.tests.extension.base,reduce,module,exposed,dir,pandas.tests.extension.base.reduce
+pandas.tests.extension.base,reshaping,module,exposed,dir,pandas.tests.extension.base.reshaping
+pandas.tests.extension.base,setitem,module,exposed,dir,pandas.tests.extension.base.setitem
+pandas.tests.extension.conftest,all_arithmetic_operators,function,documented,dir,pandas.tests.extension.conftest.all_arithmetic_operators
+pandas.tests.extension.conftest,all_boolean_reductions,function,documented,dir,pandas.tests.extension.conftest.all_boolean_reductions
+pandas.tests.extension.conftest,all_data,function,documented,dir,pandas.tests.extension.conftest.all_data
+pandas.tests.extension.conftest,all_numeric_accumulations,function,documented,dir,pandas.tests.extension.conftest.all_numeric_accumulations
+pandas.tests.extension.conftest,all_numeric_reductions,function,documented,dir,pandas.tests.extension.conftest.all_numeric_reductions
+pandas.tests.extension.conftest,all_reductions,function,documented,dir,pandas.tests.extension.conftest.all_reductions
+pandas.tests.extension.conftest,as_array,function,documented,dir,pandas.tests.extension.conftest.as_array
+pandas.tests.extension.conftest,as_frame,function,documented,dir,pandas.tests.extension.conftest.as_frame
+pandas.tests.extension.conftest,as_series,function,documented,dir,pandas.tests.extension.conftest.as_series
+pandas.tests.extension.conftest,box_in_series,function,documented,dir,pandas.tests.extension.conftest.box_in_series
+pandas.tests.extension.conftest,comparison_op,function,documented,dir,pandas.tests.extension.conftest.comparison_op
+pandas.tests.extension.conftest,data,function,documented,dir,pandas.tests.extension.conftest.data
+pandas.tests.extension.conftest,data_for_grouping,function,documented,dir,pandas.tests.extension.conftest.data_for_grouping
+pandas.tests.extension.conftest,data_for_sorting,function,documented,dir,pandas.tests.extension.conftest.data_for_sorting
+pandas.tests.extension.conftest,data_for_twos,function,documented,dir,pandas.tests.extension.conftest.data_for_twos
+pandas.tests.extension.conftest,data_missing,function,documented,dir,pandas.tests.extension.conftest.data_missing
+pandas.tests.extension.conftest,data_missing_for_sorting,function,documented,dir,pandas.tests.extension.conftest.data_missing_for_sorting
+pandas.tests.extension.conftest,data_repeated,function,documented,dir,pandas.tests.extension.conftest.data_repeated
+pandas.tests.extension.conftest,dtype,function,documented,dir,pandas.tests.extension.conftest.dtype
+pandas.tests.extension.conftest,fillna_method,function,documented,dir,pandas.tests.extension.conftest.fillna_method
+pandas.tests.extension.conftest,groupby_apply_op,function,documented,dir,pandas.tests.extension.conftest.groupby_apply_op
+pandas.tests.extension.conftest,invalid_scalar,function,documented,dir,pandas.tests.extension.conftest.invalid_scalar
+pandas.tests.extension.conftest,na_cmp,function,documented,dir,pandas.tests.extension.conftest.na_cmp
+pandas.tests.extension.conftest,na_value,function,documented,dir,pandas.tests.extension.conftest.na_value
+pandas.tests.extension.conftest,operator,module,exposed,dir,operator
+pandas.tests.extension.conftest,pd,module,exposed,dir,pandas
+pandas.tests.extension.conftest,pytest,module,exposed,dir,pytest
+pandas.tests.extension.conftest,tm,module,exposed,dir,pandas._testing
+pandas.tests.extension.conftest,use_numpy,function,documented,dir,pandas.tests.extension.conftest.use_numpy
+pandas.tests.extension.conftest,using_nan_is_na,function,documented,dir,pandas.tests.extension.conftest.using_nan_is_na
 pandas.tseries,api,module,public,dir,pandas.tseries.api
 pandas.tseries,frequencies,module,public,dir,pandas.tseries.frequencies
 pandas.tseries,offsets,module,public,dir,pandas.tseries.offsets
 pandas.tseries.api,guess_datetime_format,function,public,dir export,pandas._libs.tslibs.parsing.guess_datetime_format
 pandas.tseries.api,infer_freq,function,exported,dir export,pandas.infer_freq
 pandas.tseries.api,offsets,module,exported,dir export,pandas.tseries.offsets
+pandas.tseries.api.offsets,BDay,class,exported,dir export,pandas._libs.tslibs.offsets.BusinessDay
+pandas.tseries.api.offsets,BHalfYearBegin,class,exported,dir export,pandas._libs.tslibs.offsets.BHalfYearBegin
+pandas.tseries.api.offsets,BHalfYearEnd,class,exported,dir export,pandas._libs.tslibs.offsets.BHalfYearEnd
+pandas.tseries.api.offsets,BMonthBegin,class,exported,dir export,pandas._libs.tslibs.offsets.BusinessMonthBegin
+pandas.tseries.api.offsets,BMonthEnd,class,exported,dir export,pandas._libs.tslibs.offsets.BusinessMonthEnd
+pandas.tseries.api.offsets,BQuarterBegin,class,exported,dir export,pandas._libs.tslibs.offsets.BQuarterBegin
+pandas.tseries.api.offsets,BQuarterEnd,class,exported,dir export,pandas._libs.tslibs.offsets.BQuarterEnd
+pandas.tseries.api.offsets,BYearBegin,class,exported,dir export,pandas._libs.tslibs.offsets.BYearBegin
+pandas.tseries.api.offsets,BYearEnd,class,exported,dir export,pandas._libs.tslibs.offsets.BYearEnd
+pandas.tseries.api.offsets,BaseOffset,class,exported,dir export,pandas._libs.tslibs.offsets.BaseOffset
+pandas.tseries.api.offsets,BusinessDay,class,exported,dir export,pandas._libs.tslibs.offsets.BusinessDay
+pandas.tseries.api.offsets,BusinessHour,class,exported,dir export,pandas._libs.tslibs.offsets.BusinessHour
+pandas.tseries.api.offsets,BusinessMonthBegin,class,exported,dir export,pandas._libs.tslibs.offsets.BusinessMonthBegin
+pandas.tseries.api.offsets,BusinessMonthEnd,class,exported,dir export,pandas._libs.tslibs.offsets.BusinessMonthEnd
+pandas.tseries.api.offsets,CBMonthBegin,class,exported,dir export,pandas._libs.tslibs.offsets.CustomBusinessMonthBegin
+pandas.tseries.api.offsets,CBMonthEnd,class,exported,dir export,pandas._libs.tslibs.offsets.CustomBusinessMonthEnd
+pandas.tseries.api.offsets,CDay,class,exported,dir export,pandas._libs.tslibs.offsets.CustomBusinessDay
+pandas.tseries.api.offsets,CustomBusinessDay,class,exported,dir export,pandas._libs.tslibs.offsets.CustomBusinessDay
+pandas.tseries.api.offsets,CustomBusinessHour,class,exported,dir export,pandas._libs.tslibs.offsets.CustomBusinessHour
+pandas.tseries.api.offsets,CustomBusinessMonthBegin,class,exported,dir export,pandas._libs.tslibs.offsets.CustomBusinessMonthBegin
+pandas.tseries.api.offsets,CustomBusinessMonthEnd,class,exported,dir export,pandas._libs.tslibs.offsets.CustomBusinessMonthEnd
+pandas.tseries.api.offsets,DateOffset,class,exported,dir export,pandas.DateOffset
+pandas.tseries.api.offsets,Day,class,exported,dir export,pandas._libs.tslibs.offsets.Day
+pandas.tseries.api.offsets,Easter,class,exported,dir export,pandas._libs.tslibs.offsets.Easter
+pandas.tseries.api.offsets,FY5253,class,exported,dir export,pandas._libs.tslibs.offsets.FY5253
+pandas.tseries.api.offsets,FY5253Quarter,class,exported,dir export,pandas._libs.tslibs.offsets.FY5253Quarter
+pandas.tseries.api.offsets,HalfYearBegin,class,exported,dir export,pandas._libs.tslibs.offsets.HalfYearBegin
+pandas.tseries.api.offsets,HalfYearEnd,class,exported,dir export,pandas._libs.tslibs.offsets.HalfYearEnd
+pandas.tseries.api.offsets,Hour,class,exported,dir export,pandas._libs.tslibs.offsets.Hour
+pandas.tseries.api.offsets,LastWeekOfMonth,class,exported,dir export,pandas._libs.tslibs.offsets.LastWeekOfMonth
+pandas.tseries.api.offsets,Micro,class,exported,dir export,pandas._libs.tslibs.offsets.Micro
+pandas.tseries.api.offsets,Milli,class,exported,dir export,pandas._libs.tslibs.offsets.Milli
+pandas.tseries.api.offsets,Minute,class,exported,dir export,pandas._libs.tslibs.offsets.Minute
+pandas.tseries.api.offsets,MonthBegin,class,exported,dir export,pandas._libs.tslibs.offsets.MonthBegin
+pandas.tseries.api.offsets,MonthEnd,class,exported,dir export,pandas._libs.tslibs.offsets.MonthEnd
+pandas.tseries.api.offsets,Nano,class,exported,dir export,pandas._libs.tslibs.offsets.Nano
+pandas.tseries.api.offsets,QuarterBegin,class,exported,dir export,pandas._libs.tslibs.offsets.QuarterBegin
+pandas.tseries.api.offsets,QuarterEnd,class,exported,dir export,pandas._libs.tslibs.offsets.QuarterEnd
+pandas.tseries.api.offsets,Second,class,exported,dir export,pandas._libs.tslibs.offsets.Second
+pandas.tseries.api.offsets,SemiMonthBegin,class,exported,dir export,pandas._libs.tslibs.offsets.SemiMonthBegin
+pandas.tseries.api.offsets,SemiMonthEnd,class,exported,dir export,pandas._libs.tslibs.offsets.SemiMonthEnd
+pandas.tseries.api.offsets,Tick,class,exported,dir export,pandas._libs.tslibs.offsets.Tick
+pandas.tseries.api.offsets,Week,class,exported,dir export,pandas._libs.tslibs.offsets.Week
+pandas.tseries.api.offsets,WeekOfMonth,class,exported,dir export,pandas._libs.tslibs.offsets.WeekOfMonth
+pandas.tseries.api.offsets,YearBegin,class,exported,dir export,pandas._libs.tslibs.offsets.YearBegin
+pandas.tseries.api.offsets,YearEnd,class,exported,dir export,pandas._libs.tslibs.offsets.YearEnd
 pandas.tseries.frequencies,ABCIndex,class,exposed,dir,pandas.core.dtypes.generic.ABCIndex
 pandas.tseries.frequencies,ABCSeries,class,exposed,dir,pandas.core.dtypes.generic.ABCSeries
 pandas.tseries.frequencies,ArrowDtype,class,exposed,dir,pandas.ArrowDtype
@@ -1638,9 +1759,9 @@ pandas.tseries.holiday,DateOffset,class,exposed,dir,pandas.DateOffset
 pandas.tseries.holiday,DatetimeIndex,class,exposed,dir,pandas.DatetimeIndex
 pandas.tseries.holiday,Day,class,exposed,dir,pandas._libs.tslibs.offsets.Day
 pandas.tseries.holiday,Easter,class,exposed,dir,pandas._libs.tslibs.offsets.Easter
-pandas.tseries.holiday,EasterMonday,data,exposed,dir,pandas.tseries.holiday.Holiday
+pandas.tseries.holiday,EasterMonday,data,observed,dir,pandas.tseries.holiday.Holiday
 pandas.tseries.holiday,FR,data,exported,dir export,dateutil._common.weekday
-pandas.tseries.holiday,GoodFriday,data,exposed,dir,pandas.tseries.holiday.Holiday
+pandas.tseries.holiday,GoodFriday,data,observed,dir,pandas.tseries.holiday.Holiday
 pandas.tseries.holiday,Holiday,class,public,dir,pandas.tseries.holiday.Holiday
 pandas.tseries.holiday,HolidayCalendarFactory,function,public,dir export,pandas.tseries.holiday.HolidayCalendarFactory
 pandas.tseries.holiday,HolidayCalendarMetaClass,class,exposed,dir,pandas.tseries.holiday.HolidayCalendarMetaClass
@@ -1653,13 +1774,13 @@ pandas.tseries.holiday,Series,class,exposed,dir,pandas.Series
 pandas.tseries.holiday,TH,data,exported,dir export,dateutil._common.weekday
 pandas.tseries.holiday,TU,data,exported,dir export,dateutil._common.weekday
 pandas.tseries.holiday,Timestamp,class,exposed,dir,pandas.Timestamp
-pandas.tseries.holiday,USColumbusDay,data,exposed,dir,pandas.tseries.holiday.Holiday
+pandas.tseries.holiday,USColumbusDay,data,observed,dir,pandas.tseries.holiday.Holiday
 pandas.tseries.holiday,USFederalHolidayCalendar,class,public,dir,pandas.tseries.holiday.USFederalHolidayCalendar
 pandas.tseries.holiday,USLaborDay,data,documented,dir,pandas.tseries.holiday.Holiday
-pandas.tseries.holiday,USMartinLutherKingJr,data,exposed,dir,pandas.tseries.holiday.Holiday
+pandas.tseries.holiday,USMartinLutherKingJr,data,observed,dir,pandas.tseries.holiday.Holiday
 pandas.tseries.holiday,USMemorialDay,data,documented,dir,pandas.tseries.holiday.Holiday
-pandas.tseries.holiday,USPresidentsDay,data,exposed,dir,pandas.tseries.holiday.Holiday
-pandas.tseries.holiday,USThanksgivingDay,data,exposed,dir,pandas.tseries.holiday.Holiday
+pandas.tseries.holiday,USPresidentsDay,data,observed,dir,pandas.tseries.holiday.Holiday
+pandas.tseries.holiday,USThanksgivingDay,data,observed,dir,pandas.tseries.holiday.Holiday
 pandas.tseries.holiday,WE,data,exported,dir export,dateutil._common.weekday
 pandas.tseries.holiday,after_nearest_workday,function,public,dir export,pandas.tseries.holiday.after_nearest_workday
 pandas.tseries.holiday,before_nearest_workday,function,public,dir export,pandas.tseries.holiday.before_nearest_workday

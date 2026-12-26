@@ -7,6 +7,7 @@ Run these from the repository root in the [reference environment](../requirement
 ```sh
 python3 examples/checks.py
 MPLBACKEND=Agg python3 examples/checks.py --extended
+python3 -m pytest -p no:cacheprovider examples/extension_suite.py
 MPLBACKEND=Agg python3 examples/objects.py
 MPLBACKEND=Agg python3 examples/results.py
 python3 examples/trials.py
@@ -15,7 +16,8 @@ python3 examples/expressions.py
 
 | Program | What to inspect |
 | --- | --- |
-| [checks.py](checks.py) | [Join pairs](checks.py#L36), [alignment](checks.py#L59), [write isolation](checks.py#L87), [nullable logic](checks.py#L104), [partitioned data](checks.py#L124), [window bounds](checks.py#L150), [wall times](checks.py#L175), [bin edges](checks.py#L193), text, SQLite, option restoration, Arrow, worksheets and rendering |
+| [checks.py](checks.py) | [Join pairs](checks.py#L36), [alignment](checks.py#L59), [write isolation](checks.py#L87), [nullable logic](checks.py#L104), [partitioned data](checks.py#L124), [window bounds](checks.py#L150), [wall times](checks.py#L175), [bin edges](checks.py#L193), text, SQLite, option restoration, worksheets, rendering, [Arrow conversion and mapping](checks.py#L333), [calendar rules](checks.py#L358) and [hashability](checks.py#L381) |
+| [extension_suite.py](extension_suite.py) | A subclass of [`BaseDtypeTests`](../objects/tests.extension.base/BaseDtypeTests.md) with `dtype`, `data` and `data_missing` fixtures for nullable integers |
 | [objects.py](objects.py) | Classes, accessors, readers, writers, resamplers and intermediate objects behind the [instance map](../interfaces/instances.csv) |
 | [results.py](results.py) | [Provider variants](../interfaces/intermediates.csv) for online windows, indexers, accessor backends, sparse storage and HDF tables |
 | [expressions.py](expressions.py) | [Expression trials](../interfaces/expressions.csv) on fixed numeric and boolean columns for each registered parser and engine |

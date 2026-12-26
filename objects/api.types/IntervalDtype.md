@@ -50,6 +50,7 @@ Check paired endpoints, ordering, closure, empty intervals and invalid reversed 
 - [`pandas.api.types.IntervalDtype.__setstate__`](../pandas/IntervalDtype.md#intervaldtype-setstate) · [Shared review](../pandas/IntervalDtype.md#intervaldtype-setstate)
 - [`pandas.api.types.IntervalDtype.__str__`](../pandas/IntervalDtype.md#intervaldtype-str) · [Shared review](../pandas/IntervalDtype.md#intervaldtype-str)
 - [`pandas.api.types.IntervalDtype._get_common_dtype`](../pandas/IntervalDtype.md#intervaldtype-get-common-dtype) · [Shared review](../pandas/IntervalDtype.md#intervaldtype-get-common-dtype)
+- [`pandas.api.types.IntervalDtype._get_plot_converter`](../pandas/IntervalDtype.md#intervaldtype-get-plot-converter) · [Shared review](../pandas/IntervalDtype.md#intervaldtype-get-plot-converter)
 - [`pandas.api.types.IntervalDtype._is_boolean`](../pandas/IntervalDtype.md#intervaldtype-is-boolean) · [Shared review](../pandas/IntervalDtype.md#intervaldtype-is-boolean)
 - [`pandas.api.types.IntervalDtype._is_numeric`](../pandas/IntervalDtype.md#intervaldtype-is-numeric) · [Shared review](../pandas/IntervalDtype.md#intervaldtype-is-numeric)
 - [`pandas.api.types.IntervalDtype._metadata`](../pandas/IntervalDtype.md#intervaldtype-metadata) · [Shared review](../pandas/IntervalDtype.md#intervaldtype-metadata)

@@ -4,7 +4,7 @@
 
 Use the class or accessor page to review inherited members, special methods and extension hooks. See [constructed instances](../interfaces/instances.csv) and [member resolution](../interfaces/members.csv) for the discovery evidence.
 
-[pandas](#section-pandas) · [api.executors](#section-pandas-api-executors) · [api.extensions](#section-pandas-api-extensions) · [api.indexers](#section-pandas-api-indexers) · [api.interchange](#section-pandas-api-interchange) · [api.types](#section-pandas-api-types) · [api.typing](#section-pandas-api-typing) · [Compatibility](#section-compatibility) · [api.typing.aliases](#section-pandas-api-typing-aliases) · [arrays](#section-pandas-arrays) · [errors](#section-pandas-errors) · [io.api](#section-pandas-io-api) · [io.excel](#section-pandas-io-excel) · [io.formats.style](#section-pandas-io-formats-style) · [io.parsers](#section-pandas-io-parsers) · [io.parsers.readers](#section-pandas-io-parsers-readers) · [io.sas.sas7bdat](#section-pandas-io-sas-sas7bdat) · [io.sas.sas_xport](#section-pandas-io-sas-sas-xport) · [io.sql](#section-pandas-io-sql) · [io.stata](#section-pandas-io-stata) · [offsets](#section-pandas-offsets) · [plotting](#section-pandas-plotting) · [tseries.frequencies](#section-pandas-tseries-frequencies) · [tseries.holiday](#section-pandas-tseries-holiday) · [tseries.offsets](#section-pandas-tseries-offsets) · [util.version](#section-pandas-util-version)
+[pandas](#section-pandas) · [api.executors](#section-pandas-api-executors) · [api.extensions](#section-pandas-api-extensions) · [api.indexers](#section-pandas-api-indexers) · [api.interchange](#section-pandas-api-interchange) · [api.types](#section-pandas-api-types) · [api.typing](#section-pandas-api-typing) · [Compatibility](#section-compatibility) · [api.typing.aliases](#section-pandas-api-typing-aliases) · [arrays](#section-pandas-arrays) · [errors](#section-pandas-errors) · [io.api](#section-pandas-io-api) · [io.excel](#section-pandas-io-excel) · [io.formats.style](#section-pandas-io-formats-style) · [io.parsers](#section-pandas-io-parsers) · [io.parsers.readers](#section-pandas-io-parsers-readers) · [io.sas.sas7bdat](#section-pandas-io-sas-sas7bdat) · [io.sas.sas_xport](#section-pandas-io-sas-sas-xport) · [io.sql](#section-pandas-io-sql) · [io.stata](#section-pandas-io-stata) · [offsets](#section-pandas-offsets) · [plotting](#section-pandas-plotting) · [tests.extension.base](#section-pandas-tests-extension-base) · [tseries.api.offsets](#section-pandas-tseries-api-offsets) · [tseries.frequencies](#section-pandas-tseries-frequencies) · [tseries.holiday](#section-pandas-tseries-holiday) · [tseries.offsets](#section-pandas-tseries-offsets) · [util.version](#section-pandas-util-version)
 
 <a id="section-pandas"></a>
 
@@ -79,6 +79,7 @@ Use the class or accessor page to review inherited members, special methods and 
 - [`pandas.api.extensions.ExtensionArray`](api.extensions/ExtensionArray.md) · [Owner](../reference/extensions.md#api-extensions-extensionarray)
 - [`pandas.api.extensions.ExtensionDtype`](api.extensions/ExtensionDtype.md) · [Owner](../reference/extensions.md#api-extensions-extensiondtype)
 - [`pandas.api.extensions.ExtensionScalarOpsMixin`](api.extensions/ExtensionScalarOpsMixin.md) · [Owner](../modules/pandas.api.extensions.md#api-extensions-extensionscalaropsmixin)
+- [`pandas.api.extensions.no_default`](api.extensions/no_default.md) · [Owner](../modules/pandas.api.extensions.md#api-extensions-no-default)
 
 <a id="section-pandas-api-indexers"></a>
 
@@ -336,6 +337,85 @@ Use the class or accessor page to review inherited members, special methods and 
 - [`pandas.plotting.PlotAccessor`](plotting/PlotAccessor.md) · [Owner](../modules/pandas.plotting.md#plotting-plotaccessor)
 - [`pandas.plotting.plot_params`](plotting/plot_params.md) · [Owner](../reference/plotting.md#plotting-plot-params)
 
+<a id="section-pandas-tests-extension-base"></a>
+
+## pandas.tests.extension.base
+
+- [`pandas.tests.extension.base.BaseAccumulateTests`](tests.extension.base/BaseAccumulateTests.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-baseaccumulatetests)
+- [`pandas.tests.extension.base.BaseArithmeticOpsTests`](tests.extension.base/BaseArithmeticOpsTests.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-basearithmeticopstests)
+- [`pandas.tests.extension.base.BaseCastingTests`](tests.extension.base/BaseCastingTests.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-basecastingtests)
+- [`pandas.tests.extension.base.BaseComparisonOpsTests`](tests.extension.base/BaseComparisonOpsTests.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-basecomparisonopstests)
+- [`pandas.tests.extension.base.BaseConstructorsTests`](tests.extension.base/BaseConstructorsTests.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-baseconstructorstests)
+- [`pandas.tests.extension.base.BaseDtypeTests`](tests.extension.base/BaseDtypeTests.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-basedtypetests)
+- [`pandas.tests.extension.base.BaseGetitemTests`](tests.extension.base/BaseGetitemTests.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-basegetitemtests)
+- [`pandas.tests.extension.base.BaseGroupbyTests`](tests.extension.base/BaseGroupbyTests.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-basegroupbytests)
+- [`pandas.tests.extension.base.BaseIndexTests`](tests.extension.base/BaseIndexTests.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-baseindextests)
+- [`pandas.tests.extension.base.BaseInterfaceTests`](tests.extension.base/BaseInterfaceTests.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-baseinterfacetests)
+- [`pandas.tests.extension.base.BaseMethodsTests`](tests.extension.base/BaseMethodsTests.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-basemethodstests)
+- [`pandas.tests.extension.base.BaseMissingTests`](tests.extension.base/BaseMissingTests.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-basemissingtests)
+- [`pandas.tests.extension.base.BaseOpsUtil`](tests.extension.base/BaseOpsUtil.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-baseopsutil)
+- [`pandas.tests.extension.base.BaseParsingTests`](tests.extension.base/BaseParsingTests.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-baseparsingtests)
+- [`pandas.tests.extension.base.BasePlottingTests`](tests.extension.base/BasePlottingTests.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-baseplottingtests)
+- [`pandas.tests.extension.base.BasePrintingTests`](tests.extension.base/BasePrintingTests.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-baseprintingtests)
+- [`pandas.tests.extension.base.BaseReduceTests`](tests.extension.base/BaseReduceTests.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-basereducetests)
+- [`pandas.tests.extension.base.BaseReshapingTests`](tests.extension.base/BaseReshapingTests.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-basereshapingtests)
+- [`pandas.tests.extension.base.BaseSetitemTests`](tests.extension.base/BaseSetitemTests.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-basesetitemtests)
+- [`pandas.tests.extension.base.BaseUnaryOpsTests`](tests.extension.base/BaseUnaryOpsTests.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-baseunaryopstests)
+- [`pandas.tests.extension.base.Dim2CompatTests`](tests.extension.base/Dim2CompatTests.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-dim2compattests)
+- [`pandas.tests.extension.base.ExtensionTests`](tests.extension.base/ExtensionTests.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-extensiontests)
+- [`pandas.tests.extension.base.NDArrayBacked2DTests`](tests.extension.base/NDArrayBacked2DTests.md) · [Owner](../modules/pandas.tests.extension.base.md#tests-extension-base-ndarraybacked2dtests)
+
+<a id="section-pandas-tseries-api-offsets"></a>
+
+## pandas.tseries.api.offsets
+
+- [`pandas.tseries.api.offsets.BDay`](tseries.api.offsets/BDay.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-bday)
+- [`pandas.tseries.api.offsets.BHalfYearBegin`](tseries.api.offsets/BHalfYearBegin.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-bhalfyearbegin)
+- [`pandas.tseries.api.offsets.BHalfYearEnd`](tseries.api.offsets/BHalfYearEnd.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-bhalfyearend)
+- [`pandas.tseries.api.offsets.BMonthBegin`](tseries.api.offsets/BMonthBegin.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-bmonthbegin)
+- [`pandas.tseries.api.offsets.BMonthEnd`](tseries.api.offsets/BMonthEnd.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-bmonthend)
+- [`pandas.tseries.api.offsets.BQuarterBegin`](tseries.api.offsets/BQuarterBegin.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-bquarterbegin)
+- [`pandas.tseries.api.offsets.BQuarterEnd`](tseries.api.offsets/BQuarterEnd.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-bquarterend)
+- [`pandas.tseries.api.offsets.BYearBegin`](tseries.api.offsets/BYearBegin.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-byearbegin)
+- [`pandas.tseries.api.offsets.BYearEnd`](tseries.api.offsets/BYearEnd.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-byearend)
+- [`pandas.tseries.api.offsets.BaseOffset`](tseries.api.offsets/BaseOffset.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-baseoffset)
+- [`pandas.tseries.api.offsets.BusinessDay`](tseries.api.offsets/BusinessDay.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-businessday)
+- [`pandas.tseries.api.offsets.BusinessHour`](tseries.api.offsets/BusinessHour.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-businesshour)
+- [`pandas.tseries.api.offsets.BusinessMonthBegin`](tseries.api.offsets/BusinessMonthBegin.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-businessmonthbegin)
+- [`pandas.tseries.api.offsets.BusinessMonthEnd`](tseries.api.offsets/BusinessMonthEnd.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-businessmonthend)
+- [`pandas.tseries.api.offsets.CBMonthBegin`](tseries.api.offsets/CBMonthBegin.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-cbmonthbegin)
+- [`pandas.tseries.api.offsets.CBMonthEnd`](tseries.api.offsets/CBMonthEnd.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-cbmonthend)
+- [`pandas.tseries.api.offsets.CDay`](tseries.api.offsets/CDay.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-cday)
+- [`pandas.tseries.api.offsets.CustomBusinessDay`](tseries.api.offsets/CustomBusinessDay.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-custombusinessday)
+- [`pandas.tseries.api.offsets.CustomBusinessHour`](tseries.api.offsets/CustomBusinessHour.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-custombusinesshour)
+- [`pandas.tseries.api.offsets.CustomBusinessMonthBegin`](tseries.api.offsets/CustomBusinessMonthBegin.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-custombusinessmonthbegin)
+- [`pandas.tseries.api.offsets.CustomBusinessMonthEnd`](tseries.api.offsets/CustomBusinessMonthEnd.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-custombusinessmonthend)
+- [`pandas.tseries.api.offsets.DateOffset`](tseries.api.offsets/DateOffset.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-dateoffset)
+- [`pandas.tseries.api.offsets.Day`](tseries.api.offsets/Day.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-day)
+- [`pandas.tseries.api.offsets.Easter`](tseries.api.offsets/Easter.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-easter)
+- [`pandas.tseries.api.offsets.FY5253`](tseries.api.offsets/FY5253.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-fy5253)
+- [`pandas.tseries.api.offsets.FY5253Quarter`](tseries.api.offsets/FY5253Quarter.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-fy5253quarter)
+- [`pandas.tseries.api.offsets.HalfYearBegin`](tseries.api.offsets/HalfYearBegin.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-halfyearbegin)
+- [`pandas.tseries.api.offsets.HalfYearEnd`](tseries.api.offsets/HalfYearEnd.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-halfyearend)
+- [`pandas.tseries.api.offsets.Hour`](tseries.api.offsets/Hour.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-hour)
+- [`pandas.tseries.api.offsets.LastWeekOfMonth`](tseries.api.offsets/LastWeekOfMonth.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-lastweekofmonth)
+- [`pandas.tseries.api.offsets.Micro`](tseries.api.offsets/Micro.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-micro)
+- [`pandas.tseries.api.offsets.Milli`](tseries.api.offsets/Milli.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-milli)
+- [`pandas.tseries.api.offsets.Minute`](tseries.api.offsets/Minute.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-minute)
+- [`pandas.tseries.api.offsets.MonthBegin`](tseries.api.offsets/MonthBegin.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-monthbegin)
+- [`pandas.tseries.api.offsets.MonthEnd`](tseries.api.offsets/MonthEnd.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-monthend)
+- [`pandas.tseries.api.offsets.Nano`](tseries.api.offsets/Nano.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-nano)
+- [`pandas.tseries.api.offsets.QuarterBegin`](tseries.api.offsets/QuarterBegin.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-quarterbegin)
+- [`pandas.tseries.api.offsets.QuarterEnd`](tseries.api.offsets/QuarterEnd.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-quarterend)
+- [`pandas.tseries.api.offsets.Second`](tseries.api.offsets/Second.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-second)
+- [`pandas.tseries.api.offsets.SemiMonthBegin`](tseries.api.offsets/SemiMonthBegin.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-semimonthbegin)
+- [`pandas.tseries.api.offsets.SemiMonthEnd`](tseries.api.offsets/SemiMonthEnd.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-semimonthend)
+- [`pandas.tseries.api.offsets.Tick`](tseries.api.offsets/Tick.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-tick)
+- [`pandas.tseries.api.offsets.Week`](tseries.api.offsets/Week.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-week)
+- [`pandas.tseries.api.offsets.WeekOfMonth`](tseries.api.offsets/WeekOfMonth.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-weekofmonth)
+- [`pandas.tseries.api.offsets.YearBegin`](tseries.api.offsets/YearBegin.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-yearbegin)
+- [`pandas.tseries.api.offsets.YearEnd`](tseries.api.offsets/YearEnd.md) · [Owner](../modules/pandas.tseries.api.offsets.md#tseries-api-offsets-yearend)
+
 <a id="section-pandas-tseries-frequencies"></a>
 
 ## pandas.tseries.frequencies
@@ -347,8 +427,23 @@ Use the class or accessor page to review inherited members, special methods and 
 ## pandas.tseries.holiday
 
 - [`pandas.tseries.holiday.AbstractHolidayCalendar`](tseries.holiday/AbstractHolidayCalendar.md) · [Owner](../reference/offset_frequency.md#tseries-holiday-abstractholidaycalendar)
+- [`pandas.tseries.holiday.EasterMonday`](tseries.holiday/EasterMonday.md) · [Owner](../modules/pandas.tseries.holiday.md#tseries-holiday-eastermonday)
+- [`pandas.tseries.holiday.FR`](tseries.holiday/FR.md) · [Owner](../modules/pandas.tseries.holiday.md#tseries-holiday-fr)
+- [`pandas.tseries.holiday.GoodFriday`](tseries.holiday/GoodFriday.md) · [Owner](../modules/pandas.tseries.holiday.md#tseries-holiday-goodfriday)
 - [`pandas.tseries.holiday.Holiday`](tseries.holiday/Holiday.md) · [Owner](../reference/offset_frequency.md#tseries-holiday-holiday)
+- [`pandas.tseries.holiday.MO`](tseries.holiday/MO.md) · [Owner](../modules/pandas.tseries.holiday.md#tseries-holiday-mo)
+- [`pandas.tseries.holiday.SA`](tseries.holiday/SA.md) · [Owner](../modules/pandas.tseries.holiday.md#tseries-holiday-sa)
+- [`pandas.tseries.holiday.SU`](tseries.holiday/SU.md) · [Owner](../modules/pandas.tseries.holiday.md#tseries-holiday-su)
+- [`pandas.tseries.holiday.TH`](tseries.holiday/TH.md) · [Owner](../modules/pandas.tseries.holiday.md#tseries-holiday-th)
+- [`pandas.tseries.holiday.TU`](tseries.holiday/TU.md) · [Owner](../modules/pandas.tseries.holiday.md#tseries-holiday-tu)
+- [`pandas.tseries.holiday.USColumbusDay`](tseries.holiday/USColumbusDay.md) · [Owner](../modules/pandas.tseries.holiday.md#tseries-holiday-uscolumbusday)
 - [`pandas.tseries.holiday.USFederalHolidayCalendar`](tseries.holiday/USFederalHolidayCalendar.md) · [Owner](../reference/offset_frequency.md#tseries-holiday-usfederalholidaycalendar)
+- [`pandas.tseries.holiday.USLaborDay`](tseries.holiday/USLaborDay.md) · [Owner](../modules/pandas.tseries.holiday.md#tseries-holiday-uslaborday)
+- [`pandas.tseries.holiday.USMartinLutherKingJr`](tseries.holiday/USMartinLutherKingJr.md) · [Owner](../modules/pandas.tseries.holiday.md#tseries-holiday-usmartinlutherkingjr)
+- [`pandas.tseries.holiday.USMemorialDay`](tseries.holiday/USMemorialDay.md) · [Owner](../modules/pandas.tseries.holiday.md#tseries-holiday-usmemorialday)
+- [`pandas.tseries.holiday.USPresidentsDay`](tseries.holiday/USPresidentsDay.md) · [Owner](../modules/pandas.tseries.holiday.md#tseries-holiday-uspresidentsday)
+- [`pandas.tseries.holiday.USThanksgivingDay`](tseries.holiday/USThanksgivingDay.md) · [Owner](../modules/pandas.tseries.holiday.md#tseries-holiday-usthanksgivingday)
+- [`pandas.tseries.holiday.WE`](tseries.holiday/WE.md) · [Owner](../modules/pandas.tseries.holiday.md#tseries-holiday-we)
 
 <a id="section-pandas-tseries-offsets"></a>
 

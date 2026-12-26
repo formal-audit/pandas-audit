@@ -50,6 +50,7 @@ Check unit, timezone, missing values and bounds. Round trip through UTC and comp
 - [`pandas.api.types.DatetimeTZDtype.__setstate__`](../pandas/DatetimeTZDtype.md#datetimetzdtype-setstate) · [Shared review](../pandas/DatetimeTZDtype.md#datetimetzdtype-setstate)
 - [`pandas.api.types.DatetimeTZDtype.__str__`](../pandas/DatetimeTZDtype.md#datetimetzdtype-str) · [Shared review](../pandas/DatetimeTZDtype.md#datetimetzdtype-str)
 - [`pandas.api.types.DatetimeTZDtype._get_common_dtype`](../pandas/DatetimeTZDtype.md#datetimetzdtype-get-common-dtype) · [Shared review](../pandas/DatetimeTZDtype.md#datetimetzdtype-get-common-dtype)
+- [`pandas.api.types.DatetimeTZDtype._get_plot_converter`](../pandas/DatetimeTZDtype.md#datetimetzdtype-get-plot-converter) · [Shared review](../pandas/DatetimeTZDtype.md#datetimetzdtype-get-plot-converter)
 - [`pandas.api.types.DatetimeTZDtype._is_boolean`](../pandas/DatetimeTZDtype.md#datetimetzdtype-is-boolean) · [Shared review](../pandas/DatetimeTZDtype.md#datetimetzdtype-is-boolean)
 - [`pandas.api.types.DatetimeTZDtype._is_numeric`](../pandas/DatetimeTZDtype.md#datetimetzdtype-is-numeric) · [Shared review](../pandas/DatetimeTZDtype.md#datetimetzdtype-is-numeric)
 - [`pandas.api.types.DatetimeTZDtype._metadata`](../pandas/DatetimeTZDtype.md#datetimetzdtype-metadata) · [Shared review](../pandas/DatetimeTZDtype.md#datetimetzdtype-metadata)

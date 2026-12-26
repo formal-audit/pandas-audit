@@ -24,7 +24,7 @@ Follow a linked name for its review. Import visibility alone does not establish 
 
 ## Data and attributes
 
-- [ ] <a id="api-extensions-no-default"></a>[`pandas.api.extensions.no_default`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/_libs/lib.pyx#L3286) Compare omitted arguments with explicit None, an ordinary value and the sentinel. Inspect identity, representation and warning selection.
+- [ ] <a id="api-extensions-no-default"></a>[`pandas.api.extensions.no_default`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/_libs/lib.pyx#L3286) Compare omitted arguments with explicit None, an ordinary value and the sentinel. Inspect identity, representation and warning selection. [Members](../objects/api.extensions/no_default.md)
 
 <a id="section-functions"></a>
 
@@ -34,4 +34,4 @@ Follow a linked name for its review. Import visibility alone does not establish 
 - [`pandas.api.extensions.register_extension_dtype`](../reference/extensions.md#api-extensions-register-extension-dtype)
 - [`pandas.api.extensions.register_index_accessor`](../reference/extensions.md#api-extensions-register-index-accessor)
 - [`pandas.api.extensions.register_series_accessor`](../reference/extensions.md#api-extensions-register-series-accessor)
-- [ ] <a id="api-extensions-take"></a>[`pandas.api.extensions.take`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/algorithms.py#L1352) Compare positions with direct indexing and distinguish negative indexing from a missing-value fill sentinel. [Choices](../interfaces/modes/members.api.extensions.md#api-extensions-take-allow-fill-false) · [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/extension/decimal/test_decimal.py#L201)
+- [ ] <a id="api-extensions-take"></a>[`pandas.api.extensions.take`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/algorithms.py#L1352) Compare positions with direct indexing and distinguish negative indexing from a missing-value fill sentinel. [Choices](../interfaces/modes/members.api.extensions.md#api-extensions-take-allow-fill-false) · [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/extension/base/dim2.py#L80)

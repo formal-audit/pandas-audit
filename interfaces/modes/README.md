@@ -62,5 +62,7 @@ Use the [choice table](../choices.csv) to distinguish evidence from annotations,
 - [Other members in pandas](members.pandas.md)
 - [Other members in plotting](members.plotting.md)
 - [Other members in series](members.series.md)
+- [Other members in tests.extension.base](members.tests.extension.base.md)
+- [Other members in tseries.api.offsets](members.tseries.api.offsets.md)
 - [Other members in typing](members.typing.md)
 - [Other members in window](members.window.md)

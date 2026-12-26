@@ -7,6 +7,7 @@ pandas.ArrowDtype.__ne__,annotation,bool,pandas/core/dtypes/base.py#L172
 pandas.ArrowDtype.__repr__,annotation,str,pandas/core/dtypes/dtypes.py#L2287
 pandas.ArrowDtype.__str__,annotation,str,pandas/core/dtypes/base.py#L512
 pandas.ArrowDtype._get_common_dtype,annotation,DtypeObj | None,pandas/core/dtypes/dtypes.py#L2532
+pandas.ArrowDtype._get_plot_converter,annotation,"list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]",pandas/core/dtypes/base.py#L477
 pandas.ArrowDtype._is_boolean,getter,bool,pandas/core/dtypes/dtypes.py#L2526
 pandas.ArrowDtype._is_numeric,getter,bool,pandas/core/dtypes/dtypes.py#L2514
 pandas.ArrowDtype.construct_array_type,annotation,type_t[ArrowExtensionArray],pandas/core/dtypes/dtypes.py#L2425
@@ -28,6 +29,7 @@ pandas.BooleanDtype.__ne__,annotation,bool,pandas/core/dtypes/base.py#L172
 pandas.BooleanDtype.__repr__,annotation,str,pandas/core/arrays/boolean.py#L121
 pandas.BooleanDtype.__str__,annotation,str,pandas/core/dtypes/base.py#L135
 pandas.BooleanDtype._get_common_dtype,annotation,DtypeObj | None,pandas/core/dtypes/dtypes.py#L1720
+pandas.BooleanDtype._get_plot_converter,annotation,"list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]",pandas/core/dtypes/base.py#L477
 pandas.BooleanDtype._is_boolean,getter,bool,pandas/core/arrays/boolean.py#L125
 pandas.BooleanDtype._is_numeric,getter,bool,pandas/core/arrays/boolean.py#L129
 pandas.BooleanDtype.construct_array_type,annotation,type_t[BooleanArray],pandas/core/arrays/boolean.py#L111
@@ -53,10 +55,12 @@ pandas.Categorical.__setitem__,annotation,None,pandas/core/arrays/_mixins.py#L35
 pandas.Categorical.__setstate__,annotation,None,pandas/core/arrays/categorical.py#L1972
 pandas.Categorical.__sizeof__,annotation,int,pandas/core/base.py#L125
 pandas.Categorical._accumulate,annotation,Self,pandas/core/arrays/categorical.py#L2809
+pandas.Categorical._cast_pointwise_result,annotation,ArrayLike,pandas/core/arrays/categorical.py#L564
 pandas.Categorical._concat_same_type,annotation,Self,pandas/core/arrays/categorical.py#L2832
 pandas.Categorical._constructor,getter,type[Self],pandas/core/base.py#L101
 pandas.Categorical._explode,annotation,"tuple[Self, npt.NDArray[np.uint64]]",pandas/core/arrays/base.py#L2585
 pandas.Categorical._formatter,annotation,None,pandas/core/arrays/categorical.py#L2458
+pandas.Categorical._from_scalars,annotation,Self,pandas/core/arrays/base.py#L416
 pandas.Categorical._from_sequence,annotation,Self,pandas/core/arrays/categorical.py#L559
 pandas.Categorical._from_sequence_of_strings,annotation,Self,pandas/core/arrays/base.py#L338
 pandas.Categorical._hash_pandas_object,annotation,npt.NDArray[np.uint64],pandas/core/arrays/categorical.py#L2370
@@ -116,6 +120,7 @@ pandas.CategoricalDtype.__repr__,annotation,str_type,pandas/core/dtypes/dtypes.p
 pandas.CategoricalDtype.__setstate__,annotation,None,pandas/core/dtypes/dtypes.py#L398
 pandas.CategoricalDtype.__str__,annotation,str,pandas/core/dtypes/base.py#L135
 pandas.CategoricalDtype._get_common_dtype,annotation,DtypeObj | None,pandas/core/dtypes/dtypes.py#L686
+pandas.CategoricalDtype._get_plot_converter,annotation,"list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]",pandas/core/dtypes/base.py#L477
 pandas.CategoricalDtype._is_boolean,getter,bool,pandas/core/dtypes/dtypes.py#L681
 pandas.CategoricalDtype._is_numeric,getter,bool,pandas/core/dtypes/base.py#L366
 pandas.CategoricalDtype.categories,getter,Index,pandas/core/dtypes/dtypes.py#L636
@@ -762,6 +767,7 @@ pandas.DatetimeTZDtype.__repr__,annotation,str_type,pandas/core/dtypes/dtypes.py
 pandas.DatetimeTZDtype.__setstate__,annotation,None,pandas/core/dtypes/dtypes.py#L976
 pandas.DatetimeTZDtype.__str__,annotation,str_type,pandas/core/dtypes/dtypes.py#L919
 pandas.DatetimeTZDtype._get_common_dtype,annotation,DtypeObj | None,pandas/core/dtypes/dtypes.py#L983
+pandas.DatetimeTZDtype._get_plot_converter,annotation,"list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]",pandas/core/dtypes/base.py#L477
 pandas.DatetimeTZDtype._is_boolean,getter,bool,pandas/core/dtypes/base.py#L377
 pandas.DatetimeTZDtype._is_numeric,getter,bool,pandas/core/dtypes/base.py#L366
 pandas.DatetimeTZDtype.base,getter,DtypeObj,pandas/core/dtypes/dtypes.py#L781
@@ -808,6 +814,7 @@ pandas.Float32Dtype.__ne__,annotation,bool,pandas/core/dtypes/base.py#L172
 pandas.Float32Dtype.__repr__,annotation,str,pandas/core/arrays/numeric.py#L52
 pandas.Float32Dtype.__str__,annotation,str,pandas/core/dtypes/base.py#L135
 pandas.Float32Dtype._get_common_dtype,annotation,DtypeObj | None,pandas/core/dtypes/dtypes.py#L1720
+pandas.Float32Dtype._get_plot_converter,annotation,"list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]",pandas/core/dtypes/base.py#L477
 pandas.Float32Dtype._is_boolean,getter,bool,pandas/core/dtypes/base.py#L377
 pandas.Float32Dtype._is_numeric,getter,bool,pandas/core/arrays/numeric.py#L64
 pandas.Float32Dtype.construct_array_type,annotation,type[FloatingArray],pandas/core/arrays/floating.py#L40
@@ -830,6 +837,7 @@ pandas.Float64Dtype.__ne__,annotation,bool,pandas/core/dtypes/base.py#L172
 pandas.Float64Dtype.__repr__,annotation,str,pandas/core/arrays/numeric.py#L52
 pandas.Float64Dtype.__str__,annotation,str,pandas/core/dtypes/base.py#L135
 pandas.Float64Dtype._get_common_dtype,annotation,DtypeObj | None,pandas/core/dtypes/dtypes.py#L1720
+pandas.Float64Dtype._get_plot_converter,annotation,"list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]",pandas/core/dtypes/base.py#L477
 pandas.Float64Dtype._is_boolean,getter,bool,pandas/core/dtypes/base.py#L377
 pandas.Float64Dtype._is_numeric,getter,bool,pandas/core/arrays/numeric.py#L64
 pandas.Float64Dtype.construct_array_type,annotation,type[FloatingArray],pandas/core/arrays/floating.py#L40
@@ -1029,6 +1037,7 @@ pandas.Int16Dtype.__ne__,annotation,bool,pandas/core/dtypes/base.py#L172
 pandas.Int16Dtype.__repr__,annotation,str,pandas/core/arrays/numeric.py#L52
 pandas.Int16Dtype.__str__,annotation,str,pandas/core/dtypes/base.py#L135
 pandas.Int16Dtype._get_common_dtype,annotation,DtypeObj | None,pandas/core/dtypes/dtypes.py#L1720
+pandas.Int16Dtype._get_plot_converter,annotation,"list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]",pandas/core/dtypes/base.py#L477
 pandas.Int16Dtype._is_boolean,getter,bool,pandas/core/dtypes/base.py#L377
 pandas.Int16Dtype._is_numeric,getter,bool,pandas/core/arrays/numeric.py#L64
 pandas.Int16Dtype.construct_array_type,annotation,type[IntegerArray],pandas/core/arrays/integer.py#L40
@@ -1051,6 +1060,7 @@ pandas.Int32Dtype.__ne__,annotation,bool,pandas/core/dtypes/base.py#L172
 pandas.Int32Dtype.__repr__,annotation,str,pandas/core/arrays/numeric.py#L52
 pandas.Int32Dtype.__str__,annotation,str,pandas/core/dtypes/base.py#L135
 pandas.Int32Dtype._get_common_dtype,annotation,DtypeObj | None,pandas/core/dtypes/dtypes.py#L1720
+pandas.Int32Dtype._get_plot_converter,annotation,"list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]",pandas/core/dtypes/base.py#L477
 pandas.Int32Dtype._is_boolean,getter,bool,pandas/core/dtypes/base.py#L377
 pandas.Int32Dtype._is_numeric,getter,bool,pandas/core/arrays/numeric.py#L64
 pandas.Int32Dtype.construct_array_type,annotation,type[IntegerArray],pandas/core/arrays/integer.py#L40
@@ -1073,6 +1083,7 @@ pandas.Int64Dtype.__ne__,annotation,bool,pandas/core/dtypes/base.py#L172
 pandas.Int64Dtype.__repr__,annotation,str,pandas/core/arrays/numeric.py#L52
 pandas.Int64Dtype.__str__,annotation,str,pandas/core/dtypes/base.py#L135
 pandas.Int64Dtype._get_common_dtype,annotation,DtypeObj | None,pandas/core/dtypes/dtypes.py#L1720
+pandas.Int64Dtype._get_plot_converter,annotation,"list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]",pandas/core/dtypes/base.py#L477
 pandas.Int64Dtype._is_boolean,getter,bool,pandas/core/dtypes/base.py#L377
 pandas.Int64Dtype._is_numeric,getter,bool,pandas/core/arrays/numeric.py#L64
 pandas.Int64Dtype.construct_array_type,annotation,type[IntegerArray],pandas/core/arrays/integer.py#L40
@@ -1095,6 +1106,7 @@ pandas.Int8Dtype.__ne__,annotation,bool,pandas/core/dtypes/base.py#L172
 pandas.Int8Dtype.__repr__,annotation,str,pandas/core/arrays/numeric.py#L52
 pandas.Int8Dtype.__str__,annotation,str,pandas/core/dtypes/base.py#L135
 pandas.Int8Dtype._get_common_dtype,annotation,DtypeObj | None,pandas/core/dtypes/dtypes.py#L1720
+pandas.Int8Dtype._get_plot_converter,annotation,"list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]",pandas/core/dtypes/base.py#L477
 pandas.Int8Dtype._is_boolean,getter,bool,pandas/core/dtypes/base.py#L377
 pandas.Int8Dtype._is_numeric,getter,bool,pandas/core/arrays/numeric.py#L64
 pandas.Int8Dtype.construct_array_type,annotation,type[IntegerArray],pandas/core/arrays/integer.py#L40
@@ -1120,6 +1132,7 @@ pandas.IntervalDtype.__repr__,annotation,str_type,pandas/core/dtypes/dtypes.py#L
 pandas.IntervalDtype.__setstate__,annotation,None,pandas/core/dtypes/dtypes.py#L1448
 pandas.IntervalDtype.__str__,annotation,str_type,pandas/core/dtypes/dtypes.py#L1423
 pandas.IntervalDtype._get_common_dtype,annotation,DtypeObj | None,pandas/core/dtypes/dtypes.py#L1513
+pandas.IntervalDtype._get_plot_converter,annotation,"list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]",pandas/core/dtypes/base.py#L477
 pandas.IntervalDtype._is_boolean,getter,bool,pandas/core/dtypes/base.py#L377
 pandas.IntervalDtype._is_numeric,getter,bool,pandas/core/dtypes/base.py#L366
 pandas.IntervalDtype.closed,getter,IntervalClosedType,pandas/core/dtypes/dtypes.py#L1362
@@ -1455,6 +1468,7 @@ pandas.PeriodDtype.__reduce__,annotation,"tuple[type_t[Self], tuple[str_type]]",
 pandas.PeriodDtype.__repr__,annotation,str_type,pandas/core/dtypes/dtypes.py#L139
 pandas.PeriodDtype.__str__,annotation,str_type,pandas/core/dtypes/dtypes.py#L1156
 pandas.PeriodDtype._get_common_dtype,annotation,DtypeObj | None,pandas/core/dtypes/base.py#L394
+pandas.PeriodDtype._get_plot_converter,annotation,"list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]",pandas/core/dtypes/base.py#L477
 pandas.PeriodDtype._is_boolean,getter,bool,pandas/core/dtypes/base.py#L377
 pandas.PeriodDtype._is_numeric,getter,bool,pandas/core/dtypes/base.py#L366
 pandas.PeriodDtype.construct_array_type,annotation,type_t[PeriodArray],pandas/core/dtypes/dtypes.py#L1194
@@ -2100,6 +2114,7 @@ pandas.SparseDtype.__ne__,annotation,bool,pandas/core/dtypes/base.py#L172
 pandas.SparseDtype.__repr__,annotation,str,pandas/core/dtypes/dtypes.py#L1992
 pandas.SparseDtype.__str__,annotation,str,pandas/core/dtypes/base.py#L135
 pandas.SparseDtype._get_common_dtype,annotation,DtypeObj | None,pandas/core/dtypes/dtypes.py#L2187
+pandas.SparseDtype._get_plot_converter,annotation,"list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]",pandas/core/dtypes/base.py#L477
 pandas.SparseDtype._is_boolean,getter,bool,pandas/core/dtypes/dtypes.py#L1970
 pandas.SparseDtype._is_numeric,getter,bool,pandas/core/dtypes/dtypes.py#L1966
 pandas.SparseDtype.construct_array_type,annotation,type_t[SparseArray],pandas/core/dtypes/dtypes.py#L1995
@@ -2121,6 +2136,7 @@ pandas.StringDtype.__repr__,annotation,str,pandas/core/arrays/string_.py#L231
 pandas.StringDtype.__setstate__,annotation,None,pandas/core/arrays/string_.py#L252
 pandas.StringDtype.__str__,annotation,str,pandas/core/dtypes/base.py#L512
 pandas.StringDtype._get_common_dtype,annotation,DtypeObj | None,pandas/core/arrays/string_.py#L332
+pandas.StringDtype._get_plot_converter,annotation,"list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]",pandas/core/dtypes/base.py#L477
 pandas.StringDtype._is_boolean,getter,bool,pandas/core/dtypes/base.py#L377
 pandas.StringDtype._is_numeric,getter,bool,pandas/core/dtypes/base.py#L366
 pandas.StringDtype.construct_array_type,annotation,type_t[BaseStringArray],pandas/core/arrays/string_.py#L311
@@ -2305,6 +2321,7 @@ pandas.UInt16Dtype.__ne__,annotation,bool,pandas/core/dtypes/base.py#L172
 pandas.UInt16Dtype.__repr__,annotation,str,pandas/core/arrays/numeric.py#L52
 pandas.UInt16Dtype.__str__,annotation,str,pandas/core/dtypes/base.py#L135
 pandas.UInt16Dtype._get_common_dtype,annotation,DtypeObj | None,pandas/core/dtypes/dtypes.py#L1720
+pandas.UInt16Dtype._get_plot_converter,annotation,"list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]",pandas/core/dtypes/base.py#L477
 pandas.UInt16Dtype._is_boolean,getter,bool,pandas/core/dtypes/base.py#L377
 pandas.UInt16Dtype._is_numeric,getter,bool,pandas/core/arrays/numeric.py#L64
 pandas.UInt16Dtype.construct_array_type,annotation,type[IntegerArray],pandas/core/arrays/integer.py#L40
@@ -2327,6 +2344,7 @@ pandas.UInt32Dtype.__ne__,annotation,bool,pandas/core/dtypes/base.py#L172
 pandas.UInt32Dtype.__repr__,annotation,str,pandas/core/arrays/numeric.py#L52
 pandas.UInt32Dtype.__str__,annotation,str,pandas/core/dtypes/base.py#L135
 pandas.UInt32Dtype._get_common_dtype,annotation,DtypeObj | None,pandas/core/dtypes/dtypes.py#L1720
+pandas.UInt32Dtype._get_plot_converter,annotation,"list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]",pandas/core/dtypes/base.py#L477
 pandas.UInt32Dtype._is_boolean,getter,bool,pandas/core/dtypes/base.py#L377
 pandas.UInt32Dtype._is_numeric,getter,bool,pandas/core/arrays/numeric.py#L64
 pandas.UInt32Dtype.construct_array_type,annotation,type[IntegerArray],pandas/core/arrays/integer.py#L40
@@ -2349,6 +2367,7 @@ pandas.UInt64Dtype.__ne__,annotation,bool,pandas/core/dtypes/base.py#L172
 pandas.UInt64Dtype.__repr__,annotation,str,pandas/core/arrays/numeric.py#L52
 pandas.UInt64Dtype.__str__,annotation,str,pandas/core/dtypes/base.py#L135
 pandas.UInt64Dtype._get_common_dtype,annotation,DtypeObj | None,pandas/core/dtypes/dtypes.py#L1720
+pandas.UInt64Dtype._get_plot_converter,annotation,"list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]",pandas/core/dtypes/base.py#L477
 pandas.UInt64Dtype._is_boolean,getter,bool,pandas/core/dtypes/base.py#L377
 pandas.UInt64Dtype._is_numeric,getter,bool,pandas/core/arrays/numeric.py#L64
 pandas.UInt64Dtype.construct_array_type,annotation,type[IntegerArray],pandas/core/arrays/integer.py#L40
@@ -2371,6 +2390,7 @@ pandas.UInt8Dtype.__ne__,annotation,bool,pandas/core/dtypes/base.py#L172
 pandas.UInt8Dtype.__repr__,annotation,str,pandas/core/arrays/numeric.py#L52
 pandas.UInt8Dtype.__str__,annotation,str,pandas/core/dtypes/base.py#L135
 pandas.UInt8Dtype._get_common_dtype,annotation,DtypeObj | None,pandas/core/dtypes/dtypes.py#L1720
+pandas.UInt8Dtype._get_plot_converter,annotation,"list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]",pandas/core/dtypes/base.py#L477
 pandas.UInt8Dtype._is_boolean,getter,bool,pandas/core/dtypes/base.py#L377
 pandas.UInt8Dtype._is_numeric,getter,bool,pandas/core/arrays/numeric.py#L64
 pandas.UInt8Dtype.construct_array_type,annotation,type[IntegerArray],pandas/core/arrays/integer.py#L40
@@ -2396,9 +2416,11 @@ pandas.api.extensions.ExtensionArray.__ne__,annotation,ArrayLike,pandas/core/arr
 pandas.api.extensions.ExtensionArray.__repr__,annotation,str,pandas/core/arrays/base.py#L2162
 pandas.api.extensions.ExtensionArray.__setitem__,annotation,None,pandas/core/arrays/base.py#L520
 pandas.api.extensions.ExtensionArray._accumulate,annotation,ExtensionArray,pandas/core/arrays/base.py#L2365
+pandas.api.extensions.ExtensionArray._cast_pointwise_result,annotation,ArrayLike,pandas/core/arrays/base.py#L447
 pandas.api.extensions.ExtensionArray._concat_same_type,annotation,Self,pandas/core/arrays/base.py#L2314
 pandas.api.extensions.ExtensionArray._explode,annotation,"tuple[Self, npt.NDArray[np.uint64]]",pandas/core/arrays/base.py#L2585
 pandas.api.extensions.ExtensionArray._formatter,annotation,"Callable[[Any], str | None]",pandas/core/arrays/base.py#L2201
+pandas.api.extensions.ExtensionArray._from_scalars,annotation,Self,pandas/core/arrays/base.py#L416
 pandas.api.extensions.ExtensionArray._from_sequence,annotation,Self,pandas/core/arrays/base.py#L296
 pandas.api.extensions.ExtensionArray._from_sequence_of_strings,annotation,Self,pandas/core/arrays/base.py#L338
 pandas.api.extensions.ExtensionArray._hash_pandas_object,annotation,npt.NDArray[np.uint64],pandas/core/arrays/base.py#L2542
@@ -2445,6 +2467,7 @@ pandas.api.extensions.ExtensionDtype.__hash__,annotation,int,pandas/core/dtypes/
 pandas.api.extensions.ExtensionDtype.__ne__,annotation,bool,pandas/core/dtypes/base.py#L172
 pandas.api.extensions.ExtensionDtype.__str__,annotation,str,pandas/core/dtypes/base.py#L135
 pandas.api.extensions.ExtensionDtype._get_common_dtype,annotation,DtypeObj | None,pandas/core/dtypes/base.py#L394
+pandas.api.extensions.ExtensionDtype._get_plot_converter,annotation,"list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]",pandas/core/dtypes/base.py#L477
 pandas.api.extensions.ExtensionDtype._is_boolean,getter,bool,pandas/core/dtypes/base.py#L377
 pandas.api.extensions.ExtensionDtype._is_numeric,getter,bool,pandas/core/dtypes/base.py#L366
 pandas.api.extensions.ExtensionDtype.construct_array_type,annotation,type_t[ExtensionArray],pandas/core/dtypes/base.py#L233
@@ -2912,8 +2935,10 @@ pandas.arrays.ArrowExtensionArray.__sub__,annotation,Self,pandas/core/arraylike.
 pandas.arrays.ArrowExtensionArray.__truediv__,annotation,Self,pandas/core/arraylike.py#L234
 pandas.arrays.ArrowExtensionArray.__xor__,annotation,Self,pandas/core/arraylike.py#L102
 pandas.arrays.ArrowExtensionArray._accumulate,annotation,ArrowExtensionArray | ExtensionArray,pandas/core/arrays/arrow/array.py#L2577
+pandas.arrays.ArrowExtensionArray._cast_pointwise_result,annotation,ArrayLike,pandas/core/arrays/arrow/array.py#L701
 pandas.arrays.ArrowExtensionArray._concat_same_type,annotation,Self,pandas/core/arrays/arrow/array.py#L2556
 pandas.arrays.ArrowExtensionArray._formatter,annotation,"Callable[[Any], str | None]",pandas/core/arrays/base.py#L2201
+pandas.arrays.ArrowExtensionArray._from_scalars,annotation,Self,pandas/core/arrays/base.py#L416
 pandas.arrays.ArrowExtensionArray._from_sequence,annotation,Self,pandas/core/arrays/arrow/array.py#L551
 pandas.arrays.ArrowExtensionArray._from_sequence_of_strings,annotation,Self,pandas/core/arrays/arrow/array.py#L563
 pandas.arrays.ArrowExtensionArray._hash_pandas_object,annotation,npt.NDArray[np.uint64],pandas/core/arrays/arrow/array.py#L1972
@@ -3000,7 +3025,9 @@ pandas.arrays.ArrowStringArray.__sub__,annotation,Self,pandas/core/arraylike.py#
 pandas.arrays.ArrowStringArray.__truediv__,annotation,Self,pandas/core/arraylike.py#L234
 pandas.arrays.ArrowStringArray.__xor__,annotation,Self,pandas/core/arraylike.py#L102
 pandas.arrays.ArrowStringArray._accumulate,annotation,ArrowExtensionArray | ExtensionArray,pandas/core/arrays/arrow/array.py#L2577
+pandas.arrays.ArrowStringArray._cast_pointwise_result,annotation,ArrayLike,pandas/core/arrays/string_arrow.py#L185
 pandas.arrays.ArrowStringArray._concat_same_type,annotation,Self,pandas/core/arrays/arrow/array.py#L2556
+pandas.arrays.ArrowStringArray._from_scalars,annotation,Self,pandas/core/arrays/base.py#L416
 pandas.arrays.ArrowStringArray._from_sequence,annotation,Self,pandas/core/arrays/string_arrow.py#L234
 pandas.arrays.ArrowStringArray._from_sequence_of_strings,annotation,Self,pandas/core/arrays/string_arrow.py#L299
 pandas.arrays.ArrowStringArray._hash_pandas_object,annotation,npt.NDArray[np.uint64],pandas/core/arrays/arrow/array.py#L1972
@@ -3086,9 +3113,11 @@ pandas.arrays.BooleanArray.__sub__,annotation,Self,pandas/core/arraylike.py#L218
 pandas.arrays.BooleanArray.__truediv__,annotation,Self,pandas/core/arraylike.py#L234
 pandas.arrays.BooleanArray.__xor__,annotation,Self,pandas/core/arraylike.py#L102
 pandas.arrays.BooleanArray._accumulate,annotation,BaseMaskedArray,pandas/core/arrays/boolean.py#L441
+pandas.arrays.BooleanArray._cast_pointwise_result,annotation,ArrayLike,pandas/core/arrays/masked.py#L173
 pandas.arrays.BooleanArray._concat_same_type,annotation,Self,pandas/core/arrays/masked.py#L1182
 pandas.arrays.BooleanArray._explode,annotation,"tuple[Self, npt.NDArray[np.uint64]]",pandas/core/arrays/base.py#L2585
 pandas.arrays.BooleanArray._formatter,annotation,"Callable[[Any], str | None]",pandas/core/arrays/masked.py#L214
+pandas.arrays.BooleanArray._from_scalars,annotation,Self,pandas/core/arrays/base.py#L416
 pandas.arrays.BooleanArray._from_sequence,annotation,Self,pandas/core/arrays/masked.py#L169
 pandas.arrays.BooleanArray._from_sequence_of_strings,annotation,BooleanArray,pandas/core/arrays/boolean.py#L352
 pandas.arrays.BooleanArray._hash_pandas_object,annotation,npt.NDArray[np.uint64],pandas/core/arrays/masked.py#L1191
@@ -3169,9 +3198,11 @@ pandas.arrays.DatetimeArray.__setitem__,annotation,None,pandas/core/arrays/datet
 pandas.arrays.DatetimeArray.__truediv__,annotation,NoReturn,pandas/core/ops/invalid.py#L262
 pandas.arrays.DatetimeArray.__xor__,annotation,Self,pandas/core/arraylike.py#L102
 pandas.arrays.DatetimeArray._accumulate,annotation,Self,pandas/core/arrays/datetimelike.py#L1310
+pandas.arrays.DatetimeArray._cast_pointwise_result,annotation,ArrayLike,pandas/core/arrays/_mixins.py#L210
 pandas.arrays.DatetimeArray._concat_same_type,annotation,Self,pandas/core/arrays/_mixins.py#L250
 pandas.arrays.DatetimeArray._explode,annotation,"tuple[Self, npt.NDArray[np.uint64]]",pandas/core/arrays/base.py#L2585
 pandas.arrays.DatetimeArray._formatter,annotation,"Callable[[object], str]",pandas/core/arrays/datetimelike.py#L336
+pandas.arrays.DatetimeArray._from_scalars,annotation,Self,pandas/core/arrays/base.py#L416
 pandas.arrays.DatetimeArray._from_sequence,annotation,Self,pandas/core/arrays/datetimes.py#L318
 pandas.arrays.DatetimeArray._from_sequence_of_strings,annotation,Self,pandas/core/arrays/base.py#L338
 pandas.arrays.DatetimeArray._hash_pandas_object,annotation,npt.NDArray[np.uint64],pandas/core/arrays/_mixins.py#L200
@@ -3266,9 +3297,11 @@ pandas.arrays.FloatingArray.__sub__,annotation,Self,pandas/core/arraylike.py#L21
 pandas.arrays.FloatingArray.__truediv__,annotation,Self,pandas/core/arraylike.py#L234
 pandas.arrays.FloatingArray.__xor__,annotation,Self,pandas/core/arraylike.py#L102
 pandas.arrays.FloatingArray._accumulate,annotation,BaseMaskedArray,pandas/core/arrays/masked.py#L2145
+pandas.arrays.FloatingArray._cast_pointwise_result,annotation,ArrayLike,pandas/core/arrays/masked.py#L173
 pandas.arrays.FloatingArray._concat_same_type,annotation,Self,pandas/core/arrays/masked.py#L1182
 pandas.arrays.FloatingArray._explode,annotation,"tuple[Self, npt.NDArray[np.uint64]]",pandas/core/arrays/base.py#L2585
 pandas.arrays.FloatingArray._formatter,annotation,"Callable[[Any], str | None]",pandas/core/arrays/masked.py#L214
+pandas.arrays.FloatingArray._from_scalars,annotation,Self,pandas/core/arrays/base.py#L416
 pandas.arrays.FloatingArray._from_sequence,annotation,Self,pandas/core/arrays/masked.py#L169
 pandas.arrays.FloatingArray._from_sequence_of_strings,annotation,Self,pandas/core/arrays/numeric.py#L304
 pandas.arrays.FloatingArray._hash_pandas_object,annotation,npt.NDArray[np.uint64],pandas/core/arrays/masked.py#L1191
@@ -3356,9 +3389,11 @@ pandas.arrays.IntegerArray.__sub__,annotation,Self,pandas/core/arraylike.py#L218
 pandas.arrays.IntegerArray.__truediv__,annotation,Self,pandas/core/arraylike.py#L234
 pandas.arrays.IntegerArray.__xor__,annotation,Self,pandas/core/arraylike.py#L102
 pandas.arrays.IntegerArray._accumulate,annotation,BaseMaskedArray,pandas/core/arrays/masked.py#L2145
+pandas.arrays.IntegerArray._cast_pointwise_result,annotation,ArrayLike,pandas/core/arrays/masked.py#L173
 pandas.arrays.IntegerArray._concat_same_type,annotation,Self,pandas/core/arrays/masked.py#L1182
 pandas.arrays.IntegerArray._explode,annotation,"tuple[Self, npt.NDArray[np.uint64]]",pandas/core/arrays/base.py#L2585
 pandas.arrays.IntegerArray._formatter,annotation,"Callable[[Any], str | None]",pandas/core/arrays/masked.py#L214
+pandas.arrays.IntegerArray._from_scalars,annotation,Self,pandas/core/arrays/base.py#L416
 pandas.arrays.IntegerArray._from_sequence,annotation,Self,pandas/core/arrays/masked.py#L169
 pandas.arrays.IntegerArray._from_sequence_of_strings,annotation,Self,pandas/core/arrays/numeric.py#L304
 pandas.arrays.IntegerArray._hash_pandas_object,annotation,npt.NDArray[np.uint64],pandas/core/arrays/masked.py#L1191
@@ -3414,10 +3449,12 @@ pandas.arrays.IntervalArray.__len__,annotation,int,pandas/core/arrays/interval.p
 pandas.arrays.IntervalArray.__repr__,annotation,str,pandas/core/arrays/base.py#L2162
 pandas.arrays.IntervalArray.__setitem__,annotation,None,pandas/core/arrays/interval.py#L707
 pandas.arrays.IntervalArray._accumulate,annotation,ExtensionArray,pandas/core/arrays/base.py#L2365
+pandas.arrays.IntervalArray._cast_pointwise_result,annotation,ArrayLike,pandas/core/arrays/base.py#L447
 pandas.arrays.IntervalArray._concat_same_type,annotation,Self,pandas/core/arrays/interval.py#L997
 pandas.arrays.IntervalArray._explode,annotation,"tuple[Self, npt.NDArray[np.uint64]]",pandas/core/arrays/base.py#L2585
 pandas.arrays.IntervalArray._formatter,annotation,"Callable[[object], str]",pandas/core/arrays/interval.py#L1219
 pandas.arrays.IntervalArray._from_factorized,annotation,Self,pandas/core/arrays/interval.py#L397
+pandas.arrays.IntervalArray._from_scalars,annotation,Self,pandas/core/arrays/base.py#L416
 pandas.arrays.IntervalArray._from_sequence,annotation,Self,pandas/core/arrays/interval.py#L387
 pandas.arrays.IntervalArray._from_sequence_of_strings,annotation,Self,pandas/core/arrays/base.py#L338
 pandas.arrays.IntervalArray._hash_pandas_object,annotation,npt.NDArray[np.uint64],pandas/core/arrays/interval.py#L1034
@@ -3511,9 +3548,11 @@ pandas.arrays.NumpyExtensionArray.__sub__,annotation,Self,pandas/core/arraylike.
 pandas.arrays.NumpyExtensionArray.__truediv__,annotation,Self,pandas/core/arraylike.py#L234
 pandas.arrays.NumpyExtensionArray.__xor__,annotation,Self,pandas/core/arraylike.py#L102
 pandas.arrays.NumpyExtensionArray._accumulate,annotation,ExtensionArray,pandas/core/arrays/base.py#L2365
+pandas.arrays.NumpyExtensionArray._cast_pointwise_result,annotation,ArrayLike,pandas/core/arrays/numpy_.py#L204
 pandas.arrays.NumpyExtensionArray._concat_same_type,annotation,Self,pandas/core/arrays/_mixins.py#L250
 pandas.arrays.NumpyExtensionArray._explode,annotation,"tuple[Self, npt.NDArray[np.uint64]]",pandas/core/arrays/base.py#L2585
 pandas.arrays.NumpyExtensionArray._formatter,annotation,"Callable[[Any], str | None]",pandas/core/arrays/numpy_.py#L698
+pandas.arrays.NumpyExtensionArray._from_scalars,annotation,Self,pandas/core/arrays/base.py#L416
 pandas.arrays.NumpyExtensionArray._from_sequence,annotation,NumpyExtensionArray,pandas/core/arrays/numpy_.py#L143
 pandas.arrays.NumpyExtensionArray._from_sequence_of_strings,annotation,Self,pandas/core/arrays/base.py#L338
 pandas.arrays.NumpyExtensionArray._hash_pandas_object,annotation,npt.NDArray[np.uint64],pandas/core/arrays/_mixins.py#L200
@@ -3581,9 +3620,11 @@ pandas.arrays.PeriodArray.__setitem__,annotation,None,pandas/core/arrays/datetim
 pandas.arrays.PeriodArray.__truediv__,annotation,NoReturn,pandas/core/ops/invalid.py#L262
 pandas.arrays.PeriodArray.__xor__,annotation,Self,pandas/core/arraylike.py#L102
 pandas.arrays.PeriodArray._accumulate,annotation,Self,pandas/core/arrays/datetimelike.py#L1310
+pandas.arrays.PeriodArray._cast_pointwise_result,annotation,ArrayLike,pandas/core/arrays/_mixins.py#L210
 pandas.arrays.PeriodArray._concat_same_type,annotation,Self,pandas/core/arrays/_mixins.py#L250
 pandas.arrays.PeriodArray._explode,annotation,"tuple[Self, npt.NDArray[np.uint64]]",pandas/core/arrays/base.py#L2585
 pandas.arrays.PeriodArray._formatter,annotation,"Callable[[object], str]",pandas/core/arrays/period.py#L1117
+pandas.arrays.PeriodArray._from_scalars,annotation,Self,pandas/core/arrays/base.py#L416
 pandas.arrays.PeriodArray._from_sequence,annotation,Self,pandas/core/arrays/period.py#L261
 pandas.arrays.PeriodArray._from_sequence_of_strings,annotation,Self,pandas/core/arrays/period.py#L340
 pandas.arrays.PeriodArray._hash_pandas_object,annotation,npt.NDArray[np.uint64],pandas/core/arrays/_mixins.py#L200
@@ -3670,6 +3711,7 @@ pandas.arrays.SparseArray._constructor,getter,type[Self],pandas/core/base.py#L10
 pandas.arrays.SparseArray._explode,annotation,"tuple[Self, npt.NDArray[np.uint64]]",pandas/core/arrays/base.py#L2585
 pandas.arrays.SparseArray._formatter,annotation,"Callable[[Any], str | None]",pandas/core/arrays/sparse/array.py#L3134
 pandas.arrays.SparseArray._from_factorized,annotation,Self,pandas/core/arrays/sparse/array.py#L1011
+pandas.arrays.SparseArray._from_scalars,annotation,Self,pandas/core/arrays/base.py#L416
 pandas.arrays.SparseArray._from_sequence,annotation,Self,pandas/core/arrays/sparse/array.py#L1005
 pandas.arrays.SparseArray._from_sequence_of_strings,annotation,Self,pandas/core/arrays/base.py#L338
 pandas.arrays.SparseArray._hash_pandas_object,annotation,npt.NDArray[np.uint64],pandas/core/arrays/base.py#L2542
@@ -3765,8 +3807,10 @@ pandas.arrays.StringArray.__sub__,annotation,Self,pandas/core/arraylike.py#L218
 pandas.arrays.StringArray.__truediv__,annotation,Self,pandas/core/arraylike.py#L234
 pandas.arrays.StringArray.__xor__,annotation,Self,pandas/core/arraylike.py#L102
 pandas.arrays.StringArray._accumulate,annotation,StringArray,pandas/core/arrays/string_.py#L983
+pandas.arrays.StringArray._cast_pointwise_result,annotation,ArrayLike,pandas/core/arrays/string_.py#L810
 pandas.arrays.StringArray._concat_same_type,annotation,Self,pandas/core/arrays/_mixins.py#L250
 pandas.arrays.StringArray._explode,annotation,"tuple[Self, npt.NDArray[np.uint64]]",pandas/core/arrays/base.py#L2585
+pandas.arrays.StringArray._from_scalars,annotation,Self,pandas/core/arrays/base.py#L416
 pandas.arrays.StringArray._from_sequence,annotation,Self,pandas/core/arrays/string_.py#L765
 pandas.arrays.StringArray._from_sequence_of_strings,annotation,Self,pandas/core/arrays/string_.py#L805
 pandas.arrays.StringArray._hash_pandas_object,annotation,npt.NDArray[np.uint64],pandas/core/arrays/_mixins.py#L200
@@ -3838,8 +3882,10 @@ pandas.arrays.TimedeltaArray.__rpow__,annotation,NoReturn,pandas/core/ops/invali
 pandas.arrays.TimedeltaArray.__rxor__,annotation,Self,pandas/core/arraylike.py#L111
 pandas.arrays.TimedeltaArray.__setitem__,annotation,None,pandas/core/arrays/datetimelike.py#L391
 pandas.arrays.TimedeltaArray.__xor__,annotation,Self,pandas/core/arraylike.py#L102
+pandas.arrays.TimedeltaArray._cast_pointwise_result,annotation,ArrayLike,pandas/core/arrays/_mixins.py#L210
 pandas.arrays.TimedeltaArray._concat_same_type,annotation,Self,pandas/core/arrays/_mixins.py#L250
 pandas.arrays.TimedeltaArray._explode,annotation,"tuple[Self, npt.NDArray[np.uint64]]",pandas/core/arrays/base.py#L2585
+pandas.arrays.TimedeltaArray._from_scalars,annotation,Self,pandas/core/arrays/base.py#L416
 pandas.arrays.TimedeltaArray._from_sequence,annotation,Self,pandas/core/arrays/timedeltas.py#L269
 pandas.arrays.TimedeltaArray._from_sequence_of_strings,annotation,Self,pandas/core/arrays/base.py#L338
 pandas.arrays.TimedeltaArray._hash_pandas_object,annotation,npt.NDArray[np.uint64],pandas/core/arrays/_mixins.py#L200
@@ -4577,6 +4623,11 @@ pandas.testing.assert_extension_array_equal,annotation,None,pandas/_testing/asse
 pandas.testing.assert_frame_equal,annotation,None,pandas/_testing/asserters.py#L1355
 pandas.testing.assert_index_equal,annotation,None,pandas/_testing/asserters.py#L219
 pandas.testing.assert_series_equal,annotation,None,pandas/_testing/asserters.py#L1035
+pandas.tests.extension.base.BaseAccumulateTests._supports_accumulation,annotation,bool,pandas/tests/extension/base/accumulate.py#L13
+pandas.tests.extension.base.BaseMissingTests._honors_copy_keyword,annotation,bool,pandas/tests/extension/base/missing.py#L9
+pandas.tests.extension.base.BaseOpsUtil._get_expected_exception,annotation,"type[Exception] | tuple[type[Exception], ...] | None",pandas/tests/extension/base/ops.py#L29
+pandas.tests.extension.base.BasePlottingTests.plot_data,annotation,pd.DataFrame,pandas/tests/extension/base/plotting.py#L131
+pandas.tests.extension.base.BaseReduceTests._supports_reduction,annotation,bool,pandas/tests/extension/base/reduce.py#L18
 pandas.timedelta_range,annotation,TimedeltaIndex,pandas/core/indexes/timedeltas.py#L937
 pandas.to_datetime,annotation,DatetimeIndex | Series | DatetimeScalar | NaTType,pandas/core/tools/datetimes.py#L835
 pandas.to_pickle,annotation,None,pandas/io/pickle.py#L33

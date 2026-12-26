@@ -28,6 +28,11 @@ class LookupTests(unittest.TestCase):
         for expr, expected in {
             "pd": "pandas",
             "pd.DataFrame": "pandas.DataFrame",
+            "hash(df)": "pandas.DataFrame.__hash__",
+            "pd.tseries.api.offsets.MonthEnd.rollforward": "pandas.tseries.api.offsets.MonthEnd.rollforward",
+            "pd.tseries.holiday.USLaborDay.dates(start, end)": "pandas.tseries.holiday.USLaborDay.dates",
+            "pd.tseries.holiday.GoodFriday.dates": "pandas.tseries.holiday.GoodFriday.dates",
+            "pd.api.extensions.no_default.name": "pandas.api.extensions.no_default.name",
             "df.loc[mask, 'v'] = values": "pandas.DataFrame.loc[key] = value",
             "df.loc(axis=1)": "pandas.DataFrame.loc.__call__",
             "df.loc[:, 'a'].mean()": "pandas.Series.mean",
@@ -78,6 +83,33 @@ class LookupTests(unittest.TestCase):
         for expr, mode, name in (
             ("pd", "members", "pandas.merge"),
             ("Series.str", "members", "pandas.Series.str.contains"),
+            ("pd.tseries.api.offsets", "members", "pandas.tseries.api.offsets.Day"),
+            ("pd.tseries.holiday.MO", "members", "pandas.tseries.holiday.MO.__call__"),
+            (
+                "pd.api.extensions.ExtensionArray",
+                "protocols",
+                "pandas.api.extensions.ExtensionArray.__arrow_array__",
+            ),
+            (
+                "pd.api.extensions.ExtensionArray",
+                "protocols",
+                "pandas.api.extensions.ExtensionArray._HANDLED_TYPES",
+            ),
+            (
+                "pd.api.extensions.ExtensionArray",
+                "protocols",
+                "pandas.api.extensions.ExtensionArray.__array_priority__",
+            ),
+            (
+                "pd.api.extensions.ExtensionArray",
+                "protocols",
+                "pandas.api.extensions.ExtensionArray._cast_pointwise_result",
+            ),
+            (
+                "pd.api.extensions.ExtensionDtype",
+                "protocols",
+                "pandas.api.extensions.ExtensionDtype._get_plot_converter",
+            ),
             ("DataFrame.groupby", "members", "pandas.api.typing.DataFrameGroupBy.agg"),
             (
                 "pd.api.extensions.ExtensionDtype",
@@ -93,6 +125,22 @@ class LookupTests(unittest.TestCase):
             with self.subTest(expr=expr):
                 rows = self.index.view(self.index.resolve(expr), mode)
                 self.assertIn(name, {v.get("name") for v in rows})
+
+    def test_protocol_provider(self):
+        hook = self.index.resolve("pd.api.extensions.ExtensionArray.__arrow_array__")
+        provider = self.index.resolve("pd.arrays.IntegerArray.__arrow_array__")
+        details = self.index.info(hook)
+        self.assertEqual(details["provider"], key(provider))
+        self.assertEqual(details["signature"], self.index.info(provider)["signature"])
+        self.assertNotEqual(path(hook), path(provider))
+        rows = self.index.view(hook, "signature")
+        self.assertTrue(any(r.get("symbol") == key(provider) for r in rows))
+
+    def test_disabled_operator(self):
+        item = self.index.resolve("hash(df)")
+        self.assertEqual(item["availability"], "disabled")
+        self.assertIn("TypeError", self.index.question(item))
+        self.assertNotIn("signature", self.index.info(item))
 
     def test_evidence(self):
         merge = self.index.resolve("pd.merge")
@@ -194,6 +242,12 @@ class ProgressTests(unittest.TestCase):
         primary = index.api[alias["progress"]]
         self.assertNotEqual(key(alias), key(primary))
         self.assertEqual(path(alias), path(primary))
+        nested = index.resolve("pd.tseries.api.offsets.MonthEnd.rollforward")
+        self.assertEqual(path(nested), path(primary))
+        self.assertEqual(
+            path(index.resolve("pd.tseries.holiday.USLaborDay.dates")),
+            path(index.resolve("pd.tseries.holiday.Holiday.dates")),
+        )
         self.assertNotEqual(
             path(index.resolve("DataFrame.aggregate")),
             path(index.resolve("DataFrame.agg")),

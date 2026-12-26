@@ -97,7 +97,7 @@ GROUPS = {
     "extensions": (
         "Extension contracts",
         "Extension hooks",
-        "Exercise the optional hook through a concrete type. The base class can omit optional implementations.",
+        "Exercise optional hooks through concrete types. Each source link points to an example implementation when the base class omits the hook.",
     ),
     "indexing": (
         "Selection and assignment",
@@ -142,7 +142,6 @@ GROUPS = {
 }
 
 EVIDENCE = {
-    "extensions": "interfaces/hooks.csv",
     "modes": "interfaces/choices.csv",
     "indexing": "interfaces/members.csv",
     "dispatch": "kernels/dispatch.csv",

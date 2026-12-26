@@ -50,10 +50,12 @@ TABLES = {
         "results conditions returns result-types producers intermediates interchange"
     ),
     "examples": tables("examples/cases trials expressions instances examples guides"),
-    "tests": tables("test-links examples/cases references"),
-    "source": tables("locations assignments implementation/public test-links"),
+    "tests": tables("extension-tests test-links examples/cases references"),
+    "source": tables(
+        "locations assignments singletons implementation/public test-links"
+    ),
     "references": tables("references"),
-    "protocols": tables("callbacks producers"),
+    "protocols": tables("callbacks producers extensions"),
     "loops": tables("kernels/dispatch kernels/loops"),
     "abi": tables("native/capsules native/cython native/extensions"),
     "trials": tables("trials missing dtypes frequencies expressions"),
@@ -167,6 +169,9 @@ class Index:
     def info(self, row):
         data = {**row, **self.summary(row)}
         owner = row.get("symbol") or row["owner"]
+        if row.get("group") == "extensions":
+            owner = row["target"]
+            data["provider"] = owner
         e = self.api[owner]
         primary = e["progress"]
         primary_e = self.api[primary]
@@ -312,6 +317,14 @@ class Index:
         sym = entry.get("symbol") or entry["owner"]
         e = self.api[sym]
         names = {sym, e["progress"]}
+        if entry.get("group") == "extensions" and mode in {
+            "signature",
+            "source",
+            "tests",
+            "examples",
+        }:
+            provider = entry["target"]
+            names = {provider, self.api[provider]["progress"]}
         if mode == "members" and e["kind"] == "module":
             for item in self.api.values():
                 if item["symbol"].rpartition(".")[0] == sym:

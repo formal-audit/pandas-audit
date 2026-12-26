@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import argparse
-import importlib
 import inspect
 import json
 import os
@@ -14,8 +13,9 @@ import sysconfig
 import warnings
 from pathlib import Path
 
+from auditlib import extension_tests
 from auditlib.model import ROOT, TAG, VERSION, read, table
-from auditlib.surface import module_plan, special
+from auditlib.surface import module_plan, module_walk, special
 
 MATRIX = ("cp311", "cp312", "cp313", "cp314", "cp314t", "cp315", "cp315t")
 ENVIRONMENTS = {
@@ -46,11 +46,9 @@ def observe():
     def put(name, field, value):
         values[(name, field)] = str(value)
 
-    for module, policy in module_plan().items():
-        try:
-            mod = importlib.import_module(module) if policy != "alias" else pd.offsets
-        except ImportError as exc:
-            put(module, "resolution", type(exc).__name__)
+    for module, _, mod in module_walk(module_plan(), optional=True):
+        if isinstance(mod, ImportError):
+            put(module, "resolution", type(mod).__name__)
             continue
         put(module, "resolution", mod.__name__)
         for leaf in sorted(set(dir(mod)) | set(getattr(mod, "__all__", ()))):
@@ -65,7 +63,12 @@ def observe():
             )
             if inspect.isclass(obj) and obj.__module__.startswith("pandas."):
                 for member in dir(obj):
-                    if not member.startswith("_") or special(member):
+                    if (
+                        not member.startswith("_")
+                        or special(member)
+                        or module == extension_tests.BASE
+                        and member in extension_tests.HOOKS
+                    ):
                         put(
                             sym + "." + member,
                             "class member",

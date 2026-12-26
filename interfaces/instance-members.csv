@@ -17,6 +17,7 @@ pandas.ArrowDtype,__setattr__,descriptor,
 pandas.ArrowDtype,__sizeof__,descriptor,
 pandas.ArrowDtype,__str__,descriptor,pandas.ArrowDtype.__str__
 pandas.ArrowDtype,_get_common_dtype,descriptor,pandas.ArrowDtype._get_common_dtype
+pandas.ArrowDtype,_get_plot_converter,descriptor,pandas.ArrowDtype._get_plot_converter
 pandas.ArrowDtype,_is_boolean,descriptor,pandas.ArrowDtype._is_boolean
 pandas.ArrowDtype,_is_numeric,descriptor,pandas.ArrowDtype._is_numeric
 pandas.ArrowDtype,_metadata,descriptor,pandas.ArrowDtype._metadata
@@ -52,6 +53,7 @@ pandas.BooleanDtype,__setattr__,descriptor,
 pandas.BooleanDtype,__sizeof__,descriptor,
 pandas.BooleanDtype,__str__,descriptor,pandas.BooleanDtype.__str__
 pandas.BooleanDtype,_get_common_dtype,descriptor,pandas.BooleanDtype._get_common_dtype
+pandas.BooleanDtype,_get_plot_converter,descriptor,pandas.BooleanDtype._get_plot_converter
 pandas.BooleanDtype,_is_boolean,descriptor,pandas.BooleanDtype._is_boolean
 pandas.BooleanDtype,_is_numeric,descriptor,pandas.BooleanDtype._is_numeric
 pandas.BooleanDtype,_metadata,descriptor,pandas.BooleanDtype._metadata
@@ -81,7 +83,7 @@ pandas.Categorical,__ge__,descriptor,pandas.Categorical.__ge__
 pandas.Categorical,__getitem__,descriptor,pandas.Categorical.__getitem__
 pandas.Categorical,__getstate__,descriptor,
 pandas.Categorical,__gt__,descriptor,pandas.Categorical.__gt__
-pandas.Categorical,__hash__,descriptor,
+pandas.Categorical,__hash__,descriptor,pandas.Categorical.__hash__
 pandas.Categorical,__iter__,descriptor,pandas.Categorical.__iter__
 pandas.Categorical,__le__,descriptor,pandas.Categorical.__le__
 pandas.Categorical,__len__,descriptor,pandas.Categorical.__len__
@@ -97,11 +99,13 @@ pandas.Categorical,__setstate__,descriptor,pandas.Categorical.__setstate__
 pandas.Categorical,__sizeof__,descriptor,pandas.Categorical.__sizeof__
 pandas.Categorical,__str__,descriptor,
 pandas.Categorical,_accumulate,descriptor,pandas.Categorical._accumulate
+pandas.Categorical,_cast_pointwise_result,descriptor,pandas.Categorical._cast_pointwise_result
 pandas.Categorical,_concat_same_type,descriptor,pandas.Categorical._concat_same_type
 pandas.Categorical,_constructor,descriptor,pandas.Categorical._constructor
 pandas.Categorical,_explode,descriptor,pandas.Categorical._explode
 pandas.Categorical,_formatter,descriptor,pandas.Categorical._formatter
 pandas.Categorical,_from_factorized,descriptor,pandas.Categorical._from_factorized
+pandas.Categorical,_from_scalars,descriptor,pandas.Categorical._from_scalars
 pandas.Categorical,_from_sequence,descriptor,pandas.Categorical._from_sequence
 pandas.Categorical,_from_sequence_of_strings,descriptor,pandas.Categorical._from_sequence_of_strings
 pandas.Categorical,_hash_pandas_object,descriptor,pandas.Categorical._hash_pandas_object
@@ -188,6 +192,7 @@ pandas.CategoricalDtype,__setstate__,descriptor,pandas.CategoricalDtype.__setsta
 pandas.CategoricalDtype,__sizeof__,descriptor,
 pandas.CategoricalDtype,__str__,descriptor,pandas.CategoricalDtype.__str__
 pandas.CategoricalDtype,_get_common_dtype,descriptor,pandas.CategoricalDtype._get_common_dtype
+pandas.CategoricalDtype,_get_plot_converter,descriptor,pandas.CategoricalDtype._get_plot_converter
 pandas.CategoricalDtype,_is_boolean,descriptor,pandas.CategoricalDtype._is_boolean
 pandas.CategoricalDtype,_is_numeric,descriptor,pandas.CategoricalDtype._is_numeric
 pandas.CategoricalDtype,_metadata,descriptor,pandas.CategoricalDtype._metadata
@@ -236,7 +241,7 @@ pandas.CategoricalIndex,__ge__,descriptor,pandas.CategoricalIndex.__ge__
 pandas.CategoricalIndex,__getitem__,descriptor,pandas.CategoricalIndex.__getitem__
 pandas.CategoricalIndex,__getstate__,descriptor,
 pandas.CategoricalIndex,__gt__,descriptor,pandas.CategoricalIndex.__gt__
-pandas.CategoricalIndex,__hash__,descriptor,
+pandas.CategoricalIndex,__hash__,descriptor,pandas.CategoricalIndex.__hash__
 pandas.CategoricalIndex,__iadd__,descriptor,pandas.CategoricalIndex.__iadd__
 pandas.CategoricalIndex,__invert__,descriptor,pandas.CategoricalIndex.__invert__
 pandas.CategoricalIndex,__iter__,descriptor,pandas.CategoricalIndex.__iter__
@@ -375,6 +380,7 @@ pandas.CategoricalIndex,values,descriptor,pandas.CategoricalIndex.values
 pandas.CategoricalIndex,view,descriptor,pandas.CategoricalIndex.view
 pandas.CategoricalIndex,where,descriptor,pandas.CategoricalIndex.where
 pandas.DataFrame,T,descriptor,pandas.DataFrame.T
+pandas.DataFrame,_HANDLED_TYPES,descriptor,pandas.DataFrame._HANDLED_TYPES
 pandas.DataFrame,__abs__,descriptor,pandas.DataFrame.__abs__
 pandas.DataFrame,__add__,descriptor,pandas.DataFrame.__add__
 pandas.DataFrame,__and__,descriptor,pandas.DataFrame.__and__
@@ -399,7 +405,7 @@ pandas.DataFrame,__getattr__,descriptor,pandas.DataFrame.__getattr__
 pandas.DataFrame,__getitem__,descriptor,pandas.DataFrame.__getitem__
 pandas.DataFrame,__getstate__,descriptor,pandas.DataFrame.__getstate__
 pandas.DataFrame,__gt__,descriptor,pandas.DataFrame.__gt__
-pandas.DataFrame,__hash__,descriptor,
+pandas.DataFrame,__hash__,descriptor,pandas.DataFrame.__hash__
 pandas.DataFrame,__iadd__,descriptor,pandas.DataFrame.__iadd__
 pandas.DataFrame,__iand__,descriptor,pandas.DataFrame.__iand__
 pandas.DataFrame,__ifloordiv__,descriptor,pandas.DataFrame.__ifloordiv__
@@ -732,7 +738,7 @@ pandas.DatetimeIndex,__ge__,descriptor,pandas.DatetimeIndex.__ge__
 pandas.DatetimeIndex,__getitem__,descriptor,pandas.DatetimeIndex.__getitem__
 pandas.DatetimeIndex,__getstate__,descriptor,
 pandas.DatetimeIndex,__gt__,descriptor,pandas.DatetimeIndex.__gt__
-pandas.DatetimeIndex,__hash__,descriptor,
+pandas.DatetimeIndex,__hash__,descriptor,pandas.DatetimeIndex.__hash__
 pandas.DatetimeIndex,__iadd__,descriptor,pandas.DatetimeIndex.__iadd__
 pandas.DatetimeIndex,__invert__,descriptor,pandas.DatetimeIndex.__invert__
 pandas.DatetimeIndex,__iter__,descriptor,pandas.DatetimeIndex.__iter__
@@ -932,6 +938,7 @@ pandas.DatetimeTZDtype,__setstate__,descriptor,pandas.DatetimeTZDtype.__setstate
 pandas.DatetimeTZDtype,__sizeof__,descriptor,
 pandas.DatetimeTZDtype,__str__,descriptor,pandas.DatetimeTZDtype.__str__
 pandas.DatetimeTZDtype,_get_common_dtype,descriptor,pandas.DatetimeTZDtype._get_common_dtype
+pandas.DatetimeTZDtype,_get_plot_converter,descriptor,pandas.DatetimeTZDtype._get_plot_converter
 pandas.DatetimeTZDtype,_is_boolean,descriptor,pandas.DatetimeTZDtype._is_boolean
 pandas.DatetimeTZDtype,_is_numeric,descriptor,pandas.DatetimeTZDtype._is_numeric
 pandas.DatetimeTZDtype,_metadata,descriptor,pandas.DatetimeTZDtype._metadata
@@ -1021,7 +1028,7 @@ pandas.Flags,__ge__,descriptor,
 pandas.Flags,__getitem__,descriptor,pandas.Flags.__getitem__
 pandas.Flags,__getstate__,descriptor,
 pandas.Flags,__gt__,descriptor,
-pandas.Flags,__hash__,descriptor,
+pandas.Flags,__hash__,descriptor,pandas.Flags.__hash__
 pandas.Flags,__le__,descriptor,
 pandas.Flags,__lt__,descriptor,
 pandas.Flags,__ne__,descriptor,
@@ -1051,6 +1058,7 @@ pandas.Float32Dtype,__setattr__,descriptor,
 pandas.Float32Dtype,__sizeof__,descriptor,
 pandas.Float32Dtype,__str__,descriptor,pandas.Float32Dtype.__str__
 pandas.Float32Dtype,_get_common_dtype,descriptor,pandas.Float32Dtype._get_common_dtype
+pandas.Float32Dtype,_get_plot_converter,descriptor,pandas.Float32Dtype._get_plot_converter
 pandas.Float32Dtype,_is_boolean,descriptor,pandas.Float32Dtype._is_boolean
 pandas.Float32Dtype,_is_numeric,descriptor,pandas.Float32Dtype._is_numeric
 pandas.Float32Dtype,_metadata,descriptor,pandas.Float32Dtype._metadata
@@ -1088,6 +1096,7 @@ pandas.Float64Dtype,__setattr__,descriptor,
 pandas.Float64Dtype,__sizeof__,descriptor,
 pandas.Float64Dtype,__str__,descriptor,pandas.Float64Dtype.__str__
 pandas.Float64Dtype,_get_common_dtype,descriptor,pandas.Float64Dtype._get_common_dtype
+pandas.Float64Dtype,_get_plot_converter,descriptor,pandas.Float64Dtype._get_plot_converter
 pandas.Float64Dtype,_is_boolean,descriptor,pandas.Float64Dtype._is_boolean
 pandas.Float64Dtype,_is_numeric,descriptor,pandas.Float64Dtype._is_numeric
 pandas.Float64Dtype,_metadata,descriptor,pandas.Float64Dtype._metadata
@@ -1200,7 +1209,7 @@ pandas.Index,__ge__,descriptor,pandas.Index.__ge__
 pandas.Index,__getitem__,descriptor,pandas.Index.__getitem__
 pandas.Index,__getstate__,descriptor,
 pandas.Index,__gt__,descriptor,pandas.Index.__gt__
-pandas.Index,__hash__,descriptor,
+pandas.Index,__hash__,descriptor,pandas.Index.__hash__
 pandas.Index,__iadd__,descriptor,pandas.Index.__iadd__
 pandas.Index,__invert__,descriptor,pandas.Index.__invert__
 pandas.Index,__iter__,descriptor,pandas.Index.__iter__
@@ -1420,6 +1429,7 @@ pandas.Int16Dtype,__setattr__,descriptor,
 pandas.Int16Dtype,__sizeof__,descriptor,
 pandas.Int16Dtype,__str__,descriptor,pandas.Int16Dtype.__str__
 pandas.Int16Dtype,_get_common_dtype,descriptor,pandas.Int16Dtype._get_common_dtype
+pandas.Int16Dtype,_get_plot_converter,descriptor,pandas.Int16Dtype._get_plot_converter
 pandas.Int16Dtype,_is_boolean,descriptor,pandas.Int16Dtype._is_boolean
 pandas.Int16Dtype,_is_numeric,descriptor,pandas.Int16Dtype._is_numeric
 pandas.Int16Dtype,_metadata,descriptor,pandas.Int16Dtype._metadata
@@ -1457,6 +1467,7 @@ pandas.Int32Dtype,__setattr__,descriptor,
 pandas.Int32Dtype,__sizeof__,descriptor,
 pandas.Int32Dtype,__str__,descriptor,pandas.Int32Dtype.__str__
 pandas.Int32Dtype,_get_common_dtype,descriptor,pandas.Int32Dtype._get_common_dtype
+pandas.Int32Dtype,_get_plot_converter,descriptor,pandas.Int32Dtype._get_plot_converter
 pandas.Int32Dtype,_is_boolean,descriptor,pandas.Int32Dtype._is_boolean
 pandas.Int32Dtype,_is_numeric,descriptor,pandas.Int32Dtype._is_numeric
 pandas.Int32Dtype,_metadata,descriptor,pandas.Int32Dtype._metadata
@@ -1494,6 +1505,7 @@ pandas.Int64Dtype,__setattr__,descriptor,
 pandas.Int64Dtype,__sizeof__,descriptor,
 pandas.Int64Dtype,__str__,descriptor,pandas.Int64Dtype.__str__
 pandas.Int64Dtype,_get_common_dtype,descriptor,pandas.Int64Dtype._get_common_dtype
+pandas.Int64Dtype,_get_plot_converter,descriptor,pandas.Int64Dtype._get_plot_converter
 pandas.Int64Dtype,_is_boolean,descriptor,pandas.Int64Dtype._is_boolean
 pandas.Int64Dtype,_is_numeric,descriptor,pandas.Int64Dtype._is_numeric
 pandas.Int64Dtype,_metadata,descriptor,pandas.Int64Dtype._metadata
@@ -1531,6 +1543,7 @@ pandas.Int8Dtype,__setattr__,descriptor,
 pandas.Int8Dtype,__sizeof__,descriptor,
 pandas.Int8Dtype,__str__,descriptor,pandas.Int8Dtype.__str__
 pandas.Int8Dtype,_get_common_dtype,descriptor,pandas.Int8Dtype._get_common_dtype
+pandas.Int8Dtype,_get_plot_converter,descriptor,pandas.Int8Dtype._get_plot_converter
 pandas.Int8Dtype,_is_boolean,descriptor,pandas.Int8Dtype._is_boolean
 pandas.Int8Dtype,_is_numeric,descriptor,pandas.Int8Dtype._is_numeric
 pandas.Int8Dtype,_metadata,descriptor,pandas.Int8Dtype._metadata
@@ -1609,6 +1622,7 @@ pandas.IntervalDtype,__setstate__,descriptor,pandas.IntervalDtype.__setstate__
 pandas.IntervalDtype,__sizeof__,descriptor,
 pandas.IntervalDtype,__str__,descriptor,pandas.IntervalDtype.__str__
 pandas.IntervalDtype,_get_common_dtype,descriptor,pandas.IntervalDtype._get_common_dtype
+pandas.IntervalDtype,_get_plot_converter,descriptor,pandas.IntervalDtype._get_plot_converter
 pandas.IntervalDtype,_is_boolean,descriptor,pandas.IntervalDtype._is_boolean
 pandas.IntervalDtype,_is_numeric,descriptor,pandas.IntervalDtype._is_numeric
 pandas.IntervalDtype,_metadata,descriptor,pandas.IntervalDtype._metadata
@@ -1654,7 +1668,7 @@ pandas.IntervalIndex,__ge__,descriptor,pandas.IntervalIndex.__ge__
 pandas.IntervalIndex,__getitem__,descriptor,pandas.IntervalIndex.__getitem__
 pandas.IntervalIndex,__getstate__,descriptor,
 pandas.IntervalIndex,__gt__,descriptor,pandas.IntervalIndex.__gt__
-pandas.IntervalIndex,__hash__,descriptor,
+pandas.IntervalIndex,__hash__,descriptor,pandas.IntervalIndex.__hash__
 pandas.IntervalIndex,__iadd__,descriptor,pandas.IntervalIndex.__iadd__
 pandas.IntervalIndex,__invert__,descriptor,pandas.IntervalIndex.__invert__
 pandas.IntervalIndex,__iter__,descriptor,pandas.IntervalIndex.__iter__
@@ -1820,7 +1834,7 @@ pandas.MultiIndex,__ge__,descriptor,pandas.MultiIndex.__ge__
 pandas.MultiIndex,__getitem__,descriptor,pandas.MultiIndex.__getitem__
 pandas.MultiIndex,__getstate__,descriptor,
 pandas.MultiIndex,__gt__,descriptor,pandas.MultiIndex.__gt__
-pandas.MultiIndex,__hash__,descriptor,
+pandas.MultiIndex,__hash__,descriptor,pandas.MultiIndex.__hash__
 pandas.MultiIndex,__iadd__,descriptor,pandas.MultiIndex.__iadd__
 pandas.MultiIndex,__invert__,descriptor,pandas.MultiIndex.__invert__
 pandas.MultiIndex,__isub__,descriptor,pandas.MultiIndex.__isub__
@@ -1972,7 +1986,7 @@ pandas.NamedAgg,__ge__,descriptor,
 pandas.NamedAgg,__getitem__,descriptor,pandas.NamedAgg.__getitem__
 pandas.NamedAgg,__getstate__,descriptor,
 pandas.NamedAgg,__gt__,descriptor,
-pandas.NamedAgg,__hash__,descriptor,
+pandas.NamedAgg,__hash__,descriptor,pandas.NamedAgg.__hash__
 pandas.NamedAgg,__le__,descriptor,
 pandas.NamedAgg,__lt__,descriptor,
 pandas.NamedAgg,__match_args__,descriptor,pandas.NamedAgg.__match_args__
@@ -1995,7 +2009,7 @@ pandas.NamedFunc,__ge__,descriptor,
 pandas.NamedFunc,__getitem__,descriptor,pandas.NamedFunc.__getitem__
 pandas.NamedFunc,__getstate__,descriptor,
 pandas.NamedFunc,__gt__,descriptor,
-pandas.NamedFunc,__hash__,descriptor,
+pandas.NamedFunc,__hash__,descriptor,pandas.NamedFunc.__hash__
 pandas.NamedFunc,__le__,descriptor,
 pandas.NamedFunc,__lt__,descriptor,
 pandas.NamedFunc,__match_args__,descriptor,pandas.NamedFunc.__match_args__
@@ -2079,6 +2093,7 @@ pandas.PeriodDtype,__setstate__,descriptor,pandas.PeriodDtype.__setstate__
 pandas.PeriodDtype,__sizeof__,descriptor,
 pandas.PeriodDtype,__str__,descriptor,pandas.PeriodDtype.__str__
 pandas.PeriodDtype,_get_common_dtype,descriptor,pandas.PeriodDtype._get_common_dtype
+pandas.PeriodDtype,_get_plot_converter,descriptor,pandas.PeriodDtype._get_plot_converter
 pandas.PeriodDtype,_is_boolean,descriptor,pandas.PeriodDtype._is_boolean
 pandas.PeriodDtype,_is_numeric,descriptor,pandas.PeriodDtype._is_numeric
 pandas.PeriodDtype,_metadata,descriptor,pandas.PeriodDtype._metadata
@@ -2123,7 +2138,7 @@ pandas.PeriodIndex,__ge__,descriptor,pandas.PeriodIndex.__ge__
 pandas.PeriodIndex,__getitem__,descriptor,pandas.PeriodIndex.__getitem__
 pandas.PeriodIndex,__getstate__,descriptor,
 pandas.PeriodIndex,__gt__,descriptor,pandas.PeriodIndex.__gt__
-pandas.PeriodIndex,__hash__,descriptor,
+pandas.PeriodIndex,__hash__,descriptor,pandas.PeriodIndex.__hash__
 pandas.PeriodIndex,__iadd__,descriptor,pandas.PeriodIndex.__iadd__
 pandas.PeriodIndex,__invert__,descriptor,pandas.PeriodIndex.__invert__
 pandas.PeriodIndex,__iter__,descriptor,pandas.PeriodIndex.__iter__
@@ -2301,7 +2316,7 @@ pandas.RangeIndex,__ge__,descriptor,pandas.RangeIndex.__ge__
 pandas.RangeIndex,__getitem__,descriptor,pandas.RangeIndex.__getitem__
 pandas.RangeIndex,__getstate__,descriptor,
 pandas.RangeIndex,__gt__,descriptor,pandas.RangeIndex.__gt__
-pandas.RangeIndex,__hash__,descriptor,
+pandas.RangeIndex,__hash__,descriptor,pandas.RangeIndex.__hash__
 pandas.RangeIndex,__iadd__,descriptor,pandas.RangeIndex.__iadd__
 pandas.RangeIndex,__invert__,descriptor,pandas.RangeIndex.__invert__
 pandas.RangeIndex,__iter__,descriptor,pandas.RangeIndex.__iter__
@@ -2432,6 +2447,7 @@ pandas.RangeIndex,values,descriptor,pandas.RangeIndex.values
 pandas.RangeIndex,view,descriptor,pandas.RangeIndex.view
 pandas.RangeIndex,where,descriptor,pandas.RangeIndex.where
 pandas.Series,T,descriptor,pandas.Series.T
+pandas.Series,_HANDLED_TYPES,descriptor,pandas.Series._HANDLED_TYPES
 pandas.Series,__abs__,descriptor,pandas.Series.__abs__
 pandas.Series,__add__,descriptor,pandas.Series.__add__
 pandas.Series,__and__,descriptor,pandas.Series.__and__
@@ -2455,7 +2471,7 @@ pandas.Series,__getattr__,descriptor,pandas.Series.__getattr__
 pandas.Series,__getitem__,descriptor,pandas.Series.__getitem__
 pandas.Series,__getstate__,descriptor,pandas.Series.__getstate__
 pandas.Series,__gt__,descriptor,pandas.Series.__gt__
-pandas.Series,__hash__,descriptor,
+pandas.Series,__hash__,descriptor,pandas.Series.__hash__
 pandas.Series,__iadd__,descriptor,pandas.Series.__iadd__
 pandas.Series,__iand__,descriptor,pandas.Series.__iand__
 pandas.Series,__ifloordiv__,descriptor,pandas.Series.__ifloordiv__
@@ -2980,6 +2996,7 @@ pandas.SparseDtype,__setattr__,descriptor,
 pandas.SparseDtype,__sizeof__,descriptor,
 pandas.SparseDtype,__str__,descriptor,pandas.SparseDtype.__str__
 pandas.SparseDtype,_get_common_dtype,descriptor,pandas.SparseDtype._get_common_dtype
+pandas.SparseDtype,_get_plot_converter,descriptor,pandas.SparseDtype._get_plot_converter
 pandas.SparseDtype,_is_boolean,descriptor,pandas.SparseDtype._is_boolean
 pandas.SparseDtype,_is_numeric,descriptor,pandas.SparseDtype._is_numeric
 pandas.SparseDtype,_metadata,descriptor,pandas.SparseDtype._metadata
@@ -3015,6 +3032,7 @@ pandas.StringDtype,__setstate__,descriptor,pandas.StringDtype.__setstate__
 pandas.StringDtype,__sizeof__,descriptor,
 pandas.StringDtype,__str__,descriptor,pandas.StringDtype.__str__
 pandas.StringDtype,_get_common_dtype,descriptor,pandas.StringDtype._get_common_dtype
+pandas.StringDtype,_get_plot_converter,descriptor,pandas.StringDtype._get_plot_converter
 pandas.StringDtype,_is_boolean,descriptor,pandas.StringDtype._is_boolean
 pandas.StringDtype,_is_numeric,descriptor,pandas.StringDtype._is_numeric
 pandas.StringDtype,_metadata,descriptor,pandas.StringDtype._metadata
@@ -3108,7 +3126,7 @@ pandas.TimedeltaIndex,__ge__,descriptor,pandas.TimedeltaIndex.__ge__
 pandas.TimedeltaIndex,__getitem__,descriptor,pandas.TimedeltaIndex.__getitem__
 pandas.TimedeltaIndex,__getstate__,descriptor,
 pandas.TimedeltaIndex,__gt__,descriptor,pandas.TimedeltaIndex.__gt__
-pandas.TimedeltaIndex,__hash__,descriptor,
+pandas.TimedeltaIndex,__hash__,descriptor,pandas.TimedeltaIndex.__hash__
 pandas.TimedeltaIndex,__iadd__,descriptor,pandas.TimedeltaIndex.__iadd__
 pandas.TimedeltaIndex,__invert__,descriptor,pandas.TimedeltaIndex.__invert__
 pandas.TimedeltaIndex,__iter__,descriptor,pandas.TimedeltaIndex.__iter__
@@ -3372,6 +3390,7 @@ pandas.UInt16Dtype,__setattr__,descriptor,
 pandas.UInt16Dtype,__sizeof__,descriptor,
 pandas.UInt16Dtype,__str__,descriptor,pandas.UInt16Dtype.__str__
 pandas.UInt16Dtype,_get_common_dtype,descriptor,pandas.UInt16Dtype._get_common_dtype
+pandas.UInt16Dtype,_get_plot_converter,descriptor,pandas.UInt16Dtype._get_plot_converter
 pandas.UInt16Dtype,_is_boolean,descriptor,pandas.UInt16Dtype._is_boolean
 pandas.UInt16Dtype,_is_numeric,descriptor,pandas.UInt16Dtype._is_numeric
 pandas.UInt16Dtype,_metadata,descriptor,pandas.UInt16Dtype._metadata
@@ -3409,6 +3428,7 @@ pandas.UInt32Dtype,__setattr__,descriptor,
 pandas.UInt32Dtype,__sizeof__,descriptor,
 pandas.UInt32Dtype,__str__,descriptor,pandas.UInt32Dtype.__str__
 pandas.UInt32Dtype,_get_common_dtype,descriptor,pandas.UInt32Dtype._get_common_dtype
+pandas.UInt32Dtype,_get_plot_converter,descriptor,pandas.UInt32Dtype._get_plot_converter
 pandas.UInt32Dtype,_is_boolean,descriptor,pandas.UInt32Dtype._is_boolean
 pandas.UInt32Dtype,_is_numeric,descriptor,pandas.UInt32Dtype._is_numeric
 pandas.UInt32Dtype,_metadata,descriptor,pandas.UInt32Dtype._metadata
@@ -3446,6 +3466,7 @@ pandas.UInt64Dtype,__setattr__,descriptor,
 pandas.UInt64Dtype,__sizeof__,descriptor,
 pandas.UInt64Dtype,__str__,descriptor,pandas.UInt64Dtype.__str__
 pandas.UInt64Dtype,_get_common_dtype,descriptor,pandas.UInt64Dtype._get_common_dtype
+pandas.UInt64Dtype,_get_plot_converter,descriptor,pandas.UInt64Dtype._get_plot_converter
 pandas.UInt64Dtype,_is_boolean,descriptor,pandas.UInt64Dtype._is_boolean
 pandas.UInt64Dtype,_is_numeric,descriptor,pandas.UInt64Dtype._is_numeric
 pandas.UInt64Dtype,_metadata,descriptor,pandas.UInt64Dtype._metadata
@@ -3483,6 +3504,7 @@ pandas.UInt8Dtype,__setattr__,descriptor,
 pandas.UInt8Dtype,__sizeof__,descriptor,
 pandas.UInt8Dtype,__str__,descriptor,pandas.UInt8Dtype.__str__
 pandas.UInt8Dtype,_get_common_dtype,descriptor,pandas.UInt8Dtype._get_common_dtype
+pandas.UInt8Dtype,_get_plot_converter,descriptor,pandas.UInt8Dtype._get_plot_converter
 pandas.UInt8Dtype,_is_boolean,descriptor,pandas.UInt8Dtype._is_boolean
 pandas.UInt8Dtype,_is_numeric,descriptor,pandas.UInt8Dtype._is_numeric
 pandas.UInt8Dtype,_metadata,descriptor,pandas.UInt8Dtype._metadata
@@ -3979,7 +4001,7 @@ pandas.api.typing.Expression,__getattr__,descriptor,pandas.api.typing.Expression
 pandas.api.typing.Expression,__getitem__,descriptor,pandas.api.typing.Expression.__getitem__
 pandas.api.typing.Expression,__getstate__,descriptor,
 pandas.api.typing.Expression,__gt__,descriptor,pandas.api.typing.Expression.__gt__
-pandas.api.typing.Expression,__hash__,descriptor,
+pandas.api.typing.Expression,__hash__,descriptor,pandas.api.typing.Expression.__hash__
 pandas.api.typing.Expression,__invert__,descriptor,pandas.api.typing.Expression.__invert__
 pandas.api.typing.Expression,__iter__,descriptor,pandas.api.typing.Expression.__iter__
 pandas.api.typing.Expression,__le__,descriptor,pandas.api.typing.Expression.__le__
@@ -4101,6 +4123,7 @@ pandas.api.typing.JsonReader,precise_float,instance,pandas.api.typing.JsonReader
 pandas.api.typing.JsonReader,read,descriptor,pandas.api.typing.JsonReader.read
 pandas.api.typing.JsonReader,storage_options,instance,pandas.api.typing.JsonReader.storage_options
 pandas.api.typing.JsonReader,typ,instance,pandas.api.typing.JsonReader.typ
+pandas.api.typing.NAType,_HANDLED_TYPES,descriptor,pandas.api.typing.NAType._HANDLED_TYPES
 pandas.api.typing.NAType,__abs__,descriptor,pandas.api.typing.NAType.__abs__
 pandas.api.typing.NAType,__add__,descriptor,pandas.api.typing.NAType.__add__
 pandas.api.typing.NAType,__and__,descriptor,pandas.api.typing.NAType.__and__
@@ -4790,7 +4813,7 @@ pandas.arrays.ArrowExtensionArray,__ge__,descriptor,pandas.arrays.ArrowExtension
 pandas.arrays.ArrowExtensionArray,__getitem__,descriptor,pandas.arrays.ArrowExtensionArray.__getitem__
 pandas.arrays.ArrowExtensionArray,__getstate__,descriptor,pandas.arrays.ArrowExtensionArray.__getstate__
 pandas.arrays.ArrowExtensionArray,__gt__,descriptor,pandas.arrays.ArrowExtensionArray.__gt__
-pandas.arrays.ArrowExtensionArray,__hash__,descriptor,
+pandas.arrays.ArrowExtensionArray,__hash__,descriptor,pandas.arrays.ArrowExtensionArray.__hash__
 pandas.arrays.ArrowExtensionArray,__invert__,descriptor,pandas.arrays.ArrowExtensionArray.__invert__
 pandas.arrays.ArrowExtensionArray,__iter__,descriptor,pandas.arrays.ArrowExtensionArray.__iter__
 pandas.arrays.ArrowExtensionArray,__le__,descriptor,pandas.arrays.ArrowExtensionArray.__le__
@@ -4827,10 +4850,12 @@ pandas.arrays.ArrowExtensionArray,__sub__,descriptor,pandas.arrays.ArrowExtensio
 pandas.arrays.ArrowExtensionArray,__truediv__,descriptor,pandas.arrays.ArrowExtensionArray.__truediv__
 pandas.arrays.ArrowExtensionArray,__xor__,descriptor,pandas.arrays.ArrowExtensionArray.__xor__
 pandas.arrays.ArrowExtensionArray,_accumulate,descriptor,pandas.arrays.ArrowExtensionArray._accumulate
+pandas.arrays.ArrowExtensionArray,_cast_pointwise_result,descriptor,pandas.arrays.ArrowExtensionArray._cast_pointwise_result
 pandas.arrays.ArrowExtensionArray,_concat_same_type,descriptor,pandas.arrays.ArrowExtensionArray._concat_same_type
 pandas.arrays.ArrowExtensionArray,_explode,descriptor,pandas.arrays.ArrowExtensionArray._explode
 pandas.arrays.ArrowExtensionArray,_formatter,descriptor,pandas.arrays.ArrowExtensionArray._formatter
 pandas.arrays.ArrowExtensionArray,_from_factorized,descriptor,pandas.arrays.ArrowExtensionArray._from_factorized
+pandas.arrays.ArrowExtensionArray,_from_scalars,descriptor,pandas.arrays.ArrowExtensionArray._from_scalars
 pandas.arrays.ArrowExtensionArray,_from_sequence,descriptor,pandas.arrays.ArrowExtensionArray._from_sequence
 pandas.arrays.ArrowExtensionArray,_from_sequence_of_strings,descriptor,pandas.arrays.ArrowExtensionArray._from_sequence_of_strings
 pandas.arrays.ArrowExtensionArray,_hash_pandas_object,descriptor,pandas.arrays.ArrowExtensionArray._hash_pandas_object
@@ -4907,7 +4932,7 @@ pandas.arrays.ArrowStringArray,__ge__,descriptor,pandas.arrays.ArrowStringArray.
 pandas.arrays.ArrowStringArray,__getitem__,descriptor,pandas.arrays.ArrowStringArray.__getitem__
 pandas.arrays.ArrowStringArray,__getstate__,descriptor,pandas.arrays.ArrowStringArray.__getstate__
 pandas.arrays.ArrowStringArray,__gt__,descriptor,pandas.arrays.ArrowStringArray.__gt__
-pandas.arrays.ArrowStringArray,__hash__,descriptor,
+pandas.arrays.ArrowStringArray,__hash__,descriptor,pandas.arrays.ArrowStringArray.__hash__
 pandas.arrays.ArrowStringArray,__invert__,descriptor,pandas.arrays.ArrowStringArray.__invert__
 pandas.arrays.ArrowStringArray,__iter__,descriptor,pandas.arrays.ArrowStringArray.__iter__
 pandas.arrays.ArrowStringArray,__le__,descriptor,pandas.arrays.ArrowStringArray.__le__
@@ -4944,10 +4969,12 @@ pandas.arrays.ArrowStringArray,__sub__,descriptor,pandas.arrays.ArrowStringArray
 pandas.arrays.ArrowStringArray,__truediv__,descriptor,pandas.arrays.ArrowStringArray.__truediv__
 pandas.arrays.ArrowStringArray,__xor__,descriptor,pandas.arrays.ArrowStringArray.__xor__
 pandas.arrays.ArrowStringArray,_accumulate,descriptor,pandas.arrays.ArrowStringArray._accumulate
+pandas.arrays.ArrowStringArray,_cast_pointwise_result,descriptor,pandas.arrays.ArrowStringArray._cast_pointwise_result
 pandas.arrays.ArrowStringArray,_concat_same_type,descriptor,pandas.arrays.ArrowStringArray._concat_same_type
 pandas.arrays.ArrowStringArray,_explode,descriptor,pandas.arrays.ArrowStringArray._explode
 pandas.arrays.ArrowStringArray,_formatter,descriptor,pandas.arrays.ArrowStringArray._formatter
 pandas.arrays.ArrowStringArray,_from_factorized,descriptor,pandas.arrays.ArrowStringArray._from_factorized
+pandas.arrays.ArrowStringArray,_from_scalars,descriptor,pandas.arrays.ArrowStringArray._from_scalars
 pandas.arrays.ArrowStringArray,_from_sequence,descriptor,pandas.arrays.ArrowStringArray._from_sequence
 pandas.arrays.ArrowStringArray,_from_sequence_of_strings,descriptor,pandas.arrays.ArrowStringArray._from_sequence_of_strings
 pandas.arrays.ArrowStringArray,_hash_pandas_object,descriptor,pandas.arrays.ArrowStringArray._hash_pandas_object
@@ -5008,6 +5035,7 @@ pandas.arrays.ArrowStringArray,value_counts,descriptor,pandas.arrays.ArrowString
 pandas.arrays.ArrowStringArray,var,descriptor,pandas.arrays.ArrowStringArray.var
 pandas.arrays.ArrowStringArray,view,descriptor,pandas.arrays.ArrowStringArray.view
 pandas.arrays.BooleanArray,T,descriptor,pandas.arrays.BooleanArray.T
+pandas.arrays.BooleanArray,_HANDLED_TYPES,descriptor,pandas.arrays.BooleanArray._HANDLED_TYPES
 pandas.arrays.BooleanArray,__abs__,descriptor,pandas.arrays.BooleanArray.__abs__
 pandas.arrays.BooleanArray,__add__,descriptor,pandas.arrays.BooleanArray.__add__
 pandas.arrays.BooleanArray,__and__,descriptor,pandas.arrays.BooleanArray.__and__
@@ -5025,7 +5053,7 @@ pandas.arrays.BooleanArray,__ge__,descriptor,pandas.arrays.BooleanArray.__ge__
 pandas.arrays.BooleanArray,__getitem__,descriptor,pandas.arrays.BooleanArray.__getitem__
 pandas.arrays.BooleanArray,__getstate__,descriptor,
 pandas.arrays.BooleanArray,__gt__,descriptor,pandas.arrays.BooleanArray.__gt__
-pandas.arrays.BooleanArray,__hash__,descriptor,
+pandas.arrays.BooleanArray,__hash__,descriptor,pandas.arrays.BooleanArray.__hash__
 pandas.arrays.BooleanArray,__invert__,descriptor,pandas.arrays.BooleanArray.__invert__
 pandas.arrays.BooleanArray,__iter__,descriptor,pandas.arrays.BooleanArray.__iter__
 pandas.arrays.BooleanArray,__le__,descriptor,pandas.arrays.BooleanArray.__le__
@@ -5061,10 +5089,12 @@ pandas.arrays.BooleanArray,__sub__,descriptor,pandas.arrays.BooleanArray.__sub__
 pandas.arrays.BooleanArray,__truediv__,descriptor,pandas.arrays.BooleanArray.__truediv__
 pandas.arrays.BooleanArray,__xor__,descriptor,pandas.arrays.BooleanArray.__xor__
 pandas.arrays.BooleanArray,_accumulate,descriptor,pandas.arrays.BooleanArray._accumulate
+pandas.arrays.BooleanArray,_cast_pointwise_result,descriptor,pandas.arrays.BooleanArray._cast_pointwise_result
 pandas.arrays.BooleanArray,_concat_same_type,descriptor,pandas.arrays.BooleanArray._concat_same_type
 pandas.arrays.BooleanArray,_explode,descriptor,pandas.arrays.BooleanArray._explode
 pandas.arrays.BooleanArray,_formatter,descriptor,pandas.arrays.BooleanArray._formatter
 pandas.arrays.BooleanArray,_from_factorized,descriptor,pandas.arrays.BooleanArray._from_factorized
+pandas.arrays.BooleanArray,_from_scalars,descriptor,pandas.arrays.BooleanArray._from_scalars
 pandas.arrays.BooleanArray,_from_sequence,descriptor,pandas.arrays.BooleanArray._from_sequence
 pandas.arrays.BooleanArray,_from_sequence_of_strings,descriptor,pandas.arrays.BooleanArray._from_sequence_of_strings
 pandas.arrays.BooleanArray,_hash_pandas_object,descriptor,pandas.arrays.BooleanArray._hash_pandas_object
@@ -5141,7 +5171,7 @@ pandas.arrays.DatetimeArray,__ge__,descriptor,pandas.arrays.DatetimeArray.__ge__
 pandas.arrays.DatetimeArray,__getitem__,descriptor,pandas.arrays.DatetimeArray.__getitem__
 pandas.arrays.DatetimeArray,__getstate__,descriptor,
 pandas.arrays.DatetimeArray,__gt__,descriptor,pandas.arrays.DatetimeArray.__gt__
-pandas.arrays.DatetimeArray,__hash__,descriptor,
+pandas.arrays.DatetimeArray,__hash__,descriptor,pandas.arrays.DatetimeArray.__hash__
 pandas.arrays.DatetimeArray,__iadd__,descriptor,pandas.arrays.DatetimeArray.__iadd__
 pandas.arrays.DatetimeArray,__isub__,descriptor,pandas.arrays.DatetimeArray.__isub__
 pandas.arrays.DatetimeArray,__iter__,descriptor,pandas.arrays.DatetimeArray.__iter__
@@ -5177,10 +5207,12 @@ pandas.arrays.DatetimeArray,__sub__,descriptor,pandas.arrays.DatetimeArray.__sub
 pandas.arrays.DatetimeArray,__truediv__,descriptor,pandas.arrays.DatetimeArray.__truediv__
 pandas.arrays.DatetimeArray,__xor__,descriptor,pandas.arrays.DatetimeArray.__xor__
 pandas.arrays.DatetimeArray,_accumulate,descriptor,pandas.arrays.DatetimeArray._accumulate
+pandas.arrays.DatetimeArray,_cast_pointwise_result,descriptor,pandas.arrays.DatetimeArray._cast_pointwise_result
 pandas.arrays.DatetimeArray,_concat_same_type,descriptor,pandas.arrays.DatetimeArray._concat_same_type
 pandas.arrays.DatetimeArray,_explode,descriptor,pandas.arrays.DatetimeArray._explode
 pandas.arrays.DatetimeArray,_formatter,descriptor,pandas.arrays.DatetimeArray._formatter
 pandas.arrays.DatetimeArray,_from_factorized,descriptor,pandas.arrays.DatetimeArray._from_factorized
+pandas.arrays.DatetimeArray,_from_scalars,descriptor,pandas.arrays.DatetimeArray._from_scalars
 pandas.arrays.DatetimeArray,_from_sequence,descriptor,pandas.arrays.DatetimeArray._from_sequence
 pandas.arrays.DatetimeArray,_from_sequence_of_strings,descriptor,pandas.arrays.DatetimeArray._from_sequence_of_strings
 pandas.arrays.DatetimeArray,_hash_pandas_object,descriptor,pandas.arrays.DatetimeArray._hash_pandas_object
@@ -5281,6 +5313,7 @@ pandas.arrays.DatetimeArray,view,descriptor,pandas.arrays.DatetimeArray.view
 pandas.arrays.DatetimeArray,weekday,descriptor,pandas.arrays.DatetimeArray.weekday
 pandas.arrays.DatetimeArray,year,descriptor,pandas.arrays.DatetimeArray.year
 pandas.arrays.FloatingArray,T,descriptor,pandas.arrays.FloatingArray.T
+pandas.arrays.FloatingArray,_HANDLED_TYPES,descriptor,pandas.arrays.FloatingArray._HANDLED_TYPES
 pandas.arrays.FloatingArray,__abs__,descriptor,pandas.arrays.FloatingArray.__abs__
 pandas.arrays.FloatingArray,__add__,descriptor,pandas.arrays.FloatingArray.__add__
 pandas.arrays.FloatingArray,__and__,descriptor,pandas.arrays.FloatingArray.__and__
@@ -5298,7 +5331,7 @@ pandas.arrays.FloatingArray,__ge__,descriptor,pandas.arrays.FloatingArray.__ge__
 pandas.arrays.FloatingArray,__getitem__,descriptor,pandas.arrays.FloatingArray.__getitem__
 pandas.arrays.FloatingArray,__getstate__,descriptor,
 pandas.arrays.FloatingArray,__gt__,descriptor,pandas.arrays.FloatingArray.__gt__
-pandas.arrays.FloatingArray,__hash__,descriptor,
+pandas.arrays.FloatingArray,__hash__,descriptor,pandas.arrays.FloatingArray.__hash__
 pandas.arrays.FloatingArray,__invert__,descriptor,pandas.arrays.FloatingArray.__invert__
 pandas.arrays.FloatingArray,__iter__,descriptor,pandas.arrays.FloatingArray.__iter__
 pandas.arrays.FloatingArray,__le__,descriptor,pandas.arrays.FloatingArray.__le__
@@ -5334,10 +5367,12 @@ pandas.arrays.FloatingArray,__sub__,descriptor,pandas.arrays.FloatingArray.__sub
 pandas.arrays.FloatingArray,__truediv__,descriptor,pandas.arrays.FloatingArray.__truediv__
 pandas.arrays.FloatingArray,__xor__,descriptor,pandas.arrays.FloatingArray.__xor__
 pandas.arrays.FloatingArray,_accumulate,descriptor,pandas.arrays.FloatingArray._accumulate
+pandas.arrays.FloatingArray,_cast_pointwise_result,descriptor,pandas.arrays.FloatingArray._cast_pointwise_result
 pandas.arrays.FloatingArray,_concat_same_type,descriptor,pandas.arrays.FloatingArray._concat_same_type
 pandas.arrays.FloatingArray,_explode,descriptor,pandas.arrays.FloatingArray._explode
 pandas.arrays.FloatingArray,_formatter,descriptor,pandas.arrays.FloatingArray._formatter
 pandas.arrays.FloatingArray,_from_factorized,descriptor,pandas.arrays.FloatingArray._from_factorized
+pandas.arrays.FloatingArray,_from_scalars,descriptor,pandas.arrays.FloatingArray._from_scalars
 pandas.arrays.FloatingArray,_from_sequence,descriptor,pandas.arrays.FloatingArray._from_sequence
 pandas.arrays.FloatingArray,_from_sequence_of_strings,descriptor,pandas.arrays.FloatingArray._from_sequence_of_strings
 pandas.arrays.FloatingArray,_hash_pandas_object,descriptor,pandas.arrays.FloatingArray._hash_pandas_object
@@ -5399,6 +5434,7 @@ pandas.arrays.FloatingArray,value_counts,descriptor,pandas.arrays.FloatingArray.
 pandas.arrays.FloatingArray,var,descriptor,pandas.arrays.FloatingArray.var
 pandas.arrays.FloatingArray,view,descriptor,pandas.arrays.FloatingArray.view
 pandas.arrays.IntegerArray,T,descriptor,pandas.arrays.IntegerArray.T
+pandas.arrays.IntegerArray,_HANDLED_TYPES,descriptor,pandas.arrays.IntegerArray._HANDLED_TYPES
 pandas.arrays.IntegerArray,__abs__,descriptor,pandas.arrays.IntegerArray.__abs__
 pandas.arrays.IntegerArray,__add__,descriptor,pandas.arrays.IntegerArray.__add__
 pandas.arrays.IntegerArray,__and__,descriptor,pandas.arrays.IntegerArray.__and__
@@ -5416,7 +5452,7 @@ pandas.arrays.IntegerArray,__ge__,descriptor,pandas.arrays.IntegerArray.__ge__
 pandas.arrays.IntegerArray,__getitem__,descriptor,pandas.arrays.IntegerArray.__getitem__
 pandas.arrays.IntegerArray,__getstate__,descriptor,
 pandas.arrays.IntegerArray,__gt__,descriptor,pandas.arrays.IntegerArray.__gt__
-pandas.arrays.IntegerArray,__hash__,descriptor,
+pandas.arrays.IntegerArray,__hash__,descriptor,pandas.arrays.IntegerArray.__hash__
 pandas.arrays.IntegerArray,__invert__,descriptor,pandas.arrays.IntegerArray.__invert__
 pandas.arrays.IntegerArray,__iter__,descriptor,pandas.arrays.IntegerArray.__iter__
 pandas.arrays.IntegerArray,__le__,descriptor,pandas.arrays.IntegerArray.__le__
@@ -5452,10 +5488,12 @@ pandas.arrays.IntegerArray,__sub__,descriptor,pandas.arrays.IntegerArray.__sub__
 pandas.arrays.IntegerArray,__truediv__,descriptor,pandas.arrays.IntegerArray.__truediv__
 pandas.arrays.IntegerArray,__xor__,descriptor,pandas.arrays.IntegerArray.__xor__
 pandas.arrays.IntegerArray,_accumulate,descriptor,pandas.arrays.IntegerArray._accumulate
+pandas.arrays.IntegerArray,_cast_pointwise_result,descriptor,pandas.arrays.IntegerArray._cast_pointwise_result
 pandas.arrays.IntegerArray,_concat_same_type,descriptor,pandas.arrays.IntegerArray._concat_same_type
 pandas.arrays.IntegerArray,_explode,descriptor,pandas.arrays.IntegerArray._explode
 pandas.arrays.IntegerArray,_formatter,descriptor,pandas.arrays.IntegerArray._formatter
 pandas.arrays.IntegerArray,_from_factorized,descriptor,pandas.arrays.IntegerArray._from_factorized
+pandas.arrays.IntegerArray,_from_scalars,descriptor,pandas.arrays.IntegerArray._from_scalars
 pandas.arrays.IntegerArray,_from_sequence,descriptor,pandas.arrays.IntegerArray._from_sequence
 pandas.arrays.IntegerArray,_from_sequence_of_strings,descriptor,pandas.arrays.IntegerArray._from_sequence_of_strings
 pandas.arrays.IntegerArray,_hash_pandas_object,descriptor,pandas.arrays.IntegerArray._hash_pandas_object
@@ -5528,7 +5566,7 @@ pandas.arrays.IntervalArray,__ge__,descriptor,pandas.arrays.IntervalArray.__ge__
 pandas.arrays.IntervalArray,__getitem__,descriptor,pandas.arrays.IntervalArray.__getitem__
 pandas.arrays.IntervalArray,__getstate__,descriptor,
 pandas.arrays.IntervalArray,__gt__,descriptor,pandas.arrays.IntervalArray.__gt__
-pandas.arrays.IntervalArray,__hash__,descriptor,
+pandas.arrays.IntervalArray,__hash__,descriptor,pandas.arrays.IntervalArray.__hash__
 pandas.arrays.IntervalArray,__iter__,descriptor,pandas.arrays.IntervalArray.__iter__
 pandas.arrays.IntervalArray,__le__,descriptor,pandas.arrays.IntervalArray.__le__
 pandas.arrays.IntervalArray,__len__,descriptor,pandas.arrays.IntervalArray.__len__
@@ -5544,10 +5582,12 @@ pandas.arrays.IntervalArray,__setstate__,descriptor,pandas.arrays.IntervalArray.
 pandas.arrays.IntervalArray,__sizeof__,descriptor,
 pandas.arrays.IntervalArray,__str__,descriptor,
 pandas.arrays.IntervalArray,_accumulate,descriptor,pandas.arrays.IntervalArray._accumulate
+pandas.arrays.IntervalArray,_cast_pointwise_result,descriptor,pandas.arrays.IntervalArray._cast_pointwise_result
 pandas.arrays.IntervalArray,_concat_same_type,descriptor,pandas.arrays.IntervalArray._concat_same_type
 pandas.arrays.IntervalArray,_explode,descriptor,pandas.arrays.IntervalArray._explode
 pandas.arrays.IntervalArray,_formatter,descriptor,pandas.arrays.IntervalArray._formatter
 pandas.arrays.IntervalArray,_from_factorized,descriptor,pandas.arrays.IntervalArray._from_factorized
+pandas.arrays.IntervalArray,_from_scalars,descriptor,pandas.arrays.IntervalArray._from_scalars
 pandas.arrays.IntervalArray,_from_sequence,descriptor,pandas.arrays.IntervalArray._from_sequence
 pandas.arrays.IntervalArray,_from_sequence_of_strings,descriptor,pandas.arrays.IntervalArray._from_sequence_of_strings
 pandas.arrays.IntervalArray,_hash_pandas_object,descriptor,pandas.arrays.IntervalArray._hash_pandas_object
@@ -5631,7 +5671,7 @@ pandas.arrays.NumpyExtensionArray,__ge__,descriptor,pandas.arrays.NumpyExtension
 pandas.arrays.NumpyExtensionArray,__getitem__,descriptor,pandas.arrays.NumpyExtensionArray.__getitem__
 pandas.arrays.NumpyExtensionArray,__getstate__,descriptor,
 pandas.arrays.NumpyExtensionArray,__gt__,descriptor,pandas.arrays.NumpyExtensionArray.__gt__
-pandas.arrays.NumpyExtensionArray,__hash__,descriptor,
+pandas.arrays.NumpyExtensionArray,__hash__,descriptor,pandas.arrays.NumpyExtensionArray.__hash__
 pandas.arrays.NumpyExtensionArray,__invert__,descriptor,pandas.arrays.NumpyExtensionArray.__invert__
 pandas.arrays.NumpyExtensionArray,__iter__,descriptor,pandas.arrays.NumpyExtensionArray.__iter__
 pandas.arrays.NumpyExtensionArray,__le__,descriptor,pandas.arrays.NumpyExtensionArray.__le__
@@ -5668,10 +5708,12 @@ pandas.arrays.NumpyExtensionArray,__sub__,descriptor,pandas.arrays.NumpyExtensio
 pandas.arrays.NumpyExtensionArray,__truediv__,descriptor,pandas.arrays.NumpyExtensionArray.__truediv__
 pandas.arrays.NumpyExtensionArray,__xor__,descriptor,pandas.arrays.NumpyExtensionArray.__xor__
 pandas.arrays.NumpyExtensionArray,_accumulate,descriptor,pandas.arrays.NumpyExtensionArray._accumulate
+pandas.arrays.NumpyExtensionArray,_cast_pointwise_result,descriptor,pandas.arrays.NumpyExtensionArray._cast_pointwise_result
 pandas.arrays.NumpyExtensionArray,_concat_same_type,descriptor,pandas.arrays.NumpyExtensionArray._concat_same_type
 pandas.arrays.NumpyExtensionArray,_explode,descriptor,pandas.arrays.NumpyExtensionArray._explode
 pandas.arrays.NumpyExtensionArray,_formatter,descriptor,pandas.arrays.NumpyExtensionArray._formatter
 pandas.arrays.NumpyExtensionArray,_from_factorized,descriptor,pandas.arrays.NumpyExtensionArray._from_factorized
+pandas.arrays.NumpyExtensionArray,_from_scalars,descriptor,pandas.arrays.NumpyExtensionArray._from_scalars
 pandas.arrays.NumpyExtensionArray,_from_sequence,descriptor,pandas.arrays.NumpyExtensionArray._from_sequence
 pandas.arrays.NumpyExtensionArray,_from_sequence_of_strings,descriptor,pandas.arrays.NumpyExtensionArray._from_sequence_of_strings
 pandas.arrays.NumpyExtensionArray,_hash_pandas_object,descriptor,pandas.arrays.NumpyExtensionArray._hash_pandas_object
@@ -5749,7 +5791,7 @@ pandas.arrays.PeriodArray,__ge__,descriptor,pandas.arrays.PeriodArray.__ge__
 pandas.arrays.PeriodArray,__getitem__,descriptor,pandas.arrays.PeriodArray.__getitem__
 pandas.arrays.PeriodArray,__getstate__,descriptor,
 pandas.arrays.PeriodArray,__gt__,descriptor,pandas.arrays.PeriodArray.__gt__
-pandas.arrays.PeriodArray,__hash__,descriptor,
+pandas.arrays.PeriodArray,__hash__,descriptor,pandas.arrays.PeriodArray.__hash__
 pandas.arrays.PeriodArray,__iadd__,descriptor,pandas.arrays.PeriodArray.__iadd__
 pandas.arrays.PeriodArray,__isub__,descriptor,pandas.arrays.PeriodArray.__isub__
 pandas.arrays.PeriodArray,__iter__,descriptor,pandas.arrays.PeriodArray.__iter__
@@ -5785,10 +5827,12 @@ pandas.arrays.PeriodArray,__sub__,descriptor,pandas.arrays.PeriodArray.__sub__
 pandas.arrays.PeriodArray,__truediv__,descriptor,pandas.arrays.PeriodArray.__truediv__
 pandas.arrays.PeriodArray,__xor__,descriptor,pandas.arrays.PeriodArray.__xor__
 pandas.arrays.PeriodArray,_accumulate,descriptor,pandas.arrays.PeriodArray._accumulate
+pandas.arrays.PeriodArray,_cast_pointwise_result,descriptor,pandas.arrays.PeriodArray._cast_pointwise_result
 pandas.arrays.PeriodArray,_concat_same_type,descriptor,pandas.arrays.PeriodArray._concat_same_type
 pandas.arrays.PeriodArray,_explode,descriptor,pandas.arrays.PeriodArray._explode
 pandas.arrays.PeriodArray,_formatter,descriptor,pandas.arrays.PeriodArray._formatter
 pandas.arrays.PeriodArray,_from_factorized,descriptor,pandas.arrays.PeriodArray._from_factorized
+pandas.arrays.PeriodArray,_from_scalars,descriptor,pandas.arrays.PeriodArray._from_scalars
 pandas.arrays.PeriodArray,_from_sequence,descriptor,pandas.arrays.PeriodArray._from_sequence
 pandas.arrays.PeriodArray,_from_sequence_of_strings,descriptor,pandas.arrays.PeriodArray._from_sequence_of_strings
 pandas.arrays.PeriodArray,_hash_pandas_object,descriptor,pandas.arrays.PeriodArray._hash_pandas_object
@@ -5868,6 +5912,7 @@ pandas.arrays.PeriodArray,weekday,descriptor,pandas.arrays.PeriodArray.weekday
 pandas.arrays.PeriodArray,weekofyear,descriptor,pandas.arrays.PeriodArray.weekofyear
 pandas.arrays.PeriodArray,year,descriptor,pandas.arrays.PeriodArray.year
 pandas.arrays.SparseArray,T,descriptor,pandas.arrays.SparseArray.T
+pandas.arrays.SparseArray,_HANDLED_TYPES,descriptor,pandas.arrays.SparseArray._HANDLED_TYPES
 pandas.arrays.SparseArray,__abs__,descriptor,pandas.arrays.SparseArray.__abs__
 pandas.arrays.SparseArray,__add__,descriptor,pandas.arrays.SparseArray.__add__
 pandas.arrays.SparseArray,__and__,descriptor,pandas.arrays.SparseArray.__and__
@@ -5883,7 +5928,7 @@ pandas.arrays.SparseArray,__ge__,descriptor,pandas.arrays.SparseArray.__ge__
 pandas.arrays.SparseArray,__getitem__,descriptor,pandas.arrays.SparseArray.__getitem__
 pandas.arrays.SparseArray,__getstate__,descriptor,
 pandas.arrays.SparseArray,__gt__,descriptor,pandas.arrays.SparseArray.__gt__
-pandas.arrays.SparseArray,__hash__,descriptor,
+pandas.arrays.SparseArray,__hash__,descriptor,pandas.arrays.SparseArray.__hash__
 pandas.arrays.SparseArray,__invert__,descriptor,pandas.arrays.SparseArray.__invert__
 pandas.arrays.SparseArray,__iter__,descriptor,pandas.arrays.SparseArray.__iter__
 pandas.arrays.SparseArray,__le__,descriptor,pandas.arrays.SparseArray.__le__
@@ -5920,11 +5965,13 @@ pandas.arrays.SparseArray,__sub__,descriptor,pandas.arrays.SparseArray.__sub__
 pandas.arrays.SparseArray,__truediv__,descriptor,pandas.arrays.SparseArray.__truediv__
 pandas.arrays.SparseArray,__xor__,descriptor,pandas.arrays.SparseArray.__xor__
 pandas.arrays.SparseArray,_accumulate,descriptor,pandas.arrays.SparseArray._accumulate
+pandas.arrays.SparseArray,_cast_pointwise_result,descriptor,pandas.arrays.SparseArray._cast_pointwise_result
 pandas.arrays.SparseArray,_concat_same_type,descriptor,pandas.arrays.SparseArray._concat_same_type
 pandas.arrays.SparseArray,_constructor,descriptor,pandas.arrays.SparseArray._constructor
 pandas.arrays.SparseArray,_explode,descriptor,pandas.arrays.SparseArray._explode
 pandas.arrays.SparseArray,_formatter,descriptor,pandas.arrays.SparseArray._formatter
 pandas.arrays.SparseArray,_from_factorized,descriptor,pandas.arrays.SparseArray._from_factorized
+pandas.arrays.SparseArray,_from_scalars,descriptor,pandas.arrays.SparseArray._from_scalars
 pandas.arrays.SparseArray,_from_sequence,descriptor,pandas.arrays.SparseArray._from_sequence
 pandas.arrays.SparseArray,_from_sequence_of_strings,descriptor,pandas.arrays.SparseArray._from_sequence_of_strings
 pandas.arrays.SparseArray,_hash_pandas_object,descriptor,pandas.arrays.SparseArray._hash_pandas_object
@@ -6013,7 +6060,7 @@ pandas.arrays.StringArray,__ge__,descriptor,pandas.arrays.StringArray.__ge__
 pandas.arrays.StringArray,__getitem__,descriptor,pandas.arrays.StringArray.__getitem__
 pandas.arrays.StringArray,__getstate__,descriptor,
 pandas.arrays.StringArray,__gt__,descriptor,pandas.arrays.StringArray.__gt__
-pandas.arrays.StringArray,__hash__,descriptor,
+pandas.arrays.StringArray,__hash__,descriptor,pandas.arrays.StringArray.__hash__
 pandas.arrays.StringArray,__invert__,descriptor,pandas.arrays.StringArray.__invert__
 pandas.arrays.StringArray,__iter__,descriptor,pandas.arrays.StringArray.__iter__
 pandas.arrays.StringArray,__le__,descriptor,pandas.arrays.StringArray.__le__
@@ -6050,10 +6097,12 @@ pandas.arrays.StringArray,__sub__,descriptor,pandas.arrays.StringArray.__sub__
 pandas.arrays.StringArray,__truediv__,descriptor,pandas.arrays.StringArray.__truediv__
 pandas.arrays.StringArray,__xor__,descriptor,pandas.arrays.StringArray.__xor__
 pandas.arrays.StringArray,_accumulate,descriptor,pandas.arrays.StringArray._accumulate
+pandas.arrays.StringArray,_cast_pointwise_result,descriptor,pandas.arrays.StringArray._cast_pointwise_result
 pandas.arrays.StringArray,_concat_same_type,descriptor,pandas.arrays.StringArray._concat_same_type
 pandas.arrays.StringArray,_explode,descriptor,pandas.arrays.StringArray._explode
 pandas.arrays.StringArray,_formatter,descriptor,pandas.arrays.StringArray._formatter
 pandas.arrays.StringArray,_from_factorized,descriptor,pandas.arrays.StringArray._from_factorized
+pandas.arrays.StringArray,_from_scalars,descriptor,pandas.arrays.StringArray._from_scalars
 pandas.arrays.StringArray,_from_sequence,descriptor,pandas.arrays.StringArray._from_sequence
 pandas.arrays.StringArray,_from_sequence_of_strings,descriptor,pandas.arrays.StringArray._from_sequence_of_strings
 pandas.arrays.StringArray,_hash_pandas_object,descriptor,pandas.arrays.StringArray._hash_pandas_object
@@ -6132,7 +6181,7 @@ pandas.arrays.TimedeltaArray,__ge__,descriptor,pandas.arrays.TimedeltaArray.__ge
 pandas.arrays.TimedeltaArray,__getitem__,descriptor,pandas.arrays.TimedeltaArray.__getitem__
 pandas.arrays.TimedeltaArray,__getstate__,descriptor,
 pandas.arrays.TimedeltaArray,__gt__,descriptor,pandas.arrays.TimedeltaArray.__gt__
-pandas.arrays.TimedeltaArray,__hash__,descriptor,
+pandas.arrays.TimedeltaArray,__hash__,descriptor,pandas.arrays.TimedeltaArray.__hash__
 pandas.arrays.TimedeltaArray,__iadd__,descriptor,pandas.arrays.TimedeltaArray.__iadd__
 pandas.arrays.TimedeltaArray,__isub__,descriptor,pandas.arrays.TimedeltaArray.__isub__
 pandas.arrays.TimedeltaArray,__iter__,descriptor,pandas.arrays.TimedeltaArray.__iter__
@@ -6170,10 +6219,12 @@ pandas.arrays.TimedeltaArray,__sub__,descriptor,pandas.arrays.TimedeltaArray.__s
 pandas.arrays.TimedeltaArray,__truediv__,descriptor,pandas.arrays.TimedeltaArray.__truediv__
 pandas.arrays.TimedeltaArray,__xor__,descriptor,pandas.arrays.TimedeltaArray.__xor__
 pandas.arrays.TimedeltaArray,_accumulate,descriptor,pandas.arrays.TimedeltaArray._accumulate
+pandas.arrays.TimedeltaArray,_cast_pointwise_result,descriptor,pandas.arrays.TimedeltaArray._cast_pointwise_result
 pandas.arrays.TimedeltaArray,_concat_same_type,descriptor,pandas.arrays.TimedeltaArray._concat_same_type
 pandas.arrays.TimedeltaArray,_explode,descriptor,pandas.arrays.TimedeltaArray._explode
 pandas.arrays.TimedeltaArray,_formatter,descriptor,pandas.arrays.TimedeltaArray._formatter
 pandas.arrays.TimedeltaArray,_from_factorized,descriptor,pandas.arrays.TimedeltaArray._from_factorized
+pandas.arrays.TimedeltaArray,_from_scalars,descriptor,pandas.arrays.TimedeltaArray._from_scalars
 pandas.arrays.TimedeltaArray,_from_sequence,descriptor,pandas.arrays.TimedeltaArray._from_sequence
 pandas.arrays.TimedeltaArray,_from_sequence_of_strings,descriptor,pandas.arrays.TimedeltaArray._from_sequence_of_strings
 pandas.arrays.TimedeltaArray,_hash_pandas_object,descriptor,pandas.arrays.TimedeltaArray._hash_pandas_object

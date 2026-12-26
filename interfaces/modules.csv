@@ -18,7 +18,6 @@ pandas.tseries.api,selected,pandas.tseries.api,import
 pandas.tseries.frequencies,selected,pandas.tseries.frequencies,import
 pandas.tseries.holiday,selected,pandas.tseries.holiday,import
 pandas.tseries.offsets,exports,pandas.tseries.offsets,import
-pandas.offsets,alias,pandas.tseries.offsets,attribute
 pandas.util,selected,pandas.util,import
 pandas.io,selected,pandas.io,import
 pandas.io.formats,selected,pandas.io.formats,import
@@ -34,6 +33,10 @@ pandas.io.clipboard,selected,pandas.io.clipboard,import
 pandas.io.excel,selected,pandas.io.excel,import
 pandas.io.sas,selected,pandas.io.sas,import
 pandas.util.version,selected,pandas.util.version,import
+pandas.tests.extension.base,extension tests,pandas.tests.extension.base,import
+pandas.tests.extension.conftest,extension fixtures,pandas.tests.extension.conftest,import
+pandas.tests.extension,extension tests,pandas.tests.extension,import
+pandas.tests,visible,pandas.tests,import
 pandas.errors.cow,visible,pandas.errors.cow,import
 pandas.io.clipboards,visible,pandas.io.clipboards,import
 pandas.io.common,visible,pandas.io.common,import
@@ -64,3 +67,5 @@ pandas.io.sas.sas_xport,visible,pandas.io.sas.sas_xport,import
 pandas.io.sas.sasreader,visible,pandas.io.sas.sasreader,import
 pandas.io.spss,visible,pandas.io.spss,import
 pandas.io.xml,visible,pandas.io.xml,import
+pandas.offsets,alias,pandas.tseries.offsets,attribute
+pandas.tseries.api.offsets,alias,pandas.tseries.offsets,attribute

@@ -79,7 +79,49 @@ def check_public(root=ROOT, minimal=False):
                 "pandas.io.formats.style_render",
             }:
                 raise
-    imports["pandas.offsets"] = pd.offsets
+
+    # Loading the extension suite imports pandas.conftest as a side effect.
+    root_directory = set(dir(pd))
+    suite = "pandas.tests.extension.base"
+    fixtures = "pandas.tests.extension.conftest"
+    if not minimal:
+        for name in ("pandas.tests", "pandas.tests.extension", suite, fixtures):
+            require(name, name != "pandas.tests")
+            imports[name] = importlib.import_module(name)
+
+    def follow_exports(parent, obj, chain):
+        for key in getattr(obj, "__all__", ()):
+            child = getattr(obj, key)
+            if not inspect.ismodule(child) or not child.__name__.startswith("pandas."):
+                continue
+            name = parent + "." + key
+            if (
+                name != child.__name__
+                and index.api.get(name, {}).get("alias") != child.__name__
+            ):
+                failures.add("module alias " + name)
+            if name not in imports and child not in chain:
+                imports[name] = child
+                follow_exports(name, child, (*chain, child))
+
+    for name, obj in tuple(imports.items()):
+        follow_exports(name, obj, (obj,))
+
+    from dateutil.relativedelta import MO
+
+    required_hooks = {
+        "ExtensionArray": (
+            "__arrow_array__",
+            "__array_priority__",
+            "_HANDLED_TYPES",
+            "_from_scalars",
+            "_cast_pointwise_result",
+        ),
+        "ExtensionDtype": ("__from_arrow__", "_get_plot_converter"),
+    }
+    for base, hooks in required_hooks.items():
+        for hook in hooks:
+            require("pandas.api.extensions." + base + "." + hook)
     required_packages = {
         "pandas.api",
         "pandas.api.indexers",
@@ -97,7 +139,8 @@ def check_public(root=ROOT, minimal=False):
     owners = {}
     for name, obj in imports.items():
         exported = set(getattr(obj, "__all__", ()))
-        for attr in sorted(exported | set(dir(obj))):
+        directory = root_directory if obj is pd else set(dir(obj))
+        for attr in sorted(exported | directory):
             if attr not in exported and (
                 attr.startswith("_") or attr in {"annotations", "TYPE_CHECKING"}
             ):
@@ -106,16 +149,31 @@ def check_public(root=ROOT, minimal=False):
             value = getattr(obj, attr)
             strict = (
                 attr in exported
+                or name == suite
+                and inspect.isclass(value)
+                or name == fixtures
+                and getattr(value, "__module__", "") == fixtures
+                or name == "pandas.tseries.holiday"
+                and isinstance(value, obj.Holiday)
                 or name in required_packages
                 and not inspect.ismodule(value)
             )
             require(full, strict)
             if attr in exported:
                 exposed.add(full)
-            if inspect.isclass(value) and (
-                strict or index.api.get(full, {}).get("scope") in PUBLIC
-            ):
+            if not strict and index.api.get(full, {}).get("scope") not in PUBLIC:
+                continue
+            if inspect.isclass(value):
                 owners[full] = value
+            elif value is not pd.options and (
+                type(value).__module__.startswith("pandas.")
+                or isinstance(value, type(MO))
+            ):
+                for leaf in dir(value):
+                    if not leaf.startswith("_"):
+                        require(full + "." + leaf)
+                if callable(value):
+                    require(full + ".__call__")
     if not minimal:
         equal(
             "export",
@@ -142,7 +200,16 @@ def check_public(root=ROOT, minimal=False):
         ("pandas.plotting.plot_params", pd.plotting.plot_params),
     ]:
         owners[name] = type(obj)
+    excluded_accessors = set()
     for name, cls in owners.items():
+        if inspect.getattr_static(cls, "__hash__", True) is None and any(
+            base.__module__.startswith("pandas.") and "__hash__" in vars(base)
+            for base in cls.__mro__
+        ):
+            slot = name + ".__hash__"
+            require(slot)
+            if index.api.get(slot, {}).get("availability") != "disabled":
+                failures.add("hash behavior " + slot)
         for leaf in dir(cls):
             if leaf.startswith("_"):
                 continue
@@ -153,10 +220,15 @@ def check_public(root=ROOT, minimal=False):
             # A text accessor can exist on an index subclass that rejects all text.
             strict = not (
                 leaf == "str"
-                and name.endswith("Index")
-                and name not in {"pandas.Index", "pandas.CategoricalIndex"}
+                and issubclass(cls, pd.Index)
+                and cls not in {pd.Index, pd.CategoricalIndex}
             )
             require(name + "." + leaf, strict)
+            if (
+                not strict
+                and index.api.get(name + "." + leaf, {}).get("scope") not in PUBLIC
+            ):
+                excluded_accessors.add((name, leaf))
         for base in cls.__mro__:
             if not base.__module__.startswith("pandas"):
                 continue
@@ -180,10 +252,45 @@ def check_public(root=ROOT, minimal=False):
                 ):
                     require(name + "." + leaf)
     if not minimal:
+        for record in read(root / "interfaces/extension-tests.csv"):
+            symbol = record["symbol"]
+            require(symbol)
+            obj = imports["pandas.tests.extension"]
+            for attr in symbol.split(".")[3:]:
+                obj = inspect.getattr_static(obj, attr)
+            if record["role"] in {
+                "test",
+                "fixture",
+                "required fixture",
+                "class fixture",
+            }:
+                parameters = [
+                    key for key in inspect.signature(obj).parameters if key != "self"
+                ]
+                if parameters != record["parameters"].split():
+                    failures.add("extension test signature " + symbol)
+            if record["progress"] != symbol:
+                owner, key = record["progress"].rsplit(".", 2)[1:]
+                if obj is not inspect.getattr_static(
+                    getattr(imports[suite], owner), key
+                ):
+                    failures.add("extension test provider " + symbol)
+
         from examples.objects import instances
         from examples.results import results
 
         with instances() as samples:
+            for name, leaf in sorted(excluded_accessors):
+                obj = samples.get(name)
+                if obj is None or not len(obj):
+                    failures.add("missing accessor example " + name)
+                    continue
+                for candidate in (obj, obj[:0]):
+                    try:
+                        getattr(candidate, leaf)
+                    except AttributeError:
+                        continue
+                    failures.add("working accessor excluded " + name + "." + leaf)
             for name, obj in samples.items():
                 require(name)
                 for leaf in dir(obj):

@@ -6,6 +6,8 @@ import re
 from functools import cache
 from pathlib import Path
 
+from . import extension_tests
+
 
 @cache
 def prompts():
@@ -92,8 +94,12 @@ def question(e):
     name = e.symbol
     leaf = e.leaf
     parent = e.owner.split(".")[-1]
+    if "extension-test" in e.origins:
+        return extension_tests.question(e)
     if e.availability == "unresolved":
         return "Follow the manual redirect. Check the replacement path and whether the original spelling resolves on this build."
+    if e.availability == "disabled":
+        return "Check that hashing an instance raises TypeError. Compare membership in a set with the hashability of individual labels and values."
     if e.availability == "conditional":
         return "Trace the assignment condition through the provider. Compare availability before and after that operation, the stored value and invalidation on reuse."
     if e.scope == "compatibility":
@@ -118,6 +124,18 @@ def question(e):
         if parent == "SequenceNotStr":
             return "Use a custom sequence with repeated values and compare indexing, membership and iteration. Check the treatment of a bare string."
         return "Exercise a file-like object through a reader or writer. Check position, short transfers, text versus binary data, seek support and who closes it."
+    if e.owner == "pandas.api.extensions.no_default":
+        return "Compare the sentinel name and stored value with its identity after a round trip. Distinguish an omitted parameter from an explicit value."
+    if e.owner.startswith("pandas.tseries.holiday.") and parent in {
+        "MO",
+        "TU",
+        "WE",
+        "TH",
+        "FR",
+        "SA",
+        "SU",
+    }:
+        return "Compare the weekday and occurrence with the dates produced by a relative holiday rule. Include a negative occurrence and a month boundary."
     if e.owner == "pandas.plotting.plot_params":
         return "Check key aliases and plotting state before and after a nested context, including exception handling and restoration."
     if name == "pandas.api.internals.create_dataframe_from_blocks":
@@ -130,7 +148,13 @@ def question(e):
         return "Check dtype identity, scalar type, missing value and the associated array. Test casts at representable limits."
     if (
         e.owner.endswith("Offset")
-        or e.owner.startswith(("pandas.offsets.", "pandas.tseries.offsets."))
+        or e.owner.startswith(
+            (
+                "pandas.offsets.",
+                "pandas.tseries.offsets.",
+                "pandas.tseries.api.offsets.",
+            )
+        )
     ) and leaf in {
         "start",
         "end",

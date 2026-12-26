@@ -8,6 +8,7 @@ pandas.ArrowDtype.__ne__,runtime,"(self, other: 'object') -> 'bool'",pandas/core
 pandas.ArrowDtype.__repr__,runtime,(self) -> 'str',pandas/core/dtypes/dtypes.py#L2287
 pandas.ArrowDtype.__str__,runtime,(self) -> 'str',pandas/core/dtypes/base.py#L512
 pandas.ArrowDtype._get_common_dtype,runtime,"(self, dtypes: 'list[DtypeObj]') -> 'DtypeObj | None'",pandas/core/dtypes/dtypes.py#L2532
+pandas.ArrowDtype._get_plot_converter,runtime,"() -> 'list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]'",pandas/core/dtypes/base.py#L477
 pandas.ArrowDtype.construct_array_type,runtime,(self) -> 'type_t[ArrowExtensionArray]',pandas/core/dtypes/dtypes.py#L2425
 pandas.ArrowDtype.construct_from_string,runtime,(string: 'str') -> 'ArrowDtype',pandas/core/dtypes/dtypes.py#L2438
 pandas.ArrowDtype.empty,runtime,"(self, shape: 'Shape') -> 'ExtensionArray'",pandas/core/dtypes/base.py#L243
@@ -21,6 +22,7 @@ pandas.BooleanDtype.__ne__,runtime,"(self, other: 'object') -> 'bool'",pandas/co
 pandas.BooleanDtype.__repr__,runtime,(self) -> 'str',pandas/core/arrays/boolean.py#L121
 pandas.BooleanDtype.__str__,runtime,(self) -> 'str',pandas/core/dtypes/base.py#L135
 pandas.BooleanDtype._get_common_dtype,runtime,"(self, dtypes: 'list[DtypeObj]') -> 'DtypeObj | None'",pandas/core/dtypes/dtypes.py#L1720
+pandas.BooleanDtype._get_plot_converter,runtime,"() -> 'list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]'",pandas/core/dtypes/base.py#L477
 pandas.BooleanDtype.construct_array_type,runtime,(self) -> 'type_t[BooleanArray]',pandas/core/arrays/boolean.py#L111
 pandas.BooleanDtype.construct_from_string,runtime,(string: 'str') -> 'Self',pandas/core/dtypes/base.py#L261
 pandas.BooleanDtype.empty,runtime,"(self, shape: 'Shape') -> 'ExtensionArray'",pandas/core/dtypes/base.py#L243
@@ -47,10 +49,12 @@ pandas.Categorical.__setitem__,runtime,"(self, key, value) -> 'None'",pandas/cor
 pandas.Categorical.__setstate__,runtime,"(self, state) -> 'None'",pandas/core/arrays/categorical.py#L1972
 pandas.Categorical.__sizeof__,runtime,(self) -> 'int',pandas/core/base.py#L125
 pandas.Categorical._accumulate,runtime,"(self, name: 'str', skipna: 'bool' = True, **kwargs) -> 'Self'",pandas/core/arrays/categorical.py#L2809
+pandas.Categorical._cast_pointwise_result,runtime,"(self, values) -> 'ArrayLike'",pandas/core/arrays/categorical.py#L564
 pandas.Categorical._concat_same_type,runtime,"(to_concat: 'Sequence[Self]', axis: 'AxisInt' = 0) -> 'Self'",pandas/core/arrays/categorical.py#L2832
 pandas.Categorical._explode,runtime,"(self) -> 'tuple[Self, npt.NDArray[np.uint64]]'",pandas/core/arrays/base.py#L2585
 pandas.Categorical._formatter,runtime,"(self, boxed: 'bool' = False) -> 'None'",pandas/core/arrays/categorical.py#L2458
 pandas.Categorical._from_factorized,runtime,"(values, original)",pandas/core/arrays/_mixins.py#L190
+pandas.Categorical._from_scalars,runtime,"(scalars, *, dtype: 'DtypeObj') -> 'Self'",pandas/core/arrays/base.py#L416
 pandas.Categorical._from_sequence,runtime,"(scalars, *, dtype: 'Dtype | None' = None, copy: 'bool' = False) -> 'Self'",pandas/core/arrays/categorical.py#L559
 pandas.Categorical._from_sequence_of_strings,runtime,"(strings, *, dtype: 'ExtensionDtype', copy: 'bool' = False) -> 'Self'",pandas/core/arrays/base.py#L338
 pandas.Categorical._hash_pandas_object,runtime,"(self, *, encoding: 'str', hash_key: 'str', categorize: 'bool') -> 'npt.NDArray[np.uint64]'",pandas/core/arrays/categorical.py#L2370
@@ -134,6 +138,7 @@ pandas.CategoricalDtype.__repr__,runtime,(self) -> 'str_type',pandas/core/dtypes
 pandas.CategoricalDtype.__setstate__,runtime,"(self, state: 'MutableMapping[str_type, Any]') -> 'None'",pandas/core/dtypes/dtypes.py#L398
 pandas.CategoricalDtype.__str__,runtime,(self) -> 'str',pandas/core/dtypes/base.py#L135
 pandas.CategoricalDtype._get_common_dtype,runtime,"(self, dtypes: 'list[DtypeObj]') -> 'DtypeObj | None'",pandas/core/dtypes/dtypes.py#L686
+pandas.CategoricalDtype._get_plot_converter,runtime,"() -> 'list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]'",pandas/core/dtypes/base.py#L477
 pandas.CategoricalDtype.categories,manual,property CategoricalDtype.categories,https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.CategoricalDtype.categories.html#pandas.CategoricalDtype.categories
 pandas.CategoricalDtype.construct_array_type,runtime,(self) -> 'type_t[Categorical]',pandas/core/dtypes/dtypes.py#L529
 pandas.CategoricalDtype.construct_from_string,runtime,(string: 'str_type') -> 'CategoricalDtype',pandas/core/dtypes/dtypes.py#L358
@@ -1047,6 +1052,7 @@ pandas.DatetimeTZDtype.__repr__,runtime,(self) -> 'str_type',pandas/core/dtypes/
 pandas.DatetimeTZDtype.__setstate__,runtime,"(self, state) -> 'None'",pandas/core/dtypes/dtypes.py#L976
 pandas.DatetimeTZDtype.__str__,runtime,(self) -> 'str_type',pandas/core/dtypes/dtypes.py#L919
 pandas.DatetimeTZDtype._get_common_dtype,runtime,"(self, dtypes: 'list[DtypeObj]') -> 'DtypeObj | None'",pandas/core/dtypes/dtypes.py#L983
+pandas.DatetimeTZDtype._get_plot_converter,runtime,"() -> 'list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]'",pandas/core/dtypes/base.py#L477
 pandas.DatetimeTZDtype.construct_array_type,runtime,(self) -> 'type_t[DatetimeArray]',pandas/core/dtypes/dtypes.py#L870
 pandas.DatetimeTZDtype.construct_from_string,runtime,(string: 'str_type') -> 'DatetimeTZDtype',pandas/core/dtypes/dtypes.py#L883
 pandas.DatetimeTZDtype.empty,runtime,"(self, shape: 'Shape') -> 'ExtensionArray'",pandas/core/dtypes/base.py#L243
@@ -1086,6 +1092,7 @@ pandas.Float32Dtype.__ne__,runtime,"(self, other: 'object') -> 'bool'",pandas/co
 pandas.Float32Dtype.__repr__,runtime,(self) -> 'str',pandas/core/arrays/numeric.py#L52
 pandas.Float32Dtype.__str__,runtime,(self) -> 'str',pandas/core/dtypes/base.py#L135
 pandas.Float32Dtype._get_common_dtype,runtime,"(self, dtypes: 'list[DtypeObj]') -> 'DtypeObj | None'",pandas/core/dtypes/dtypes.py#L1720
+pandas.Float32Dtype._get_plot_converter,runtime,"() -> 'list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]'",pandas/core/dtypes/base.py#L477
 pandas.Float32Dtype.construct_array_type,runtime,(self) -> 'type[FloatingArray]',pandas/core/arrays/floating.py#L40
 pandas.Float32Dtype.construct_from_string,runtime,(string: 'str') -> 'Self',pandas/core/dtypes/base.py#L261
 pandas.Float32Dtype.empty,runtime,"(self, shape: 'Shape') -> 'ExtensionArray'",pandas/core/dtypes/base.py#L243
@@ -1100,6 +1107,7 @@ pandas.Float64Dtype.__ne__,runtime,"(self, other: 'object') -> 'bool'",pandas/co
 pandas.Float64Dtype.__repr__,runtime,(self) -> 'str',pandas/core/arrays/numeric.py#L52
 pandas.Float64Dtype.__str__,runtime,(self) -> 'str',pandas/core/dtypes/base.py#L135
 pandas.Float64Dtype._get_common_dtype,runtime,"(self, dtypes: 'list[DtypeObj]') -> 'DtypeObj | None'",pandas/core/dtypes/dtypes.py#L1720
+pandas.Float64Dtype._get_plot_converter,runtime,"() -> 'list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]'",pandas/core/dtypes/base.py#L477
 pandas.Float64Dtype.construct_array_type,runtime,(self) -> 'type[FloatingArray]',pandas/core/arrays/floating.py#L40
 pandas.Float64Dtype.construct_from_string,runtime,(string: 'str') -> 'Self',pandas/core/dtypes/base.py#L261
 pandas.Float64Dtype.empty,runtime,"(self, shape: 'Shape') -> 'ExtensionArray'",pandas/core/dtypes/base.py#L243
@@ -1435,6 +1443,7 @@ pandas.Int16Dtype.__ne__,runtime,"(self, other: 'object') -> 'bool'",pandas/core
 pandas.Int16Dtype.__repr__,runtime,(self) -> 'str',pandas/core/arrays/numeric.py#L52
 pandas.Int16Dtype.__str__,runtime,(self) -> 'str',pandas/core/dtypes/base.py#L135
 pandas.Int16Dtype._get_common_dtype,runtime,"(self, dtypes: 'list[DtypeObj]') -> 'DtypeObj | None'",pandas/core/dtypes/dtypes.py#L1720
+pandas.Int16Dtype._get_plot_converter,runtime,"() -> 'list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]'",pandas/core/dtypes/base.py#L477
 pandas.Int16Dtype.construct_array_type,runtime,(self) -> 'type[IntegerArray]',pandas/core/arrays/integer.py#L40
 pandas.Int16Dtype.construct_from_string,runtime,(string: 'str') -> 'Self',pandas/core/dtypes/base.py#L261
 pandas.Int16Dtype.empty,runtime,"(self, shape: 'Shape') -> 'ExtensionArray'",pandas/core/dtypes/base.py#L243
@@ -1449,6 +1458,7 @@ pandas.Int32Dtype.__ne__,runtime,"(self, other: 'object') -> 'bool'",pandas/core
 pandas.Int32Dtype.__repr__,runtime,(self) -> 'str',pandas/core/arrays/numeric.py#L52
 pandas.Int32Dtype.__str__,runtime,(self) -> 'str',pandas/core/dtypes/base.py#L135
 pandas.Int32Dtype._get_common_dtype,runtime,"(self, dtypes: 'list[DtypeObj]') -> 'DtypeObj | None'",pandas/core/dtypes/dtypes.py#L1720
+pandas.Int32Dtype._get_plot_converter,runtime,"() -> 'list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]'",pandas/core/dtypes/base.py#L477
 pandas.Int32Dtype.construct_array_type,runtime,(self) -> 'type[IntegerArray]',pandas/core/arrays/integer.py#L40
 pandas.Int32Dtype.construct_from_string,runtime,(string: 'str') -> 'Self',pandas/core/dtypes/base.py#L261
 pandas.Int32Dtype.empty,runtime,"(self, shape: 'Shape') -> 'ExtensionArray'",pandas/core/dtypes/base.py#L243
@@ -1463,6 +1473,7 @@ pandas.Int64Dtype.__ne__,runtime,"(self, other: 'object') -> 'bool'",pandas/core
 pandas.Int64Dtype.__repr__,runtime,(self) -> 'str',pandas/core/arrays/numeric.py#L52
 pandas.Int64Dtype.__str__,runtime,(self) -> 'str',pandas/core/dtypes/base.py#L135
 pandas.Int64Dtype._get_common_dtype,runtime,"(self, dtypes: 'list[DtypeObj]') -> 'DtypeObj | None'",pandas/core/dtypes/dtypes.py#L1720
+pandas.Int64Dtype._get_plot_converter,runtime,"() -> 'list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]'",pandas/core/dtypes/base.py#L477
 pandas.Int64Dtype.construct_array_type,runtime,(self) -> 'type[IntegerArray]',pandas/core/arrays/integer.py#L40
 pandas.Int64Dtype.construct_from_string,runtime,(string: 'str') -> 'Self',pandas/core/dtypes/base.py#L261
 pandas.Int64Dtype.empty,runtime,"(self, shape: 'Shape') -> 'ExtensionArray'",pandas/core/dtypes/base.py#L243
@@ -1477,6 +1488,7 @@ pandas.Int8Dtype.__ne__,runtime,"(self, other: 'object') -> 'bool'",pandas/core/
 pandas.Int8Dtype.__repr__,runtime,(self) -> 'str',pandas/core/arrays/numeric.py#L52
 pandas.Int8Dtype.__str__,runtime,(self) -> 'str',pandas/core/dtypes/base.py#L135
 pandas.Int8Dtype._get_common_dtype,runtime,"(self, dtypes: 'list[DtypeObj]') -> 'DtypeObj | None'",pandas/core/dtypes/dtypes.py#L1720
+pandas.Int8Dtype._get_plot_converter,runtime,"() -> 'list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]'",pandas/core/dtypes/base.py#L477
 pandas.Int8Dtype.construct_array_type,runtime,(self) -> 'type[IntegerArray]',pandas/core/arrays/integer.py#L40
 pandas.Int8Dtype.construct_from_string,runtime,(string: 'str') -> 'Self',pandas/core/dtypes/base.py#L261
 pandas.Int8Dtype.empty,runtime,"(self, shape: 'Shape') -> 'ExtensionArray'",pandas/core/dtypes/base.py#L243
@@ -1527,6 +1539,7 @@ pandas.IntervalDtype.__repr__,runtime,(self) -> 'str_type',pandas/core/dtypes/dt
 pandas.IntervalDtype.__setstate__,runtime,"(self, state) -> 'None'",pandas/core/dtypes/dtypes.py#L1448
 pandas.IntervalDtype.__str__,runtime,(self) -> 'str_type',pandas/core/dtypes/dtypes.py#L1423
 pandas.IntervalDtype._get_common_dtype,runtime,"(self, dtypes: 'list[DtypeObj]') -> 'DtypeObj | None'",pandas/core/dtypes/dtypes.py#L1513
+pandas.IntervalDtype._get_plot_converter,runtime,"() -> 'list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]'",pandas/core/dtypes/base.py#L477
 pandas.IntervalDtype.construct_array_type,runtime,(self) -> 'type[IntervalArray]',pandas/core/dtypes/dtypes.py#L1385
 pandas.IntervalDtype.construct_from_string,runtime,(string: 'str_type') -> 'IntervalDtype',pandas/core/dtypes/dtypes.py#L1398
 pandas.IntervalDtype.empty,runtime,"(self, shape: 'Shape') -> 'ExtensionArray'",pandas/core/dtypes/base.py#L243
@@ -1922,6 +1935,7 @@ pandas.PeriodDtype.__reduce__,runtime,"(self) -> 'tuple[type_t[Self], tuple[str_
 pandas.PeriodDtype.__repr__,runtime,(self) -> 'str_type',pandas/core/dtypes/dtypes.py#L139
 pandas.PeriodDtype.__str__,runtime,(self) -> 'str_type',pandas/core/dtypes/dtypes.py#L1156
 pandas.PeriodDtype._get_common_dtype,runtime,"(self, dtypes: 'list[DtypeObj]') -> 'DtypeObj | None'",pandas/core/dtypes/base.py#L394
+pandas.PeriodDtype._get_plot_converter,runtime,"() -> 'list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]'",pandas/core/dtypes/base.py#L477
 pandas.PeriodDtype.construct_array_type,runtime,(self) -> 'type_t[PeriodArray]',pandas/core/dtypes/dtypes.py#L1194
 pandas.PeriodDtype.construct_from_string,runtime,(string: 'str_type') -> 'PeriodDtype',pandas/core/dtypes/dtypes.py#L1136
 pandas.PeriodDtype.empty,runtime,"(self, shape: 'Shape') -> 'ExtensionArray'",pandas/core/dtypes/base.py#L243
@@ -2922,6 +2936,7 @@ pandas.SparseDtype.__ne__,runtime,"(self, other: 'object') -> 'bool'",pandas/cor
 pandas.SparseDtype.__repr__,runtime,(self) -> 'str',pandas/core/dtypes/dtypes.py#L1992
 pandas.SparseDtype.__str__,runtime,(self) -> 'str',pandas/core/dtypes/base.py#L135
 pandas.SparseDtype._get_common_dtype,runtime,"(self, dtypes: 'list[DtypeObj]') -> 'DtypeObj | None'",pandas/core/dtypes/dtypes.py#L2187
+pandas.SparseDtype._get_plot_converter,runtime,"() -> 'list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]'",pandas/core/dtypes/base.py#L477
 pandas.SparseDtype.construct_array_type,runtime,(self) -> 'type_t[SparseArray]',pandas/core/dtypes/dtypes.py#L1995
 pandas.SparseDtype.construct_from_string,runtime,(string: 'str') -> 'SparseDtype',pandas/core/dtypes/dtypes.py#L2008
 pandas.SparseDtype.empty,runtime,"(self, shape: 'Shape') -> 'ExtensionArray'",pandas/core/dtypes/base.py#L243
@@ -2938,6 +2953,7 @@ pandas.StringDtype.__repr__,runtime,(self) -> 'str',pandas/core/arrays/string_.p
 pandas.StringDtype.__setstate__,runtime,"(self, state: 'MutableMapping[str, Any]') -> 'None'",pandas/core/arrays/string_.py#L252
 pandas.StringDtype.__str__,runtime,(self) -> 'str',pandas/core/dtypes/base.py#L512
 pandas.StringDtype._get_common_dtype,runtime,"(self, dtypes: 'list[DtypeObj]') -> 'DtypeObj | None'",pandas/core/arrays/string_.py#L332
+pandas.StringDtype._get_plot_converter,runtime,"() -> 'list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]'",pandas/core/dtypes/base.py#L477
 pandas.StringDtype.construct_array_type,runtime,(self) -> 'type_t[BaseStringArray]',pandas/core/arrays/string_.py#L311
 pandas.StringDtype.construct_from_string,runtime,(string) -> 'Self',pandas/core/arrays/string_.py#L269
 pandas.StringDtype.empty,runtime,"(self, shape: 'Shape') -> 'ExtensionArray'",pandas/core/dtypes/base.py#L243
@@ -3300,6 +3316,7 @@ pandas.UInt16Dtype.__ne__,runtime,"(self, other: 'object') -> 'bool'",pandas/cor
 pandas.UInt16Dtype.__repr__,runtime,(self) -> 'str',pandas/core/arrays/numeric.py#L52
 pandas.UInt16Dtype.__str__,runtime,(self) -> 'str',pandas/core/dtypes/base.py#L135
 pandas.UInt16Dtype._get_common_dtype,runtime,"(self, dtypes: 'list[DtypeObj]') -> 'DtypeObj | None'",pandas/core/dtypes/dtypes.py#L1720
+pandas.UInt16Dtype._get_plot_converter,runtime,"() -> 'list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]'",pandas/core/dtypes/base.py#L477
 pandas.UInt16Dtype.construct_array_type,runtime,(self) -> 'type[IntegerArray]',pandas/core/arrays/integer.py#L40
 pandas.UInt16Dtype.construct_from_string,runtime,(string: 'str') -> 'Self',pandas/core/dtypes/base.py#L261
 pandas.UInt16Dtype.empty,runtime,"(self, shape: 'Shape') -> 'ExtensionArray'",pandas/core/dtypes/base.py#L243
@@ -3314,6 +3331,7 @@ pandas.UInt32Dtype.__ne__,runtime,"(self, other: 'object') -> 'bool'",pandas/cor
 pandas.UInt32Dtype.__repr__,runtime,(self) -> 'str',pandas/core/arrays/numeric.py#L52
 pandas.UInt32Dtype.__str__,runtime,(self) -> 'str',pandas/core/dtypes/base.py#L135
 pandas.UInt32Dtype._get_common_dtype,runtime,"(self, dtypes: 'list[DtypeObj]') -> 'DtypeObj | None'",pandas/core/dtypes/dtypes.py#L1720
+pandas.UInt32Dtype._get_plot_converter,runtime,"() -> 'list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]'",pandas/core/dtypes/base.py#L477
 pandas.UInt32Dtype.construct_array_type,runtime,(self) -> 'type[IntegerArray]',pandas/core/arrays/integer.py#L40
 pandas.UInt32Dtype.construct_from_string,runtime,(string: 'str') -> 'Self',pandas/core/dtypes/base.py#L261
 pandas.UInt32Dtype.empty,runtime,"(self, shape: 'Shape') -> 'ExtensionArray'",pandas/core/dtypes/base.py#L243
@@ -3328,6 +3346,7 @@ pandas.UInt64Dtype.__ne__,runtime,"(self, other: 'object') -> 'bool'",pandas/cor
 pandas.UInt64Dtype.__repr__,runtime,(self) -> 'str',pandas/core/arrays/numeric.py#L52
 pandas.UInt64Dtype.__str__,runtime,(self) -> 'str',pandas/core/dtypes/base.py#L135
 pandas.UInt64Dtype._get_common_dtype,runtime,"(self, dtypes: 'list[DtypeObj]') -> 'DtypeObj | None'",pandas/core/dtypes/dtypes.py#L1720
+pandas.UInt64Dtype._get_plot_converter,runtime,"() -> 'list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]'",pandas/core/dtypes/base.py#L477
 pandas.UInt64Dtype.construct_array_type,runtime,(self) -> 'type[IntegerArray]',pandas/core/arrays/integer.py#L40
 pandas.UInt64Dtype.construct_from_string,runtime,(string: 'str') -> 'Self',pandas/core/dtypes/base.py#L261
 pandas.UInt64Dtype.empty,runtime,"(self, shape: 'Shape') -> 'ExtensionArray'",pandas/core/dtypes/base.py#L243
@@ -3342,6 +3361,7 @@ pandas.UInt8Dtype.__ne__,runtime,"(self, other: 'object') -> 'bool'",pandas/core
 pandas.UInt8Dtype.__repr__,runtime,(self) -> 'str',pandas/core/arrays/numeric.py#L52
 pandas.UInt8Dtype.__str__,runtime,(self) -> 'str',pandas/core/dtypes/base.py#L135
 pandas.UInt8Dtype._get_common_dtype,runtime,"(self, dtypes: 'list[DtypeObj]') -> 'DtypeObj | None'",pandas/core/dtypes/dtypes.py#L1720
+pandas.UInt8Dtype._get_plot_converter,runtime,"() -> 'list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]'",pandas/core/dtypes/base.py#L477
 pandas.UInt8Dtype.construct_array_type,runtime,(self) -> 'type[IntegerArray]',pandas/core/arrays/integer.py#L40
 pandas.UInt8Dtype.construct_from_string,runtime,(string: 'str') -> 'Self',pandas/core/dtypes/base.py#L261
 pandas.UInt8Dtype.empty,runtime,"(self, shape: 'Shape') -> 'ExtensionArray'",pandas/core/dtypes/base.py#L243
@@ -3363,6 +3383,7 @@ pandas.api.extensions.ExtensionArray.__repr__,runtime,(self) -> 'str',pandas/cor
 pandas.api.extensions.ExtensionArray.__setitem__,runtime,"(self, key, value) -> 'None'",pandas/core/arrays/base.py#L520
 pandas.api.extensions.ExtensionArray._accumulate,manual,"ExtensionArray._accumulate(name, *, skipna=True, **kwargs)",https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.extensions.ExtensionArray._accumulate.html#pandas.api.extensions.ExtensionArray._accumulate
 pandas.api.extensions.ExtensionArray._accumulate,runtime,"(self, name: 'str', *, skipna: 'bool' = True, **kwargs) -> 'ExtensionArray'",pandas/core/arrays/base.py#L2365
+pandas.api.extensions.ExtensionArray._cast_pointwise_result,runtime,"(self, values) -> 'ArrayLike'",pandas/core/arrays/base.py#L447
 pandas.api.extensions.ExtensionArray._concat_same_type,manual,classmethod ExtensionArray._concat_same_type(to_concat),https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.extensions.ExtensionArray._concat_same_type.html#pandas.api.extensions.ExtensionArray._concat_same_type
 pandas.api.extensions.ExtensionArray._concat_same_type,runtime,(to_concat: 'Sequence[Self]') -> 'Self',pandas/core/arrays/base.py#L2314
 pandas.api.extensions.ExtensionArray._explode,manual,ExtensionArray._explode(),https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.extensions.ExtensionArray._explode.html#pandas.api.extensions.ExtensionArray._explode
@@ -3371,6 +3392,7 @@ pandas.api.extensions.ExtensionArray._formatter,manual,ExtensionArray._formatter
 pandas.api.extensions.ExtensionArray._formatter,runtime,"(self, boxed: 'bool' = False) -> 'Callable[[Any], str | None]'",pandas/core/arrays/base.py#L2201
 pandas.api.extensions.ExtensionArray._from_factorized,manual,"classmethod ExtensionArray._from_factorized(values, original)",https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.extensions.ExtensionArray._from_factorized.html#pandas.api.extensions.ExtensionArray._from_factorized
 pandas.api.extensions.ExtensionArray._from_factorized,runtime,"(values, original)",pandas/core/arrays/base.py#L382
+pandas.api.extensions.ExtensionArray._from_scalars,runtime,"(scalars, *, dtype: 'DtypeObj') -> 'Self'",pandas/core/arrays/base.py#L416
 pandas.api.extensions.ExtensionArray._from_sequence,manual,"classmethod ExtensionArray._from_sequence(scalars, *, dtype=None, copy=False)",https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.extensions.ExtensionArray._from_sequence.html#pandas.api.extensions.ExtensionArray._from_sequence
 pandas.api.extensions.ExtensionArray._from_sequence,runtime,"(scalars, *, dtype: 'Dtype | None' = None, copy: 'bool' = False) -> 'Self'",pandas/core/arrays/base.py#L296
 pandas.api.extensions.ExtensionArray._from_sequence_of_strings,manual,"classmethod ExtensionArray._from_sequence_of_strings(strings, *, dtype, copy=False)",https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.extensions.ExtensionArray._from_sequence_of_strings.html#pandas.api.extensions.ExtensionArray._from_sequence_of_strings
@@ -3452,6 +3474,7 @@ pandas.api.extensions.ExtensionDtype.__hash__,runtime,(self) -> 'int',pandas/cor
 pandas.api.extensions.ExtensionDtype.__ne__,runtime,"(self, other: 'object') -> 'bool'",pandas/core/dtypes/base.py#L172
 pandas.api.extensions.ExtensionDtype.__str__,runtime,(self) -> 'str',pandas/core/dtypes/base.py#L135
 pandas.api.extensions.ExtensionDtype._get_common_dtype,runtime,"(self, dtypes: 'list[DtypeObj]') -> 'DtypeObj | None'",pandas/core/dtypes/base.py#L394
+pandas.api.extensions.ExtensionDtype._get_plot_converter,runtime,"() -> 'list[tuple[type_t, type_t[matplotlib.units.ConversionInterface]]]'",pandas/core/dtypes/base.py#L477
 pandas.api.extensions.ExtensionDtype.construct_array_type,manual,ExtensionDtype.construct_array_type(),https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.extensions.ExtensionDtype.construct_array_type.html#pandas.api.extensions.ExtensionDtype.construct_array_type
 pandas.api.extensions.ExtensionDtype.construct_array_type,runtime,(self) -> 'type_t[ExtensionArray]',pandas/core/dtypes/base.py#L233
 pandas.api.extensions.ExtensionDtype.construct_from_string,manual,classmethod ExtensionDtype.construct_from_string(string),https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.api.extensions.ExtensionDtype.construct_from_string.html#pandas.api.extensions.ExtensionDtype.construct_from_string
@@ -4512,10 +4535,12 @@ pandas.arrays.ArrowExtensionArray.__sub__,runtime,"(self, other) -> 'Self'",pand
 pandas.arrays.ArrowExtensionArray.__truediv__,runtime,"(self, other) -> 'Self'",pandas/core/arraylike.py#L234
 pandas.arrays.ArrowExtensionArray.__xor__,runtime,"(self, other) -> 'Self'",pandas/core/arraylike.py#L102
 pandas.arrays.ArrowExtensionArray._accumulate,runtime,"(self, name: 'str', *, skipna: 'bool' = True, **kwargs) -> 'ArrowExtensionArray | ExtensionArray'",pandas/core/arrays/arrow/array.py#L2577
+pandas.arrays.ArrowExtensionArray._cast_pointwise_result,runtime,"(self, values) -> 'ArrayLike'",pandas/core/arrays/arrow/array.py#L701
 pandas.arrays.ArrowExtensionArray._concat_same_type,runtime,(to_concat) -> 'Self',pandas/core/arrays/arrow/array.py#L2556
 pandas.arrays.ArrowExtensionArray._explode,runtime,(self),pandas/core/arrays/arrow/array.py#L3059
 pandas.arrays.ArrowExtensionArray._formatter,runtime,"(self, boxed: 'bool' = False) -> 'Callable[[Any], str | None]'",pandas/core/arrays/base.py#L2201
 pandas.arrays.ArrowExtensionArray._from_factorized,runtime,"(values, original)",pandas/core/arrays/base.py#L382
+pandas.arrays.ArrowExtensionArray._from_scalars,runtime,"(scalars, *, dtype: 'DtypeObj') -> 'Self'",pandas/core/arrays/base.py#L416
 pandas.arrays.ArrowExtensionArray._from_sequence,runtime,"(scalars, *, dtype: 'Dtype | None' = None, copy: 'bool' = False) -> 'Self'",pandas/core/arrays/arrow/array.py#L551
 pandas.arrays.ArrowExtensionArray._from_sequence_of_strings,runtime,"(strings, *, dtype: 'ExtensionDtype', copy: 'bool' = False) -> 'Self'",pandas/core/arrays/arrow/array.py#L563
 pandas.arrays.ArrowExtensionArray._hash_pandas_object,runtime,"(self, *, encoding: 'str', hash_key: 'str', categorize: 'bool') -> 'npt.NDArray[np.uint64]'",pandas/core/arrays/arrow/array.py#L1972
@@ -4614,10 +4639,12 @@ pandas.arrays.ArrowStringArray.__sub__,runtime,"(self, other) -> 'Self'",pandas/
 pandas.arrays.ArrowStringArray.__truediv__,runtime,"(self, other) -> 'Self'",pandas/core/arraylike.py#L234
 pandas.arrays.ArrowStringArray.__xor__,runtime,"(self, other) -> 'Self'",pandas/core/arraylike.py#L102
 pandas.arrays.ArrowStringArray._accumulate,runtime,"(self, name: 'str', *, skipna: 'bool' = True, **kwargs) -> 'ArrowExtensionArray | ExtensionArray'",pandas/core/arrays/arrow/array.py#L2577
+pandas.arrays.ArrowStringArray._cast_pointwise_result,runtime,"(self, values) -> 'ArrayLike'",pandas/core/arrays/string_arrow.py#L185
 pandas.arrays.ArrowStringArray._concat_same_type,runtime,(to_concat) -> 'Self',pandas/core/arrays/arrow/array.py#L2556
 pandas.arrays.ArrowStringArray._explode,runtime,(self),pandas/core/arrays/arrow/array.py#L3059
 pandas.arrays.ArrowStringArray._formatter,runtime,"(self, boxed: 'bool' = False)",pandas/core/arrays/string_.py#L459
 pandas.arrays.ArrowStringArray._from_factorized,runtime,"(values, original)",pandas/core/arrays/base.py#L382
+pandas.arrays.ArrowStringArray._from_scalars,runtime,"(scalars, *, dtype: 'DtypeObj') -> 'Self'",pandas/core/arrays/base.py#L416
 pandas.arrays.ArrowStringArray._from_sequence,runtime,"(scalars, *, dtype: 'Dtype | None' = None, copy: 'bool' = False) -> 'Self'",pandas/core/arrays/string_arrow.py#L234
 pandas.arrays.ArrowStringArray._from_sequence_of_strings,runtime,"(strings, *, dtype: 'ExtensionDtype', copy: 'bool' = False) -> 'Self'",pandas/core/arrays/string_arrow.py#L299
 pandas.arrays.ArrowStringArray._hash_pandas_object,runtime,"(self, *, encoding: 'str', hash_key: 'str', categorize: 'bool') -> 'npt.NDArray[np.uint64]'",pandas/core/arrays/arrow/array.py#L1972
@@ -4714,10 +4741,12 @@ pandas.arrays.BooleanArray.__sub__,runtime,"(self, other) -> 'Self'",pandas/core
 pandas.arrays.BooleanArray.__truediv__,runtime,"(self, other) -> 'Self'",pandas/core/arraylike.py#L234
 pandas.arrays.BooleanArray.__xor__,runtime,"(self, other) -> 'Self'",pandas/core/arraylike.py#L102
 pandas.arrays.BooleanArray._accumulate,runtime,"(self, name: 'str', *, skipna: 'bool' = True, **kwargs) -> 'BaseMaskedArray'",pandas/core/arrays/boolean.py#L441
+pandas.arrays.BooleanArray._cast_pointwise_result,runtime,"(self, values) -> 'ArrayLike'",pandas/core/arrays/masked.py#L173
 pandas.arrays.BooleanArray._concat_same_type,runtime,"(to_concat: 'Sequence[Self]', axis: 'AxisInt' = 0) -> 'Self'",pandas/core/arrays/masked.py#L1182
 pandas.arrays.BooleanArray._explode,runtime,"(self) -> 'tuple[Self, npt.NDArray[np.uint64]]'",pandas/core/arrays/base.py#L2585
 pandas.arrays.BooleanArray._formatter,runtime,"(self, boxed: 'bool' = False) -> 'Callable[[Any], str | None]'",pandas/core/arrays/masked.py#L214
 pandas.arrays.BooleanArray._from_factorized,runtime,"(values, original)",pandas/core/arrays/base.py#L382
+pandas.arrays.BooleanArray._from_scalars,runtime,"(scalars, *, dtype: 'DtypeObj') -> 'Self'",pandas/core/arrays/base.py#L416
 pandas.arrays.BooleanArray._from_sequence,runtime,"(scalars, *, dtype=None, copy: 'bool' = False) -> 'Self'",pandas/core/arrays/masked.py#L169
 pandas.arrays.BooleanArray._from_sequence_of_strings,runtime,"(strings: 'list[str]', *, dtype: 'ExtensionDtype', copy: 'bool' = False, true_values: 'list[str] | None' = None, false_values: 'list[str] | None' = None, none_values: 'list[str] | None' = None) -> 'BooleanArray'",pandas/core/arrays/boolean.py#L352
 pandas.arrays.BooleanArray._hash_pandas_object,runtime,"(self, *, encoding: 'str', hash_key: 'str', categorize: 'bool') -> 'npt.NDArray[np.uint64]'",pandas/core/arrays/masked.py#L1191
@@ -4814,10 +4843,12 @@ pandas.arrays.DatetimeArray.__sub__,runtime,"(self, other)",pandas/core/arrays/d
 pandas.arrays.DatetimeArray.__truediv__,runtime,"(self: 'object', other: 'object' = None) -> 'NoReturn'",pandas/core/ops/invalid.py#L262
 pandas.arrays.DatetimeArray.__xor__,runtime,"(self, other) -> 'Self'",pandas/core/arraylike.py#L102
 pandas.arrays.DatetimeArray._accumulate,runtime,"(self, name: 'str', *, skipna: 'bool' = True, **kwargs) -> 'Self'",pandas/core/arrays/datetimelike.py#L1310
+pandas.arrays.DatetimeArray._cast_pointwise_result,runtime,"(self, values: 'ArrayLike') -> 'ArrayLike'",pandas/core/arrays/_mixins.py#L210
 pandas.arrays.DatetimeArray._concat_same_type,runtime,"(to_concat: 'Sequence[Self]', axis: 'AxisInt' = 0) -> 'Self'",pandas/core/arrays/_mixins.py#L250
 pandas.arrays.DatetimeArray._explode,runtime,"(self) -> 'tuple[Self, npt.NDArray[np.uint64]]'",pandas/core/arrays/base.py#L2585
 pandas.arrays.DatetimeArray._formatter,runtime,"(self, boxed: 'bool' = False) -> 'Callable[[object], str]'",pandas/core/arrays/datetimelike.py#L336
 pandas.arrays.DatetimeArray._from_factorized,runtime,"(values, original)",pandas/core/arrays/_mixins.py#L190
+pandas.arrays.DatetimeArray._from_scalars,runtime,"(scalars, *, dtype: 'DtypeObj') -> 'Self'",pandas/core/arrays/base.py#L416
 pandas.arrays.DatetimeArray._from_sequence,runtime,"(scalars, *, dtype=None, copy: 'bool' = False) -> 'Self'",pandas/core/arrays/datetimes.py#L318
 pandas.arrays.DatetimeArray._from_sequence_of_strings,runtime,"(strings, *, dtype: 'ExtensionDtype', copy: 'bool' = False) -> 'Self'",pandas/core/arrays/base.py#L338
 pandas.arrays.DatetimeArray._hash_pandas_object,runtime,"(self, *, encoding: 'str', hash_key: 'str', categorize: 'bool') -> 'npt.NDArray[np.uint64]'",pandas/core/arrays/_mixins.py#L200
@@ -4922,10 +4953,12 @@ pandas.arrays.FloatingArray.__sub__,runtime,"(self, other) -> 'Self'",pandas/cor
 pandas.arrays.FloatingArray.__truediv__,runtime,"(self, other) -> 'Self'",pandas/core/arraylike.py#L234
 pandas.arrays.FloatingArray.__xor__,runtime,"(self, other) -> 'Self'",pandas/core/arraylike.py#L102
 pandas.arrays.FloatingArray._accumulate,runtime,"(self, name: 'str', *, skipna: 'bool' = True, **kwargs) -> 'BaseMaskedArray'",pandas/core/arrays/masked.py#L2145
+pandas.arrays.FloatingArray._cast_pointwise_result,runtime,"(self, values) -> 'ArrayLike'",pandas/core/arrays/masked.py#L173
 pandas.arrays.FloatingArray._concat_same_type,runtime,"(to_concat: 'Sequence[Self]', axis: 'AxisInt' = 0) -> 'Self'",pandas/core/arrays/masked.py#L1182
 pandas.arrays.FloatingArray._explode,runtime,"(self) -> 'tuple[Self, npt.NDArray[np.uint64]]'",pandas/core/arrays/base.py#L2585
 pandas.arrays.FloatingArray._formatter,runtime,"(self, boxed: 'bool' = False) -> 'Callable[[Any], str | None]'",pandas/core/arrays/masked.py#L214
 pandas.arrays.FloatingArray._from_factorized,runtime,"(values, original)",pandas/core/arrays/base.py#L382
+pandas.arrays.FloatingArray._from_scalars,runtime,"(scalars, *, dtype: 'DtypeObj') -> 'Self'",pandas/core/arrays/base.py#L416
 pandas.arrays.FloatingArray._from_sequence,runtime,"(scalars, *, dtype=None, copy: 'bool' = False) -> 'Self'",pandas/core/arrays/masked.py#L169
 pandas.arrays.FloatingArray._from_sequence_of_strings,runtime,"(strings, *, dtype: 'ExtensionDtype', copy: 'bool' = False) -> 'Self'",pandas/core/arrays/numeric.py#L304
 pandas.arrays.FloatingArray._hash_pandas_object,runtime,"(self, *, encoding: 'str', hash_key: 'str', categorize: 'bool') -> 'npt.NDArray[np.uint64]'",pandas/core/arrays/masked.py#L1191
@@ -5023,10 +5056,12 @@ pandas.arrays.IntegerArray.__sub__,runtime,"(self, other) -> 'Self'",pandas/core
 pandas.arrays.IntegerArray.__truediv__,runtime,"(self, other) -> 'Self'",pandas/core/arraylike.py#L234
 pandas.arrays.IntegerArray.__xor__,runtime,"(self, other) -> 'Self'",pandas/core/arraylike.py#L102
 pandas.arrays.IntegerArray._accumulate,runtime,"(self, name: 'str', *, skipna: 'bool' = True, **kwargs) -> 'BaseMaskedArray'",pandas/core/arrays/masked.py#L2145
+pandas.arrays.IntegerArray._cast_pointwise_result,runtime,"(self, values) -> 'ArrayLike'",pandas/core/arrays/masked.py#L173
 pandas.arrays.IntegerArray._concat_same_type,runtime,"(to_concat: 'Sequence[Self]', axis: 'AxisInt' = 0) -> 'Self'",pandas/core/arrays/masked.py#L1182
 pandas.arrays.IntegerArray._explode,runtime,"(self) -> 'tuple[Self, npt.NDArray[np.uint64]]'",pandas/core/arrays/base.py#L2585
 pandas.arrays.IntegerArray._formatter,runtime,"(self, boxed: 'bool' = False) -> 'Callable[[Any], str | None]'",pandas/core/arrays/masked.py#L214
 pandas.arrays.IntegerArray._from_factorized,runtime,"(values, original)",pandas/core/arrays/base.py#L382
+pandas.arrays.IntegerArray._from_scalars,runtime,"(scalars, *, dtype: 'DtypeObj') -> 'Self'",pandas/core/arrays/base.py#L416
 pandas.arrays.IntegerArray._from_sequence,runtime,"(scalars, *, dtype=None, copy: 'bool' = False) -> 'Self'",pandas/core/arrays/masked.py#L169
 pandas.arrays.IntegerArray._from_sequence_of_strings,runtime,"(strings, *, dtype: 'ExtensionDtype', copy: 'bool' = False) -> 'Self'",pandas/core/arrays/numeric.py#L304
 pandas.arrays.IntegerArray._hash_pandas_object,runtime,"(self, *, encoding: 'str', hash_key: 'str', categorize: 'bool') -> 'npt.NDArray[np.uint64]'",pandas/core/arrays/masked.py#L1191
@@ -5098,10 +5133,12 @@ pandas.arrays.IntervalArray.__ne__,runtime,"(self, other)",pandas/core/arrays/in
 pandas.arrays.IntervalArray.__repr__,runtime,(self) -> 'str',pandas/core/arrays/base.py#L2162
 pandas.arrays.IntervalArray.__setitem__,runtime,"(self, key, value) -> 'None'",pandas/core/arrays/interval.py#L707
 pandas.arrays.IntervalArray._accumulate,runtime,"(self, name: 'str', *, skipna: 'bool' = True, **kwargs) -> 'ExtensionArray'",pandas/core/arrays/base.py#L2365
+pandas.arrays.IntervalArray._cast_pointwise_result,runtime,"(self, values) -> 'ArrayLike'",pandas/core/arrays/base.py#L447
 pandas.arrays.IntervalArray._concat_same_type,runtime,(to_concat: 'Sequence[IntervalArray]') -> 'Self',pandas/core/arrays/interval.py#L997
 pandas.arrays.IntervalArray._explode,runtime,"(self) -> 'tuple[Self, npt.NDArray[np.uint64]]'",pandas/core/arrays/base.py#L2585
 pandas.arrays.IntervalArray._formatter,runtime,"(self, boxed: 'bool' = False) -> 'Callable[[object], str]'",pandas/core/arrays/interval.py#L1219
 pandas.arrays.IntervalArray._from_factorized,runtime,"(values: 'np.ndarray', original: 'IntervalArray') -> 'Self'",pandas/core/arrays/interval.py#L397
+pandas.arrays.IntervalArray._from_scalars,runtime,"(scalars, *, dtype: 'DtypeObj') -> 'Self'",pandas/core/arrays/base.py#L416
 pandas.arrays.IntervalArray._from_sequence,runtime,"(scalars, *, dtype: 'Dtype | None' = None, copy: 'bool' = False) -> 'Self'",pandas/core/arrays/interval.py#L387
 pandas.arrays.IntervalArray._from_sequence_of_strings,runtime,"(strings, *, dtype: 'ExtensionDtype', copy: 'bool' = False) -> 'Self'",pandas/core/arrays/base.py#L338
 pandas.arrays.IntervalArray._hash_pandas_object,runtime,"(self, *, encoding: 'str', hash_key: 'str', categorize: 'bool') -> 'npt.NDArray[np.uint64]'",pandas/core/arrays/interval.py#L1034
@@ -5207,10 +5244,12 @@ pandas.arrays.NumpyExtensionArray.__sub__,runtime,"(self, other) -> 'Self'",pand
 pandas.arrays.NumpyExtensionArray.__truediv__,runtime,"(self, other) -> 'Self'",pandas/core/arraylike.py#L234
 pandas.arrays.NumpyExtensionArray.__xor__,runtime,"(self, other) -> 'Self'",pandas/core/arraylike.py#L102
 pandas.arrays.NumpyExtensionArray._accumulate,runtime,"(self, name: 'str', *, skipna: 'bool' = True, **kwargs) -> 'ExtensionArray'",pandas/core/arrays/base.py#L2365
+pandas.arrays.NumpyExtensionArray._cast_pointwise_result,runtime,"(self, values) -> 'ArrayLike'",pandas/core/arrays/numpy_.py#L204
 pandas.arrays.NumpyExtensionArray._concat_same_type,runtime,"(to_concat: 'Sequence[Self]', axis: 'AxisInt' = 0) -> 'Self'",pandas/core/arrays/_mixins.py#L250
 pandas.arrays.NumpyExtensionArray._explode,runtime,"(self) -> 'tuple[Self, npt.NDArray[np.uint64]]'",pandas/core/arrays/base.py#L2585
 pandas.arrays.NumpyExtensionArray._formatter,runtime,"(self, boxed: 'bool' = False) -> 'Callable[[Any], str | None]'",pandas/core/arrays/numpy_.py#L698
 pandas.arrays.NumpyExtensionArray._from_factorized,runtime,"(values, original)",pandas/core/arrays/_mixins.py#L190
+pandas.arrays.NumpyExtensionArray._from_scalars,runtime,"(scalars, *, dtype: 'DtypeObj') -> 'Self'",pandas/core/arrays/base.py#L416
 pandas.arrays.NumpyExtensionArray._from_sequence,runtime,"(scalars, *, dtype: 'Dtype | None' = None, copy: 'bool' = False) -> 'NumpyExtensionArray'",pandas/core/arrays/numpy_.py#L143
 pandas.arrays.NumpyExtensionArray._from_sequence_of_strings,runtime,"(strings, *, dtype: 'ExtensionDtype', copy: 'bool' = False) -> 'Self'",pandas/core/arrays/base.py#L338
 pandas.arrays.NumpyExtensionArray._hash_pandas_object,runtime,"(self, *, encoding: 'str', hash_key: 'str', categorize: 'bool') -> 'npt.NDArray[np.uint64]'",pandas/core/arrays/_mixins.py#L200
@@ -5307,10 +5346,12 @@ pandas.arrays.PeriodArray.__sub__,runtime,"(self, other)",pandas/core/arrays/dat
 pandas.arrays.PeriodArray.__truediv__,runtime,"(self: 'object', other: 'object' = None) -> 'NoReturn'",pandas/core/ops/invalid.py#L262
 pandas.arrays.PeriodArray.__xor__,runtime,"(self, other) -> 'Self'",pandas/core/arraylike.py#L102
 pandas.arrays.PeriodArray._accumulate,runtime,"(self, name: 'str', *, skipna: 'bool' = True, **kwargs) -> 'Self'",pandas/core/arrays/datetimelike.py#L1310
+pandas.arrays.PeriodArray._cast_pointwise_result,runtime,"(self, values: 'ArrayLike') -> 'ArrayLike'",pandas/core/arrays/_mixins.py#L210
 pandas.arrays.PeriodArray._concat_same_type,runtime,"(to_concat: 'Sequence[Self]', axis: 'AxisInt' = 0) -> 'Self'",pandas/core/arrays/_mixins.py#L250
 pandas.arrays.PeriodArray._explode,runtime,"(self) -> 'tuple[Self, npt.NDArray[np.uint64]]'",pandas/core/arrays/base.py#L2585
 pandas.arrays.PeriodArray._formatter,runtime,"(self, boxed: 'bool' = False) -> 'Callable[[object], str]'",pandas/core/arrays/period.py#L1117
 pandas.arrays.PeriodArray._from_factorized,runtime,"(values, original)",pandas/core/arrays/_mixins.py#L190
+pandas.arrays.PeriodArray._from_scalars,runtime,"(scalars, *, dtype: 'DtypeObj') -> 'Self'",pandas/core/arrays/base.py#L416
 pandas.arrays.PeriodArray._from_sequence,runtime,"(scalars, *, dtype: 'Dtype | None' = None, copy: 'bool' = False) -> 'Self'",pandas/core/arrays/period.py#L261
 pandas.arrays.PeriodArray._from_sequence_of_strings,runtime,"(strings, *, dtype: 'ExtensionDtype', copy: 'bool' = False) -> 'Self'",pandas/core/arrays/period.py#L340
 pandas.arrays.PeriodArray._hash_pandas_object,runtime,"(self, *, encoding: 'str', hash_key: 'str', categorize: 'bool') -> 'npt.NDArray[np.uint64]'",pandas/core/arrays/_mixins.py#L200
@@ -5404,10 +5445,12 @@ pandas.arrays.SparseArray.__sub__,runtime,"(self, other) -> 'Self'",pandas/core/
 pandas.arrays.SparseArray.__truediv__,runtime,"(self, other) -> 'Self'",pandas/core/arraylike.py#L234
 pandas.arrays.SparseArray.__xor__,runtime,"(self, other) -> 'Self'",pandas/core/arraylike.py#L102
 pandas.arrays.SparseArray._accumulate,runtime,"(self, name: 'str', *, skipna: 'bool' = True, **kwargs) -> 'SparseArray'",pandas/core/arrays/sparse/array.py#L2308
+pandas.arrays.SparseArray._cast_pointwise_result,runtime,"(self, values)",pandas/core/arrays/sparse/array.py#L1014
 pandas.arrays.SparseArray._concat_same_type,runtime,(to_concat: 'Sequence[Self]') -> 'Self',pandas/core/arrays/sparse/array.py#L1711
 pandas.arrays.SparseArray._explode,runtime,"(self) -> 'tuple[Self, npt.NDArray[np.uint64]]'",pandas/core/arrays/base.py#L2585
 pandas.arrays.SparseArray._formatter,runtime,"(self, boxed: 'bool' = False) -> 'Callable[[Any], str | None]'",pandas/core/arrays/sparse/array.py#L3134
 pandas.arrays.SparseArray._from_factorized,runtime,"(values, original) -> 'Self'",pandas/core/arrays/sparse/array.py#L1011
+pandas.arrays.SparseArray._from_scalars,runtime,"(scalars, *, dtype: 'DtypeObj') -> 'Self'",pandas/core/arrays/base.py#L416
 pandas.arrays.SparseArray._from_sequence,runtime,"(scalars, *, dtype: 'Dtype | None' = None, copy: 'bool' = False) -> 'Self'",pandas/core/arrays/sparse/array.py#L1005
 pandas.arrays.SparseArray._from_sequence_of_strings,runtime,"(strings, *, dtype: 'ExtensionDtype', copy: 'bool' = False) -> 'Self'",pandas/core/arrays/base.py#L338
 pandas.arrays.SparseArray._hash_pandas_object,runtime,"(self, *, encoding: 'str', hash_key: 'str', categorize: 'bool') -> 'npt.NDArray[np.uint64]'",pandas/core/arrays/base.py#L2542
@@ -5510,10 +5553,12 @@ pandas.arrays.StringArray.__sub__,runtime,"(self, other) -> 'Self'",pandas/core/
 pandas.arrays.StringArray.__truediv__,runtime,"(self, other) -> 'Self'",pandas/core/arraylike.py#L234
 pandas.arrays.StringArray.__xor__,runtime,"(self, other) -> 'Self'",pandas/core/arraylike.py#L102
 pandas.arrays.StringArray._accumulate,runtime,"(self, name: 'str', *, skipna: 'bool' = True, **kwargs) -> 'StringArray'",pandas/core/arrays/string_.py#L983
+pandas.arrays.StringArray._cast_pointwise_result,runtime,"(self, values) -> 'ArrayLike'",pandas/core/arrays/string_.py#L810
 pandas.arrays.StringArray._concat_same_type,runtime,"(to_concat: 'Sequence[Self]', axis: 'AxisInt' = 0) -> 'Self'",pandas/core/arrays/_mixins.py#L250
 pandas.arrays.StringArray._explode,runtime,"(self) -> 'tuple[Self, npt.NDArray[np.uint64]]'",pandas/core/arrays/base.py#L2585
 pandas.arrays.StringArray._formatter,runtime,"(self, boxed: 'bool' = False)",pandas/core/arrays/string_.py#L459
 pandas.arrays.StringArray._from_factorized,runtime,"(values, original)",pandas/core/arrays/_mixins.py#L190
+pandas.arrays.StringArray._from_scalars,runtime,"(scalars, *, dtype: 'DtypeObj') -> 'Self'",pandas/core/arrays/base.py#L416
 pandas.arrays.StringArray._from_sequence,runtime,"(scalars, *, dtype: 'Dtype | None' = None, copy: 'bool' = False) -> 'Self'",pandas/core/arrays/string_.py#L765
 pandas.arrays.StringArray._from_sequence_of_strings,runtime,"(strings, *, dtype: 'ExtensionDtype', copy: 'bool' = False) -> 'Self'",pandas/core/arrays/string_.py#L805
 pandas.arrays.StringArray._hash_pandas_object,runtime,"(self, *, encoding: 'str', hash_key: 'str', categorize: 'bool') -> 'npt.NDArray[np.uint64]'",pandas/core/arrays/_mixins.py#L200
@@ -5613,10 +5658,12 @@ pandas.arrays.TimedeltaArray.__sub__,runtime,"(self, other)",pandas/core/arrays/
 pandas.arrays.TimedeltaArray.__truediv__,runtime,"(self, other)",pandas/core/arrays/timedeltas.py#L709
 pandas.arrays.TimedeltaArray.__xor__,runtime,"(self, other) -> 'Self'",pandas/core/arraylike.py#L102
 pandas.arrays.TimedeltaArray._accumulate,runtime,"(self, name: 'str', *, skipna: 'bool' = True, **kwargs)",pandas/core/arrays/timedeltas.py#L435
+pandas.arrays.TimedeltaArray._cast_pointwise_result,runtime,"(self, values: 'ArrayLike') -> 'ArrayLike'",pandas/core/arrays/_mixins.py#L210
 pandas.arrays.TimedeltaArray._concat_same_type,runtime,"(to_concat: 'Sequence[Self]', axis: 'AxisInt' = 0) -> 'Self'",pandas/core/arrays/_mixins.py#L250
 pandas.arrays.TimedeltaArray._explode,runtime,"(self) -> 'tuple[Self, npt.NDArray[np.uint64]]'",pandas/core/arrays/base.py#L2585
 pandas.arrays.TimedeltaArray._formatter,runtime,"(self, boxed: 'bool' = False)",pandas/core/arrays/timedeltas.py#L450
 pandas.arrays.TimedeltaArray._from_factorized,runtime,"(values, original)",pandas/core/arrays/_mixins.py#L190
+pandas.arrays.TimedeltaArray._from_scalars,runtime,"(scalars, *, dtype: 'DtypeObj') -> 'Self'",pandas/core/arrays/base.py#L416
 pandas.arrays.TimedeltaArray._from_sequence,runtime,"(data, *, dtype=None, copy: 'bool' = False) -> 'Self'",pandas/core/arrays/timedeltas.py#L269
 pandas.arrays.TimedeltaArray._from_sequence_of_strings,runtime,"(strings, *, dtype: 'ExtensionDtype', copy: 'bool' = False) -> 'Self'",pandas/core/arrays/base.py#L338
 pandas.arrays.TimedeltaArray._hash_pandas_object,runtime,"(self, *, encoding: 'str', hash_key: 'str', categorize: 'bool') -> 'npt.NDArray[np.uint64]'",pandas/core/arrays/_mixins.py#L200
@@ -6857,6 +6904,364 @@ pandas.testing.assert_index_equal,manual,"pandas.testing.assert_index_equal(left
 pandas.testing.assert_index_equal,runtime,"(left: 'Index', right: 'Index', exact: 'bool | str | lib.NoDefault' = <no_default>, check_names: 'bool' = True, check_exact: 'bool' = True, check_categorical: 'bool' = True, check_order: 'bool' = True, rtol: 'float' = 1e-05, atol: 'float' = 1e-08, obj: 'str | None' = None, *, check_freq: 'bool | lib.NoDefault' = <no_default>) -> 'None'",pandas/_testing/asserters.py#L219
 pandas.testing.assert_series_equal,manual,"pandas.testing.assert_series_equal(left, right, check_dtype=True, check_index_type='equiv', check_series_type=True, check_names=True, check_exact=<no_default>, check_datetimelike_compat=False, check_categorical=True, check_category_order=True, check_freq=<no_default>, check_flags=True, rtol=<no_default>, atol=<no_default>, obj='Series', *, check_index=True, check_like=False)",https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.testing.assert_series_equal.html#pandas.testing.assert_series_equal
 pandas.testing.assert_series_equal,runtime,"(left: 'Series', right: 'Series', check_dtype: ""bool | Literal['equiv']"" = True, check_index_type: ""bool | Literal['equiv']"" = 'equiv', check_series_type: 'bool' = True, check_names: 'bool' = True, check_exact: 'bool | lib.NoDefault' = <no_default>, check_datetimelike_compat: 'bool' = False, check_categorical: 'bool' = True, check_category_order: 'bool' = True, check_freq: 'bool | lib.NoDefault' = <no_default>, check_flags: 'bool' = True, rtol: 'float | lib.NoDefault' = <no_default>, atol: 'float | lib.NoDefault' = <no_default>, obj: 'str' = 'Series', *, check_index: 'bool' = True, check_like: 'bool' = False) -> 'None'",pandas/_testing/asserters.py#L1035
+pandas.tests.extension.base.BaseAccumulateTests,runtime,(),pandas/tests/extension/base/accumulate.py#L7
+pandas.tests.extension.base.BaseAccumulateTests._supports_accumulation,runtime,"(self, ser: pandas.Series, op_name: str) -> bool",pandas/tests/extension/base/accumulate.py#L13
+pandas.tests.extension.base.BaseAccumulateTests.check_accumulate,runtime,"(self, ser: pandas.Series, op_name: str, skipna: bool)",pandas/tests/extension/base/accumulate.py#L18
+pandas.tests.extension.base.BaseAccumulateTests.test_accumulate_series,runtime,"(self, data, all_numeric_accumulations, skipna)",pandas/tests/extension/base/accumulate.py#L31
+pandas.tests.extension.base.BaseArithmeticOpsTests,runtime,(),pandas/tests/extension/base/ops.py#L154
+pandas.tests.extension.base.BaseArithmeticOpsTests.test_add_series_with_extension_array,runtime,"(self, data)",pandas/tests/extension/base/ops.py#L211
+pandas.tests.extension.base.BaseArithmeticOpsTests.test_arith_frame_with_scalar,runtime,"(self, data, all_arithmetic_operators)",pandas/tests/extension/base/ops.py#L181
+pandas.tests.extension.base.BaseArithmeticOpsTests.test_arith_series_with_array,runtime,"(self, data, all_arithmetic_operators)",pandas/tests/extension/base/ops.py#L190
+pandas.tests.extension.base.BaseArithmeticOpsTests.test_arith_series_with_scalar,runtime,"(self, data, all_arithmetic_operators)",pandas/tests/extension/base/ops.py#L172
+pandas.tests.extension.base.BaseArithmeticOpsTests.test_direct_arith_with_ndframe_returns_not_implemented,runtime,"(self, data, box, op_name)",pandas/tests/extension/base/ops.py#L237
+pandas.tests.extension.base.BaseArithmeticOpsTests.test_divmod,runtime,"(self, data)",pandas/tests/extension/base/ops.py#L196
+pandas.tests.extension.base.BaseArithmeticOpsTests.test_divmod_series_array,runtime,"(self, data, data_for_twos)",pandas/tests/extension/base/ops.py#L201
+pandas.tests.extension.base.BaseCastingTests,runtime,(),pandas/tests/extension/base/casting.py#L11
+pandas.tests.extension.base.BaseCastingTests.test_astype_empty_dataframe,runtime,"(self, dtype)",pandas/tests/extension/base/casting.py#L84
+pandas.tests.extension.base.BaseCastingTests.test_astype_object_frame,runtime,"(self, all_data)",pandas/tests/extension/base/casting.py#L25
+pandas.tests.extension.base.BaseCastingTests.test_astype_object_series,runtime,"(self, all_data)",pandas/tests/extension/base/casting.py#L14
+pandas.tests.extension.base.BaseCastingTests.test_astype_own_type,runtime,"(self, data, copy)",pandas/tests/extension/base/casting.py#L91
+pandas.tests.extension.base.BaseCastingTests.test_astype_str,runtime,"(self, data)",pandas/tests/extension/base/casting.py#L46
+pandas.tests.extension.base.BaseCastingTests.test_astype_string,runtime,"(self, data, nullable_string_dtype)",pandas/tests/extension/base/casting.py#L58
+pandas.tests.extension.base.BaseCastingTests.test_to_numpy,runtime,"(self, data)",pandas/tests/extension/base/casting.py#L75
+pandas.tests.extension.base.BaseCastingTests.test_tolist,runtime,"(self, data)",pandas/tests/extension/base/casting.py#L41
+pandas.tests.extension.base.BaseComparisonOpsTests,runtime,(),pandas/tests/extension/base/ops.py#L249
+pandas.tests.extension.base.BaseComparisonOpsTests._compare_other,runtime,"(self, ser: 'pd.Series', data, op, other)",pandas/tests/extension/base/ops.py#L252
+pandas.tests.extension.base.BaseComparisonOpsTests.test_compare_array,runtime,"(self, data, comparison_op)",pandas/tests/extension/base/ops.py#L288
+pandas.tests.extension.base.BaseComparisonOpsTests.test_compare_scalar,runtime,"(self, data, comparison_op)",pandas/tests/extension/base/ops.py#L284
+pandas.tests.extension.base.BaseConstructorsTests,runtime,(),pandas/tests/extension/base/constructors.py#L10
+pandas.tests.extension.base.BaseConstructorsTests.test_array_from_scalars,runtime,"(self, data)",pandas/tests/extension/base/constructors.py#L19
+pandas.tests.extension.base.BaseConstructorsTests.test_construct_empty_dataframe,runtime,"(self, dtype)",pandas/tests/extension/base/constructors.py#L118
+pandas.tests.extension.base.BaseConstructorsTests.test_dataframe_constructor_from_dict,runtime,"(self, data, from_series)",pandas/tests/extension/base/constructors.py#L64
+pandas.tests.extension.base.BaseConstructorsTests.test_dataframe_from_series,runtime,"(self, data)",pandas/tests/extension/base/constructors.py#L74
+pandas.tests.extension.base.BaseConstructorsTests.test_empty,runtime,"(self, dtype)",pandas/tests/extension/base/constructors.py#L126
+pandas.tests.extension.base.BaseConstructorsTests.test_from_dtype,runtime,"(self, data)",pandas/tests/extension/base/constructors.py#L87
+pandas.tests.extension.base.BaseConstructorsTests.test_from_sequence_from_cls,runtime,"(self, data)",pandas/tests/extension/base/constructors.py#L11
+pandas.tests.extension.base.BaseConstructorsTests.test_pandas_array,runtime,"(self, data)",pandas/tests/extension/base/constructors.py#L107
+pandas.tests.extension.base.BaseConstructorsTests.test_pandas_array_dtype,runtime,"(self, data)",pandas/tests/extension/base/constructors.py#L112
+pandas.tests.extension.base.BaseConstructorsTests.test_series_constructor,runtime,"(self, data)",pandas/tests/extension/base/constructors.py#L24
+pandas.tests.extension.base.BaseConstructorsTests.test_series_constructor_no_data_with_index,runtime,"(self, dtype, na_value)",pandas/tests/extension/base/constructors.py#L38
+pandas.tests.extension.base.BaseConstructorsTests.test_series_constructor_scalar_na_with_index,runtime,"(self, dtype, na_value)",pandas/tests/extension/base/constructors.py#L48
+pandas.tests.extension.base.BaseConstructorsTests.test_series_constructor_scalar_with_index,runtime,"(self, data, dtype)",pandas/tests/extension/base/constructors.py#L53
+pandas.tests.extension.base.BaseConstructorsTests.test_series_given_mismatched_index_raises,runtime,"(self, data)",pandas/tests/extension/base/constructors.py#L82
+pandas.tests.extension.base.BaseDtypeTests,runtime,(),pandas/tests/extension/base/dtype.py#L13
+pandas.tests.extension.base.BaseDtypeTests.test_array_type,runtime,"(self, data, dtype)",pandas/tests/extension/base/dtype.py#L54
+pandas.tests.extension.base.BaseDtypeTests.test_check_dtype,runtime,"(self, data)",pandas/tests/extension/base/dtype.py#L57
+pandas.tests.extension.base.BaseDtypeTests.test_construct_from_string_another_type_raises,runtime,"(self, dtype)",pandas/tests/extension/base/dtype.py#L98
+pandas.tests.extension.base.BaseDtypeTests.test_construct_from_string_own_name,runtime,"(self, dtype)",pandas/tests/extension/base/dtype.py#L90
+pandas.tests.extension.base.BaseDtypeTests.test_construct_from_string_wrong_type_raises,runtime,"(self, dtype)",pandas/tests/extension/base/dtype.py#L103
+pandas.tests.extension.base.BaseDtypeTests.test_eq,runtime,"(self, dtype)",pandas/tests/extension/base/dtype.py#L86
+pandas.tests.extension.base.BaseDtypeTests.test_eq_with_numpy_object,runtime,"(self, dtype)",pandas/tests/extension/base/dtype.py#L47
+pandas.tests.extension.base.BaseDtypeTests.test_eq_with_self,runtime,"(self, dtype)",pandas/tests/extension/base/dtype.py#L50
+pandas.tests.extension.base.BaseDtypeTests.test_eq_with_str,runtime,"(self, dtype)",pandas/tests/extension/base/dtype.py#L43
+pandas.tests.extension.base.BaseDtypeTests.test_get_common_dtype,runtime,"(self, dtype)",pandas/tests/extension/base/dtype.py#L110
+pandas.tests.extension.base.BaseDtypeTests.test_hashable,runtime,"(self, dtype)",pandas/tests/extension/base/dtype.py#L80
+pandas.tests.extension.base.BaseDtypeTests.test_infer_dtype,runtime,"(self, data, data_missing, skipna)",pandas/tests/extension/base/dtype.py#L118
+pandas.tests.extension.base.BaseDtypeTests.test_is_dtype_from_name,runtime,"(self, dtype)",pandas/tests/extension/base/dtype.py#L23
+pandas.tests.extension.base.BaseDtypeTests.test_is_dtype_from_self,runtime,"(self, dtype)",pandas/tests/extension/base/dtype.py#L30
+pandas.tests.extension.base.BaseDtypeTests.test_is_dtype_other_input,runtime,"(self, dtype)",pandas/tests/extension/base/dtype.py#L34
+pandas.tests.extension.base.BaseDtypeTests.test_is_dtype_unboxes_dtype,runtime,"(self, data, dtype)",pandas/tests/extension/base/dtype.py#L27
+pandas.tests.extension.base.BaseDtypeTests.test_is_not_object_type,runtime,"(self, dtype)",pandas/tests/extension/base/dtype.py#L40
+pandas.tests.extension.base.BaseDtypeTests.test_is_not_string_type,runtime,"(self, dtype)",pandas/tests/extension/base/dtype.py#L37
+pandas.tests.extension.base.BaseDtypeTests.test_kind,runtime,"(self, dtype)",pandas/tests/extension/base/dtype.py#L19
+pandas.tests.extension.base.BaseDtypeTests.test_name,runtime,"(self, dtype)",pandas/tests/extension/base/dtype.py#L16
+pandas.tests.extension.base.BaseDtypeTests.test_str,runtime,"(self, dtype)",pandas/tests/extension/base/dtype.py#L83
+pandas.tests.extension.base.BaseGetitemTests,runtime,(),pandas/tests/extension/base/getitem.py#L8
+pandas.tests.extension.base.BaseGetitemTests.test_array_item,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L482
+pandas.tests.extension.base.BaseGetitemTests.test_array_item_with_index,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L493
+pandas.tests.extension.base.BaseGetitemTests.test_get,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L314
+pandas.tests.extension.base.BaseGetitemTests.test_getitem_boolean_array_mask,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L206
+pandas.tests.extension.base.BaseGetitemTests.test_getitem_boolean_na_treated_as_false,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L225
+pandas.tests.extension.base.BaseGetitemTests.test_getitem_ellipsis_and_slice,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L294
+pandas.tests.extension.base.BaseGetitemTests.test_getitem_empty,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L163
+pandas.tests.extension.base.BaseGetitemTests.test_getitem_integer_array,runtime,"(self, data, idx)",pandas/tests/extension/base/getitem.py#L248
+pandas.tests.extension.base.BaseGetitemTests.test_getitem_integer_with_missing_raises,runtime,"(self, data, idx)",pandas/tests/extension/base/getitem.py#L264
+pandas.tests.extension.base.BaseGetitemTests.test_getitem_invalid,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L126
+pandas.tests.extension.base.BaseGetitemTests.test_getitem_mask,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L172
+pandas.tests.extension.base.BaseGetitemTests.test_getitem_mask_raises,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L196
+pandas.tests.extension.base.BaseGetitemTests.test_getitem_propagates_readonly_property,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L505
+pandas.tests.extension.base.BaseGetitemTests.test_getitem_scalar,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L116
+pandas.tests.extension.base.BaseGetitemTests.test_getitem_scalar_na,runtime,"(self, data_missing, na_cmp, na_value)",pandas/tests/extension/base/getitem.py#L159
+pandas.tests.extension.base.BaseGetitemTests.test_getitem_series_integer_with_missing_raises,runtime,"(self, data, idx)",pandas/tests/extension/base/getitem.py#L278
+pandas.tests.extension.base.BaseGetitemTests.test_getitem_slice,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L286
+pandas.tests.extension.base.BaseGetitemTests.test_iloc_frame,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L20
+pandas.tests.extension.base.BaseGetitemTests.test_iloc_frame_single_block,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L48
+pandas.tests.extension.base.BaseGetitemTests.test_iloc_series,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L11
+pandas.tests.extension.base.BaseGetitemTests.test_item,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L469
+pandas.tests.extension.base.BaseGetitemTests.test_loc_frame,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L79
+pandas.tests.extension.base.BaseGetitemTests.test_loc_iloc_frame_single_dtype,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L101
+pandas.tests.extension.base.BaseGetitemTests.test_loc_len1,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L460
+pandas.tests.extension.base.BaseGetitemTests.test_loc_series,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L70
+pandas.tests.extension.base.BaseGetitemTests.test_reindex,runtime,"(self, data, na_value)",pandas/tests/extension/base/getitem.py#L426
+pandas.tests.extension.base.BaseGetitemTests.test_reindex_non_na_fill_value,runtime,"(self, data_missing)",pandas/tests/extension/base/getitem.py#L447
+pandas.tests.extension.base.BaseGetitemTests.test_take,runtime,"(self, data, na_value, na_cmp)",pandas/tests/extension/base/getitem.py#L358
+pandas.tests.extension.base.BaseGetitemTests.test_take_empty,runtime,"(self, data, na_value, na_cmp)",pandas/tests/extension/base/getitem.py#L371
+pandas.tests.extension.base.BaseGetitemTests.test_take_negative,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L387
+pandas.tests.extension.base.BaseGetitemTests.test_take_non_na_fill_value,runtime,"(self, data_missing)",pandas/tests/extension/base/getitem.py#L394
+pandas.tests.extension.base.BaseGetitemTests.test_take_out_of_bounds_raises,runtime,"(self, data, allow_fill)",pandas/tests/extension/base/getitem.py#L410
+pandas.tests.extension.base.BaseGetitemTests.test_take_pandas_style_negative_raises,runtime,"(self, data, na_value)",pandas/tests/extension/base/getitem.py#L405
+pandas.tests.extension.base.BaseGetitemTests.test_take_sequence,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L352
+pandas.tests.extension.base.BaseGetitemTests.test_take_series,runtime,"(self, data)",pandas/tests/extension/base/getitem.py#L417
+pandas.tests.extension.base.BaseGroupbyTests,runtime,(),pandas/tests/extension/base/groupby.py#L16
+pandas.tests.extension.base.BaseGroupbyTests.test_groupby_agg_extension,runtime,"(self, data_for_grouping)",pandas/tests/extension/base/groupby.py#L58
+pandas.tests.extension.base.BaseGroupbyTests.test_groupby_apply_identity,runtime,"(self, data_for_grouping)",pandas/tests/extension/base/groupby.py#L130
+pandas.tests.extension.base.BaseGroupbyTests.test_groupby_extension_agg,runtime,"(self, as_index, data_for_grouping)",pandas/tests/extension/base/groupby.py#L35
+pandas.tests.extension.base.BaseGroupbyTests.test_groupby_extension_apply,runtime,"(self, data_for_grouping, groupby_apply_op)",pandas/tests/extension/base/groupby.py#L123
+pandas.tests.extension.base.BaseGroupbyTests.test_groupby_extension_no_sort,runtime,"(self, data_for_grouping)",pandas/tests/extension/base/groupby.py#L86
+pandas.tests.extension.base.BaseGroupbyTests.test_groupby_extension_transform,runtime,"(self, data_for_grouping)",pandas/tests/extension/base/groupby.py#L105
+pandas.tests.extension.base.BaseGroupbyTests.test_grouping_grouper,runtime,"(self, data_for_grouping)",pandas/tests/extension/base/groupby.py#L19
+pandas.tests.extension.base.BaseGroupbyTests.test_in_numeric_groupby,runtime,"(self, data_for_grouping)",pandas/tests/extension/base/groupby.py#L145
+pandas.tests.extension.base.BaseIndexTests,runtime,(),pandas/tests/extension/base/index.py#L8
+pandas.tests.extension.base.BaseIndexTests.test_index_from_array,runtime,"(self, data)",pandas/tests/extension/base/index.py#L11
+pandas.tests.extension.base.BaseIndexTests.test_index_from_listlike_with_dtype,runtime,"(self, data)",pandas/tests/extension/base/index.py#L15
+pandas.tests.extension.base.BaseInterfaceTests,runtime,(),pandas/tests/extension/base/interface.py#L13
+pandas.tests.extension.base.BaseInterfaceTests.test_array_interface,runtime,"(self, data)",pandas/tests/extension/base/interface.py#L78
+pandas.tests.extension.base.BaseInterfaceTests.test_array_interface_copy,runtime,"(self, data)",pandas/tests/extension/base/interface.py#L89
+pandas.tests.extension.base.BaseInterfaceTests.test_can_hold_na_valid,runtime,"(self, data)",pandas/tests/extension/base/interface.py#L29
+pandas.tests.extension.base.BaseInterfaceTests.test_cast_pointwise_result_robust_any_input,runtime,"(self, data)",pandas/tests/extension/base/interface.py#L169
+pandas.tests.extension.base.BaseInterfaceTests.test_contains,runtime,"(self, data, data_missing, using_nan_is_na)",pandas/tests/extension/base/interface.py#L33
+pandas.tests.extension.base.BaseInterfaceTests.test_copy,runtime,"(self, data)",pandas/tests/extension/base/interface.py#L134
+pandas.tests.extension.base.BaseInterfaceTests.test_is_extension_array_dtype,runtime,"(self, data)",pandas/tests/extension/base/interface.py#L104
+pandas.tests.extension.base.BaseInterfaceTests.test_is_numeric_honored,runtime,"(self, data)",pandas/tests/extension/base/interface.py#L116
+pandas.tests.extension.base.BaseInterfaceTests.test_isna_extension_array,runtime,"(self, data_missing)",pandas/tests/extension/base/interface.py#L121
+pandas.tests.extension.base.BaseInterfaceTests.test_len,runtime,"(self, data)",pandas/tests/extension/base/interface.py#L20
+pandas.tests.extension.base.BaseInterfaceTests.test_memory_usage,runtime,"(self, data)",pandas/tests/extension/base/interface.py#L73
+pandas.tests.extension.base.BaseInterfaceTests.test_ndim,runtime,"(self, data)",pandas/tests/extension/base/interface.py#L26
+pandas.tests.extension.base.BaseInterfaceTests.test_no_values_attribute,runtime,"(self, data)",pandas/tests/extension/base/interface.py#L110
+pandas.tests.extension.base.BaseInterfaceTests.test_size,runtime,"(self, data)",pandas/tests/extension/base/interface.py#L23
+pandas.tests.extension.base.BaseInterfaceTests.test_tolist,runtime,"(self, data)",pandas/tests/extension/base/interface.py#L163
+pandas.tests.extension.base.BaseInterfaceTests.test_view,runtime,"(self, data)",pandas/tests/extension/base/interface.py#L145
+pandas.tests.extension.base.BaseMethodsTests,runtime,(),pandas/tests/extension/base/methods.py#L25
+pandas.tests.extension.base.BaseMethodsTests._construct_for_combine_add,runtime,"(self, left, right)",pandas/tests/extension/base/methods.py#L502
+pandas.tests.extension.base.BaseMethodsTests.test_apply_simple_series,runtime,"(self, data)",pandas/tests/extension/base/methods.py#L102
+pandas.tests.extension.base.BaseMethodsTests.test_argmax_argmin_no_skipna_notimplemented,runtime,"(self, data_missing_for_sorting)",pandas/tests/extension/base/methods.py#L242
+pandas.tests.extension.base.BaseMethodsTests.test_argmin_argmax,runtime,"(self, data_for_sorting, data_missing_for_sorting, na_value)",pandas/tests/extension/base/methods.py#L176
+pandas.tests.extension.base.BaseMethodsTests.test_argmin_argmax_all_na,runtime,"(self, method, data, na_value)",pandas/tests/extension/base/methods.py#L209
+pandas.tests.extension.base.BaseMethodsTests.test_argmin_argmax_empty_array,runtime,"(self, method, data)",pandas/tests/extension/base/methods.py#L202
+pandas.tests.extension.base.BaseMethodsTests.test_argreduce_series,runtime,"(self, data_missing_for_sorting, op_name, skipna, expected)",pandas/tests/extension/base/methods.py#L230
+pandas.tests.extension.base.BaseMethodsTests.test_argsort,runtime,"(self, data_for_sorting)",pandas/tests/extension/base/methods.py#L159
+pandas.tests.extension.base.BaseMethodsTests.test_argsort_missing,runtime,"(self, data_missing_for_sorting)",pandas/tests/extension/base/methods.py#L171
+pandas.tests.extension.base.BaseMethodsTests.test_argsort_missing_array,runtime,"(self, data_missing_for_sorting)",pandas/tests/extension/base/methods.py#L165
+pandas.tests.extension.base.BaseMethodsTests.test_combine_add,runtime,"(self, data_repeated)",pandas/tests/extension/base/methods.py#L514
+pandas.tests.extension.base.BaseMethodsTests.test_combine_first,runtime,"(self, data)",pandas/tests/extension/base/methods.py#L542
+pandas.tests.extension.base.BaseMethodsTests.test_combine_le,runtime,"(self, data_repeated)",pandas/tests/extension/base/methods.py#L474
+pandas.tests.extension.base.BaseMethodsTests.test_container_shift,runtime,"(self, data, frame, periods, indices)",pandas/tests/extension/base/methods.py#L555
+pandas.tests.extension.base.BaseMethodsTests.test_count,runtime,"(self, data_missing)",pandas/tests/extension/base/methods.py#L89
+pandas.tests.extension.base.BaseMethodsTests.test_delete,runtime,"(self, data)",pandas/tests/extension/base/methods.py#L837
+pandas.tests.extension.base.BaseMethodsTests.test_diff,runtime,"(self, data, periods)",pandas/tests/extension/base/methods.py#L581
+pandas.tests.extension.base.BaseMethodsTests.test_duplicated,runtime,"(self, data, keep)",pandas/tests/extension/base/methods.py#L375
+pandas.tests.extension.base.BaseMethodsTests.test_equals,runtime,"(self, data, na_value, as_series, box)",pandas/tests/extension/base/methods.py#L889
+pandas.tests.extension.base.BaseMethodsTests.test_equals_same_data_different_object,runtime,"(self, data)",pandas/tests/extension/base/methods.py#L917
+pandas.tests.extension.base.BaseMethodsTests.test_factorize,runtime,"(self, data_for_grouping)",pandas/tests/extension/base/methods.py#L397
+pandas.tests.extension.base.BaseMethodsTests.test_factorize_empty,runtime,"(self, data)",pandas/tests/extension/base/methods.py#L421
+pandas.tests.extension.base.BaseMethodsTests.test_factorize_equivalence,runtime,"(self, data_for_grouping)",pandas/tests/extension/base/methods.py#L412
+pandas.tests.extension.base.BaseMethodsTests.test_fillna_copy_frame,runtime,"(self, data_missing)",pandas/tests/extension/base/methods.py#L443
+pandas.tests.extension.base.BaseMethodsTests.test_fillna_copy_series,runtime,"(self, data_missing)",pandas/tests/extension/base/methods.py#L455
+pandas.tests.extension.base.BaseMethodsTests.test_fillna_length_mismatch,runtime,"(self, data_missing)",pandas/tests/extension/base/methods.py#L466
+pandas.tests.extension.base.BaseMethodsTests.test_fillna_limit_frame,runtime,"(self, data_missing)",pandas/tests/extension/base/methods.py#L429
+pandas.tests.extension.base.BaseMethodsTests.test_fillna_limit_series,runtime,"(self, data_missing)",pandas/tests/extension/base/methods.py#L436
+pandas.tests.extension.base.BaseMethodsTests.test_hash_pandas_object,runtime,"(self, data)",pandas/tests/extension/base/methods.py#L28
+pandas.tests.extension.base.BaseMethodsTests.test_hash_pandas_object_works,runtime,"(self, data, as_frame)",pandas/tests/extension/base/methods.py#L649
+pandas.tests.extension.base.BaseMethodsTests.test_insert,runtime,"(self, data)",pandas/tests/extension/base/methods.py#L846
+pandas.tests.extension.base.BaseMethodsTests.test_insert_invalid,runtime,"(self, data, invalid_scalar)",pandas/tests/extension/base/methods.py#L863
+pandas.tests.extension.base.BaseMethodsTests.test_insert_invalid_loc,runtime,"(self, data)",pandas/tests/extension/base/methods.py#L875
+pandas.tests.extension.base.BaseMethodsTests.test_is_monotonic_decreasing,runtime,"(self, data_for_sorting)",pandas/tests/extension/base/methods.py#L135
+pandas.tests.extension.base.BaseMethodsTests.test_is_monotonic_increasing,runtime,"(self, data_for_sorting)",pandas/tests/extension/base/methods.py#L112
+pandas.tests.extension.base.BaseMethodsTests.test_is_monotonic_na,runtime,"(self, data_missing_for_sorting)",pandas/tests/extension/base/methods.py#L152
+pandas.tests.extension.base.BaseMethodsTests.test_json_roundtrip,runtime,"(self, data)",pandas/tests/extension/base/methods.py#L937
+pandas.tests.extension.base.BaseMethodsTests.test_map,runtime,"(self, data_missing, na_action)",pandas/tests/extension/base/methods.py#L107
+pandas.tests.extension.base.BaseMethodsTests.test_mask_listlike_other_inplace,runtime,"(self, data)",pandas/tests/extension/base/methods.py#L790
+pandas.tests.extension.base.BaseMethodsTests.test_nargsort,runtime,"(self, data_missing_for_sorting, na_position, expected)",pandas/tests/extension/base/methods.py#L259
+pandas.tests.extension.base.BaseMethodsTests.test_not_hashable,runtime,"(self, data)",pandas/tests/extension/base/methods.py#L644
+pandas.tests.extension.base.BaseMethodsTests.test_rank,runtime,"(self, data_for_sorting, ascending)",pandas/tests/extension/base/methods.py#L331
+pandas.tests.extension.base.BaseMethodsTests.test_rank_method,runtime,"(self, data_for_sorting, method)",pandas/tests/extension/base/methods.py#L345
+pandas.tests.extension.base.BaseMethodsTests.test_rank_missing,runtime,"(self, data_missing_for_sorting, na_option)",pandas/tests/extension/base/methods.py#L359
+pandas.tests.extension.base.BaseMethodsTests.test_repeat,runtime,"(self, data, repeats, as_series, use_numpy)",pandas/tests/extension/base/methods.py#L806
+pandas.tests.extension.base.BaseMethodsTests.test_repeat_raises,runtime,"(self, data, repeats, kwargs, error, msg, use_numpy)",pandas/tests/extension/base/methods.py#L830
+pandas.tests.extension.base.BaseMethodsTests.test_round,runtime,"(self, data)",pandas/tests/extension/base/methods.py#L945
+pandas.tests.extension.base.BaseMethodsTests.test_searchsorted,runtime,"(self, data_for_sorting, as_series)",pandas/tests/extension/base/methods.py#L658
+pandas.tests.extension.base.BaseMethodsTests.test_series_count,runtime,"(self, data_missing)",pandas/tests/extension/base/methods.py#L95
+pandas.tests.extension.base.BaseMethodsTests.test_shift_0_periods,runtime,"(self, data)",pandas/tests/extension/base/methods.py#L573
+pandas.tests.extension.base.BaseMethodsTests.test_shift_empty_array,runtime,"(self, data, periods)",pandas/tests/extension/base/methods.py#L618
+pandas.tests.extension.base.BaseMethodsTests.test_shift_fill_value,runtime,"(self, data)",pandas/tests/extension/base/methods.py#L633
+pandas.tests.extension.base.BaseMethodsTests.test_shift_non_empty_array,runtime,"(self, data, periods, indices)",pandas/tests/extension/base/methods.py#L610
+pandas.tests.extension.base.BaseMethodsTests.test_shift_zero_copies,runtime,"(self, data)",pandas/tests/extension/base/methods.py#L625
+pandas.tests.extension.base.BaseMethodsTests.test_sort_inplace,runtime,"(self, data_for_sorting)",pandas/tests/extension/base/methods.py#L301
+pandas.tests.extension.base.BaseMethodsTests.test_sort_inplace_descending,runtime,"(self, data_for_sorting)",pandas/tests/extension/base/methods.py#L309
+pandas.tests.extension.base.BaseMethodsTests.test_sort_inplace_na_position,runtime,"(self, data_missing_for_sorting, na_position)",pandas/tests/extension/base/methods.py#L320
+pandas.tests.extension.base.BaseMethodsTests.test_sort_values,runtime,"(self, data_for_sorting, ascending, sort_by_key)",pandas/tests/extension/base/methods.py#L266
+pandas.tests.extension.base.BaseMethodsTests.test_sort_values_frame,runtime,"(self, data_for_sorting, ascending)",pandas/tests/extension/base/methods.py#L293
+pandas.tests.extension.base.BaseMethodsTests.test_sort_values_missing,runtime,"(self, data_missing_for_sorting, ascending, sort_by_key)",pandas/tests/extension/base/methods.py#L281
+pandas.tests.extension.base.BaseMethodsTests.test_unique,runtime,"(self, data, box, method)",pandas/tests/extension/base/methods.py#L388
+pandas.tests.extension.base.BaseMethodsTests.test_value_counts,runtime,"(self, all_data, dropna)",pandas/tests/extension/base/methods.py#L48
+pandas.tests.extension.base.BaseMethodsTests.test_value_counts_default_dropna,runtime,"(self, data)",pandas/tests/extension/base/methods.py#L39
+pandas.tests.extension.base.BaseMethodsTests.test_value_counts_with_normalize,runtime,"(self, data)",pandas/tests/extension/base/methods.py#L59
+pandas.tests.extension.base.BaseMethodsTests.test_values_for_json,runtime,"(self, data)",pandas/tests/extension/base/methods.py#L921
+pandas.tests.extension.base.BaseMethodsTests.test_where_series,runtime,"(self, data, na_value, as_frame)",pandas/tests/extension/base/methods.py#L711
+pandas.tests.extension.base.BaseMethodsTests.test_where_series_listlike_other,runtime,"(self, data)",pandas/tests/extension/base/methods.py#L754
+pandas.tests.extension.base.BaseMethodsTests.test_where_series_listlike_other_wrong_length,runtime,"(self, data)",pandas/tests/extension/base/methods.py#L777
+pandas.tests.extension.base.BaseMissingTests,runtime,(),pandas/tests/extension/base/missing.py#L8
+pandas.tests.extension.base.BaseMissingTests._honors_copy_keyword,runtime,"(self, data) -> bool",pandas/tests/extension/base/missing.py#L9
+pandas.tests.extension.base.BaseMissingTests.test_dropna_array,runtime,"(self, data_missing)",pandas/tests/extension/base/missing.py#L45
+pandas.tests.extension.base.BaseMissingTests.test_dropna_frame,runtime,"(self, data_missing)",pandas/tests/extension/base/missing.py#L56
+pandas.tests.extension.base.BaseMissingTests.test_dropna_series,runtime,"(self, data_missing)",pandas/tests/extension/base/missing.py#L50
+pandas.tests.extension.base.BaseMissingTests.test_ffill_limit_area,runtime,"(self, data_missing, limit_area, input_ilocs, expected_ilocs)",pandas/tests/extension/base/missing.py#L112
+pandas.tests.extension.base.BaseMissingTests.test_fillna_fill_other,runtime,"(self, data)",pandas/tests/extension/base/missing.py#L205
+pandas.tests.extension.base.BaseMissingTests.test_fillna_frame,runtime,"(self, data_missing)",pandas/tests/extension/base/missing.py#L189
+pandas.tests.extension.base.BaseMissingTests.test_fillna_limit_backfill,runtime,"(self, data_missing)",pandas/tests/extension/base/missing.py#L121
+pandas.tests.extension.base.BaseMissingTests.test_fillna_limit_pad,runtime,"(self, data_missing)",pandas/tests/extension/base/missing.py#L93
+pandas.tests.extension.base.BaseMissingTests.test_fillna_no_op_returns_copy,runtime,"(self, data)",pandas/tests/extension/base/missing.py#L127
+pandas.tests.extension.base.BaseMissingTests.test_fillna_raises_with_dict,runtime,"(self, data_missing)",pandas/tests/extension/base/missing.py#L81
+pandas.tests.extension.base.BaseMissingTests.test_fillna_readonly,runtime,"(self, data_missing)",pandas/tests/extension/base/missing.py#L139
+pandas.tests.extension.base.BaseMissingTests.test_fillna_scalar,runtime,"(self, data_missing)",pandas/tests/extension/base/missing.py#L75
+pandas.tests.extension.base.BaseMissingTests.test_fillna_series,runtime,"(self, data_missing)",pandas/tests/extension/base/missing.py#L154
+pandas.tests.extension.base.BaseMissingTests.test_fillna_series_method,runtime,"(self, data_missing, fillna_method)",pandas/tests/extension/base/missing.py#L174
+pandas.tests.extension.base.BaseMissingTests.test_fillna_with_none,runtime,"(self, data_missing)",pandas/tests/extension/base/missing.py#L87
+pandas.tests.extension.base.BaseMissingTests.test_isna,runtime,"(self, data_missing)",pandas/tests/extension/base/missing.py#L17
+pandas.tests.extension.base.BaseMissingTests.test_isna_returns_copy,runtime,"(self, data_missing, na_func)",pandas/tests/extension/base/missing.py#L33
+pandas.tests.extension.base.BaseOpsUtil,runtime,(),pandas/tests/extension/base/ops.py#L23
+pandas.tests.extension.base.BaseOpsUtil._cast_pointwise_result,runtime,"(self, op_name: 'str', obj, other, pointwise_result)",pandas/tests/extension/base/ops.py#L48
+pandas.tests.extension.base.BaseOpsUtil._get_expected_exception,runtime,"(self, op_name: 'str', obj, other) -> 'type[Exception] | tuple[type[Exception], ...] | None'",pandas/tests/extension/base/ops.py#L29
+pandas.tests.extension.base.BaseOpsUtil.check_opname,runtime,"(self, ser: 'pd.Series', op_name: 'str', other)",pandas/tests/extension/base/ops.py#L67
+pandas.tests.extension.base.BaseOpsUtil.get_op_from_name,runtime,"(self, op_name: 'str')",pandas/tests/extension/base/ops.py#L57
+pandas.tests.extension.base.BaseParsingTests,runtime,(),pandas/tests/extension/base/io.py#L11
+pandas.tests.extension.base.BaseParsingTests.test_EA_types,runtime,"(self, engine, data, request)",pandas/tests/extension/base/io.py#L13
+pandas.tests.extension.base.BasePlottingTests,runtime,(),pandas/tests/extension/base/plotting.py#L127
+pandas.tests.extension.base.BasePlottingTests.plot_data,runtime,"(self, data: 'ExtensionArray', request) -> 'pd.DataFrame'",pandas/tests/extension/base/plotting.py#L131
+pandas.tests.extension.base.BasePlottingTests.test_plot_on_x_axis,runtime,"(self, plot_data)",pandas/tests/extension/base/plotting.py#L137
+pandas.tests.extension.base.BasePlottingTests.test_plot_on_y_axis,runtime,"(self, plot_data, **kwargs)",pandas/tests/extension/base/plotting.py#L142
+pandas.tests.extension.base.BasePrintingTests,runtime,(),pandas/tests/extension/base/printing.py#L8
+pandas.tests.extension.base.BasePrintingTests.test_array_repr,runtime,"(self, data, size)",pandas/tests/extension/base/printing.py#L12
+pandas.tests.extension.base.BasePrintingTests.test_array_repr_unicode,runtime,"(self, data)",pandas/tests/extension/base/printing.py#L25
+pandas.tests.extension.base.BasePrintingTests.test_dataframe_repr,runtime,"(self, data)",pandas/tests/extension/base/printing.py#L33
+pandas.tests.extension.base.BasePrintingTests.test_dtype_name_in_info,runtime,"(self, data)",pandas/tests/extension/base/printing.py#L37
+pandas.tests.extension.base.BasePrintingTests.test_series_repr,runtime,"(self, data)",pandas/tests/extension/base/printing.py#L29
+pandas.tests.extension.base.BaseReduceTests,runtime,(),pandas/tests/extension/base/reduce.py#L12
+pandas.tests.extension.base.BaseReduceTests._get_expected_reduction_dtype,runtime,"(self, arr, op_name: str, skipna: bool)",pandas/tests/extension/base/reduce.py#L45
+pandas.tests.extension.base.BaseReduceTests._supports_reduction,runtime,"(self, ser: pandas.Series, op_name: str) -> bool",pandas/tests/extension/base/reduce.py#L18
+pandas.tests.extension.base.BaseReduceTests.check_reduce,runtime,"(self, ser: pandas.Series, op_name: str, skipna: bool)",pandas/tests/extension/base/reduce.py#L22
+pandas.tests.extension.base.BaseReduceTests.check_reduce_frame,runtime,"(self, ser: pandas.Series, op_name: str, skipna: bool)",pandas/tests/extension/base/reduce.py#L56
+pandas.tests.extension.base.BaseReduceTests.test_reduce_array,runtime,"(self, request, data, all_reductions, skipna: bool)",pandas/tests/extension/base/reduce.py#L145
+pandas.tests.extension.base.BaseReduceTests.test_reduce_frame,runtime,"(self, data, all_numeric_reductions, skipna)",pandas/tests/extension/base/reduce.py#L131
+pandas.tests.extension.base.BaseReduceTests.test_reduce_series_boolean,runtime,"(self, data, all_boolean_reductions, skipna)",pandas/tests/extension/base/reduce.py#L83
+pandas.tests.extension.base.BaseReduceTests.test_reduce_series_numeric,runtime,"(self, data, all_numeric_reductions, skipna)",pandas/tests/extension/base/reduce.py#L104
+pandas.tests.extension.base.BaseReshapingTests,runtime,(),pandas/tests/extension/base/reshaping.py#L14
+pandas.tests.extension.base.BaseReshapingTests.test_align,runtime,"(self, data, na_value)",pandas/tests/extension/base/reshaping.py#L127
+pandas.tests.extension.base.BaseReshapingTests.test_align_frame,runtime,"(self, data, na_value)",pandas/tests/extension/base/reshaping.py#L138
+pandas.tests.extension.base.BaseReshapingTests.test_align_series_frame,runtime,"(self, data, na_value)",pandas/tests/extension/base/reshaping.py#L153
+pandas.tests.extension.base.BaseReshapingTests.test_concat,runtime,"(self, data, in_frame)",pandas/tests/extension/base/reshaping.py#L18
+pandas.tests.extension.base.BaseReshapingTests.test_concat_all_na_block,runtime,"(self, data_missing, in_frame)",pandas/tests/extension/base/reshaping.py#L37
+pandas.tests.extension.base.BaseReshapingTests.test_concat_columns,runtime,"(self, data, na_value)",pandas/tests/extension/base/reshaping.py#L77
+pandas.tests.extension.base.BaseReshapingTests.test_concat_extension_arrays_copy_false,runtime,"(self, data, na_value)",pandas/tests/extension/base/reshaping.py#L101
+pandas.tests.extension.base.BaseReshapingTests.test_concat_mixed_dtypes,runtime,"(self, data)",pandas/tests/extension/base/reshaping.py#L51
+pandas.tests.extension.base.BaseReshapingTests.test_concat_with_reindex,runtime,"(self, data)",pandas/tests/extension/base/reshaping.py#L114
+pandas.tests.extension.base.BaseReshapingTests.test_merge,runtime,"(self, data, na_value)",pandas/tests/extension/base/reshaping.py#L185
+pandas.tests.extension.base.BaseReshapingTests.test_merge_on_extension_array,runtime,"(self, data)",pandas/tests/extension/base/reshaping.py#L216
+pandas.tests.extension.base.BaseReshapingTests.test_merge_on_extension_array_duplicates,runtime,"(self, data)",pandas/tests/extension/base/reshaping.py#L231
+pandas.tests.extension.base.BaseReshapingTests.test_ravel,runtime,"(self, data)",pandas/tests/extension/base/reshaping.py#L344
+pandas.tests.extension.base.BaseReshapingTests.test_set_frame_expand_extension_with_regular,runtime,"(self, data)",pandas/tests/extension/base/reshaping.py#L173
+pandas.tests.extension.base.BaseReshapingTests.test_set_frame_expand_regular_with_extension,runtime,"(self, data)",pandas/tests/extension/base/reshaping.py#L167
+pandas.tests.extension.base.BaseReshapingTests.test_set_frame_overwrite_object,runtime,"(self, data)",pandas/tests/extension/base/reshaping.py#L179
+pandas.tests.extension.base.BaseReshapingTests.test_stack,runtime,"(self, data, columns, future_stack)",pandas/tests/extension/base/reshaping.py#L261
+pandas.tests.extension.base.BaseReshapingTests.test_transpose,runtime,"(self, data)",pandas/tests/extension/base/reshaping.py#L356
+pandas.tests.extension.base.BaseReshapingTests.test_transpose_frame,runtime,"(self, data)",pandas/tests/extension/base/reshaping.py#L375
+pandas.tests.extension.base.BaseReshapingTests.test_unstack,runtime,"(self, data, index, obj)",pandas/tests/extension/base/reshaping.py#L305
+pandas.tests.extension.base.BaseSetitemTests,runtime,(),pandas/tests/extension/base/setitem.py#L10
+pandas.tests.extension.base.BaseSetitemTests.full_indexer,runtime,"(self, request)",pandas/tests/extension/base/setitem.py#L31
+pandas.tests.extension.base.BaseSetitemTests.skip_if_immutable,runtime,"(self, dtype, request)",pandas/tests/extension/base/setitem.py#L41
+pandas.tests.extension.base.BaseSetitemTests.test_delitem_series,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L449
+pandas.tests.extension.base.BaseSetitemTests.test_is_immutable,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L56
+pandas.tests.extension.base.BaseSetitemTests.test_loc_setitem_with_expansion_preserves_ea_index_dtype,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L315
+pandas.tests.extension.base.BaseSetitemTests.test_loc_setitem_with_expansion_retains_ea_dtype,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L476
+pandas.tests.extension.base.BaseSetitemTests.test_readonly_propagates_to_numpy_array,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L509
+pandas.tests.extension.base.BaseSetitemTests.test_readonly_propagates_to_numpy_array_method,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L525
+pandas.tests.extension.base.BaseSetitemTests.test_readonly_property,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L489
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_2d_values,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L468
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_empty_indexer,runtime,"(self, data, box_in_series)",pandas/tests/extension/base/setitem.py#L96
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_expand_columns,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L288
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_expand_with_extension,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L304
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_frame_2d_values,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L432
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_frame_invalid_length,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L331
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_iloc_scalar_mixed,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L132
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_iloc_scalar_multiple_homogoneous,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L142
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_iloc_scalar_single,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L137
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_integer_array,runtime,"(self, data, idx, box_in_series)",pandas/tests/extension/base/setitem.py#L196
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_integer_array_with_repeats,runtime,"(self, data, idx, box_in_series)",pandas/tests/extension/base/setitem.py#L212
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_integer_with_missing_raises,runtime,"(self, data, idx, box_in_series)",pandas/tests/extension/base/setitem.py#L232
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_invalid,runtime,"(self, data, invalid_scalar)",pandas/tests/extension/base/setitem.py#L460
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_loc_iloc_slice,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L356
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_loc_scalar_mixed,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L117
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_loc_scalar_multiple_homogoneous,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L127
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_loc_scalar_single,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L122
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_mask,runtime,"(self, data, mask, box_in_series)",pandas/tests/extension/base/setitem.py#L156
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_mask_aligned,runtime,"(self, data, as_callable, setter)",pandas/tests/extension/base/setitem.py#L250
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_mask_boolean_array_with_na,runtime,"(self, data, box_in_series)",pandas/tests/extension/base/setitem.py#L179
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_mask_broadcast,runtime,"(self, data, setter)",pandas/tests/extension/base/setitem.py#L274
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_mask_raises,runtime,"(self, data, box_in_series)",pandas/tests/extension/base/setitem.py#L165
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_preserves_views,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L384
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_scalar,runtime,"(self, data, setter)",pandas/tests/extension/base/setitem.py#L111
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_scalar_key_sequence_raise,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L379
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_scalar_series,runtime,"(self, data, box_in_series)",pandas/tests/extension/base/setitem.py#L64
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_sequence,runtime,"(self, data, box_in_series)",pandas/tests/extension/base/setitem.py#L70
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_sequence_broadcasts,runtime,"(self, data, box_in_series)",pandas/tests/extension/base/setitem.py#L103
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_sequence_mismatched_length_raises,runtime,"(self, data, as_array)",pandas/tests/extension/base/setitem.py#L79
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_series,runtime,"(self, data, full_indexer)",pandas/tests/extension/base/setitem.py#L417
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_slice,runtime,"(self, data, box_in_series)",pandas/tests/extension/base/setitem.py#L346
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_slice_array,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L374
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_slice_mismatch_length_raises,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L369
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_tuple_index,runtime,"(self, data)",pandas/tests/extension/base/setitem.py#L340
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_with_expansion_dataframe_column,runtime,"(self, data, full_indexer)",pandas/tests/extension/base/setitem.py#L393
+pandas.tests.extension.base.BaseSetitemTests.test_setitem_with_expansion_row,runtime,"(self, data, na_value)",pandas/tests/extension/base/setitem.py#L403
+pandas.tests.extension.base.BaseUnaryOpsTests,runtime,(),pandas/tests/extension/base/ops.py#L294
+pandas.tests.extension.base.BaseUnaryOpsTests.test_invert,runtime,"(self, data)",pandas/tests/extension/base/ops.py#L295
+pandas.tests.extension.base.BaseUnaryOpsTests.test_unary_ufunc_dunder_equivalence,runtime,"(self, data, ufunc)",pandas/tests/extension/base/ops.py#L314
+pandas.tests.extension.base.Dim2CompatTests,runtime,(),pandas/tests/extension/base/dim2.py#L20
+pandas.tests.extension.base.Dim2CompatTests.skip_if_doesnt_support_2d,runtime,"(self, dtype, request)",pandas/tests/extension/base/dim2.py#L25
+pandas.tests.extension.base.Dim2CompatTests.test_concat_2d,runtime,"(self, data)",pandas/tests/extension/base/dim2.py#L159
+pandas.tests.extension.base.Dim2CompatTests.test_delete_2d,runtime,"(self, data)",pandas/tests/extension/base/dim2.py#L67
+pandas.tests.extension.base.Dim2CompatTests.test_fillna_2d_method,runtime,"(self, data_missing, method)",pandas/tests/extension/base/dim2.py#L180
+pandas.tests.extension.base.Dim2CompatTests.test_frame_from_2d_array,runtime,"(self, data)",pandas/tests/extension/base/dim2.py#L53
+pandas.tests.extension.base.Dim2CompatTests.test_getitem_2d,runtime,"(self, data)",pandas/tests/extension/base/dim2.py#L110
+pandas.tests.extension.base.Dim2CompatTests.test_iter_2d,runtime,"(self, data)",pandas/tests/extension/base/dim2.py#L136
+pandas.tests.extension.base.Dim2CompatTests.test_reductions_2d_axis0,runtime,"(self, data, method, min_count)",pandas/tests/extension/base/dim2.py#L230
+pandas.tests.extension.base.Dim2CompatTests.test_reductions_2d_axis1,runtime,"(self, data, method)",pandas/tests/extension/base/dim2.py#L287
+pandas.tests.extension.base.Dim2CompatTests.test_reductions_2d_axis_none,runtime,"(self, data, method)",pandas/tests/extension/base/dim2.py#L204
+pandas.tests.extension.base.Dim2CompatTests.test_repr_2d,runtime,"(self, data)",pandas/tests/extension/base/dim2.py#L88
+pandas.tests.extension.base.Dim2CompatTests.test_reshape,runtime,"(self, data)",pandas/tests/extension/base/dim2.py#L96
+pandas.tests.extension.base.Dim2CompatTests.test_shift_2d,runtime,"(self, data)",pandas/tests/extension/base/dim2.py#L35
+pandas.tests.extension.base.Dim2CompatTests.test_swapaxes,runtime,"(self, data)",pandas/tests/extension/base/dim2.py#L60
+pandas.tests.extension.base.Dim2CompatTests.test_take_2d,runtime,"(self, data)",pandas/tests/extension/base/dim2.py#L80
+pandas.tests.extension.base.Dim2CompatTests.test_tolist_2d,runtime,"(self, data)",pandas/tests/extension/base/dim2.py#L148
+pandas.tests.extension.base.Dim2CompatTests.test_transpose,runtime,"(self, data)",pandas/tests/extension/base/dim2.py#L46
+pandas.tests.extension.base.ExtensionTests,runtime,(),pandas/tests/extension/base/__init__.py#L69
+pandas.tests.extension.base.NDArrayBacked2DTests,runtime,(),pandas/tests/extension/base/dim2.py#L308
+pandas.tests.extension.base.NDArrayBacked2DTests.test_copy_order,runtime,"(self, data)",pandas/tests/extension/base/dim2.py#L311
+pandas.tests.extension.conftest.all_arithmetic_operators,runtime,(request),pandas/tests/extension/conftest.py#L257
+pandas.tests.extension.conftest.all_boolean_reductions,runtime,(request),pandas/tests/extension/conftest.py#L241
+pandas.tests.extension.conftest.all_data,runtime,"(request, data, data_missing)",pandas/tests/extension/conftest.py#L48
+pandas.tests.extension.conftest.all_numeric_accumulations,runtime,(request),pandas/tests/extension/conftest.py#L249
+pandas.tests.extension.conftest.all_numeric_reductions,runtime,(request),pandas/tests/extension/conftest.py#L233
+pandas.tests.extension.conftest.all_reductions,runtime,(request),pandas/tests/extension/conftest.py#L225
+pandas.tests.extension.conftest.as_array,runtime,(request),pandas/tests/extension/conftest.py#L199
+pandas.tests.extension.conftest.as_frame,runtime,(request),pandas/tests/extension/conftest.py#L165
+pandas.tests.extension.conftest.as_series,runtime,(request),pandas/tests/extension/conftest.py#L173
+pandas.tests.extension.conftest.box_in_series,runtime,(request),pandas/tests/extension/conftest.py#L143
+pandas.tests.extension.conftest.comparison_op,runtime,(request),pandas/tests/extension/conftest.py#L265
+pandas.tests.extension.conftest.data,runtime,(),pandas/tests/extension/conftest.py#L16
+pandas.tests.extension.conftest.data_for_grouping,runtime,(),pandas/tests/extension/conftest.py#L128
+pandas.tests.extension.conftest.data_for_sorting,runtime,(),pandas/tests/extension/conftest.py#L80
+pandas.tests.extension.conftest.data_for_twos,runtime,(dtype),pandas/tests/extension/conftest.py#L27
+pandas.tests.extension.conftest.data_missing,runtime,(),pandas/tests/extension/conftest.py#L42
+pandas.tests.extension.conftest.data_missing_for_sorting,runtime,(),pandas/tests/extension/conftest.py#L94
+pandas.tests.extension.conftest.data_repeated,runtime,(data),pandas/tests/extension/conftest.py#L57
+pandas.tests.extension.conftest.dtype,runtime,(),pandas/tests/extension/conftest.py#L10
+pandas.tests.extension.conftest.fillna_method,runtime,(request),pandas/tests/extension/conftest.py#L190
+pandas.tests.extension.conftest.groupby_apply_op,runtime,(request),pandas/tests/extension/conftest.py#L157
+pandas.tests.extension.conftest.invalid_scalar,runtime,(data),pandas/tests/extension/conftest.py#L207
+pandas.tests.extension.conftest.na_cmp,runtime,(),pandas/tests/extension/conftest.py#L105
+pandas.tests.extension.conftest.na_value,runtime,(dtype),pandas/tests/extension/conftest.py#L118
+pandas.tests.extension.conftest.use_numpy,runtime,(request),pandas/tests/extension/conftest.py#L181
+pandas.tests.extension.conftest.using_nan_is_na,runtime,(request),pandas/tests/extension/conftest.py#L273
 pandas.timedelta_range,manual,"pandas.timedelta_range(start=None, end=None, periods=None, freq=None, name=None, closed=None, *, unit=None)",https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.timedelta_range.html#pandas.timedelta_range
 pandas.timedelta_range,runtime,"(start=None, end=None, periods: 'int | None' = None, freq=None, name=None, closed=None, *, unit: 'TimeUnit | None' = None) -> 'TimedeltaIndex'",pandas/core/indexes/timedeltas.py#L937
 pandas.to_datetime,manual,"pandas.to_datetime(arg, errors='raise', dayfirst=False, yearfirst=False, utc=False, format=None, exact=<no_default>, unit=None, origin='unix', cache=True)",https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.to_datetime.html#pandas.to_datetime
@@ -6869,6 +7274,11 @@ pandas.to_timedelta,runtime,"(arg: 'str | int | float | timedelta | list[Any] | 
 pandas.tseries.api.guess_datetime_format,manual,"pandas.tseries.api.guess_datetime_format(dt_str, dayfirst=False)",https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.tseries.api.guess_datetime_format.html#pandas.tseries.api.guess_datetime_format
 pandas.tseries.api.guess_datetime_format,runtime,"(dt_str: 'str', dayfirst=False) -> 'str | None'",pandas/_libs/tslibs/parsing.pyx#L915
 pandas.tseries.api.infer_freq,runtime,(index: 'DatetimeIndex | TimedeltaIndex | Series | DatetimeLikeArrayMixin') -> 'str | BaseOffset | None',pandas/tseries/frequencies.py#L176
+pandas.tseries.api.offsets.CBMonthBegin,runtime,"(n=1, normalize=False, weekmask='Mon Tue Wed Thu Fri', holidays=None, calendar=None, offset=datetime.timedelta(0))",pandas/_libs/tslibs/offsets.pyx#L7579
+pandas.tseries.api.offsets.CBMonthEnd,runtime,"(n=1, normalize=False, weekmask='Mon Tue Wed Thu Fri', holidays=None, calendar=None, offset=datetime.timedelta(0))",pandas/_libs/tslibs/offsets.pyx#L7486
+pandas.tseries.api.offsets.CustomBusinessMonthBegin,runtime,"(n=1, normalize=False, weekmask='Mon Tue Wed Thu Fri', holidays=None, calendar=None, offset=datetime.timedelta(0))",pandas/_libs/tslibs/offsets.pyx#L7579
+pandas.tseries.api.offsets.CustomBusinessMonthEnd,runtime,"(n=1, normalize=False, weekmask='Mon Tue Wed Thu Fri', holidays=None, calendar=None, offset=datetime.timedelta(0))",pandas/_libs/tslibs/offsets.pyx#L7486
+pandas.tseries.api.offsets.YearEnd,runtime,"(n=1, normalize=False, month=None)",pandas/_libs/tslibs/offsets.pyx#L4027
 pandas.tseries.frequencies.ABCIndex,runtime,(),pandas/core/dtypes/generic.py#L91
 pandas.tseries.frequencies.ABCSeries,runtime,(),pandas/core/dtypes/generic.py#L114
 pandas.tseries.frequencies.ArrowDtype,runtime,(pyarrow_dtype: 'pa.DataType') -> 'None',pandas/core/dtypes/dtypes.py#L2224
@@ -6905,6 +7315,7 @@ pandas.tseries.holiday.AbstractHolidayCalendar.merge_class,runtime,"(base, other
 pandas.tseries.holiday.AbstractHolidayCalendar.rule_from_name,manual,AbstractHolidayCalendar.rule_from_name(name),https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.tseries.holiday.AbstractHolidayCalendar.rule_from_name.html#pandas.tseries.holiday.AbstractHolidayCalendar.rule_from_name
 pandas.tseries.holiday.AbstractHolidayCalendar.rule_from_name,runtime,"(self, name: 'str') -> 'Holiday | None'",pandas/tseries/holiday.py#L903
 pandas.tseries.holiday.DatetimeIndex,runtime,"(data=None, freq: 'Frequency | lib.NoDefault' = <no_default>, tz=<no_default>, ambiguous: 'TimeAmbiguous | lib.NoDefault' = <no_default>, dayfirst: 'bool | lib.NoDefault' = <no_default>, yearfirst: 'bool | lib.NoDefault' = <no_default>, dtype: 'Dtype | None' = None, copy: 'bool | None' = None, name: 'Hashable | None' = None) -> 'Self'",pandas/core/indexes/datetimes.py#L116
+pandas.tseries.holiday.FR.__call__,runtime,"(self, n)",pandas/tseries/holiday.py#L15
 pandas.tseries.holiday.Holiday,manual,"class pandas.tseries.holiday.Holiday(name, year=None, month=None, day=None, offset=None, observance=None, start_date=None, end_date=None, days_of_week=None, exclude_dates=None)",https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.tseries.holiday.Holiday.html#pandas.tseries.holiday.Holiday
 pandas.tseries.holiday.Holiday,runtime,"(name: 'str', year=None, month=None, day=None, offset: 'BaseOffset | list[BaseOffset] | None' = None, observance: 'Callable[[datetime], datetime] | None' = None, start_date=None, end_date=None, days_of_week: 'tuple[int, ...] | None' = None, exclude_dates: 'DatetimeIndex | None' = None) -> 'None'",pandas/tseries/holiday.py#L450
 pandas.tseries.holiday.Holiday.__repr__,runtime,(self) -> 'str',pandas/tseries/holiday.py#L579
@@ -6913,7 +7324,12 @@ pandas.tseries.holiday.Holiday.dates,runtime,"(self, start_date, end_date, retur
 pandas.tseries.holiday.HolidayCalendarFactory,manual,"pandas.tseries.holiday.HolidayCalendarFactory(name, base, other, base_class=<class 'pandas.tseries.holiday.AbstractHolidayCalendar'>)",https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.tseries.holiday.HolidayCalendarFactory.html#pandas.tseries.holiday.HolidayCalendarFactory
 pandas.tseries.holiday.HolidayCalendarFactory,runtime,"(name: 'str', base, other, base_class=<class 'pandas.tseries.holiday.AbstractHolidayCalendar'>)",pandas/tseries/holiday.py#L1213
 pandas.tseries.holiday.HolidayCalendarMetaClass,runtime,"(clsname: 'str', bases, attrs)",pandas/tseries/holiday.py#L848
+pandas.tseries.holiday.MO.__call__,runtime,"(self, n)",pandas/tseries/holiday.py#L16
+pandas.tseries.holiday.SA.__call__,runtime,"(self, n)",pandas/tseries/holiday.py#L17
+pandas.tseries.holiday.SU.__call__,runtime,"(self, n)",pandas/tseries/holiday.py#L18
 pandas.tseries.holiday.Series,runtime,"(data=None, index=None, dtype: 'Dtype | None' = None, name=None, copy: 'bool | None' = None) -> 'None'",pandas/core/series.py#L219
+pandas.tseries.holiday.TH.__call__,runtime,"(self, n)",pandas/tseries/holiday.py#L19
+pandas.tseries.holiday.TU.__call__,runtime,"(self, n)",pandas/tseries/holiday.py#L20
 pandas.tseries.holiday.Timestamp,runtime,"(ts_input=<object object>, year=None, month=None, day=None, hour=None, minute=None, second=None, microsecond=None, tzinfo=None, *, nanosecond=None, tz=<object object>, unit=None, fold=None)",pandas/_libs/tslibs/timestamps.pyx#L2012
 pandas.tseries.holiday.USFederalHolidayCalendar,manual,"class pandas.tseries.holiday.USFederalHolidayCalendar(name='', rules=None)",https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.tseries.holiday.USFederalHolidayCalendar.html#pandas.tseries.holiday.USFederalHolidayCalendar
 pandas.tseries.holiday.USFederalHolidayCalendar,runtime,"(name: 'str' = '', rules=None) -> 'None'",pandas/tseries/holiday.py#L1156
@@ -6921,6 +7337,7 @@ pandas.tseries.holiday.USFederalHolidayCalendar.holidays,runtime,"(self, start=N
 pandas.tseries.holiday.USFederalHolidayCalendar.merge,runtime,"(self, other, inplace: 'bool' = False)",pandas/tseries/holiday.py#L1082
 pandas.tseries.holiday.USFederalHolidayCalendar.merge_class,runtime,"(base, other)",pandas/tseries/holiday.py#L1020
 pandas.tseries.holiday.USFederalHolidayCalendar.rule_from_name,runtime,"(self, name: 'str') -> 'Holiday | None'",pandas/tseries/holiday.py#L903
+pandas.tseries.holiday.WE.__call__,runtime,"(self, n)",pandas/tseries/holiday.py#L21
 pandas.tseries.holiday.after_nearest_workday,manual,pandas.tseries.holiday.after_nearest_workday(dt),https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.tseries.holiday.after_nearest_workday.html#pandas.tseries.holiday.after_nearest_workday
 pandas.tseries.holiday.after_nearest_workday,runtime,(dt: 'datetime') -> 'datetime',pandas/tseries/holiday.py#L414
 pandas.tseries.holiday.before_nearest_workday,manual,pandas.tseries.holiday.before_nearest_workday(dt),https://pandas.pydata.org/pandas-docs/version/3.1/reference/api/pandas.tseries.holiday.before_nearest_workday.html#pandas.tseries.holiday.before_nearest_workday

@@ -2,6 +2,7 @@ symbol,case,profile,example,check
 pandas.ArrowDtype,arrow,extended,examples/checks.py#L256,"Compare validity, column names and nested list order across Arrow formats."
 pandas.Categorical,groups,core,examples/checks.py#L118,Reconstruct sums and row-aligned output with an unused category.
 pandas.DataFrame.__getitem__,isolated_writes,core,examples/checks.py#L80,"Check writes through row positions, label alignment and a shared buffer."
+pandas.DataFrame.__hash__,hashability,core,examples/checks.py#L381,Distinguish hashable labels from the containers that hold them.
 pandas.DataFrame.copy,isolated_writes,core,examples/checks.py#L80,"Check writes through row positions, label alignment and a shared buffer."
 pandas.DataFrame.groupby,groups,core,examples/checks.py#L118,Reconstruct sums and row-aligned output with an unused category.
 pandas.DataFrame.iloc,isolated_writes,core,examples/checks.py#L80,"Check writes through row positions, label alignment and a shared buffer."
@@ -18,15 +19,19 @@ pandas.DatetimeIndex.tz_convert,wall_times,core,examples/checks.py#L167,Compare 
 pandas.DatetimeIndex.tz_localize,wall_times,core,examples/checks.py#L167,Compare both folds of a New York clock and bins that meet at midnight.
 pandas.ExcelFile,excel,extended,examples/checks.py#L298,Compare named worksheets across independent writers and readers.
 pandas.ExcelWriter,excel,extended,examples/checks.py#L298,Compare named worksheets across independent writers and readers.
+pandas.Index.__hash__,hashability,core,examples/checks.py#L381,Distinguish hashable labels from the containers that hold them.
 pandas.Index.get_indexer_non_unique,alignment,core,examples/checks.py#L58,Align distinct labels and enumerate repeated and absent matches.
+pandas.Int64Dtype.__from_arrow__,extension_arrays,extended,examples/checks.py#L333,Preserve null positions through chunked Arrow conversion and scalar mapping.
 pandas.NA,nullable,core,examples/checks.py#L103,Compare three-valued logic and boolean selection with a truth table.
 pandas.Series.__and__,nullable,core,examples/checks.py#L103,Compare three-valued logic and boolean selection with a truth table.
+pandas.Series.__hash__,hashability,core,examples/checks.py#L381,Distinguish hashable labels from the containers that hold them.
 pandas.Series.__or__,nullable,core,examples/checks.py#L103,Compare three-valued logic and boolean selection with a truth table.
 pandas.Series.add,alignment,core,examples/checks.py#L58,Align distinct labels and enumerate repeated and absent matches.
 pandas.Series.align,alignment,core,examples/checks.py#L58,Align distinct labels and enumerate repeated and absent matches.
 pandas.Series.cat.codes,bin_edges,core,examples/checks.py#L192,"Reconstruct codes and frequencies at included, excluded and missing edges."
 pandas.Series.list.flatten,arrow,extended,examples/checks.py#L256,"Compare validity, column names and nested list order across Arrow formats."
 pandas.Series.loc,nullable,core,examples/checks.py#L103,Compare three-valued logic and boolean selection with a truth table.
+pandas.Series.map,extension_arrays,extended,examples/checks.py#L333,Preserve null positions through chunked Arrow conversion and scalar mapping.
 pandas.Series.plot.line,rendering,extended,examples/checks.py#L312,Check table text and plotted coordinates using an in-memory backend.
 pandas.Series.reindex,alignment,core,examples/checks.py#L58,Align distinct labels and enumerate repeated and absent matches.
 pandas.Series.resample,wall_times,core,examples/checks.py#L167,Compare both folds of a New York clock and bins that meet at midnight.
@@ -39,7 +44,9 @@ pandas.api.typing.Resampler.sum,wall_times,core,examples/checks.py#L167,Compare 
 pandas.api.typing.Rolling.sum,windows,core,examples/checks.py#L144,Compare trailing variance and forward sums with direct slices.
 pandas.api.typing.Rolling.var,windows,core,examples/checks.py#L144,Compare trailing variance and forward sums with direct slices.
 pandas.api.typing.SeriesGroupBy.transform,groups,core,examples/checks.py#L118,Reconstruct sums and row-aligned output with an unused category.
+pandas.arrays.ArrowExtensionArray._cast_pointwise_result,extension_arrays,extended,examples/checks.py#L333,Preserve null positions through chunked Arrow conversion and scalar mapping.
 pandas.arrays.BooleanArray,nullable,core,examples/checks.py#L103,Compare three-valued logic and boolean selection with a truth table.
+pandas.arrays.IntegerArray.__arrow_array__,extension_arrays,extended,examples/checks.py#L333,Preserve null positions through chunked Arrow conversion and scalar mapping.
 pandas.concat,text,core,examples/checks.py#L204,Preserve embedded separators and newlines across chunks and JSON lines.
 pandas.cut,bin_edges,core,examples/checks.py#L192,"Reconstruct codes and frequencies at included, excluded and missing edges."
 pandas.date_range,wall_times,core,examples/checks.py#L167,Compare both folds of a New York clock and bins that meet at midnight.
@@ -58,3 +65,7 @@ pandas.read_parquet,arrow,extended,examples/checks.py#L256,"Compare validity, co
 pandas.read_sql_query,sql,core,examples/checks.py#L224,Compare parameterized SQLite selection with a local list of rows.
 pandas.set_option,option_restore,core,examples/checks.py#L238,Verify restoration on normal and exceptional exit from nested contexts.
 pandas.to_datetime,wall_times,core,examples/checks.py#L167,Compare both folds of a New York clock and bins that meet at midnight.
+pandas.tseries.api.offsets.MonthEnd.rollforward,calendar_rules,core,examples/checks.py#L358,Check leap month ends and holiday rules for the first and last Monday.
+pandas.tseries.holiday.MO.__call__,calendar_rules,core,examples/checks.py#L358,Check leap month ends and holiday rules for the first and last Monday.
+pandas.tseries.holiday.USLaborDay.dates,calendar_rules,core,examples/checks.py#L358,Check leap month ends and holiday rules for the first and last Monday.
+pandas.tseries.holiday.USMemorialDay.dates,calendar_rules,core,examples/checks.py#L358,Check leap month ends and holiday rules for the first and last Monday.

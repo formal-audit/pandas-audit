@@ -54,6 +54,7 @@ Rebuild periods from ordinals and frequency. Check pre-epoch dates, anchored qua
 - [`pandas.api.types.PeriodDtype.__setstate__`](../pandas/PeriodDtype.md#perioddtype-setstate) · [Shared review](../pandas/PeriodDtype.md#perioddtype-setstate)
 - [`pandas.api.types.PeriodDtype.__str__`](../pandas/PeriodDtype.md#perioddtype-str) · [Shared review](../pandas/PeriodDtype.md#perioddtype-str)
 - [`pandas.api.types.PeriodDtype._get_common_dtype`](../pandas/PeriodDtype.md#perioddtype-get-common-dtype) · [Shared review](../pandas/PeriodDtype.md#perioddtype-get-common-dtype)
+- [`pandas.api.types.PeriodDtype._get_plot_converter`](../pandas/PeriodDtype.md#perioddtype-get-plot-converter) · [Shared review](../pandas/PeriodDtype.md#perioddtype-get-plot-converter)
 - [`pandas.api.types.PeriodDtype._is_boolean`](../pandas/PeriodDtype.md#perioddtype-is-boolean) · [Shared review](../pandas/PeriodDtype.md#perioddtype-is-boolean)
 - [`pandas.api.types.PeriodDtype._is_numeric`](../pandas/PeriodDtype.md#perioddtype-is-numeric) · [Shared review](../pandas/PeriodDtype.md#perioddtype-is-numeric)
 - [`pandas.api.types.PeriodDtype._metadata`](../pandas/PeriodDtype.md#perioddtype-metadata) · [Shared review](../pandas/PeriodDtype.md#perioddtype-metadata)

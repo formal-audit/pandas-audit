@@ -230,7 +230,10 @@ def collect(c):
         p.relative_to(c.src).as_posix() for p in sorted(test_root.rglob("test_*.py"))
     ]
     candidates = {}
-    for path in tests:
+    extension_tests = [
+        path for path in c.info["trees"] if path.startswith("pandas/tests/")
+    ]
+    for path in tests + extension_tests:
         local = path.removeprefix("pandas/tests/")
         candidates[path] = set().union(
             *(
@@ -246,7 +249,7 @@ def collect(c):
         refs.extend(mentions(c, path, ast.parse(text, filename=path), True))
     for path, tree in c.info["trees"].items():
         if path.endswith(".py"):
-            refs.extend(mentions(c, path, tree, False))
+            refs.extend(mentions(c, path, tree, path in extension_tests))
     selected = defaultdict(list)
     for symbol, category, relation, src, caller, form in refs:
         if category == "test":

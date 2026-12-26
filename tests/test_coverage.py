@@ -28,11 +28,68 @@ class CoverageTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "pandas.DataFrame"):
             check_coverage(ROOT, api, self.index.targets)
 
+    def test_missing_recursive_export(self):
+        api = dict(self.index.api)
+        del api["pandas.tseries.api.offsets.Day"]
+        with self.assertRaisesRegex(ValueError, "tseries.api.offsets.Day"):
+            check_coverage(ROOT, api, self.index.targets)
+
+    def test_missing_value_member(self):
+        api = dict(self.index.api)
+        del api["pandas.tseries.holiday.USLaborDay.dates"]
+        with self.assertRaisesRegex(ValueError, "Missing exported object member"):
+            check_coverage(ROOT, api, self.index.targets)
+
+    def test_missing_optional_protocol(self):
+        targets = dict(self.index.targets)
+        del targets["pandas.api.extensions.ExtensionArray.__arrow_array__"]
+        with self.assertRaisesRegex(ValueError, "Missing extension contract"):
+            check_coverage(ROOT, self.index.api, targets)
+
+    def test_missing_extension_test(self):
+        api = dict(self.index.api)
+        del api["pandas.tests.extension.base.BaseDtypeTests.test_name"]
+        with self.assertRaisesRegex(ValueError, "Extension testing paths"):
+            check_coverage(ROOT, api, self.index.targets)
+
+    def test_extension_fixtures(self):
+        rows = {r["symbol"]: r for r in records(ROOT, "interfaces/extension-tests")}
+        base = "pandas.tests.extension.base."
+        self.assertEqual(
+            rows[base + "ExtensionTests.test_name"]["progress"],
+            base + "BaseDtypeTests.test_name",
+        )
+        self.assertEqual(
+            rows["pandas.tests.extension.conftest.dtype"]["role"],
+            "required fixture",
+        )
+        item = rows[base + "BaseSetitemTests.test_setitem_integer_with_missing_raises"]
+        self.assertEqual(item["fixture_names"], "data")
+        self.assertIn("box_in_series", item["parametrized"].split())
+        self.assertEqual(
+            rows[base + "BasePlottingTests.test_plot_on_y_axis"]["class_fixtures"],
+            "plot_data",
+        )
+
     def test_missing_accessor(self):
         api = dict(self.index.api)
         del api["pandas.Series.str.contains"]
         with self.assertRaisesRegex(ValueError, "pandas.Series.str.contains"):
             check_coverage(ROOT, api, self.index.targets)
+
+    def test_excluded_inherited_method(self):
+        api = dict(self.index.api)
+        name = "pandas.RangeIndex.to_numpy"
+        api[name] = {**api[name], "scope": "exposed"}
+        with self.assertRaisesRegex(ValueError, name):
+            check_coverage(ROOT, api, self.index.targets)
+
+    def test_excluded_choice(self):
+        targets = dict(self.index.targets)
+        name = "pandas.merge(how='left')"
+        targets[name] = {**targets[name], "scope": "exposed"}
+        with self.assertRaisesRegex(ValueError, "Choice scope"):
+            check_coverage(ROOT, self.index.api, targets)
 
     def test_missing_result_member(self):
         targets = dict(self.index.targets)

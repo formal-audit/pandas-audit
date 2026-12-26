@@ -6,6 +6,7 @@ pandas.ArrowDtype.__ne__,pandas.ArrowDtype,__ne__,pandas.api.extensions.Extensio
 pandas.ArrowDtype.__repr__,pandas.ArrowDtype,__repr__,pandas.ArrowDtype,pandas/core/dtypes/dtypes.py#L2287
 pandas.ArrowDtype.__str__,pandas.ArrowDtype,__str__,pandas.core.dtypes.base.StorageExtensionDtype,pandas/core/dtypes/base.py#L512
 pandas.ArrowDtype._get_common_dtype,pandas.ArrowDtype,_get_common_dtype,pandas.ArrowDtype,pandas/core/dtypes/dtypes.py#L2532
+pandas.ArrowDtype._get_plot_converter,pandas.ArrowDtype,_get_plot_converter,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L477
 pandas.ArrowDtype._is_boolean,pandas.ArrowDtype,_is_boolean,pandas.ArrowDtype,pandas/core/dtypes/dtypes.py#L2526
 pandas.ArrowDtype._is_numeric,pandas.ArrowDtype,_is_numeric,pandas.ArrowDtype,pandas/core/dtypes/dtypes.py#L2514
 pandas.ArrowDtype._metadata,pandas.ArrowDtype,_metadata,pandas.ArrowDtype,pandas/core/dtypes/dtypes.py#L2272
@@ -16,6 +17,7 @@ pandas.BooleanDtype.__ne__,pandas.BooleanDtype,__ne__,pandas.api.extensions.Exte
 pandas.BooleanDtype.__repr__,pandas.BooleanDtype,__repr__,pandas.BooleanDtype,pandas/core/arrays/boolean.py#L121
 pandas.BooleanDtype.__str__,pandas.BooleanDtype,__str__,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L135
 pandas.BooleanDtype._get_common_dtype,pandas.BooleanDtype,_get_common_dtype,pandas.core.dtypes.dtypes.BaseMaskedDtype,pandas/core/dtypes/dtypes.py#L1720
+pandas.BooleanDtype._get_plot_converter,pandas.BooleanDtype,_get_plot_converter,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L477
 pandas.BooleanDtype._is_boolean,pandas.BooleanDtype,_is_boolean,pandas.BooleanDtype,pandas/core/arrays/boolean.py#L125
 pandas.BooleanDtype._is_numeric,pandas.BooleanDtype,_is_numeric,pandas.BooleanDtype,pandas/core/arrays/boolean.py#L129
 pandas.BooleanDtype._metadata,pandas.BooleanDtype,_metadata,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L133
@@ -28,6 +30,7 @@ pandas.Categorical.__eq__,pandas.Categorical,__eq__,pandas.Categorical,pandas/co
 pandas.Categorical.__ge__,pandas.Categorical,__ge__,pandas.Categorical,pandas/core/arrays/categorical.py#L135
 pandas.Categorical.__getitem__,pandas.Categorical,__getitem__,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L385
 pandas.Categorical.__gt__,pandas.Categorical,__gt__,pandas.Categorical,pandas/core/arrays/categorical.py#L135
+pandas.Categorical.__hash__,pandas.Categorical,__hash__,pandas.Categorical,pandas/core/arrays/categorical.py#L259
 pandas.Categorical.__iter__,pandas.Categorical,__iter__,pandas.Categorical,pandas/core/arrays/categorical.py#L2434
 pandas.Categorical.__le__,pandas.Categorical,__le__,pandas.Categorical,pandas/core/arrays/categorical.py#L135
 pandas.Categorical.__len__,pandas.Categorical,__len__,pandas._libs.arrays.NDArrayBacked,pandas/_libs/arrays.pyx#L123
@@ -40,11 +43,13 @@ pandas.Categorical.__setitem__,pandas.Categorical,__setitem__,pandas.core.arrays
 pandas.Categorical.__setstate__,pandas.Categorical,__setstate__,pandas.Categorical,pandas/core/arrays/categorical.py#L1972
 pandas.Categorical.__sizeof__,pandas.Categorical,__sizeof__,pandas.core.base.PandasObject,pandas/core/base.py#L125
 pandas.Categorical._accumulate,pandas.Categorical,_accumulate,pandas.Categorical,pandas/core/arrays/categorical.py#L2809
+pandas.Categorical._cast_pointwise_result,pandas.Categorical,_cast_pointwise_result,pandas.Categorical,pandas/core/arrays/categorical.py#L564
 pandas.Categorical._concat_same_type,pandas.Categorical,_concat_same_type,pandas.Categorical,pandas/core/arrays/categorical.py#L2832
 pandas.Categorical._constructor,pandas.Categorical,_constructor,pandas.core.base.PandasObject,pandas/core/base.py#L101
 pandas.Categorical._explode,pandas.Categorical,_explode,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L2585
 pandas.Categorical._formatter,pandas.Categorical,_formatter,pandas.Categorical,pandas/core/arrays/categorical.py#L2458
 pandas.Categorical._from_factorized,pandas.Categorical,_from_factorized,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L190
+pandas.Categorical._from_scalars,pandas.Categorical,_from_scalars,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L416
 pandas.Categorical._from_sequence,pandas.Categorical,_from_sequence,pandas.Categorical,pandas/core/arrays/categorical.py#L559
 pandas.Categorical._from_sequence_of_strings,pandas.Categorical,_from_sequence_of_strings,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L338
 pandas.Categorical._hash_pandas_object,pandas.Categorical,_hash_pandas_object,pandas.Categorical,pandas/core/arrays/categorical.py#L2370
@@ -62,6 +67,7 @@ pandas.CategoricalDtype.__repr__,pandas.CategoricalDtype,__repr__,pandas.Categor
 pandas.CategoricalDtype.__setstate__,pandas.CategoricalDtype,__setstate__,pandas.CategoricalDtype,pandas/core/dtypes/dtypes.py#L398
 pandas.CategoricalDtype.__str__,pandas.CategoricalDtype,__str__,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L135
 pandas.CategoricalDtype._get_common_dtype,pandas.CategoricalDtype,_get_common_dtype,pandas.CategoricalDtype,pandas/core/dtypes/dtypes.py#L686
+pandas.CategoricalDtype._get_plot_converter,pandas.CategoricalDtype,_get_plot_converter,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L477
 pandas.CategoricalDtype._is_boolean,pandas.CategoricalDtype,_is_boolean,pandas.CategoricalDtype,pandas/core/dtypes/dtypes.py#L681
 pandas.CategoricalDtype._is_numeric,pandas.CategoricalDtype,_is_numeric,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L366
 pandas.CategoricalDtype._metadata,pandas.CategoricalDtype,_metadata,pandas.CategoricalDtype,pandas/core/dtypes/dtypes.py#L230
@@ -83,6 +89,7 @@ pandas.CategoricalIndex.__floordiv__,pandas.CategoricalIndex,__floordiv__,pandas
 pandas.CategoricalIndex.__ge__,pandas.CategoricalIndex,__ge__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L64
 pandas.CategoricalIndex.__getitem__,pandas.CategoricalIndex,__getitem__,pandas.Index,pandas/core/indexes/base.py#L5680
 pandas.CategoricalIndex.__gt__,pandas.CategoricalIndex,__gt__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L60
+pandas.CategoricalIndex.__hash__,pandas.CategoricalIndex,__hash__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L36
 pandas.CategoricalIndex.__iadd__,pandas.CategoricalIndex,__iadd__,pandas.Index,pandas/core/indexes/base.py#L3118
 pandas.CategoricalIndex.__invert__,pandas.CategoricalIndex,__invert__,pandas.Index,pandas/core/indexes/base.py#L7834
 pandas.CategoricalIndex.__iter__,pandas.CategoricalIndex,__iter__,pandas.core.base.IndexOpsMixin,pandas/core/base.py#L987
@@ -119,6 +126,7 @@ pandas.CategoricalIndex._constructor,pandas.CategoricalIndex,_constructor,pandas
 pandas.CategoricalIndex.str.__getitem__,pandas.CategoricalIndex.str,__getitem__,pandas.core.strings.accessor.StringMethods,pandas/core/strings/accessor.py#L253
 pandas.CategoricalIndex.str.__iter__,pandas.CategoricalIndex.str,__iter__,pandas.core.strings.accessor.StringMethods,pandas/core/strings/accessor.py#L257
 pandas.CategoricalIndex.str.__setattr__,pandas.CategoricalIndex.str,__setattr__,pandas.core.base.NoNewAttributesMixin,pandas/core/base.py#L158
+pandas.DataFrame._HANDLED_TYPES,pandas.DataFrame,_HANDLED_TYPES,pandas.DataFrame,pandas/core/frame.py#L422
 pandas.DataFrame.__abs__,pandas.DataFrame,__abs__,pandas.core.generic.NDFrame,pandas/core/generic.py#L1522
 pandas.DataFrame.__add__,pandas.DataFrame,__add__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L122
 pandas.DataFrame.__and__,pandas.DataFrame,__and__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L74
@@ -142,6 +150,7 @@ pandas.DataFrame.__getattr__,pandas.DataFrame,__getattr__,pandas.core.generic.ND
 pandas.DataFrame.__getitem__,pandas.DataFrame,__getitem__,pandas.DataFrame,pandas/core/frame.py#L4283
 pandas.DataFrame.__getstate__,pandas.DataFrame,__getstate__,pandas.core.generic.NDFrame,pandas/core/generic.py#L2012
 pandas.DataFrame.__gt__,pandas.DataFrame,__gt__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L60
+pandas.DataFrame.__hash__,pandas.DataFrame,__hash__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L36
 pandas.DataFrame.__iadd__,pandas.DataFrame,__iadd__,pandas.core.generic.NDFrame,pandas/core/generic.py#L12759
 pandas.DataFrame.__iand__,pandas.DataFrame,__iand__,pandas.core.generic.NDFrame,pandas/core/generic.py#L12800
 pandas.DataFrame.__ifloordiv__,pandas.DataFrame,__ifloordiv__,pandas.core.generic.NDFrame,pandas/core/generic.py#L12782
@@ -220,6 +229,7 @@ pandas.DatetimeIndex.__floordiv__,pandas.DatetimeIndex,__floordiv__,pandas.core.
 pandas.DatetimeIndex.__ge__,pandas.DatetimeIndex,__ge__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L64
 pandas.DatetimeIndex.__getitem__,pandas.DatetimeIndex,__getitem__,pandas.core.indexes.datetimelike.DatetimeTimedeltaMixin,pandas/core/indexes/datetimelike.py#L1438
 pandas.DatetimeIndex.__gt__,pandas.DatetimeIndex,__gt__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L60
+pandas.DatetimeIndex.__hash__,pandas.DatetimeIndex,__hash__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L36
 pandas.DatetimeIndex.__iadd__,pandas.DatetimeIndex,__iadd__,pandas.Index,pandas/core/indexes/base.py#L3118
 pandas.DatetimeIndex.__invert__,pandas.DatetimeIndex,__invert__,pandas.Index,pandas/core/indexes/base.py#L7834
 pandas.DatetimeIndex.__iter__,pandas.DatetimeIndex,__iter__,pandas.core.base.IndexOpsMixin,pandas/core/base.py#L987
@@ -264,6 +274,7 @@ pandas.DatetimeTZDtype.__repr__,pandas.DatetimeTZDtype,__repr__,pandas.core.dtyp
 pandas.DatetimeTZDtype.__setstate__,pandas.DatetimeTZDtype,__setstate__,pandas.DatetimeTZDtype,pandas/core/dtypes/dtypes.py#L976
 pandas.DatetimeTZDtype.__str__,pandas.DatetimeTZDtype,__str__,pandas.DatetimeTZDtype,pandas/core/dtypes/dtypes.py#L919
 pandas.DatetimeTZDtype._get_common_dtype,pandas.DatetimeTZDtype,_get_common_dtype,pandas.DatetimeTZDtype,pandas/core/dtypes/dtypes.py#L983
+pandas.DatetimeTZDtype._get_plot_converter,pandas.DatetimeTZDtype,_get_plot_converter,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L477
 pandas.DatetimeTZDtype._is_boolean,pandas.DatetimeTZDtype,_is_boolean,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L377
 pandas.DatetimeTZDtype._is_numeric,pandas.DatetimeTZDtype,_is_numeric,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L366
 pandas.DatetimeTZDtype._metadata,pandas.DatetimeTZDtype,_metadata,pandas.DatetimeTZDtype,pandas/core/dtypes/dtypes.py#L770
@@ -275,6 +286,7 @@ pandas.ExcelWriter.__exit__,pandas.ExcelWriter,__exit__,pandas.ExcelWriter,panda
 pandas.ExcelWriter.__fspath__,pandas.ExcelWriter,__fspath__,pandas.ExcelWriter,pandas/io/excel/_base.py#L1378
 pandas.Flags.__eq__,pandas.Flags,__eq__,pandas.Flags,pandas/core/flags.py#L126
 pandas.Flags.__getitem__,pandas.Flags,__getitem__,pandas.Flags,pandas/core/flags.py#L112
+pandas.Flags.__hash__,pandas.Flags,__hash__,pandas.Flags,pandas/core/flags.py#L13
 pandas.Flags.__repr__,pandas.Flags,__repr__,pandas.Flags,pandas/core/flags.py#L123
 pandas.Flags.__setitem__,pandas.Flags,__setitem__,pandas.Flags,pandas/core/flags.py#L118
 pandas.Float32Dtype.__eq__,pandas.Float32Dtype,__eq__,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L138
@@ -284,6 +296,7 @@ pandas.Float32Dtype.__ne__,pandas.Float32Dtype,__ne__,pandas.api.extensions.Exte
 pandas.Float32Dtype.__repr__,pandas.Float32Dtype,__repr__,pandas.core.arrays.numeric.NumericDtype,pandas/core/arrays/numeric.py#L52
 pandas.Float32Dtype.__str__,pandas.Float32Dtype,__str__,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L135
 pandas.Float32Dtype._get_common_dtype,pandas.Float32Dtype,_get_common_dtype,pandas.core.dtypes.dtypes.BaseMaskedDtype,pandas/core/dtypes/dtypes.py#L1720
+pandas.Float32Dtype._get_plot_converter,pandas.Float32Dtype,_get_plot_converter,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L477
 pandas.Float32Dtype._is_boolean,pandas.Float32Dtype,_is_boolean,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L377
 pandas.Float32Dtype._is_numeric,pandas.Float32Dtype,_is_numeric,pandas.core.arrays.numeric.NumericDtype,pandas/core/arrays/numeric.py#L64
 pandas.Float32Dtype._metadata,pandas.Float32Dtype,_metadata,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L133
@@ -294,6 +307,7 @@ pandas.Float64Dtype.__ne__,pandas.Float64Dtype,__ne__,pandas.api.extensions.Exte
 pandas.Float64Dtype.__repr__,pandas.Float64Dtype,__repr__,pandas.core.arrays.numeric.NumericDtype,pandas/core/arrays/numeric.py#L52
 pandas.Float64Dtype.__str__,pandas.Float64Dtype,__str__,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L135
 pandas.Float64Dtype._get_common_dtype,pandas.Float64Dtype,_get_common_dtype,pandas.core.dtypes.dtypes.BaseMaskedDtype,pandas/core/dtypes/dtypes.py#L1720
+pandas.Float64Dtype._get_plot_converter,pandas.Float64Dtype,_get_plot_converter,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L477
 pandas.Float64Dtype._is_boolean,pandas.Float64Dtype,_is_boolean,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L377
 pandas.Float64Dtype._is_numeric,pandas.Float64Dtype,_is_numeric,pandas.core.arrays.numeric.NumericDtype,pandas/core/arrays/numeric.py#L64
 pandas.Float64Dtype._metadata,pandas.Float64Dtype,_metadata,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L133
@@ -327,6 +341,7 @@ pandas.Index.__floordiv__,pandas.Index,__floordiv__,pandas.core.arraylike.OpsMix
 pandas.Index.__ge__,pandas.Index,__ge__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L64
 pandas.Index.__getitem__,pandas.Index,__getitem__,pandas.Index,pandas/core/indexes/base.py#L5680
 pandas.Index.__gt__,pandas.Index,__gt__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L60
+pandas.Index.__hash__,pandas.Index,__hash__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L36
 pandas.Index.__iadd__,pandas.Index,__iadd__,pandas.Index,pandas/core/indexes/base.py#L3118
 pandas.Index.__invert__,pandas.Index,__invert__,pandas.Index,pandas/core/indexes/base.py#L7834
 pandas.Index.__iter__,pandas.Index,__iter__,pandas.core.base.IndexOpsMixin,pandas/core/base.py#L987
@@ -371,6 +386,7 @@ pandas.Int16Dtype.__ne__,pandas.Int16Dtype,__ne__,pandas.api.extensions.Extensio
 pandas.Int16Dtype.__repr__,pandas.Int16Dtype,__repr__,pandas.core.arrays.numeric.NumericDtype,pandas/core/arrays/numeric.py#L52
 pandas.Int16Dtype.__str__,pandas.Int16Dtype,__str__,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L135
 pandas.Int16Dtype._get_common_dtype,pandas.Int16Dtype,_get_common_dtype,pandas.core.dtypes.dtypes.BaseMaskedDtype,pandas/core/dtypes/dtypes.py#L1720
+pandas.Int16Dtype._get_plot_converter,pandas.Int16Dtype,_get_plot_converter,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L477
 pandas.Int16Dtype._is_boolean,pandas.Int16Dtype,_is_boolean,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L377
 pandas.Int16Dtype._is_numeric,pandas.Int16Dtype,_is_numeric,pandas.core.arrays.numeric.NumericDtype,pandas/core/arrays/numeric.py#L64
 pandas.Int16Dtype._metadata,pandas.Int16Dtype,_metadata,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L133
@@ -381,6 +397,7 @@ pandas.Int32Dtype.__ne__,pandas.Int32Dtype,__ne__,pandas.api.extensions.Extensio
 pandas.Int32Dtype.__repr__,pandas.Int32Dtype,__repr__,pandas.core.arrays.numeric.NumericDtype,pandas/core/arrays/numeric.py#L52
 pandas.Int32Dtype.__str__,pandas.Int32Dtype,__str__,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L135
 pandas.Int32Dtype._get_common_dtype,pandas.Int32Dtype,_get_common_dtype,pandas.core.dtypes.dtypes.BaseMaskedDtype,pandas/core/dtypes/dtypes.py#L1720
+pandas.Int32Dtype._get_plot_converter,pandas.Int32Dtype,_get_plot_converter,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L477
 pandas.Int32Dtype._is_boolean,pandas.Int32Dtype,_is_boolean,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L377
 pandas.Int32Dtype._is_numeric,pandas.Int32Dtype,_is_numeric,pandas.core.arrays.numeric.NumericDtype,pandas/core/arrays/numeric.py#L64
 pandas.Int32Dtype._metadata,pandas.Int32Dtype,_metadata,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L133
@@ -391,6 +408,7 @@ pandas.Int64Dtype.__ne__,pandas.Int64Dtype,__ne__,pandas.api.extensions.Extensio
 pandas.Int64Dtype.__repr__,pandas.Int64Dtype,__repr__,pandas.core.arrays.numeric.NumericDtype,pandas/core/arrays/numeric.py#L52
 pandas.Int64Dtype.__str__,pandas.Int64Dtype,__str__,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L135
 pandas.Int64Dtype._get_common_dtype,pandas.Int64Dtype,_get_common_dtype,pandas.core.dtypes.dtypes.BaseMaskedDtype,pandas/core/dtypes/dtypes.py#L1720
+pandas.Int64Dtype._get_plot_converter,pandas.Int64Dtype,_get_plot_converter,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L477
 pandas.Int64Dtype._is_boolean,pandas.Int64Dtype,_is_boolean,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L377
 pandas.Int64Dtype._is_numeric,pandas.Int64Dtype,_is_numeric,pandas.core.arrays.numeric.NumericDtype,pandas/core/arrays/numeric.py#L64
 pandas.Int64Dtype._metadata,pandas.Int64Dtype,_metadata,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L133
@@ -401,6 +419,7 @@ pandas.Int8Dtype.__ne__,pandas.Int8Dtype,__ne__,pandas.api.extensions.ExtensionD
 pandas.Int8Dtype.__repr__,pandas.Int8Dtype,__repr__,pandas.core.arrays.numeric.NumericDtype,pandas/core/arrays/numeric.py#L52
 pandas.Int8Dtype.__str__,pandas.Int8Dtype,__str__,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L135
 pandas.Int8Dtype._get_common_dtype,pandas.Int8Dtype,_get_common_dtype,pandas.core.dtypes.dtypes.BaseMaskedDtype,pandas/core/dtypes/dtypes.py#L1720
+pandas.Int8Dtype._get_plot_converter,pandas.Int8Dtype,_get_plot_converter,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L477
 pandas.Int8Dtype._is_boolean,pandas.Int8Dtype,_is_boolean,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L377
 pandas.Int8Dtype._is_numeric,pandas.Int8Dtype,_is_numeric,pandas.core.arrays.numeric.NumericDtype,pandas/core/arrays/numeric.py#L64
 pandas.Int8Dtype._metadata,pandas.Int8Dtype,_metadata,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L133
@@ -436,6 +455,7 @@ pandas.IntervalDtype.__repr__,pandas.IntervalDtype,__repr__,pandas.core.dtypes.d
 pandas.IntervalDtype.__setstate__,pandas.IntervalDtype,__setstate__,pandas.IntervalDtype,pandas/core/dtypes/dtypes.py#L1448
 pandas.IntervalDtype.__str__,pandas.IntervalDtype,__str__,pandas.IntervalDtype,pandas/core/dtypes/dtypes.py#L1423
 pandas.IntervalDtype._get_common_dtype,pandas.IntervalDtype,_get_common_dtype,pandas.IntervalDtype,pandas/core/dtypes/dtypes.py#L1513
+pandas.IntervalDtype._get_plot_converter,pandas.IntervalDtype,_get_plot_converter,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L477
 pandas.IntervalDtype._is_boolean,pandas.IntervalDtype,_is_boolean,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L377
 pandas.IntervalDtype._is_numeric,pandas.IntervalDtype,_is_numeric,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L366
 pandas.IntervalDtype._metadata,pandas.IntervalDtype,_metadata,pandas.IntervalDtype,pandas/core/dtypes/dtypes.py#L1281
@@ -457,6 +477,7 @@ pandas.IntervalIndex.__floordiv__,pandas.IntervalIndex,__floordiv__,pandas.core.
 pandas.IntervalIndex.__ge__,pandas.IntervalIndex,__ge__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L64
 pandas.IntervalIndex.__getitem__,pandas.IntervalIndex,__getitem__,pandas.Index,pandas/core/indexes/base.py#L5680
 pandas.IntervalIndex.__gt__,pandas.IntervalIndex,__gt__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L60
+pandas.IntervalIndex.__hash__,pandas.IntervalIndex,__hash__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L36
 pandas.IntervalIndex.__iadd__,pandas.IntervalIndex,__iadd__,pandas.Index,pandas/core/indexes/base.py#L3118
 pandas.IntervalIndex.__invert__,pandas.IntervalIndex,__invert__,pandas.Index,pandas/core/indexes/base.py#L7834
 pandas.IntervalIndex.__iter__,pandas.IntervalIndex,__iter__,pandas.core.base.IndexOpsMixin,pandas/core/base.py#L987
@@ -508,6 +529,7 @@ pandas.MultiIndex.__floordiv__,pandas.MultiIndex,__floordiv__,pandas.MultiIndex,
 pandas.MultiIndex.__ge__,pandas.MultiIndex,__ge__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L64
 pandas.MultiIndex.__getitem__,pandas.MultiIndex,__getitem__,pandas.MultiIndex,pandas/core/indexes/multi.py#L2548
 pandas.MultiIndex.__gt__,pandas.MultiIndex,__gt__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L60
+pandas.MultiIndex.__hash__,pandas.MultiIndex,__hash__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L36
 pandas.MultiIndex.__iadd__,pandas.MultiIndex,__iadd__,pandas.MultiIndex,pandas/core/ops/invalid.py#L262
 pandas.MultiIndex.__invert__,pandas.MultiIndex,__invert__,pandas.MultiIndex,pandas/core/ops/invalid.py#L262
 pandas.MultiIndex.__isub__,pandas.MultiIndex,__isub__,pandas.MultiIndex,pandas/core/ops/invalid.py#L262
@@ -544,6 +566,7 @@ pandas.MultiIndex.__xor__,pandas.MultiIndex,__xor__,pandas.core.arraylike.OpsMix
 pandas.MultiIndex._constructor,pandas.MultiIndex,_constructor,pandas.MultiIndex,pandas/core/indexes/multi.py#L1346
 pandas.NamedAgg.__eq__,pandas.NamedAgg,__eq__,pandas.NamedAgg,pandas/core/groupby/generic.py#L109
 pandas.NamedAgg.__getitem__,pandas.NamedAgg,__getitem__,pandas.NamedAgg,pandas/core/groupby/generic.py#L179
+pandas.NamedAgg.__hash__,pandas.NamedAgg,__hash__,pandas.NamedAgg,pandas/core/groupby/generic.py#L109
 pandas.NamedAgg.__match_args__,pandas.NamedAgg,__match_args__,pandas.NamedAgg,pandas/core/groupby/generic.py#L109
 pandas.NamedAgg.__replace__,pandas.NamedAgg,__replace__,pandas.NamedAgg,pandas/core/groupby/generic.py#L109
 pandas.NamedAgg.__repr__,pandas.NamedAgg,__repr__,pandas.NamedAgg,pandas/core/groupby/generic.py#L109
@@ -578,6 +601,7 @@ pandas.PeriodDtype.__repr__,pandas.PeriodDtype,__repr__,pandas.core.dtypes.dtype
 pandas.PeriodDtype.__setstate__,pandas.PeriodDtype,__setstate__,pandas._libs.tslibs.dtypes.PeriodDtypeBase,pandas/_libs/tslibs/dtypes.pyx#L19
 pandas.PeriodDtype.__str__,pandas.PeriodDtype,__str__,pandas.PeriodDtype,pandas/core/dtypes/dtypes.py#L1156
 pandas.PeriodDtype._get_common_dtype,pandas.PeriodDtype,_get_common_dtype,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L394
+pandas.PeriodDtype._get_plot_converter,pandas.PeriodDtype,_get_plot_converter,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L477
 pandas.PeriodDtype._is_boolean,pandas.PeriodDtype,_is_boolean,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L377
 pandas.PeriodDtype._is_numeric,pandas.PeriodDtype,_is_numeric,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L366
 pandas.PeriodDtype._metadata,pandas.PeriodDtype,_metadata,pandas.PeriodDtype,pandas/core/dtypes/dtypes.py#L1043
@@ -599,6 +623,7 @@ pandas.PeriodIndex.__floordiv__,pandas.PeriodIndex,__floordiv__,pandas.core.arra
 pandas.PeriodIndex.__ge__,pandas.PeriodIndex,__ge__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L64
 pandas.PeriodIndex.__getitem__,pandas.PeriodIndex,__getitem__,pandas.Index,pandas/core/indexes/base.py#L5680
 pandas.PeriodIndex.__gt__,pandas.PeriodIndex,__gt__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L60
+pandas.PeriodIndex.__hash__,pandas.PeriodIndex,__hash__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L36
 pandas.PeriodIndex.__iadd__,pandas.PeriodIndex,__iadd__,pandas.Index,pandas/core/indexes/base.py#L3118
 pandas.PeriodIndex.__invert__,pandas.PeriodIndex,__invert__,pandas.Index,pandas/core/indexes/base.py#L7834
 pandas.PeriodIndex.__iter__,pandas.PeriodIndex,__iter__,pandas.core.base.IndexOpsMixin,pandas/core/base.py#L987
@@ -650,6 +675,7 @@ pandas.RangeIndex.__floordiv__,pandas.RangeIndex,__floordiv__,pandas.RangeIndex,
 pandas.RangeIndex.__ge__,pandas.RangeIndex,__ge__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L64
 pandas.RangeIndex.__getitem__,pandas.RangeIndex,__getitem__,pandas.RangeIndex,pandas/core/indexes/range.py#L1358
 pandas.RangeIndex.__gt__,pandas.RangeIndex,__gt__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L60
+pandas.RangeIndex.__hash__,pandas.RangeIndex,__hash__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L36
 pandas.RangeIndex.__iadd__,pandas.RangeIndex,__iadd__,pandas.Index,pandas/core/indexes/base.py#L3118
 pandas.RangeIndex.__invert__,pandas.RangeIndex,__invert__,pandas.RangeIndex,pandas/core/indexes/range.py#L1559
 pandas.RangeIndex.__iter__,pandas.RangeIndex,__iter__,pandas.RangeIndex,pandas/core/indexes/range.py#L611
@@ -683,6 +709,7 @@ pandas.RangeIndex.__sub__,pandas.RangeIndex,__sub__,pandas.core.arraylike.OpsMix
 pandas.RangeIndex.__truediv__,pandas.RangeIndex,__truediv__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L234
 pandas.RangeIndex.__xor__,pandas.RangeIndex,__xor__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L102
 pandas.RangeIndex._constructor,pandas.RangeIndex,_constructor,pandas.RangeIndex,pandas/core/indexes/range.py#L287
+pandas.Series._HANDLED_TYPES,pandas.Series,_HANDLED_TYPES,pandas.Series,pandas/core/series.py#L335
 pandas.Series.__abs__,pandas.Series,__abs__,pandas.core.generic.NDFrame,pandas/core/generic.py#L1522
 pandas.Series.__add__,pandas.Series,__add__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L122
 pandas.Series.__and__,pandas.Series,__and__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L74
@@ -705,6 +732,7 @@ pandas.Series.__getattr__,pandas.Series,__getattr__,pandas.core.generic.NDFrame,
 pandas.Series.__getitem__,pandas.Series,__getitem__,pandas.Series,pandas/core/series.py#L1088
 pandas.Series.__getstate__,pandas.Series,__getstate__,pandas.core.generic.NDFrame,pandas/core/generic.py#L2012
 pandas.Series.__gt__,pandas.Series,__gt__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L60
+pandas.Series.__hash__,pandas.Series,__hash__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L36
 pandas.Series.__iadd__,pandas.Series,__iadd__,pandas.core.generic.NDFrame,pandas/core/generic.py#L12759
 pandas.Series.__iand__,pandas.Series,__iand__,pandas.core.generic.NDFrame,pandas/core/generic.py#L12800
 pandas.Series.__ifloordiv__,pandas.Series,__ifloordiv__,pandas.core.generic.NDFrame,pandas/core/generic.py#L12782
@@ -785,6 +813,7 @@ pandas.SparseDtype.__ne__,pandas.SparseDtype,__ne__,pandas.api.extensions.Extens
 pandas.SparseDtype.__repr__,pandas.SparseDtype,__repr__,pandas.SparseDtype,pandas/core/dtypes/dtypes.py#L1992
 pandas.SparseDtype.__str__,pandas.SparseDtype,__str__,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L135
 pandas.SparseDtype._get_common_dtype,pandas.SparseDtype,_get_common_dtype,pandas.SparseDtype,pandas/core/dtypes/dtypes.py#L2187
+pandas.SparseDtype._get_plot_converter,pandas.SparseDtype,_get_plot_converter,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L477
 pandas.SparseDtype._is_boolean,pandas.SparseDtype,_is_boolean,pandas.SparseDtype,pandas/core/dtypes/dtypes.py#L1970
 pandas.SparseDtype._is_numeric,pandas.SparseDtype,_is_numeric,pandas.SparseDtype,pandas/core/dtypes/dtypes.py#L1966
 pandas.SparseDtype._metadata,pandas.SparseDtype,_metadata,pandas.SparseDtype,pandas/core/dtypes/dtypes.py#L1805
@@ -797,6 +826,7 @@ pandas.StringDtype.__repr__,pandas.StringDtype,__repr__,pandas.StringDtype,panda
 pandas.StringDtype.__setstate__,pandas.StringDtype,__setstate__,pandas.StringDtype,pandas/core/arrays/string_.py#L252
 pandas.StringDtype.__str__,pandas.StringDtype,__str__,pandas.core.dtypes.base.StorageExtensionDtype,pandas/core/dtypes/base.py#L512
 pandas.StringDtype._get_common_dtype,pandas.StringDtype,_get_common_dtype,pandas.StringDtype,pandas/core/arrays/string_.py#L332
+pandas.StringDtype._get_plot_converter,pandas.StringDtype,_get_plot_converter,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L477
 pandas.StringDtype._is_boolean,pandas.StringDtype,_is_boolean,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L377
 pandas.StringDtype._is_numeric,pandas.StringDtype,_is_numeric,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L366
 pandas.StringDtype._metadata,pandas.StringDtype,_metadata,pandas.StringDtype,pandas/core/arrays/string_.py#L194
@@ -848,6 +878,7 @@ pandas.TimedeltaIndex.__floordiv__,pandas.TimedeltaIndex,__floordiv__,pandas.cor
 pandas.TimedeltaIndex.__ge__,pandas.TimedeltaIndex,__ge__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L64
 pandas.TimedeltaIndex.__getitem__,pandas.TimedeltaIndex,__getitem__,pandas.core.indexes.datetimelike.DatetimeTimedeltaMixin,pandas/core/indexes/datetimelike.py#L1438
 pandas.TimedeltaIndex.__gt__,pandas.TimedeltaIndex,__gt__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L60
+pandas.TimedeltaIndex.__hash__,pandas.TimedeltaIndex,__hash__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L36
 pandas.TimedeltaIndex.__iadd__,pandas.TimedeltaIndex,__iadd__,pandas.Index,pandas/core/indexes/base.py#L3118
 pandas.TimedeltaIndex.__invert__,pandas.TimedeltaIndex,__invert__,pandas.Index,pandas/core/indexes/base.py#L7834
 pandas.TimedeltaIndex.__iter__,pandas.TimedeltaIndex,__iter__,pandas.core.base.IndexOpsMixin,pandas/core/base.py#L987
@@ -909,6 +940,7 @@ pandas.UInt16Dtype.__ne__,pandas.UInt16Dtype,__ne__,pandas.api.extensions.Extens
 pandas.UInt16Dtype.__repr__,pandas.UInt16Dtype,__repr__,pandas.core.arrays.numeric.NumericDtype,pandas/core/arrays/numeric.py#L52
 pandas.UInt16Dtype.__str__,pandas.UInt16Dtype,__str__,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L135
 pandas.UInt16Dtype._get_common_dtype,pandas.UInt16Dtype,_get_common_dtype,pandas.core.dtypes.dtypes.BaseMaskedDtype,pandas/core/dtypes/dtypes.py#L1720
+pandas.UInt16Dtype._get_plot_converter,pandas.UInt16Dtype,_get_plot_converter,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L477
 pandas.UInt16Dtype._is_boolean,pandas.UInt16Dtype,_is_boolean,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L377
 pandas.UInt16Dtype._is_numeric,pandas.UInt16Dtype,_is_numeric,pandas.core.arrays.numeric.NumericDtype,pandas/core/arrays/numeric.py#L64
 pandas.UInt16Dtype._metadata,pandas.UInt16Dtype,_metadata,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L133
@@ -919,6 +951,7 @@ pandas.UInt32Dtype.__ne__,pandas.UInt32Dtype,__ne__,pandas.api.extensions.Extens
 pandas.UInt32Dtype.__repr__,pandas.UInt32Dtype,__repr__,pandas.core.arrays.numeric.NumericDtype,pandas/core/arrays/numeric.py#L52
 pandas.UInt32Dtype.__str__,pandas.UInt32Dtype,__str__,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L135
 pandas.UInt32Dtype._get_common_dtype,pandas.UInt32Dtype,_get_common_dtype,pandas.core.dtypes.dtypes.BaseMaskedDtype,pandas/core/dtypes/dtypes.py#L1720
+pandas.UInt32Dtype._get_plot_converter,pandas.UInt32Dtype,_get_plot_converter,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L477
 pandas.UInt32Dtype._is_boolean,pandas.UInt32Dtype,_is_boolean,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L377
 pandas.UInt32Dtype._is_numeric,pandas.UInt32Dtype,_is_numeric,pandas.core.arrays.numeric.NumericDtype,pandas/core/arrays/numeric.py#L64
 pandas.UInt32Dtype._metadata,pandas.UInt32Dtype,_metadata,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L133
@@ -929,6 +962,7 @@ pandas.UInt64Dtype.__ne__,pandas.UInt64Dtype,__ne__,pandas.api.extensions.Extens
 pandas.UInt64Dtype.__repr__,pandas.UInt64Dtype,__repr__,pandas.core.arrays.numeric.NumericDtype,pandas/core/arrays/numeric.py#L52
 pandas.UInt64Dtype.__str__,pandas.UInt64Dtype,__str__,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L135
 pandas.UInt64Dtype._get_common_dtype,pandas.UInt64Dtype,_get_common_dtype,pandas.core.dtypes.dtypes.BaseMaskedDtype,pandas/core/dtypes/dtypes.py#L1720
+pandas.UInt64Dtype._get_plot_converter,pandas.UInt64Dtype,_get_plot_converter,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L477
 pandas.UInt64Dtype._is_boolean,pandas.UInt64Dtype,_is_boolean,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L377
 pandas.UInt64Dtype._is_numeric,pandas.UInt64Dtype,_is_numeric,pandas.core.arrays.numeric.NumericDtype,pandas/core/arrays/numeric.py#L64
 pandas.UInt64Dtype._metadata,pandas.UInt64Dtype,_metadata,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L133
@@ -939,6 +973,7 @@ pandas.UInt8Dtype.__ne__,pandas.UInt8Dtype,__ne__,pandas.api.extensions.Extensio
 pandas.UInt8Dtype.__repr__,pandas.UInt8Dtype,__repr__,pandas.core.arrays.numeric.NumericDtype,pandas/core/arrays/numeric.py#L52
 pandas.UInt8Dtype.__str__,pandas.UInt8Dtype,__str__,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L135
 pandas.UInt8Dtype._get_common_dtype,pandas.UInt8Dtype,_get_common_dtype,pandas.core.dtypes.dtypes.BaseMaskedDtype,pandas/core/dtypes/dtypes.py#L1720
+pandas.UInt8Dtype._get_plot_converter,pandas.UInt8Dtype,_get_plot_converter,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L477
 pandas.UInt8Dtype._is_boolean,pandas.UInt8Dtype,_is_boolean,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L377
 pandas.UInt8Dtype._is_numeric,pandas.UInt8Dtype,_is_numeric,pandas.core.arrays.numeric.NumericDtype,pandas/core/arrays/numeric.py#L64
 pandas.UInt8Dtype._metadata,pandas.UInt8Dtype,_metadata,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L133
@@ -946,6 +981,7 @@ pandas.api.extensions.ExtensionArray.__array_ufunc__,pandas.api.extensions.Exten
 pandas.api.extensions.ExtensionArray.__contains__,pandas.api.extensions.ExtensionArray,__contains__,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L594
 pandas.api.extensions.ExtensionArray.__eq__,pandas.api.extensions.ExtensionArray,__eq__,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L614
 pandas.api.extensions.ExtensionArray.__getitem__,pandas.api.extensions.ExtensionArray,__getitem__,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L487
+pandas.api.extensions.ExtensionArray.__hash__,pandas.api.extensions.ExtensionArray,__hash__,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L2523
 pandas.api.extensions.ExtensionArray.__iter__,pandas.api.extensions.ExtensionArray,__iter__,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L584
 pandas.api.extensions.ExtensionArray.__len__,pandas.api.extensions.ExtensionArray,__len__,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L574
 pandas.api.extensions.ExtensionArray.__ne__,pandas.api.extensions.ExtensionArray,__ne__,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L627
@@ -953,10 +989,12 @@ pandas.api.extensions.ExtensionArray.__pandas_priority__,pandas.api.extensions.E
 pandas.api.extensions.ExtensionArray.__repr__,pandas.api.extensions.ExtensionArray,__repr__,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L2162
 pandas.api.extensions.ExtensionArray.__setitem__,pandas.api.extensions.ExtensionArray,__setitem__,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L520
 pandas.api.extensions.ExtensionArray._accumulate,pandas.api.extensions.ExtensionArray,_accumulate,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L2365
+pandas.api.extensions.ExtensionArray._cast_pointwise_result,pandas.api.extensions.ExtensionArray,_cast_pointwise_result,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L447
 pandas.api.extensions.ExtensionArray._concat_same_type,pandas.api.extensions.ExtensionArray,_concat_same_type,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L2314
 pandas.api.extensions.ExtensionArray._explode,pandas.api.extensions.ExtensionArray,_explode,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L2585
 pandas.api.extensions.ExtensionArray._formatter,pandas.api.extensions.ExtensionArray,_formatter,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L2201
 pandas.api.extensions.ExtensionArray._from_factorized,pandas.api.extensions.ExtensionArray,_from_factorized,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L382
+pandas.api.extensions.ExtensionArray._from_scalars,pandas.api.extensions.ExtensionArray,_from_scalars,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L416
 pandas.api.extensions.ExtensionArray._from_sequence,pandas.api.extensions.ExtensionArray,_from_sequence,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L296
 pandas.api.extensions.ExtensionArray._from_sequence_of_strings,pandas.api.extensions.ExtensionArray,_from_sequence_of_strings,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L338
 pandas.api.extensions.ExtensionArray._hash_pandas_object,pandas.api.extensions.ExtensionArray,_hash_pandas_object,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L2542
@@ -971,6 +1009,7 @@ pandas.api.extensions.ExtensionDtype.__hash__,pandas.api.extensions.ExtensionDty
 pandas.api.extensions.ExtensionDtype.__ne__,pandas.api.extensions.ExtensionDtype,__ne__,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L172
 pandas.api.extensions.ExtensionDtype.__str__,pandas.api.extensions.ExtensionDtype,__str__,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L135
 pandas.api.extensions.ExtensionDtype._get_common_dtype,pandas.api.extensions.ExtensionDtype,_get_common_dtype,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L394
+pandas.api.extensions.ExtensionDtype._get_plot_converter,pandas.api.extensions.ExtensionDtype,_get_plot_converter,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L477
 pandas.api.extensions.ExtensionDtype._is_boolean,pandas.api.extensions.ExtensionDtype,_is_boolean,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L377
 pandas.api.extensions.ExtensionDtype._is_numeric,pandas.api.extensions.ExtensionDtype,_is_numeric,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L366
 pandas.api.extensions.ExtensionDtype._metadata,pandas.api.extensions.ExtensionDtype,_metadata,pandas.api.extensions.ExtensionDtype,pandas/core/dtypes/base.py#L133
@@ -1036,6 +1075,7 @@ pandas.api.typing.Expression.__ge__,pandas.api.typing.Expression,__ge__,pandas.a
 pandas.api.typing.Expression.__getattr__,pandas.api.typing.Expression,__getattr__,pandas.api.typing.Expression,pandas/core/col.py#L347
 pandas.api.typing.Expression.__getitem__,pandas.api.typing.Expression,__getitem__,pandas.api.typing.Expression,pandas/core/col.py#L322
 pandas.api.typing.Expression.__gt__,pandas.api.typing.Expression,__gt__,pandas.api.typing.Expression,pandas/core/col.py#L220
+pandas.api.typing.Expression.__hash__,pandas.api.typing.Expression,__hash__,pandas.api.typing.Expression,pandas/core/col.py#L81
 pandas.api.typing.Expression.__invert__,pandas.api.typing.Expression,__invert__,pandas.api.typing.Expression,pandas/core/col.py#L273
 pandas.api.typing.Expression.__iter__,pandas.api.typing.Expression,__iter__,pandas.api.typing.Expression,pandas/core/col.py#L388
 pandas.api.typing.Expression.__le__,pandas.api.typing.Expression,__le__,pandas.api.typing.Expression,pandas/core/col.py#L224
@@ -1086,6 +1126,7 @@ pandas.api.typing.JsonReader.__enter__,pandas.api.typing.JsonReader,__enter__,pa
 pandas.api.typing.JsonReader.__exit__,pandas.api.typing.JsonReader,__exit__,pandas.api.typing.JsonReader,pandas/io/json/_json.py#L1431
 pandas.api.typing.JsonReader.__iter__,pandas.api.typing.JsonReader,__iter__,pandas.api.typing.JsonReader,pandas/io/json/_json.py#L1378
 pandas.api.typing.JsonReader.__next__,pandas.api.typing.JsonReader,__next__,pandas.api.typing.JsonReader,pandas/io/json/_json.py#L1392
+pandas.api.typing.NAType._HANDLED_TYPES,pandas.api.typing.NAType,_HANDLED_TYPES,pandas.api.typing.NAType,pandas/_libs/missing.pyx#L569
 pandas.api.typing.NAType.__abs__,pandas.api.typing.NAType,__abs__,pandas.api.typing.NAType,pandas/_libs/missing.pyx#L393
 pandas.api.typing.NAType.__add__,pandas.api.typing.NAType,__add__,pandas.api.typing.NAType,pandas/_libs/missing.pyx#L354
 pandas.api.typing.NAType.__and__,pandas.api.typing.NAType,__and__,pandas.api.typing.NAType,pandas/_libs/missing.pyx#L535
@@ -1273,6 +1314,7 @@ pandas.arrays.ArrowExtensionArray.__ge__,pandas.arrays.ArrowExtensionArray,__ge_
 pandas.arrays.ArrowExtensionArray.__getitem__,pandas.arrays.ArrowExtensionArray,__getitem__,pandas.arrays.ArrowExtensionArray,pandas/core/arrays/arrow/array.py#L1046
 pandas.arrays.ArrowExtensionArray.__getstate__,pandas.arrays.ArrowExtensionArray,__getstate__,pandas.arrays.ArrowExtensionArray,pandas/core/arrays/arrow/array.py#L1277
 pandas.arrays.ArrowExtensionArray.__gt__,pandas.arrays.ArrowExtensionArray,__gt__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L60
+pandas.arrays.ArrowExtensionArray.__hash__,pandas.arrays.ArrowExtensionArray,__hash__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L36
 pandas.arrays.ArrowExtensionArray.__invert__,pandas.arrays.ArrowExtensionArray,__invert__,pandas.arrays.ArrowExtensionArray,pandas/core/arrays/arrow/array.py#L1249
 pandas.arrays.ArrowExtensionArray.__iter__,pandas.arrays.ArrowExtensionArray,__iter__,pandas.arrays.ArrowExtensionArray,pandas/core/arrays/arrow/array.py#L1148
 pandas.arrays.ArrowExtensionArray.__le__,pandas.arrays.ArrowExtensionArray,__le__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L56
@@ -1304,10 +1346,12 @@ pandas.arrays.ArrowExtensionArray.__sub__,pandas.arrays.ArrowExtensionArray,__su
 pandas.arrays.ArrowExtensionArray.__truediv__,pandas.arrays.ArrowExtensionArray,__truediv__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L234
 pandas.arrays.ArrowExtensionArray.__xor__,pandas.arrays.ArrowExtensionArray,__xor__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L102
 pandas.arrays.ArrowExtensionArray._accumulate,pandas.arrays.ArrowExtensionArray,_accumulate,pandas.arrays.ArrowExtensionArray,pandas/core/arrays/arrow/array.py#L2577
+pandas.arrays.ArrowExtensionArray._cast_pointwise_result,pandas.arrays.ArrowExtensionArray,_cast_pointwise_result,pandas.arrays.ArrowExtensionArray,pandas/core/arrays/arrow/array.py#L701
 pandas.arrays.ArrowExtensionArray._concat_same_type,pandas.arrays.ArrowExtensionArray,_concat_same_type,pandas.arrays.ArrowExtensionArray,pandas/core/arrays/arrow/array.py#L2556
 pandas.arrays.ArrowExtensionArray._explode,pandas.arrays.ArrowExtensionArray,_explode,pandas.arrays.ArrowExtensionArray,pandas/core/arrays/arrow/array.py#L3059
 pandas.arrays.ArrowExtensionArray._formatter,pandas.arrays.ArrowExtensionArray,_formatter,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L2201
 pandas.arrays.ArrowExtensionArray._from_factorized,pandas.arrays.ArrowExtensionArray,_from_factorized,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L382
+pandas.arrays.ArrowExtensionArray._from_scalars,pandas.arrays.ArrowExtensionArray,_from_scalars,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L416
 pandas.arrays.ArrowExtensionArray._from_sequence,pandas.arrays.ArrowExtensionArray,_from_sequence,pandas.arrays.ArrowExtensionArray,pandas/core/arrays/arrow/array.py#L551
 pandas.arrays.ArrowExtensionArray._from_sequence_of_strings,pandas.arrays.ArrowExtensionArray,_from_sequence_of_strings,pandas.arrays.ArrowExtensionArray,pandas/core/arrays/arrow/array.py#L563
 pandas.arrays.ArrowExtensionArray._hash_pandas_object,pandas.arrays.ArrowExtensionArray,_hash_pandas_object,pandas.arrays.ArrowExtensionArray,pandas/core/arrays/arrow/array.py#L1972
@@ -1331,6 +1375,7 @@ pandas.arrays.ArrowStringArray.__ge__,pandas.arrays.ArrowStringArray,__ge__,pand
 pandas.arrays.ArrowStringArray.__getitem__,pandas.arrays.ArrowStringArray,__getitem__,pandas.arrays.ArrowExtensionArray,pandas/core/arrays/arrow/array.py#L1046
 pandas.arrays.ArrowStringArray.__getstate__,pandas.arrays.ArrowStringArray,__getstate__,pandas.arrays.ArrowExtensionArray,pandas/core/arrays/arrow/array.py#L1277
 pandas.arrays.ArrowStringArray.__gt__,pandas.arrays.ArrowStringArray,__gt__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L60
+pandas.arrays.ArrowStringArray.__hash__,pandas.arrays.ArrowStringArray,__hash__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L36
 pandas.arrays.ArrowStringArray.__invert__,pandas.arrays.ArrowStringArray,__invert__,pandas.arrays.ArrowExtensionArray,pandas/core/arrays/arrow/array.py#L1249
 pandas.arrays.ArrowStringArray.__iter__,pandas.arrays.ArrowStringArray,__iter__,pandas.arrays.ArrowExtensionArray,pandas/core/arrays/arrow/array.py#L1148
 pandas.arrays.ArrowStringArray.__le__,pandas.arrays.ArrowStringArray,__le__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L56
@@ -1362,10 +1407,12 @@ pandas.arrays.ArrowStringArray.__sub__,pandas.arrays.ArrowStringArray,__sub__,pa
 pandas.arrays.ArrowStringArray.__truediv__,pandas.arrays.ArrowStringArray,__truediv__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L234
 pandas.arrays.ArrowStringArray.__xor__,pandas.arrays.ArrowStringArray,__xor__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L102
 pandas.arrays.ArrowStringArray._accumulate,pandas.arrays.ArrowStringArray,_accumulate,pandas.arrays.ArrowExtensionArray,pandas/core/arrays/arrow/array.py#L2577
+pandas.arrays.ArrowStringArray._cast_pointwise_result,pandas.arrays.ArrowStringArray,_cast_pointwise_result,pandas.arrays.ArrowStringArray,pandas/core/arrays/string_arrow.py#L185
 pandas.arrays.ArrowStringArray._concat_same_type,pandas.arrays.ArrowStringArray,_concat_same_type,pandas.arrays.ArrowExtensionArray,pandas/core/arrays/arrow/array.py#L2556
 pandas.arrays.ArrowStringArray._explode,pandas.arrays.ArrowStringArray,_explode,pandas.arrays.ArrowExtensionArray,pandas/core/arrays/arrow/array.py#L3059
 pandas.arrays.ArrowStringArray._formatter,pandas.arrays.ArrowStringArray,_formatter,pandas.core.arrays.string_.BaseStringArray,pandas/core/arrays/string_.py#L459
 pandas.arrays.ArrowStringArray._from_factorized,pandas.arrays.ArrowStringArray,_from_factorized,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L382
+pandas.arrays.ArrowStringArray._from_scalars,pandas.arrays.ArrowStringArray,_from_scalars,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L416
 pandas.arrays.ArrowStringArray._from_sequence,pandas.arrays.ArrowStringArray,_from_sequence,pandas.arrays.ArrowStringArray,pandas/core/arrays/string_arrow.py#L234
 pandas.arrays.ArrowStringArray._from_sequence_of_strings,pandas.arrays.ArrowStringArray,_from_sequence_of_strings,pandas.arrays.ArrowStringArray,pandas/core/arrays/string_arrow.py#L299
 pandas.arrays.ArrowStringArray._hash_pandas_object,pandas.arrays.ArrowStringArray,_hash_pandas_object,pandas.arrays.ArrowExtensionArray,pandas/core/arrays/arrow/array.py#L1972
@@ -1375,6 +1422,7 @@ pandas.arrays.ArrowStringArray._pad_or_backfill,pandas.arrays.ArrowStringArray,_
 pandas.arrays.ArrowStringArray._reduce,pandas.arrays.ArrowStringArray,_reduce,pandas.arrays.ArrowStringArray,pandas/core/arrays/string_arrow.py#L592
 pandas.arrays.ArrowStringArray._values_for_argsort,pandas.arrays.ArrowStringArray,_values_for_argsort,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L977
 pandas.arrays.ArrowStringArray._values_for_factorize,pandas.arrays.ArrowStringArray,_values_for_factorize,pandas.arrays.ArrowExtensionArray,pandas/core/arrays/arrow/array.py#L2034
+pandas.arrays.BooleanArray._HANDLED_TYPES,pandas.arrays.BooleanArray,_HANDLED_TYPES,pandas.arrays.BooleanArray,pandas/core/arrays/boolean.py#L383
 pandas.arrays.BooleanArray.__abs__,pandas.arrays.BooleanArray,__abs__,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L614
 pandas.arrays.BooleanArray.__add__,pandas.arrays.BooleanArray,__add__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L122
 pandas.arrays.BooleanArray.__and__,pandas.arrays.BooleanArray,__and__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L74
@@ -1389,6 +1437,7 @@ pandas.arrays.BooleanArray.__floordiv__,pandas.arrays.BooleanArray,__floordiv__,
 pandas.arrays.BooleanArray.__ge__,pandas.arrays.BooleanArray,__ge__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L64
 pandas.arrays.BooleanArray.__getitem__,pandas.arrays.BooleanArray,__getitem__,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L228
 pandas.arrays.BooleanArray.__gt__,pandas.arrays.BooleanArray,__gt__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L60
+pandas.arrays.BooleanArray.__hash__,pandas.arrays.BooleanArray,__hash__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L36
 pandas.arrays.BooleanArray.__invert__,pandas.arrays.BooleanArray,__invert__,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L605
 pandas.arrays.BooleanArray.__iter__,pandas.arrays.BooleanArray,__iter__,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L508
 pandas.arrays.BooleanArray.__le__,pandas.arrays.BooleanArray,__le__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L56
@@ -1419,10 +1468,12 @@ pandas.arrays.BooleanArray.__sub__,pandas.arrays.BooleanArray,__sub__,pandas.cor
 pandas.arrays.BooleanArray.__truediv__,pandas.arrays.BooleanArray,__truediv__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L234
 pandas.arrays.BooleanArray.__xor__,pandas.arrays.BooleanArray,__xor__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L102
 pandas.arrays.BooleanArray._accumulate,pandas.arrays.BooleanArray,_accumulate,pandas.arrays.BooleanArray,pandas/core/arrays/boolean.py#L441
+pandas.arrays.BooleanArray._cast_pointwise_result,pandas.arrays.BooleanArray,_cast_pointwise_result,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L173
 pandas.arrays.BooleanArray._concat_same_type,pandas.arrays.BooleanArray,_concat_same_type,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L1182
 pandas.arrays.BooleanArray._explode,pandas.arrays.BooleanArray,_explode,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L2585
 pandas.arrays.BooleanArray._formatter,pandas.arrays.BooleanArray,_formatter,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L214
 pandas.arrays.BooleanArray._from_factorized,pandas.arrays.BooleanArray,_from_factorized,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L382
+pandas.arrays.BooleanArray._from_scalars,pandas.arrays.BooleanArray,_from_scalars,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L416
 pandas.arrays.BooleanArray._from_sequence,pandas.arrays.BooleanArray,_from_sequence,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L169
 pandas.arrays.BooleanArray._from_sequence_of_strings,pandas.arrays.BooleanArray,_from_sequence_of_strings,pandas.arrays.BooleanArray,pandas/core/arrays/boolean.py#L352
 pandas.arrays.BooleanArray._hash_pandas_object,pandas.arrays.BooleanArray,_hash_pandas_object,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L1191
@@ -1444,6 +1495,7 @@ pandas.arrays.DatetimeArray.__floordiv__,pandas.arrays.DatetimeArray,__floordiv_
 pandas.arrays.DatetimeArray.__ge__,pandas.arrays.DatetimeArray,__ge__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L64
 pandas.arrays.DatetimeArray.__getitem__,pandas.arrays.DatetimeArray,__getitem__,pandas.core.arrays.datetimelike.DatetimeLikeArrayMixin,pandas/core/arrays/datetimelike.py#L372
 pandas.arrays.DatetimeArray.__gt__,pandas.arrays.DatetimeArray,__gt__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L60
+pandas.arrays.DatetimeArray.__hash__,pandas.arrays.DatetimeArray,__hash__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L36
 pandas.arrays.DatetimeArray.__iadd__,pandas.arrays.DatetimeArray,__iadd__,pandas.core.arrays.datetimelike.DatetimeLikeArrayMixin,pandas/core/arrays/datetimelike.py#L1496
 pandas.arrays.DatetimeArray.__isub__,pandas.arrays.DatetimeArray,__isub__,pandas.core.arrays.datetimelike.DatetimeLikeArrayMixin,pandas/core/arrays/datetimelike.py#L1501
 pandas.arrays.DatetimeArray.__iter__,pandas.arrays.DatetimeArray,__iter__,pandas.core.arrays.datetimelike.TimelikeOps,pandas/core/arrays/datetimelike.py#L1833
@@ -1475,10 +1527,12 @@ pandas.arrays.DatetimeArray.__sub__,pandas.arrays.DatetimeArray,__sub__,pandas.c
 pandas.arrays.DatetimeArray.__truediv__,pandas.arrays.DatetimeArray,__truediv__,pandas.core.arrays.datetimelike.DatetimeLikeArrayMixin,pandas/core/ops/invalid.py#L262
 pandas.arrays.DatetimeArray.__xor__,pandas.arrays.DatetimeArray,__xor__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L102
 pandas.arrays.DatetimeArray._accumulate,pandas.arrays.DatetimeArray,_accumulate,pandas.core.arrays.datetimelike.DatetimeLikeArrayMixin,pandas/core/arrays/datetimelike.py#L1310
+pandas.arrays.DatetimeArray._cast_pointwise_result,pandas.arrays.DatetimeArray,_cast_pointwise_result,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L210
 pandas.arrays.DatetimeArray._concat_same_type,pandas.arrays.DatetimeArray,_concat_same_type,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L250
 pandas.arrays.DatetimeArray._explode,pandas.arrays.DatetimeArray,_explode,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L2585
 pandas.arrays.DatetimeArray._formatter,pandas.arrays.DatetimeArray,_formatter,pandas.core.arrays.datetimelike.DatetimeLikeArrayMixin,pandas/core/arrays/datetimelike.py#L336
 pandas.arrays.DatetimeArray._from_factorized,pandas.arrays.DatetimeArray,_from_factorized,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L190
+pandas.arrays.DatetimeArray._from_scalars,pandas.arrays.DatetimeArray,_from_scalars,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L416
 pandas.arrays.DatetimeArray._from_sequence,pandas.arrays.DatetimeArray,_from_sequence,pandas.arrays.DatetimeArray,pandas/core/arrays/datetimes.py#L318
 pandas.arrays.DatetimeArray._from_sequence_of_strings,pandas.arrays.DatetimeArray,_from_sequence_of_strings,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L338
 pandas.arrays.DatetimeArray._hash_pandas_object,pandas.arrays.DatetimeArray,_hash_pandas_object,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L200
@@ -1488,6 +1542,7 @@ pandas.arrays.DatetimeArray._pad_or_backfill,pandas.arrays.DatetimeArray,_pad_or
 pandas.arrays.DatetimeArray._reduce,pandas.arrays.DatetimeArray,_reduce,pandas.arrays.DatetimeArray,pandas/core/arrays/datetimes.py#L2516
 pandas.arrays.DatetimeArray._values_for_argsort,pandas.arrays.DatetimeArray,_values_for_argsort,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L194
 pandas.arrays.DatetimeArray._values_for_factorize,pandas.arrays.DatetimeArray,_values_for_factorize,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L197
+pandas.arrays.FloatingArray._HANDLED_TYPES,pandas.arrays.FloatingArray,_HANDLED_TYPES,pandas.core.arrays.numeric.NumericArray,pandas/core/arrays/numeric.py#L312
 pandas.arrays.FloatingArray.__abs__,pandas.arrays.FloatingArray,__abs__,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L614
 pandas.arrays.FloatingArray.__add__,pandas.arrays.FloatingArray,__add__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L122
 pandas.arrays.FloatingArray.__and__,pandas.arrays.FloatingArray,__and__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L74
@@ -1502,6 +1557,7 @@ pandas.arrays.FloatingArray.__floordiv__,pandas.arrays.FloatingArray,__floordiv_
 pandas.arrays.FloatingArray.__ge__,pandas.arrays.FloatingArray,__ge__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L64
 pandas.arrays.FloatingArray.__getitem__,pandas.arrays.FloatingArray,__getitem__,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L228
 pandas.arrays.FloatingArray.__gt__,pandas.arrays.FloatingArray,__gt__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L60
+pandas.arrays.FloatingArray.__hash__,pandas.arrays.FloatingArray,__hash__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L36
 pandas.arrays.FloatingArray.__invert__,pandas.arrays.FloatingArray,__invert__,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L605
 pandas.arrays.FloatingArray.__iter__,pandas.arrays.FloatingArray,__iter__,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L508
 pandas.arrays.FloatingArray.__le__,pandas.arrays.FloatingArray,__le__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L56
@@ -1532,10 +1588,12 @@ pandas.arrays.FloatingArray.__sub__,pandas.arrays.FloatingArray,__sub__,pandas.c
 pandas.arrays.FloatingArray.__truediv__,pandas.arrays.FloatingArray,__truediv__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L234
 pandas.arrays.FloatingArray.__xor__,pandas.arrays.FloatingArray,__xor__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L102
 pandas.arrays.FloatingArray._accumulate,pandas.arrays.FloatingArray,_accumulate,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L2145
+pandas.arrays.FloatingArray._cast_pointwise_result,pandas.arrays.FloatingArray,_cast_pointwise_result,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L173
 pandas.arrays.FloatingArray._concat_same_type,pandas.arrays.FloatingArray,_concat_same_type,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L1182
 pandas.arrays.FloatingArray._explode,pandas.arrays.FloatingArray,_explode,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L2585
 pandas.arrays.FloatingArray._formatter,pandas.arrays.FloatingArray,_formatter,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L214
 pandas.arrays.FloatingArray._from_factorized,pandas.arrays.FloatingArray,_from_factorized,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L382
+pandas.arrays.FloatingArray._from_scalars,pandas.arrays.FloatingArray,_from_scalars,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L416
 pandas.arrays.FloatingArray._from_sequence,pandas.arrays.FloatingArray,_from_sequence,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L169
 pandas.arrays.FloatingArray._from_sequence_of_strings,pandas.arrays.FloatingArray,_from_sequence_of_strings,pandas.core.arrays.numeric.NumericArray,pandas/core/arrays/numeric.py#L304
 pandas.arrays.FloatingArray._hash_pandas_object,pandas.arrays.FloatingArray,_hash_pandas_object,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L1191
@@ -1545,6 +1603,7 @@ pandas.arrays.FloatingArray._pad_or_backfill,pandas.arrays.FloatingArray,_pad_or
 pandas.arrays.FloatingArray._reduce,pandas.arrays.FloatingArray,_reduce,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L1698
 pandas.arrays.FloatingArray._values_for_argsort,pandas.arrays.FloatingArray,_values_for_argsort,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L1523
 pandas.arrays.FloatingArray._values_for_factorize,pandas.arrays.FloatingArray,_values_for_factorize,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L1777
+pandas.arrays.IntegerArray._HANDLED_TYPES,pandas.arrays.IntegerArray,_HANDLED_TYPES,pandas.core.arrays.numeric.NumericArray,pandas/core/arrays/numeric.py#L312
 pandas.arrays.IntegerArray.__abs__,pandas.arrays.IntegerArray,__abs__,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L614
 pandas.arrays.IntegerArray.__add__,pandas.arrays.IntegerArray,__add__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L122
 pandas.arrays.IntegerArray.__and__,pandas.arrays.IntegerArray,__and__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L74
@@ -1559,6 +1618,7 @@ pandas.arrays.IntegerArray.__floordiv__,pandas.arrays.IntegerArray,__floordiv__,
 pandas.arrays.IntegerArray.__ge__,pandas.arrays.IntegerArray,__ge__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L64
 pandas.arrays.IntegerArray.__getitem__,pandas.arrays.IntegerArray,__getitem__,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L228
 pandas.arrays.IntegerArray.__gt__,pandas.arrays.IntegerArray,__gt__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L60
+pandas.arrays.IntegerArray.__hash__,pandas.arrays.IntegerArray,__hash__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L36
 pandas.arrays.IntegerArray.__invert__,pandas.arrays.IntegerArray,__invert__,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L605
 pandas.arrays.IntegerArray.__iter__,pandas.arrays.IntegerArray,__iter__,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L508
 pandas.arrays.IntegerArray.__le__,pandas.arrays.IntegerArray,__le__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L56
@@ -1589,10 +1649,12 @@ pandas.arrays.IntegerArray.__sub__,pandas.arrays.IntegerArray,__sub__,pandas.cor
 pandas.arrays.IntegerArray.__truediv__,pandas.arrays.IntegerArray,__truediv__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L234
 pandas.arrays.IntegerArray.__xor__,pandas.arrays.IntegerArray,__xor__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L102
 pandas.arrays.IntegerArray._accumulate,pandas.arrays.IntegerArray,_accumulate,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L2145
+pandas.arrays.IntegerArray._cast_pointwise_result,pandas.arrays.IntegerArray,_cast_pointwise_result,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L173
 pandas.arrays.IntegerArray._concat_same_type,pandas.arrays.IntegerArray,_concat_same_type,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L1182
 pandas.arrays.IntegerArray._explode,pandas.arrays.IntegerArray,_explode,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L2585
 pandas.arrays.IntegerArray._formatter,pandas.arrays.IntegerArray,_formatter,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L214
 pandas.arrays.IntegerArray._from_factorized,pandas.arrays.IntegerArray,_from_factorized,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L382
+pandas.arrays.IntegerArray._from_scalars,pandas.arrays.IntegerArray,_from_scalars,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L416
 pandas.arrays.IntegerArray._from_sequence,pandas.arrays.IntegerArray,_from_sequence,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L169
 pandas.arrays.IntegerArray._from_sequence_of_strings,pandas.arrays.IntegerArray,_from_sequence_of_strings,pandas.core.arrays.numeric.NumericArray,pandas/core/arrays/numeric.py#L304
 pandas.arrays.IntegerArray._hash_pandas_object,pandas.arrays.IntegerArray,_hash_pandas_object,pandas.core.arrays.masked.BaseMaskedArray,pandas/core/arrays/masked.py#L1191
@@ -1610,6 +1672,7 @@ pandas.arrays.IntervalArray.__eq__,pandas.arrays.IntervalArray,__eq__,pandas.arr
 pandas.arrays.IntervalArray.__ge__,pandas.arrays.IntervalArray,__ge__,pandas.arrays.IntervalArray,pandas/core/arrays/interval.py#L820
 pandas.arrays.IntervalArray.__getitem__,pandas.arrays.IntervalArray,__getitem__,pandas.arrays.IntervalArray,pandas/core/arrays/interval.py#L685
 pandas.arrays.IntervalArray.__gt__,pandas.arrays.IntervalArray,__gt__,pandas.arrays.IntervalArray,pandas/core/arrays/interval.py#L816
+pandas.arrays.IntervalArray.__hash__,pandas.arrays.IntervalArray,__hash__,pandas.arrays.IntervalArray,pandas/core/arrays/interval.py#L124
 pandas.arrays.IntervalArray.__iter__,pandas.arrays.IntervalArray,__iter__,pandas.arrays.IntervalArray,pandas/core/arrays/interval.py#L673
 pandas.arrays.IntervalArray.__le__,pandas.arrays.IntervalArray,__le__,pandas.arrays.IntervalArray,pandas/core/arrays/interval.py#L828
 pandas.arrays.IntervalArray.__len__,pandas.arrays.IntervalArray,__len__,pandas.arrays.IntervalArray,pandas/core/arrays/interval.py#L676
@@ -1621,10 +1684,12 @@ pandas.arrays.IntervalArray.__repr__,pandas.arrays.IntervalArray,__repr__,pandas
 pandas.arrays.IntervalArray.__setitem__,pandas.arrays.IntervalArray,__setitem__,pandas.arrays.IntervalArray,pandas/core/arrays/interval.py#L707
 pandas.arrays.IntervalArray.__setstate__,pandas.arrays.IntervalArray,__setstate__,pandas._libs.interval.IntervalMixin,pandas/_libs/interval.pyx#L47
 pandas.arrays.IntervalArray._accumulate,pandas.arrays.IntervalArray,_accumulate,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L2365
+pandas.arrays.IntervalArray._cast_pointwise_result,pandas.arrays.IntervalArray,_cast_pointwise_result,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L447
 pandas.arrays.IntervalArray._concat_same_type,pandas.arrays.IntervalArray,_concat_same_type,pandas.arrays.IntervalArray,pandas/core/arrays/interval.py#L997
 pandas.arrays.IntervalArray._explode,pandas.arrays.IntervalArray,_explode,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L2585
 pandas.arrays.IntervalArray._formatter,pandas.arrays.IntervalArray,_formatter,pandas.arrays.IntervalArray,pandas/core/arrays/interval.py#L1219
 pandas.arrays.IntervalArray._from_factorized,pandas.arrays.IntervalArray,_from_factorized,pandas.arrays.IntervalArray,pandas/core/arrays/interval.py#L397
+pandas.arrays.IntervalArray._from_scalars,pandas.arrays.IntervalArray,_from_scalars,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L416
 pandas.arrays.IntervalArray._from_sequence,pandas.arrays.IntervalArray,_from_sequence,pandas.arrays.IntervalArray,pandas/core/arrays/interval.py#L387
 pandas.arrays.IntervalArray._from_sequence_of_strings,pandas.arrays.IntervalArray,_from_sequence_of_strings,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L338
 pandas.arrays.IntervalArray._hash_pandas_object,pandas.arrays.IntervalArray,_hash_pandas_object,pandas.arrays.IntervalArray,pandas/core/arrays/interval.py#L1034
@@ -1647,6 +1712,7 @@ pandas.arrays.NumpyExtensionArray.__floordiv__,pandas.arrays.NumpyExtensionArray
 pandas.arrays.NumpyExtensionArray.__ge__,pandas.arrays.NumpyExtensionArray,__ge__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L64
 pandas.arrays.NumpyExtensionArray.__getitem__,pandas.arrays.NumpyExtensionArray,__getitem__,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L385
 pandas.arrays.NumpyExtensionArray.__gt__,pandas.arrays.NumpyExtensionArray,__gt__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L60
+pandas.arrays.NumpyExtensionArray.__hash__,pandas.arrays.NumpyExtensionArray,__hash__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L36
 pandas.arrays.NumpyExtensionArray.__invert__,pandas.arrays.NumpyExtensionArray,__invert__,pandas.arrays.NumpyExtensionArray,pandas/core/arrays/numpy_.py#L652
 pandas.arrays.NumpyExtensionArray.__iter__,pandas.arrays.NumpyExtensionArray,__iter__,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L584
 pandas.arrays.NumpyExtensionArray.__le__,pandas.arrays.NumpyExtensionArray,__le__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L56
@@ -1679,10 +1745,12 @@ pandas.arrays.NumpyExtensionArray.__sub__,pandas.arrays.NumpyExtensionArray,__su
 pandas.arrays.NumpyExtensionArray.__truediv__,pandas.arrays.NumpyExtensionArray,__truediv__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L234
 pandas.arrays.NumpyExtensionArray.__xor__,pandas.arrays.NumpyExtensionArray,__xor__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L102
 pandas.arrays.NumpyExtensionArray._accumulate,pandas.arrays.NumpyExtensionArray,_accumulate,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L2365
+pandas.arrays.NumpyExtensionArray._cast_pointwise_result,pandas.arrays.NumpyExtensionArray,_cast_pointwise_result,pandas.arrays.NumpyExtensionArray,pandas/core/arrays/numpy_.py#L204
 pandas.arrays.NumpyExtensionArray._concat_same_type,pandas.arrays.NumpyExtensionArray,_concat_same_type,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L250
 pandas.arrays.NumpyExtensionArray._explode,pandas.arrays.NumpyExtensionArray,_explode,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L2585
 pandas.arrays.NumpyExtensionArray._formatter,pandas.arrays.NumpyExtensionArray,_formatter,pandas.arrays.NumpyExtensionArray,pandas/core/arrays/numpy_.py#L698
 pandas.arrays.NumpyExtensionArray._from_factorized,pandas.arrays.NumpyExtensionArray,_from_factorized,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L190
+pandas.arrays.NumpyExtensionArray._from_scalars,pandas.arrays.NumpyExtensionArray,_from_scalars,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L416
 pandas.arrays.NumpyExtensionArray._from_sequence,pandas.arrays.NumpyExtensionArray,_from_sequence,pandas.arrays.NumpyExtensionArray,pandas/core/arrays/numpy_.py#L143
 pandas.arrays.NumpyExtensionArray._from_sequence_of_strings,pandas.arrays.NumpyExtensionArray,_from_sequence_of_strings,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L338
 pandas.arrays.NumpyExtensionArray._hash_pandas_object,pandas.arrays.NumpyExtensionArray,_hash_pandas_object,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L200
@@ -1705,6 +1773,7 @@ pandas.arrays.PeriodArray.__floordiv__,pandas.arrays.PeriodArray,__floordiv__,pa
 pandas.arrays.PeriodArray.__ge__,pandas.arrays.PeriodArray,__ge__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L64
 pandas.arrays.PeriodArray.__getitem__,pandas.arrays.PeriodArray,__getitem__,pandas.core.arrays.datetimelike.DatetimeLikeArrayMixin,pandas/core/arrays/datetimelike.py#L372
 pandas.arrays.PeriodArray.__gt__,pandas.arrays.PeriodArray,__gt__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L60
+pandas.arrays.PeriodArray.__hash__,pandas.arrays.PeriodArray,__hash__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L36
 pandas.arrays.PeriodArray.__iadd__,pandas.arrays.PeriodArray,__iadd__,pandas.core.arrays.datetimelike.DatetimeLikeArrayMixin,pandas/core/arrays/datetimelike.py#L1496
 pandas.arrays.PeriodArray.__isub__,pandas.arrays.PeriodArray,__isub__,pandas.core.arrays.datetimelike.DatetimeLikeArrayMixin,pandas/core/arrays/datetimelike.py#L1501
 pandas.arrays.PeriodArray.__iter__,pandas.arrays.PeriodArray,__iter__,pandas.core.arrays.datetimelike.DatetimeLikeArrayMixin,pandas/core/arrays/datetimelike.py#L302
@@ -1736,10 +1805,12 @@ pandas.arrays.PeriodArray.__sub__,pandas.arrays.PeriodArray,__sub__,pandas.core.
 pandas.arrays.PeriodArray.__truediv__,pandas.arrays.PeriodArray,__truediv__,pandas.core.arrays.datetimelike.DatetimeLikeArrayMixin,pandas/core/ops/invalid.py#L262
 pandas.arrays.PeriodArray.__xor__,pandas.arrays.PeriodArray,__xor__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L102
 pandas.arrays.PeriodArray._accumulate,pandas.arrays.PeriodArray,_accumulate,pandas.core.arrays.datetimelike.DatetimeLikeArrayMixin,pandas/core/arrays/datetimelike.py#L1310
+pandas.arrays.PeriodArray._cast_pointwise_result,pandas.arrays.PeriodArray,_cast_pointwise_result,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L210
 pandas.arrays.PeriodArray._concat_same_type,pandas.arrays.PeriodArray,_concat_same_type,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L250
 pandas.arrays.PeriodArray._explode,pandas.arrays.PeriodArray,_explode,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L2585
 pandas.arrays.PeriodArray._formatter,pandas.arrays.PeriodArray,_formatter,pandas.arrays.PeriodArray,pandas/core/arrays/period.py#L1117
 pandas.arrays.PeriodArray._from_factorized,pandas.arrays.PeriodArray,_from_factorized,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L190
+pandas.arrays.PeriodArray._from_scalars,pandas.arrays.PeriodArray,_from_scalars,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L416
 pandas.arrays.PeriodArray._from_sequence,pandas.arrays.PeriodArray,_from_sequence,pandas.arrays.PeriodArray,pandas/core/arrays/period.py#L261
 pandas.arrays.PeriodArray._from_sequence_of_strings,pandas.arrays.PeriodArray,_from_sequence_of_strings,pandas.arrays.PeriodArray,pandas/core/arrays/period.py#L340
 pandas.arrays.PeriodArray._hash_pandas_object,pandas.arrays.PeriodArray,_hash_pandas_object,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L200
@@ -1749,6 +1820,7 @@ pandas.arrays.PeriodArray._pad_or_backfill,pandas.arrays.PeriodArray,_pad_or_bac
 pandas.arrays.PeriodArray._reduce,pandas.arrays.PeriodArray,_reduce,pandas.arrays.PeriodArray,pandas/core/arrays/period.py#L1323
 pandas.arrays.PeriodArray._values_for_argsort,pandas.arrays.PeriodArray,_values_for_argsort,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L194
 pandas.arrays.PeriodArray._values_for_factorize,pandas.arrays.PeriodArray,_values_for_factorize,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L197
+pandas.arrays.SparseArray._HANDLED_TYPES,pandas.arrays.SparseArray,_HANDLED_TYPES,pandas.arrays.SparseArray,pandas/core/arrays/sparse/array.py#L2825
 pandas.arrays.SparseArray.__abs__,pandas.arrays.SparseArray,__abs__,pandas.arrays.SparseArray,pandas/core/arrays/sparse/array.py#L3123
 pandas.arrays.SparseArray.__add__,pandas.arrays.SparseArray,__add__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L122
 pandas.arrays.SparseArray.__and__,pandas.arrays.SparseArray,__and__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L74
@@ -1762,6 +1834,7 @@ pandas.arrays.SparseArray.__floordiv__,pandas.arrays.SparseArray,__floordiv__,pa
 pandas.arrays.SparseArray.__ge__,pandas.arrays.SparseArray,__ge__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L64
 pandas.arrays.SparseArray.__getitem__,pandas.arrays.SparseArray,__getitem__,pandas.arrays.SparseArray,pandas/core/arrays/sparse/array.py#L1478
 pandas.arrays.SparseArray.__gt__,pandas.arrays.SparseArray,__gt__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L60
+pandas.arrays.SparseArray.__hash__,pandas.arrays.SparseArray,__hash__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L36
 pandas.arrays.SparseArray.__invert__,pandas.arrays.SparseArray,__invert__,pandas.arrays.SparseArray,pandas/core/arrays/sparse/array.py#L3120
 pandas.arrays.SparseArray.__iter__,pandas.arrays.SparseArray,__iter__,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L584
 pandas.arrays.SparseArray.__le__,pandas.arrays.SparseArray,__le__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L56
@@ -1794,11 +1867,13 @@ pandas.arrays.SparseArray.__sub__,pandas.arrays.SparseArray,__sub__,pandas.core.
 pandas.arrays.SparseArray.__truediv__,pandas.arrays.SparseArray,__truediv__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L234
 pandas.arrays.SparseArray.__xor__,pandas.arrays.SparseArray,__xor__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L102
 pandas.arrays.SparseArray._accumulate,pandas.arrays.SparseArray,_accumulate,pandas.arrays.SparseArray,pandas/core/arrays/sparse/array.py#L2308
+pandas.arrays.SparseArray._cast_pointwise_result,pandas.arrays.SparseArray,_cast_pointwise_result,pandas.arrays.SparseArray,pandas/core/arrays/sparse/array.py#L1014
 pandas.arrays.SparseArray._concat_same_type,pandas.arrays.SparseArray,_concat_same_type,pandas.arrays.SparseArray,pandas/core/arrays/sparse/array.py#L1711
 pandas.arrays.SparseArray._constructor,pandas.arrays.SparseArray,_constructor,pandas.core.base.PandasObject,pandas/core/base.py#L101
 pandas.arrays.SparseArray._explode,pandas.arrays.SparseArray,_explode,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L2585
 pandas.arrays.SparseArray._formatter,pandas.arrays.SparseArray,_formatter,pandas.arrays.SparseArray,pandas/core/arrays/sparse/array.py#L3134
 pandas.arrays.SparseArray._from_factorized,pandas.arrays.SparseArray,_from_factorized,pandas.arrays.SparseArray,pandas/core/arrays/sparse/array.py#L1011
+pandas.arrays.SparseArray._from_scalars,pandas.arrays.SparseArray,_from_scalars,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L416
 pandas.arrays.SparseArray._from_sequence,pandas.arrays.SparseArray,_from_sequence,pandas.arrays.SparseArray,pandas/core/arrays/sparse/array.py#L1005
 pandas.arrays.SparseArray._from_sequence_of_strings,pandas.arrays.SparseArray,_from_sequence_of_strings,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L338
 pandas.arrays.SparseArray._hash_pandas_object,pandas.arrays.SparseArray,_hash_pandas_object,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L2542
@@ -1822,6 +1897,7 @@ pandas.arrays.StringArray.__floordiv__,pandas.arrays.StringArray,__floordiv__,pa
 pandas.arrays.StringArray.__ge__,pandas.arrays.StringArray,__ge__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L64
 pandas.arrays.StringArray.__getitem__,pandas.arrays.StringArray,__getitem__,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L385
 pandas.arrays.StringArray.__gt__,pandas.arrays.StringArray,__gt__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L60
+pandas.arrays.StringArray.__hash__,pandas.arrays.StringArray,__hash__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L36
 pandas.arrays.StringArray.__invert__,pandas.arrays.StringArray,__invert__,pandas.arrays.NumpyExtensionArray,pandas/core/arrays/numpy_.py#L652
 pandas.arrays.StringArray.__iter__,pandas.arrays.StringArray,__iter__,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L584
 pandas.arrays.StringArray.__le__,pandas.arrays.StringArray,__le__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L56
@@ -1854,10 +1930,12 @@ pandas.arrays.StringArray.__sub__,pandas.arrays.StringArray,__sub__,pandas.core.
 pandas.arrays.StringArray.__truediv__,pandas.arrays.StringArray,__truediv__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L234
 pandas.arrays.StringArray.__xor__,pandas.arrays.StringArray,__xor__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L102
 pandas.arrays.StringArray._accumulate,pandas.arrays.StringArray,_accumulate,pandas.arrays.StringArray,pandas/core/arrays/string_.py#L983
+pandas.arrays.StringArray._cast_pointwise_result,pandas.arrays.StringArray,_cast_pointwise_result,pandas.arrays.StringArray,pandas/core/arrays/string_.py#L810
 pandas.arrays.StringArray._concat_same_type,pandas.arrays.StringArray,_concat_same_type,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L250
 pandas.arrays.StringArray._explode,pandas.arrays.StringArray,_explode,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L2585
 pandas.arrays.StringArray._formatter,pandas.arrays.StringArray,_formatter,pandas.core.arrays.string_.BaseStringArray,pandas/core/arrays/string_.py#L459
 pandas.arrays.StringArray._from_factorized,pandas.arrays.StringArray,_from_factorized,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L190
+pandas.arrays.StringArray._from_scalars,pandas.arrays.StringArray,_from_scalars,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L416
 pandas.arrays.StringArray._from_sequence,pandas.arrays.StringArray,_from_sequence,pandas.arrays.StringArray,pandas/core/arrays/string_.py#L765
 pandas.arrays.StringArray._from_sequence_of_strings,pandas.arrays.StringArray,_from_sequence_of_strings,pandas.arrays.StringArray,pandas/core/arrays/string_.py#L805
 pandas.arrays.StringArray._hash_pandas_object,pandas.arrays.StringArray,_hash_pandas_object,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L200
@@ -1880,6 +1958,7 @@ pandas.arrays.TimedeltaArray.__floordiv__,pandas.arrays.TimedeltaArray,__floordi
 pandas.arrays.TimedeltaArray.__ge__,pandas.arrays.TimedeltaArray,__ge__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L64
 pandas.arrays.TimedeltaArray.__getitem__,pandas.arrays.TimedeltaArray,__getitem__,pandas.core.arrays.datetimelike.DatetimeLikeArrayMixin,pandas/core/arrays/datetimelike.py#L372
 pandas.arrays.TimedeltaArray.__gt__,pandas.arrays.TimedeltaArray,__gt__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L60
+pandas.arrays.TimedeltaArray.__hash__,pandas.arrays.TimedeltaArray,__hash__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L36
 pandas.arrays.TimedeltaArray.__iadd__,pandas.arrays.TimedeltaArray,__iadd__,pandas.core.arrays.datetimelike.DatetimeLikeArrayMixin,pandas/core/arrays/datetimelike.py#L1496
 pandas.arrays.TimedeltaArray.__isub__,pandas.arrays.TimedeltaArray,__isub__,pandas.core.arrays.datetimelike.DatetimeLikeArrayMixin,pandas/core/arrays/datetimelike.py#L1501
 pandas.arrays.TimedeltaArray.__iter__,pandas.arrays.TimedeltaArray,__iter__,pandas.core.arrays.datetimelike.TimelikeOps,pandas/core/arrays/datetimelike.py#L1833
@@ -1913,10 +1992,12 @@ pandas.arrays.TimedeltaArray.__sub__,pandas.arrays.TimedeltaArray,__sub__,pandas
 pandas.arrays.TimedeltaArray.__truediv__,pandas.arrays.TimedeltaArray,__truediv__,pandas.arrays.TimedeltaArray,pandas/core/arrays/timedeltas.py#L709
 pandas.arrays.TimedeltaArray.__xor__,pandas.arrays.TimedeltaArray,__xor__,pandas.core.arraylike.OpsMixin,pandas/core/arraylike.py#L102
 pandas.arrays.TimedeltaArray._accumulate,pandas.arrays.TimedeltaArray,_accumulate,pandas.arrays.TimedeltaArray,pandas/core/arrays/timedeltas.py#L435
+pandas.arrays.TimedeltaArray._cast_pointwise_result,pandas.arrays.TimedeltaArray,_cast_pointwise_result,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L210
 pandas.arrays.TimedeltaArray._concat_same_type,pandas.arrays.TimedeltaArray,_concat_same_type,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L250
 pandas.arrays.TimedeltaArray._explode,pandas.arrays.TimedeltaArray,_explode,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L2585
 pandas.arrays.TimedeltaArray._formatter,pandas.arrays.TimedeltaArray,_formatter,pandas.arrays.TimedeltaArray,pandas/core/arrays/timedeltas.py#L450
 pandas.arrays.TimedeltaArray._from_factorized,pandas.arrays.TimedeltaArray,_from_factorized,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L190
+pandas.arrays.TimedeltaArray._from_scalars,pandas.arrays.TimedeltaArray,_from_scalars,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L416
 pandas.arrays.TimedeltaArray._from_sequence,pandas.arrays.TimedeltaArray,_from_sequence,pandas.arrays.TimedeltaArray,pandas/core/arrays/timedeltas.py#L269
 pandas.arrays.TimedeltaArray._from_sequence_of_strings,pandas.arrays.TimedeltaArray,_from_sequence_of_strings,pandas.api.extensions.ExtensionArray,pandas/core/arrays/base.py#L338
 pandas.arrays.TimedeltaArray._hash_pandas_object,pandas.arrays.TimedeltaArray,_hash_pandas_object,pandas.core.arrays._mixins.NDArrayBackedExtensionArray,pandas/core/arrays/_mixins.py#L200
@@ -1944,7 +2025,17 @@ pandas.plotting.plot_params.__contains__,pandas.plotting.plot_params,__contains_
 pandas.plotting.plot_params.__delitem__,pandas.plotting.plot_params,__delitem__,pandas.plotting._misc._Options,pandas/plotting/_misc.py#L781
 pandas.plotting.plot_params.__getitem__,pandas.plotting.plot_params,__getitem__,pandas.plotting._misc._Options,pandas/plotting/_misc.py#L771
 pandas.plotting.plot_params.__setitem__,pandas.plotting.plot_params,__setitem__,pandas.plotting._misc._Options,pandas/plotting/_misc.py#L777
+pandas.tests.extension.base.BaseAccumulateTests._supports_accumulation,pandas.tests.extension.base.BaseAccumulateTests,_supports_accumulation,pandas.tests.extension.base.accumulate.BaseAccumulateTests,pandas/tests/extension/base/accumulate.py#L13
+pandas.tests.extension.base.BaseComparisonOpsTests._compare_other,pandas.tests.extension.base.BaseComparisonOpsTests,_compare_other,pandas.tests.extension.base.ops.BaseComparisonOpsTests,pandas/tests/extension/base/ops.py#L252
+pandas.tests.extension.base.BaseMethodsTests._combine_le_expected_dtype,pandas.tests.extension.base.BaseMethodsTests,_combine_le_expected_dtype,pandas.tests.extension.base.methods.BaseMethodsTests,pandas/tests/extension/base/methods.py#L472
+pandas.tests.extension.base.BaseMethodsTests._construct_for_combine_add,pandas.tests.extension.base.BaseMethodsTests,_construct_for_combine_add,pandas.tests.extension.base.methods.BaseMethodsTests,pandas/tests/extension/base/methods.py#L502
+pandas.tests.extension.base.BaseMissingTests._honors_copy_keyword,pandas.tests.extension.base.BaseMissingTests,_honors_copy_keyword,pandas.tests.extension.base.missing.BaseMissingTests,pandas/tests/extension/base/missing.py#L9
+pandas.tests.extension.base.BaseOpsUtil._cast_pointwise_result,pandas.tests.extension.base.BaseOpsUtil,_cast_pointwise_result,pandas.tests.extension.base.ops.BaseOpsUtil,pandas/tests/extension/base/ops.py#L48
+pandas.tests.extension.base.BaseOpsUtil._get_expected_exception,pandas.tests.extension.base.BaseOpsUtil,_get_expected_exception,pandas.tests.extension.base.ops.BaseOpsUtil,pandas/tests/extension/base/ops.py#L29
+pandas.tests.extension.base.BaseReduceTests._get_expected_reduction_dtype,pandas.tests.extension.base.BaseReduceTests,_get_expected_reduction_dtype,pandas.tests.extension.base.reduce.BaseReduceTests,pandas/tests/extension/base/reduce.py#L45
+pandas.tests.extension.base.BaseReduceTests._supports_reduction,pandas.tests.extension.base.BaseReduceTests,_supports_reduction,pandas.tests.extension.base.reduce.BaseReduceTests,pandas/tests/extension/base/reduce.py#L18
 pandas.tseries.holiday.Holiday.__repr__,pandas.tseries.holiday.Holiday,__repr__,pandas.tseries.holiday.Holiday,pandas/tseries/holiday.py#L579
+pandas.tseries.holiday.MO.__call__,pandas.tseries.holiday.MO,__call__,dateutil._common.weekday,pandas/tseries/holiday.py#L16
 pandas.tseries.offsets.BHalfYearBegin.__add__,pandas.tseries.offsets.BHalfYearBegin,__add__,pandas._libs.tslibs.offsets.BaseOffset,pandas/_libs/tslibs/offsets.pyx#L580
 pandas.tseries.offsets.BHalfYearBegin.__array_priority__,pandas.tseries.offsets.BHalfYearBegin,__array_priority__,pandas._libs.tslibs.offsets.BaseOffset,pandas/_libs/tslibs/offsets.pyx#L430
 pandas.tseries.offsets.BHalfYearBegin.__eq__,pandas.tseries.offsets.BHalfYearBegin,__eq__,pandas._libs.tslibs.offsets.BaseOffset,pandas/_libs/tslibs/offsets.pyx#L493

@@ -21,6 +21,7 @@ Resolve the input column and pass extra arguments to the aggregation. Check the 
 
 - [`pandas.NamedFunc.__eq__`](NamedAgg.md#namedagg-eq) · [Shared review](NamedAgg.md#namedagg-eq)
 - [`pandas.NamedFunc.__getitem__`](NamedAgg.md#namedagg-getitem) · [Shared review](NamedAgg.md#namedagg-getitem)
+- [`pandas.NamedFunc.__hash__`](NamedAgg.md#namedagg-hash) · [Shared review](NamedAgg.md#namedagg-hash)
 - [`pandas.NamedFunc.__match_args__`](NamedAgg.md#namedagg-match-args) · [Shared review](NamedAgg.md#namedagg-match-args)
 - [`pandas.NamedFunc.__replace__`](NamedAgg.md#namedagg-replace) · [Shared review](NamedAgg.md#namedagg-replace)
 - [`pandas.NamedFunc.__repr__`](NamedAgg.md#namedagg-repr) · [Shared review](NamedAgg.md#namedagg-repr)

@@ -282,7 +282,7 @@ pandas.plotting._matplotlib.timeseries,pandas/plotting/_matplotlib/timeseries.py
 pandas.plotting._matplotlib.tools,pandas/plotting/_matplotlib/tools.py,underscored
 pandas.plotting._misc,pandas/plotting/_misc.py,underscored
 pandas.testing,pandas/testing.py,namespace
-pandas.tests,pandas/tests/__init__.py,tests
+pandas.tests,pandas/tests/__init__.py,visible
 pandas.tests.api,pandas/tests/api/__init__.py,tests
 pandas.tests.api.test_api,pandas/tests/api/test_api.py,tests
 pandas.tests.api.test_types,pandas/tests/api/test_types.py,tests
@@ -485,11 +485,11 @@ pandas.tests.dtypes.test_dtypes,pandas/tests/dtypes/test_dtypes.py,tests
 pandas.tests.dtypes.test_generic,pandas/tests/dtypes/test_generic.py,tests
 pandas.tests.dtypes.test_inference,pandas/tests/dtypes/test_inference.py,tests
 pandas.tests.dtypes.test_missing,pandas/tests/dtypes/test_missing.py,tests
-pandas.tests.extension,pandas/tests/extension/__init__.py,tests
+pandas.tests.extension,pandas/tests/extension/__init__.py,extension tests
 pandas.tests.extension.array_with_attr,pandas/tests/extension/array_with_attr/__init__.py,tests
 pandas.tests.extension.array_with_attr.array,pandas/tests/extension/array_with_attr/array.py,tests
 pandas.tests.extension.array_with_attr.test_array_with_attr,pandas/tests/extension/array_with_attr/test_array_with_attr.py,tests
-pandas.tests.extension.base,pandas/tests/extension/base/__init__.py,tests
+pandas.tests.extension.base,pandas/tests/extension/base/__init__.py,extension tests
 pandas.tests.extension.base.accumulate,pandas/tests/extension/base/accumulate.py,tests
 pandas.tests.extension.base.base,pandas/tests/extension/base/base.py,tests
 pandas.tests.extension.base.casting,pandas/tests/extension/base/casting.py,tests
@@ -509,7 +509,7 @@ pandas.tests.extension.base.printing,pandas/tests/extension/base/printing.py,tes
 pandas.tests.extension.base.reduce,pandas/tests/extension/base/reduce.py,tests
 pandas.tests.extension.base.reshaping,pandas/tests/extension/base/reshaping.py,tests
 pandas.tests.extension.base.setitem,pandas/tests/extension/base/setitem.py,tests
-pandas.tests.extension.conftest,pandas/tests/extension/conftest.py,tests
+pandas.tests.extension.conftest,pandas/tests/extension/conftest.py,extension fixtures
 pandas.tests.extension.date,pandas/tests/extension/date/__init__.py,tests
 pandas.tests.extension.date.array,pandas/tests/extension/date/array.py,tests
 pandas.tests.extension.decimal,pandas/tests/extension/decimal/__init__.py,tests

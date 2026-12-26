@@ -23,4 +23,4 @@ Follow a linked name for its review. Import visibility alone does not establish 
 
 ## Submodules
 
-- [ ] <a id="tseries-api-offsets"></a>[`pandas.tseries.api.offsets`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tseries/offsets.py#L1) (exported) Check attribute access and direct import independently. Record the providing module and its exports. [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/arithmetic/test_period.py#L565)
+- [`pandas.tseries.api.offsets`](pandas.tseries.api.offsets.md#tseries-api-offsets)

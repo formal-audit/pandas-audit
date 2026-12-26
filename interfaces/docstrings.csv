@@ -22,10 +22,13 @@ pandas.Categorical.__setitem__,key,"int, ndarray, or slice",pandas/core/arrays/_
 pandas.Categorical.__setitem__,value,"ExtensionDtype.type, Sequence[ExtensionDtype.type], or object",pandas/core/arrays/_mixins.py#L356
 pandas.Categorical._accumulate,name,str,pandas/core/arrays/categorical.py#L2809
 pandas.Categorical._accumulate,skipna,"bool, default True",pandas/core/arrays/categorical.py#L2809
+pandas.Categorical._cast_pointwise_result,values,sequence,pandas/core/arrays/categorical.py#L564
 pandas.Categorical._concat_same_type,to_concat,sequence of this type,pandas/core/arrays/categorical.py#L2832
 pandas.Categorical._formatter,boxed,"bool, default False",pandas/core/arrays/categorical.py#L2458
 pandas.Categorical._from_factorized,original,ExtensionArray,pandas/core/arrays/_mixins.py#L190
 pandas.Categorical._from_factorized,values,ndarray,pandas/core/arrays/_mixins.py#L190
+pandas.Categorical._from_scalars,dtype,ExtensionDtype,pandas/core/arrays/base.py#L416
+pandas.Categorical._from_scalars,scalars,sequence,pandas/core/arrays/base.py#L416
 pandas.Categorical._from_sequence,copy,"bool, default False",pandas/core/arrays/categorical.py#L559
 pandas.Categorical._from_sequence,dtype,"dtype, optional",pandas/core/arrays/categorical.py#L559
 pandas.Categorical._from_sequence,scalars,Sequence,pandas/core/arrays/categorical.py#L559
@@ -3607,10 +3610,13 @@ pandas.api.extensions.ExtensionArray.__setitem__,key,"int, ndarray, or slice",pa
 pandas.api.extensions.ExtensionArray.__setitem__,value,"ExtensionDtype.type, Sequence[ExtensionDtype.type], or object",pandas/core/arrays/base.py#L520
 pandas.api.extensions.ExtensionArray._accumulate,name,str,pandas/core/arrays/base.py#L2365
 pandas.api.extensions.ExtensionArray._accumulate,skipna,"bool, default True",pandas/core/arrays/base.py#L2365
+pandas.api.extensions.ExtensionArray._cast_pointwise_result,values,sequence,pandas/core/arrays/base.py#L447
 pandas.api.extensions.ExtensionArray._concat_same_type,to_concat,sequence of this type,pandas/core/arrays/base.py#L2314
 pandas.api.extensions.ExtensionArray._formatter,boxed,"bool, default False",pandas/core/arrays/base.py#L2201
 pandas.api.extensions.ExtensionArray._from_factorized,original,ExtensionArray,pandas/core/arrays/base.py#L382
 pandas.api.extensions.ExtensionArray._from_factorized,values,ndarray,pandas/core/arrays/base.py#L382
+pandas.api.extensions.ExtensionArray._from_scalars,dtype,ExtensionDtype,pandas/core/arrays/base.py#L416
+pandas.api.extensions.ExtensionArray._from_scalars,scalars,sequence,pandas/core/arrays/base.py#L416
 pandas.api.extensions.ExtensionArray._from_sequence,copy,"bool, default False",pandas/core/arrays/base.py#L296
 pandas.api.extensions.ExtensionArray._from_sequence,dtype,"dtype, optional",pandas/core/arrays/base.py#L296
 pandas.api.extensions.ExtensionArray._from_sequence,scalars,Sequence,pandas/core/arrays/base.py#L296
@@ -4717,10 +4723,13 @@ pandas.arrays.ArrowExtensionArray.__setitem__,key,"int, ndarray, or slice",panda
 pandas.arrays.ArrowExtensionArray.__setitem__,value,"ExtensionDtype.type, Sequence[ExtensionDtype.type], or object",pandas/core/arrays/arrow/array.py#L3086
 pandas.arrays.ArrowExtensionArray._accumulate,name,str,pandas/core/arrays/arrow/array.py#L2577
 pandas.arrays.ArrowExtensionArray._accumulate,skipna,"bool, default True",pandas/core/arrays/arrow/array.py#L2577
+pandas.arrays.ArrowExtensionArray._cast_pointwise_result,values,sequence,pandas/core/arrays/arrow/array.py#L701
 pandas.arrays.ArrowExtensionArray._concat_same_type,to_concat,sequence of ArrowExtensionArrays,pandas/core/arrays/arrow/array.py#L2556
 pandas.arrays.ArrowExtensionArray._formatter,boxed,"bool, default False",pandas/core/arrays/base.py#L2201
 pandas.arrays.ArrowExtensionArray._from_factorized,original,ExtensionArray,pandas/core/arrays/base.py#L382
 pandas.arrays.ArrowExtensionArray._from_factorized,values,ndarray,pandas/core/arrays/base.py#L382
+pandas.arrays.ArrowExtensionArray._from_scalars,dtype,ExtensionDtype,pandas/core/arrays/base.py#L416
+pandas.arrays.ArrowExtensionArray._from_scalars,scalars,sequence,pandas/core/arrays/base.py#L416
 pandas.arrays.ArrowExtensionArray._pad_or_backfill,copy,"bool, default True",pandas/core/arrays/arrow/array.py#L1846
 pandas.arrays.ArrowExtensionArray._pad_or_backfill,limit,"int, default None",pandas/core/arrays/arrow/array.py#L1846
 pandas.arrays.ArrowExtensionArray._pad_or_backfill,limit_area,"{'inside', 'outside'} or None, default None",pandas/core/arrays/arrow/array.py#L1846
@@ -4777,10 +4786,13 @@ pandas.arrays.ArrowStringArray.__setitem__,key,"int, ndarray, or slice",pandas/c
 pandas.arrays.ArrowStringArray.__setitem__,value,"ExtensionDtype.type, Sequence[ExtensionDtype.type], or object",pandas/core/arrays/arrow/array.py#L3086
 pandas.arrays.ArrowStringArray._accumulate,name,str,pandas/core/arrays/arrow/array.py#L2577
 pandas.arrays.ArrowStringArray._accumulate,skipna,"bool, default True",pandas/core/arrays/arrow/array.py#L2577
+pandas.arrays.ArrowStringArray._cast_pointwise_result,values,sequence,pandas/core/arrays/string_arrow.py#L185
 pandas.arrays.ArrowStringArray._concat_same_type,to_concat,sequence of ArrowExtensionArrays,pandas/core/arrays/arrow/array.py#L2556
 pandas.arrays.ArrowStringArray._formatter,boxed,"bool, default False",pandas/core/arrays/string_.py#L459
 pandas.arrays.ArrowStringArray._from_factorized,original,ExtensionArray,pandas/core/arrays/base.py#L382
 pandas.arrays.ArrowStringArray._from_factorized,values,ndarray,pandas/core/arrays/base.py#L382
+pandas.arrays.ArrowStringArray._from_scalars,dtype,ExtensionDtype,pandas/core/arrays/base.py#L416
+pandas.arrays.ArrowStringArray._from_scalars,scalars,sequence,pandas/core/arrays/base.py#L416
 pandas.arrays.ArrowStringArray._pad_or_backfill,copy,"bool, default True",pandas/core/arrays/arrow/array.py#L1846
 pandas.arrays.ArrowStringArray._pad_or_backfill,limit,"int, default None",pandas/core/arrays/arrow/array.py#L1846
 pandas.arrays.ArrowStringArray._pad_or_backfill,limit_area,"{'inside', 'outside'} or None, default None",pandas/core/arrays/arrow/array.py#L1846
@@ -4838,10 +4850,13 @@ pandas.arrays.BooleanArray.__setitem__,key,"int, ndarray, or slice",pandas/core/
 pandas.arrays.BooleanArray.__setitem__,value,"ExtensionDtype.type, Sequence[ExtensionDtype.type], or object",pandas/core/arrays/masked.py#L476
 pandas.arrays.BooleanArray._accumulate,name,str,pandas/core/arrays/boolean.py#L441
 pandas.arrays.BooleanArray._accumulate,skipna,"bool, default True",pandas/core/arrays/boolean.py#L441
+pandas.arrays.BooleanArray._cast_pointwise_result,values,sequence,pandas/core/arrays/masked.py#L173
 pandas.arrays.BooleanArray._concat_same_type,to_concat,sequence of this type,pandas/core/arrays/masked.py#L1182
 pandas.arrays.BooleanArray._formatter,boxed,"bool, default False",pandas/core/arrays/masked.py#L214
 pandas.arrays.BooleanArray._from_factorized,original,ExtensionArray,pandas/core/arrays/base.py#L382
 pandas.arrays.BooleanArray._from_factorized,values,ndarray,pandas/core/arrays/base.py#L382
+pandas.arrays.BooleanArray._from_scalars,dtype,ExtensionDtype,pandas/core/arrays/base.py#L416
+pandas.arrays.BooleanArray._from_scalars,scalars,sequence,pandas/core/arrays/base.py#L416
 pandas.arrays.BooleanArray._from_sequence,copy,"bool, default False",pandas/core/arrays/masked.py#L169
 pandas.arrays.BooleanArray._from_sequence,dtype,"dtype, optional",pandas/core/arrays/masked.py#L169
 pandas.arrays.BooleanArray._from_sequence,scalars,Sequence,pandas/core/arrays/masked.py#L169
@@ -4917,10 +4932,13 @@ pandas.arrays.DatetimeArray.__setitem__,key,"int, ndarray, or slice",pandas/core
 pandas.arrays.DatetimeArray.__setitem__,value,"ExtensionDtype.type, Sequence[ExtensionDtype.type], or object",pandas/core/arrays/datetimelike.py#L391
 pandas.arrays.DatetimeArray._accumulate,name,str,pandas/core/arrays/datetimelike.py#L1310
 pandas.arrays.DatetimeArray._accumulate,skipna,"bool, default True",pandas/core/arrays/datetimelike.py#L1310
+pandas.arrays.DatetimeArray._cast_pointwise_result,values,sequence,pandas/core/arrays/_mixins.py#L210
 pandas.arrays.DatetimeArray._concat_same_type,to_concat,sequence of this type,pandas/core/arrays/_mixins.py#L250
 pandas.arrays.DatetimeArray._formatter,boxed,"bool, default False",pandas/core/arrays/datetimelike.py#L336
 pandas.arrays.DatetimeArray._from_factorized,original,ExtensionArray,pandas/core/arrays/_mixins.py#L190
 pandas.arrays.DatetimeArray._from_factorized,values,ndarray,pandas/core/arrays/_mixins.py#L190
+pandas.arrays.DatetimeArray._from_scalars,dtype,ExtensionDtype,pandas/core/arrays/base.py#L416
+pandas.arrays.DatetimeArray._from_scalars,scalars,sequence,pandas/core/arrays/base.py#L416
 pandas.arrays.DatetimeArray._from_sequence,copy,"bool, default False",pandas/core/arrays/datetimes.py#L318
 pandas.arrays.DatetimeArray._from_sequence,dtype,"dtype, optional",pandas/core/arrays/datetimes.py#L318
 pandas.arrays.DatetimeArray._from_sequence,scalars,Sequence,pandas/core/arrays/datetimes.py#L318
@@ -5007,10 +5025,13 @@ pandas.arrays.FloatingArray.__setitem__,key,"int, ndarray, or slice",pandas/core
 pandas.arrays.FloatingArray.__setitem__,value,"ExtensionDtype.type, Sequence[ExtensionDtype.type], or object",pandas/core/arrays/masked.py#L476
 pandas.arrays.FloatingArray._accumulate,name,str,pandas/core/arrays/masked.py#L2145
 pandas.arrays.FloatingArray._accumulate,skipna,"bool, default True",pandas/core/arrays/masked.py#L2145
+pandas.arrays.FloatingArray._cast_pointwise_result,values,sequence,pandas/core/arrays/masked.py#L173
 pandas.arrays.FloatingArray._concat_same_type,to_concat,sequence of this type,pandas/core/arrays/masked.py#L1182
 pandas.arrays.FloatingArray._formatter,boxed,"bool, default False",pandas/core/arrays/masked.py#L214
 pandas.arrays.FloatingArray._from_factorized,original,ExtensionArray,pandas/core/arrays/base.py#L382
 pandas.arrays.FloatingArray._from_factorized,values,ndarray,pandas/core/arrays/base.py#L382
+pandas.arrays.FloatingArray._from_scalars,dtype,ExtensionDtype,pandas/core/arrays/base.py#L416
+pandas.arrays.FloatingArray._from_scalars,scalars,sequence,pandas/core/arrays/base.py#L416
 pandas.arrays.FloatingArray._from_sequence,copy,"bool, default False",pandas/core/arrays/masked.py#L169
 pandas.arrays.FloatingArray._from_sequence,dtype,"dtype, optional",pandas/core/arrays/masked.py#L169
 pandas.arrays.FloatingArray._from_sequence,scalars,Sequence,pandas/core/arrays/masked.py#L169
@@ -5081,10 +5102,13 @@ pandas.arrays.IntegerArray.__setitem__,key,"int, ndarray, or slice",pandas/core/
 pandas.arrays.IntegerArray.__setitem__,value,"ExtensionDtype.type, Sequence[ExtensionDtype.type], or object",pandas/core/arrays/masked.py#L476
 pandas.arrays.IntegerArray._accumulate,name,str,pandas/core/arrays/masked.py#L2145
 pandas.arrays.IntegerArray._accumulate,skipna,"bool, default True",pandas/core/arrays/masked.py#L2145
+pandas.arrays.IntegerArray._cast_pointwise_result,values,sequence,pandas/core/arrays/masked.py#L173
 pandas.arrays.IntegerArray._concat_same_type,to_concat,sequence of this type,pandas/core/arrays/masked.py#L1182
 pandas.arrays.IntegerArray._formatter,boxed,"bool, default False",pandas/core/arrays/masked.py#L214
 pandas.arrays.IntegerArray._from_factorized,original,ExtensionArray,pandas/core/arrays/base.py#L382
 pandas.arrays.IntegerArray._from_factorized,values,ndarray,pandas/core/arrays/base.py#L382
+pandas.arrays.IntegerArray._from_scalars,dtype,ExtensionDtype,pandas/core/arrays/base.py#L416
+pandas.arrays.IntegerArray._from_scalars,scalars,sequence,pandas/core/arrays/base.py#L416
 pandas.arrays.IntegerArray._from_sequence,copy,"bool, default False",pandas/core/arrays/masked.py#L169
 pandas.arrays.IntegerArray._from_sequence,dtype,"dtype, optional",pandas/core/arrays/masked.py#L169
 pandas.arrays.IntegerArray._from_sequence,scalars,Sequence,pandas/core/arrays/masked.py#L169
@@ -5156,10 +5180,13 @@ pandas.arrays.IntervalArray.__setitem__,key,"int, ndarray, or slice",pandas/core
 pandas.arrays.IntervalArray.__setitem__,value,"ExtensionDtype.type, Sequence[ExtensionDtype.type], or object",pandas/core/arrays/interval.py#L707
 pandas.arrays.IntervalArray._accumulate,name,str,pandas/core/arrays/base.py#L2365
 pandas.arrays.IntervalArray._accumulate,skipna,"bool, default True",pandas/core/arrays/base.py#L2365
+pandas.arrays.IntervalArray._cast_pointwise_result,values,sequence,pandas/core/arrays/base.py#L447
 pandas.arrays.IntervalArray._concat_same_type,to_concat,sequence of IntervalArray,pandas/core/arrays/interval.py#L997
 pandas.arrays.IntervalArray._formatter,boxed,"bool, default False",pandas/core/arrays/interval.py#L1219
 pandas.arrays.IntervalArray._from_factorized,original,ExtensionArray,pandas/core/arrays/interval.py#L397
 pandas.arrays.IntervalArray._from_factorized,values,ndarray,pandas/core/arrays/interval.py#L397
+pandas.arrays.IntervalArray._from_scalars,dtype,ExtensionDtype,pandas/core/arrays/base.py#L416
+pandas.arrays.IntervalArray._from_scalars,scalars,sequence,pandas/core/arrays/base.py#L416
 pandas.arrays.IntervalArray._from_sequence,copy,"bool, default False",pandas/core/arrays/interval.py#L387
 pandas.arrays.IntervalArray._from_sequence,dtype,"dtype, optional",pandas/core/arrays/interval.py#L387
 pandas.arrays.IntervalArray._from_sequence,scalars,Sequence,pandas/core/arrays/interval.py#L387
@@ -5249,10 +5276,13 @@ pandas.arrays.NumpyExtensionArray.__setitem__,key,"int, ndarray, or slice",panda
 pandas.arrays.NumpyExtensionArray.__setitem__,value,"ExtensionDtype.type, Sequence[ExtensionDtype.type], or object",pandas/core/arrays/_mixins.py#L356
 pandas.arrays.NumpyExtensionArray._accumulate,name,str,pandas/core/arrays/base.py#L2365
 pandas.arrays.NumpyExtensionArray._accumulate,skipna,"bool, default True",pandas/core/arrays/base.py#L2365
+pandas.arrays.NumpyExtensionArray._cast_pointwise_result,values,sequence,pandas/core/arrays/numpy_.py#L204
 pandas.arrays.NumpyExtensionArray._concat_same_type,to_concat,sequence of this type,pandas/core/arrays/_mixins.py#L250
 pandas.arrays.NumpyExtensionArray._formatter,boxed,"bool, default False",pandas/core/arrays/numpy_.py#L698
 pandas.arrays.NumpyExtensionArray._from_factorized,original,ExtensionArray,pandas/core/arrays/_mixins.py#L190
 pandas.arrays.NumpyExtensionArray._from_factorized,values,ndarray,pandas/core/arrays/_mixins.py#L190
+pandas.arrays.NumpyExtensionArray._from_scalars,dtype,ExtensionDtype,pandas/core/arrays/base.py#L416
+pandas.arrays.NumpyExtensionArray._from_scalars,scalars,sequence,pandas/core/arrays/base.py#L416
 pandas.arrays.NumpyExtensionArray._from_sequence,copy,"bool, default False",pandas/core/arrays/numpy_.py#L143
 pandas.arrays.NumpyExtensionArray._from_sequence,dtype,"dtype, optional",pandas/core/arrays/numpy_.py#L143
 pandas.arrays.NumpyExtensionArray._from_sequence,scalars,Sequence,pandas/core/arrays/numpy_.py#L143
@@ -5305,10 +5335,13 @@ pandas.arrays.PeriodArray.__setitem__,key,"int, ndarray, or slice",pandas/core/a
 pandas.arrays.PeriodArray.__setitem__,value,"ExtensionDtype.type, Sequence[ExtensionDtype.type], or object",pandas/core/arrays/datetimelike.py#L391
 pandas.arrays.PeriodArray._accumulate,name,str,pandas/core/arrays/datetimelike.py#L1310
 pandas.arrays.PeriodArray._accumulate,skipna,"bool, default True",pandas/core/arrays/datetimelike.py#L1310
+pandas.arrays.PeriodArray._cast_pointwise_result,values,sequence,pandas/core/arrays/_mixins.py#L210
 pandas.arrays.PeriodArray._concat_same_type,to_concat,sequence of this type,pandas/core/arrays/_mixins.py#L250
 pandas.arrays.PeriodArray._formatter,boxed,"bool, default False",pandas/core/arrays/period.py#L1117
 pandas.arrays.PeriodArray._from_factorized,original,ExtensionArray,pandas/core/arrays/_mixins.py#L190
 pandas.arrays.PeriodArray._from_factorized,values,ndarray,pandas/core/arrays/_mixins.py#L190
+pandas.arrays.PeriodArray._from_scalars,dtype,ExtensionDtype,pandas/core/arrays/base.py#L416
+pandas.arrays.PeriodArray._from_scalars,scalars,sequence,pandas/core/arrays/base.py#L416
 pandas.arrays.PeriodArray._from_sequence,copy,"bool, default False",pandas/core/arrays/period.py#L261
 pandas.arrays.PeriodArray._from_sequence,dtype,"dtype, optional",pandas/core/arrays/period.py#L261
 pandas.arrays.PeriodArray._from_sequence,scalars,Sequence,pandas/core/arrays/period.py#L261
@@ -5387,10 +5420,13 @@ pandas.arrays.SparseArray.__setitem__,key,"int, ndarray, or slice",pandas/core/a
 pandas.arrays.SparseArray.__setitem__,value,"ExtensionDtype.type, Sequence[ExtensionDtype.type], or object",pandas/core/arrays/sparse/array.py#L986
 pandas.arrays.SparseArray._accumulate,name,str,pandas/core/arrays/sparse/array.py#L2308
 pandas.arrays.SparseArray._accumulate,skipna,"bool, default True",pandas/core/arrays/sparse/array.py#L2308
+pandas.arrays.SparseArray._cast_pointwise_result,values,sequence,pandas/core/arrays/sparse/array.py#L1014
 pandas.arrays.SparseArray._concat_same_type,to_concat,sequence of this type,pandas/core/arrays/sparse/array.py#L1711
 pandas.arrays.SparseArray._formatter,boxed,"bool, default False",pandas/core/arrays/sparse/array.py#L3134
 pandas.arrays.SparseArray._from_factorized,original,ExtensionArray,pandas/core/arrays/sparse/array.py#L1011
 pandas.arrays.SparseArray._from_factorized,values,ndarray,pandas/core/arrays/sparse/array.py#L1011
+pandas.arrays.SparseArray._from_scalars,dtype,ExtensionDtype,pandas/core/arrays/base.py#L416
+pandas.arrays.SparseArray._from_scalars,scalars,sequence,pandas/core/arrays/base.py#L416
 pandas.arrays.SparseArray._from_sequence,copy,"bool, default False",pandas/core/arrays/sparse/array.py#L1005
 pandas.arrays.SparseArray._from_sequence,dtype,"dtype, optional",pandas/core/arrays/sparse/array.py#L1005
 pandas.arrays.SparseArray._from_sequence,scalars,Sequence,pandas/core/arrays/sparse/array.py#L1005
@@ -5503,10 +5539,13 @@ pandas.arrays.StringArray.__setitem__,key,"int, ndarray, or slice",pandas/core/a
 pandas.arrays.StringArray.__setitem__,value,"ExtensionDtype.type, Sequence[ExtensionDtype.type], or object",pandas/core/arrays/string_.py#L872
 pandas.arrays.StringArray._accumulate,name,str,pandas/core/arrays/string_.py#L983
 pandas.arrays.StringArray._accumulate,skipna,"bool, default True",pandas/core/arrays/string_.py#L983
+pandas.arrays.StringArray._cast_pointwise_result,values,sequence,pandas/core/arrays/string_.py#L810
 pandas.arrays.StringArray._concat_same_type,to_concat,sequence of this type,pandas/core/arrays/_mixins.py#L250
 pandas.arrays.StringArray._formatter,boxed,"bool, default False",pandas/core/arrays/string_.py#L459
 pandas.arrays.StringArray._from_factorized,original,ExtensionArray,pandas/core/arrays/_mixins.py#L190
 pandas.arrays.StringArray._from_factorized,values,ndarray,pandas/core/arrays/_mixins.py#L190
+pandas.arrays.StringArray._from_scalars,dtype,ExtensionDtype,pandas/core/arrays/base.py#L416
+pandas.arrays.StringArray._from_scalars,scalars,sequence,pandas/core/arrays/base.py#L416
 pandas.arrays.StringArray._from_sequence,copy,"bool, default False",pandas/core/arrays/string_.py#L765
 pandas.arrays.StringArray._from_sequence,dtype,"dtype, optional",pandas/core/arrays/string_.py#L765
 pandas.arrays.StringArray._from_sequence,scalars,Sequence,pandas/core/arrays/string_.py#L765
@@ -5560,10 +5599,13 @@ pandas.arrays.TimedeltaArray.__setitem__,key,"int, ndarray, or slice",pandas/cor
 pandas.arrays.TimedeltaArray.__setitem__,value,"ExtensionDtype.type, Sequence[ExtensionDtype.type], or object",pandas/core/arrays/datetimelike.py#L391
 pandas.arrays.TimedeltaArray._accumulate,name,str,pandas/core/arrays/timedeltas.py#L435
 pandas.arrays.TimedeltaArray._accumulate,skipna,"bool, default True",pandas/core/arrays/timedeltas.py#L435
+pandas.arrays.TimedeltaArray._cast_pointwise_result,values,sequence,pandas/core/arrays/_mixins.py#L210
 pandas.arrays.TimedeltaArray._concat_same_type,to_concat,sequence of this type,pandas/core/arrays/_mixins.py#L250
 pandas.arrays.TimedeltaArray._formatter,boxed,"bool, default False",pandas/core/arrays/timedeltas.py#L450
 pandas.arrays.TimedeltaArray._from_factorized,original,ExtensionArray,pandas/core/arrays/_mixins.py#L190
 pandas.arrays.TimedeltaArray._from_factorized,values,ndarray,pandas/core/arrays/_mixins.py#L190
+pandas.arrays.TimedeltaArray._from_scalars,dtype,ExtensionDtype,pandas/core/arrays/base.py#L416
+pandas.arrays.TimedeltaArray._from_scalars,scalars,sequence,pandas/core/arrays/base.py#L416
 pandas.arrays.TimedeltaArray._from_sequence,copy,"bool, default False",pandas/core/arrays/timedeltas.py#L269
 pandas.arrays.TimedeltaArray._from_sequence,dtype,"dtype, optional",pandas/core/arrays/timedeltas.py#L269
 pandas.arrays.TimedeltaArray._from_sequence,scalars,Sequence,pandas/core/arrays/timedeltas.py#L269
@@ -7151,6 +7193,7 @@ pandas.testing.assert_series_equal,left,Series,pandas/_testing/asserters.py#L103
 pandas.testing.assert_series_equal,obj,"str, default 'Series'",pandas/_testing/asserters.py#L1035
 pandas.testing.assert_series_equal,right,Series,pandas/_testing/asserters.py#L1035
 pandas.testing.assert_series_equal,rtol,"float, default 1e-5",pandas/_testing/asserters.py#L1035
+pandas.tests.extension.conftest.data_repeated,data,fixture implementing `data`,pandas/tests/extension/conftest.py#L57
 pandas.timedelta_range,closed,"str, default None",pandas/core/indexes/timedeltas.py#L937
 pandas.timedelta_range,end,"str or timedelta-like, default None",pandas/core/indexes/timedeltas.py#L937
 pandas.timedelta_range,freq,"str, Timedelta, datetime.timedelta, or DateOffset, default 'D'",pandas/core/indexes/timedeltas.py#L937
@@ -7183,6 +7226,150 @@ pandas.to_timedelta,unit,"str, optional",pandas/core/tools/timedeltas.py#L78
 pandas.tseries.api.guess_datetime_format,dayfirst,"bool, default False",pandas/_libs/tslibs/parsing.pyx#L915
 pandas.tseries.api.guess_datetime_format,dt_str,str,pandas/_libs/tslibs/parsing.pyx#L915
 pandas.tseries.api.infer_freq,index,"DatetimeIndex, TimedeltaIndex, Series or array-like",pandas/tseries/frequencies.py#L176
+pandas.tseries.api.offsets.BDay,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L2763
+pandas.tseries.api.offsets.BDay,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L2763
+pandas.tseries.api.offsets.BDay,offset,"timedelta, default timedelta(0)",pandas/_libs/tslibs/offsets.pyx#L2763
+pandas.tseries.api.offsets.BHalfYearBegin,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L4744
+pandas.tseries.api.offsets.BHalfYearBegin,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L4744
+pandas.tseries.api.offsets.BHalfYearBegin,startingMonth,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L4744
+pandas.tseries.api.offsets.BHalfYearEnd,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L4695
+pandas.tseries.api.offsets.BHalfYearEnd,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L4695
+pandas.tseries.api.offsets.BHalfYearEnd,startingMonth,"int, default 6",pandas/_libs/tslibs/offsets.pyx#L4695
+pandas.tseries.api.offsets.BMonthBegin,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L5082
+pandas.tseries.api.offsets.BMonthBegin,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L5082
+pandas.tseries.api.offsets.BMonthEnd,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L5037
+pandas.tseries.api.offsets.BMonthEnd,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L5037
+pandas.tseries.api.offsets.BQuarterBegin,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L4391
+pandas.tseries.api.offsets.BQuarterBegin,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L4391
+pandas.tseries.api.offsets.BQuarterBegin,startingMonth,"int, default 3",pandas/_libs/tslibs/offsets.pyx#L4391
+pandas.tseries.api.offsets.BQuarterEnd,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L4342
+pandas.tseries.api.offsets.BQuarterEnd,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L4342
+pandas.tseries.api.offsets.BQuarterEnd,startingMonth,"int, default 3",pandas/_libs/tslibs/offsets.pyx#L4342
+pandas.tseries.api.offsets.BYearBegin,month,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L3960
+pandas.tseries.api.offsets.BYearBegin,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L3960
+pandas.tseries.api.offsets.BYearBegin,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L3960
+pandas.tseries.api.offsets.BYearEnd,month,"int, default 12",pandas/_libs/tslibs/offsets.pyx#L3910
+pandas.tseries.api.offsets.BYearEnd,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L3910
+pandas.tseries.api.offsets.BYearEnd,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L3910
+pandas.tseries.api.offsets.BusinessDay,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L2763
+pandas.tseries.api.offsets.BusinessDay,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L2763
+pandas.tseries.api.offsets.BusinessDay,offset,"timedelta, default timedelta(0)",pandas/_libs/tslibs/offsets.pyx#L2763
+pandas.tseries.api.offsets.BusinessHour,end,"str, time, or list of str/time, default: ""17:00""",pandas/_libs/tslibs/offsets.pyx#L3043
+pandas.tseries.api.offsets.BusinessHour,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L3043
+pandas.tseries.api.offsets.BusinessHour,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L3043
+pandas.tseries.api.offsets.BusinessHour,offset,"timedelta, default timedelta(0)",pandas/_libs/tslibs/offsets.pyx#L3043
+pandas.tseries.api.offsets.BusinessHour,start,"str, time, or list of str/time, default ""09:00""",pandas/_libs/tslibs/offsets.pyx#L3043
+pandas.tseries.api.offsets.BusinessMonthBegin,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L5082
+pandas.tseries.api.offsets.BusinessMonthBegin,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L5082
+pandas.tseries.api.offsets.BusinessMonthEnd,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L5037
+pandas.tseries.api.offsets.BusinessMonthEnd,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L5037
+pandas.tseries.api.offsets.CBMonthBegin,calendar,np.busdaycalendar,pandas/_libs/tslibs/offsets.pyx#L7579
+pandas.tseries.api.offsets.CBMonthBegin,holidays,list,pandas/_libs/tslibs/offsets.pyx#L7579
+pandas.tseries.api.offsets.CBMonthBegin,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L7579
+pandas.tseries.api.offsets.CBMonthBegin,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L7579
+pandas.tseries.api.offsets.CBMonthBegin,offset,"timedelta, default timedelta(0)",pandas/_libs/tslibs/offsets.pyx#L7579
+pandas.tseries.api.offsets.CBMonthBegin,weekmask,"str, Default 'Mon Tue Wed Thu Fri'",pandas/_libs/tslibs/offsets.pyx#L7579
+pandas.tseries.api.offsets.CBMonthEnd,calendar,np.busdaycalendar,pandas/_libs/tslibs/offsets.pyx#L7486
+pandas.tseries.api.offsets.CBMonthEnd,holidays,list,pandas/_libs/tslibs/offsets.pyx#L7486
+pandas.tseries.api.offsets.CBMonthEnd,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L7486
+pandas.tseries.api.offsets.CBMonthEnd,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L7486
+pandas.tseries.api.offsets.CBMonthEnd,offset,"timedelta, default timedelta(0)",pandas/_libs/tslibs/offsets.pyx#L7486
+pandas.tseries.api.offsets.CBMonthEnd,weekmask,"str, Default 'Mon Tue Wed Thu Fri'",pandas/_libs/tslibs/offsets.pyx#L7486
+pandas.tseries.api.offsets.CDay,calendar,np.busdaycalendar,pandas/_libs/tslibs/offsets.pyx#L7024
+pandas.tseries.api.offsets.CDay,holidays,list,pandas/_libs/tslibs/offsets.pyx#L7024
+pandas.tseries.api.offsets.CDay,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L7024
+pandas.tseries.api.offsets.CDay,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L7024
+pandas.tseries.api.offsets.CDay,offset,"timedelta, default timedelta(0)",pandas/_libs/tslibs/offsets.pyx#L7024
+pandas.tseries.api.offsets.CDay,weekmask,"str, Default 'Mon Tue Wed Thu Fri'",pandas/_libs/tslibs/offsets.pyx#L7024
+pandas.tseries.api.offsets.CustomBusinessDay,calendar,np.busdaycalendar,pandas/_libs/tslibs/offsets.pyx#L7024
+pandas.tseries.api.offsets.CustomBusinessDay,holidays,list,pandas/_libs/tslibs/offsets.pyx#L7024
+pandas.tseries.api.offsets.CustomBusinessDay,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L7024
+pandas.tseries.api.offsets.CustomBusinessDay,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L7024
+pandas.tseries.api.offsets.CustomBusinessDay,offset,"timedelta, default timedelta(0)",pandas/_libs/tslibs/offsets.pyx#L7024
+pandas.tseries.api.offsets.CustomBusinessDay,weekmask,"str, Default 'Mon Tue Wed Thu Fri'",pandas/_libs/tslibs/offsets.pyx#L7024
+pandas.tseries.api.offsets.CustomBusinessHour,calendar,np.busdaycalendar,pandas/_libs/tslibs/offsets.pyx#L7236
+pandas.tseries.api.offsets.CustomBusinessHour,end,"str, time, or list of str/time, default: ""17:00""",pandas/_libs/tslibs/offsets.pyx#L7236
+pandas.tseries.api.offsets.CustomBusinessHour,holidays,list,pandas/_libs/tslibs/offsets.pyx#L7236
+pandas.tseries.api.offsets.CustomBusinessHour,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L7236
+pandas.tseries.api.offsets.CustomBusinessHour,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L7236
+pandas.tseries.api.offsets.CustomBusinessHour,offset,"timedelta, default timedelta(0)",pandas/_libs/tslibs/offsets.pyx#L7236
+pandas.tseries.api.offsets.CustomBusinessHour,start,"str, time, or list of str/time, default ""09:00""",pandas/_libs/tslibs/offsets.pyx#L7236
+pandas.tseries.api.offsets.CustomBusinessHour,weekmask,"str, Default 'Mon Tue Wed Thu Fri'",pandas/_libs/tslibs/offsets.pyx#L7236
+pandas.tseries.api.offsets.CustomBusinessMonthBegin,calendar,np.busdaycalendar,pandas/_libs/tslibs/offsets.pyx#L7579
+pandas.tseries.api.offsets.CustomBusinessMonthBegin,holidays,list,pandas/_libs/tslibs/offsets.pyx#L7579
+pandas.tseries.api.offsets.CustomBusinessMonthBegin,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L7579
+pandas.tseries.api.offsets.CustomBusinessMonthBegin,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L7579
+pandas.tseries.api.offsets.CustomBusinessMonthBegin,offset,"timedelta, default timedelta(0)",pandas/_libs/tslibs/offsets.pyx#L7579
+pandas.tseries.api.offsets.CustomBusinessMonthBegin,weekmask,"str, Default 'Mon Tue Wed Thu Fri'",pandas/_libs/tslibs/offsets.pyx#L7579
+pandas.tseries.api.offsets.CustomBusinessMonthEnd,calendar,np.busdaycalendar,pandas/_libs/tslibs/offsets.pyx#L7486
+pandas.tseries.api.offsets.CustomBusinessMonthEnd,holidays,list,pandas/_libs/tslibs/offsets.pyx#L7486
+pandas.tseries.api.offsets.CustomBusinessMonthEnd,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L7486
+pandas.tseries.api.offsets.CustomBusinessMonthEnd,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L7486
+pandas.tseries.api.offsets.CustomBusinessMonthEnd,offset,"timedelta, default timedelta(0)",pandas/_libs/tslibs/offsets.pyx#L7486
+pandas.tseries.api.offsets.CustomBusinessMonthEnd,weekmask,"str, Default 'Mon Tue Wed Thu Fri'",pandas/_libs/tslibs/offsets.pyx#L7486
+pandas.tseries.api.offsets.DateOffset,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L2336
+pandas.tseries.api.offsets.DateOffset,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L2336
+pandas.tseries.api.offsets.DateOffset,weekday,"int {0, 1, ..., 6}, default 0",pandas/_libs/tslibs/offsets.pyx#L2336
+pandas.tseries.api.offsets.Day,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L1519
+pandas.tseries.api.offsets.Easter,method,"int, default 3",pandas/_libs/tslibs/offsets.pyx#L6892
+pandas.tseries.api.offsets.Easter,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L6892
+pandas.tseries.api.offsets.Easter,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L6892
+pandas.tseries.api.offsets.FY5253,n,int,pandas/_libs/tslibs/offsets.pyx#L6176
+pandas.tseries.api.offsets.FY5253,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L6176
+pandas.tseries.api.offsets.FY5253,startingMonth,"int {1, 2, ... 12}, default 1",pandas/_libs/tslibs/offsets.pyx#L6176
+pandas.tseries.api.offsets.FY5253,variation,"str, default ""nearest""",pandas/_libs/tslibs/offsets.pyx#L6176
+pandas.tseries.api.offsets.FY5253,weekday,"int {0, 1, ..., 6}, default 0",pandas/_libs/tslibs/offsets.pyx#L6176
+pandas.tseries.api.offsets.FY5253Quarter,n,int,pandas/_libs/tslibs/offsets.pyx#L6453
+pandas.tseries.api.offsets.FY5253Quarter,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L6453
+pandas.tseries.api.offsets.FY5253Quarter,qtr_with_extra_week,"int {1, 2, 3, 4}, default 1",pandas/_libs/tslibs/offsets.pyx#L6453
+pandas.tseries.api.offsets.FY5253Quarter,startingMonth,"int {1, 2, ..., 12}, default 1",pandas/_libs/tslibs/offsets.pyx#L6453
+pandas.tseries.api.offsets.FY5253Quarter,variation,"str, default ""nearest""",pandas/_libs/tslibs/offsets.pyx#L6453
+pandas.tseries.api.offsets.FY5253Quarter,weekday,"int {0, 1, ..., 6}, default 0",pandas/_libs/tslibs/offsets.pyx#L6453
+pandas.tseries.api.offsets.HalfYearBegin,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L4834
+pandas.tseries.api.offsets.HalfYearBegin,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L4834
+pandas.tseries.api.offsets.HalfYearBegin,startingMonth,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L4834
+pandas.tseries.api.offsets.HalfYearEnd,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L4793
+pandas.tseries.api.offsets.HalfYearEnd,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L4793
+pandas.tseries.api.offsets.HalfYearEnd,startingMonth,"int, default 6",pandas/_libs/tslibs/offsets.pyx#L4793
+pandas.tseries.api.offsets.Hour,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L1687
+pandas.tseries.api.offsets.LastWeekOfMonth,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L5901
+pandas.tseries.api.offsets.LastWeekOfMonth,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L5901
+pandas.tseries.api.offsets.LastWeekOfMonth,weekday,"int {0, 1, ..., 6}, default 0",pandas/_libs/tslibs/offsets.pyx#L5901
+pandas.tseries.api.offsets.Micro,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L1881
+pandas.tseries.api.offsets.Milli,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L1832
+pandas.tseries.api.offsets.Minute,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L1736
+pandas.tseries.api.offsets.MonthBegin,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L4992
+pandas.tseries.api.offsets.MonthBegin,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L4992
+pandas.tseries.api.offsets.MonthEnd,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L4946
+pandas.tseries.api.offsets.MonthEnd,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L4946
+pandas.tseries.api.offsets.Nano,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L1930
+pandas.tseries.api.offsets.QuarterBegin,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L4489
+pandas.tseries.api.offsets.QuarterBegin,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L4489
+pandas.tseries.api.offsets.QuarterBegin,startingMonth,"int, default 3",pandas/_libs/tslibs/offsets.pyx#L4489
+pandas.tseries.api.offsets.QuarterEnd,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L4440
+pandas.tseries.api.offsets.QuarterEnd,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L4440
+pandas.tseries.api.offsets.QuarterEnd,startingMonth,"int, default 3",pandas/_libs/tslibs/offsets.pyx#L4440
+pandas.tseries.api.offsets.Second,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L1784
+pandas.tseries.api.offsets.SemiMonthBegin,day_of_month,"int, {1, 3,...,27}, default 15",pandas/_libs/tslibs/offsets.pyx#L5417
+pandas.tseries.api.offsets.SemiMonthBegin,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L5417
+pandas.tseries.api.offsets.SemiMonthBegin,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L5417
+pandas.tseries.api.offsets.SemiMonthEnd,day_of_month,"int, {1, 3,...,27}, default 15",pandas/_libs/tslibs/offsets.pyx#L5316
+pandas.tseries.api.offsets.SemiMonthEnd,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L5316
+pandas.tseries.api.offsets.SemiMonthEnd,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L5316
+pandas.tseries.api.offsets.Tick,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L1281
+pandas.tseries.api.offsets.Week,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L5506
+pandas.tseries.api.offsets.Week,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L5506
+pandas.tseries.api.offsets.Week,weekday,"int or None, default None",pandas/_libs/tslibs/offsets.pyx#L5506
+pandas.tseries.api.offsets.WeekOfMonth,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L5806
+pandas.tseries.api.offsets.WeekOfMonth,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L5806
+pandas.tseries.api.offsets.WeekOfMonth,week,"int {0, 1, 2, 3, ...}, default 0",pandas/_libs/tslibs/offsets.pyx#L5806
+pandas.tseries.api.offsets.WeekOfMonth,weekday,"int {0, 1, ..., 6}, default 0",pandas/_libs/tslibs/offsets.pyx#L5806
+pandas.tseries.api.offsets.YearBegin,month,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L4079
+pandas.tseries.api.offsets.YearBegin,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L4079
+pandas.tseries.api.offsets.YearBegin,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L4079
+pandas.tseries.api.offsets.YearEnd,month,"int, default 12",pandas/_libs/tslibs/offsets.pyx#L4027
+pandas.tseries.api.offsets.YearEnd,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L4027
+pandas.tseries.api.offsets.YearEnd,normalize,"bool, default False",pandas/_libs/tslibs/offsets.pyx#L4027
 pandas.tseries.frequencies.Day,n,"int, default 1",pandas/_libs/tslibs/offsets.pyx#L1519
 pandas.tseries.frequencies.infer_freq,index,"DatetimeIndex, TimedeltaIndex, Series or array-like",pandas/tseries/frequencies.py#L176
 pandas.tseries.frequencies.is_subperiod,source,str or DateOffset,pandas/tseries/frequencies.py#L515

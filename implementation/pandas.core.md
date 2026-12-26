@@ -214,7 +214,7 @@ Check inputs, return values, state, errors and callers. Follow a linked spelling
 
 <a id="file-pandas-core-arraylike-py"></a>[Source file](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/arraylike.py)
 
-- [ ] <a id="arraylike-py-opsmixin-l36"></a>[`OpsMixin`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/arraylike.py#L36) (class)
+- [ ] <a id="arraylike-py-opsmixin-l36"></a>[`OpsMixin`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/arraylike.py#L36) (class) · [`pandas.Index.__hash__`](../objects/pandas/Index.md#index-hash) · [Other names](public.csv)
 - [ ] <a id="arraylike-py-opsmixin-cmp-method-l40"></a>[`OpsMixin._cmp_method`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/arraylike.py#L40) (method)
 - [ ] <a id="arraylike-py-opsmixin-eq-l44"></a>[`OpsMixin.__eq__`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/arraylike.py#L44) (method) · [`pandas.Index.__eq__`](../objects/pandas/Index.md#index-eq) · [Other names](public.csv)
 - [ ] <a id="arraylike-py-opsmixin-ne-l48"></a>[`OpsMixin.__ne__`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/arraylike.py#L48) (method) · [`pandas.Index.__ne__`](../objects/pandas/Index.md#index-ne) · [Other names](public.csv)
@@ -322,7 +322,7 @@ Check inputs, return values, state, errors and callers. Follow a linked spelling
 - [ ] <a id="col-py-parse-args-l52"></a>[`_parse_args`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/col.py#L52) (function)
 - [ ] <a id="col-py-parse-kwargs-l59"></a>[`_parse_kwargs`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/col.py#L59) (function)
 - [ ] <a id="col-py-pretty-print-args-kwargs-l67"></a>[`_pretty_print_args_kwargs`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/col.py#L67) (function)
-- [ ] <a id="col-py-expression-l81"></a>[`Expression`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/col.py#L81) (class) · [`pandas.api.typing.Expression`](../reference/general_functions.md#api-typing-expression)
+- [ ] <a id="col-py-expression-l81"></a>[`Expression`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/col.py#L81) (class) · [`pandas.api.typing.Expression`](../reference/general_functions.md#api-typing-expression) · [Other names](public.csv)
 - [ ] <a id="col-py-expression-init-l117"></a>[`Expression.__init__`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/col.py#L117) (method)
 - [ ] <a id="col-py-expression-eval-expression-l127"></a>[`Expression._eval_expression`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/col.py#L127) (method)
 - [ ] <a id="col-py-expression-with-op-l130"></a>[`Expression._with_op`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/col.py#L130) (method)
@@ -473,7 +473,7 @@ Check inputs, return values, state, errors and callers. Follow a linked spelling
 
 <a id="file-pandas-core-flags-py"></a>[Source file](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/flags.py)
 
-- [ ] <a id="flags-py-flags-l13"></a>[`Flags`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/flags.py#L13) (class) · [`pandas.Flags`](../reference/series.md#flags)
+- [ ] <a id="flags-py-flags-l13"></a>[`Flags`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/flags.py#L13) (class) · [`pandas.Flags`](../reference/series.md#flags) · [Other names](public.csv)
 - [ ] <a id="flags-py-flags-init-l63"></a>[`Flags.__init__`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/flags.py#L63) (method)
 - [ ] <a id="flags-py-flags-allows-duplicate-labels-l68"></a>[`Flags.allows_duplicate_labels`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/flags.py#L68) (method) · [`pandas.Flags.allows_duplicate_labels`](../objects/pandas/Flags.md#flags-allows-duplicate-labels)
 - [ ] <a id="flags-py-flags-allows-duplicate-labels-l100"></a>[`Flags.allows_duplicate_labels`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/core/flags.py#L100) (method)

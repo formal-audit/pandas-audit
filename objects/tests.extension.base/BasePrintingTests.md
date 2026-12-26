@@ -1,0 +1,15 @@
+# `pandas.tests.extension.base.BasePrintingTests`
+
+[All topics](../../README.md) · [Owner](../../modules/pandas.tests.extension.base.md#tests-extension-base-baseprintingtests) · [Object index](../README.md) · [Audit guide](../../guide.md)
+
+Subclass this suite with a concrete extension dtype. Check fixture lookup, required overrides and skip conditions before interpreting pytest results.
+
+<a id="section-methods"></a>
+
+## Methods
+
+- [ ] <a id="tests-extension-base-baseprintingtests-test-array-repr"></a>[`pandas.tests.extension.base.BasePrintingTests.test_array_repr`](https://pandas.pydata.org/pandas-docs/version/3.1/development/extending.html#testing-extension-arrays) Run the inherited test for a concrete extension dtype. Check its fixture assumptions, expected result or exception and any conditions that skip the case. [Source](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/extension/base/printing.py#L12) · [Test lead](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/extension/test_categorical.py#L175)
+- [ ] <a id="tests-extension-base-baseprintingtests-test-array-repr-unicode"></a>[`pandas.tests.extension.base.BasePrintingTests.test_array_repr_unicode`](https://pandas.pydata.org/pandas-docs/version/3.1/development/extending.html#testing-extension-arrays) Run the inherited test for a concrete extension dtype. Check its fixture assumptions, expected result or exception and any conditions that skip the case. [Source](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/extension/base/printing.py#L25)
+- [ ] <a id="tests-extension-base-baseprintingtests-test-dataframe-repr"></a>[`pandas.tests.extension.base.BasePrintingTests.test_dataframe_repr`](https://pandas.pydata.org/pandas-docs/version/3.1/development/extending.html#testing-extension-arrays) Run the inherited test for a concrete extension dtype. Check its fixture assumptions, expected result or exception and any conditions that skip the case. [Source](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/extension/base/printing.py#L33)
+- [ ] <a id="tests-extension-base-baseprintingtests-test-dtype-name-in-info"></a>[`pandas.tests.extension.base.BasePrintingTests.test_dtype_name_in_info`](https://pandas.pydata.org/pandas-docs/version/3.1/development/extending.html#testing-extension-arrays) Run the inherited test for a concrete extension dtype. Check its fixture assumptions, expected result or exception and any conditions that skip the case. [Source](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/extension/base/printing.py#L37)
+- [ ] <a id="tests-extension-base-baseprintingtests-test-series-repr"></a>[`pandas.tests.extension.base.BasePrintingTests.test_series_repr`](https://pandas.pydata.org/pandas-docs/version/3.1/development/extending.html#testing-extension-arrays) Run the inherited test for a concrete extension dtype. Check its fixture assumptions, expected result or exception and any conditions that skip the case. [Source](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/tests/extension/base/printing.py#L29)

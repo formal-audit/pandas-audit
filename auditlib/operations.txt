@@ -24,6 +24,8 @@ ujson_dumps ujson_loads | Round trip Unicode, nullable and nested data. Inspect 
 TextParser | Parse records with mixed widths, headers and missing fields. Compare columns, dtype inference, row limits and iteration with the equivalent delimited input.
 get_period_alias is_subperiod is_superperiod | Compare frequency relationships using explicit period boundaries. Include fiscal anchors, variable month lengths and incompatible units.
 MO TU WE TH FR SA SU | Build a holiday using the weekday rule. Check forward and backward occurrences from dates on either side of a month boundary.
+EasterMonday GoodFriday | Compare the holiday with a known Easter date. Check the offset, weekend adjustment and inclusive date range across years.
+USColumbusDay USMartinLutherKingJr USPresidentsDay USThanksgivingDay | Derive the requested weekday occurrence independently and check the holiday name, active years and inclusive bounds.
 USLaborDay USMemorialDay | Compare the holiday dates with explicit weekday calculations in May and September. Check years with different numbers of matching weekdays.
 Version VERSION_PATTERN | Compare normalized version components and ordering for epochs, development builds, prereleases, local versions and rejected strings.
 HDFStore.copy | Copy selected keys into a fresh store. Reopen both stores and compare values, index metadata, compression and isolation.
@@ -42,6 +44,9 @@ add_note with_traceback | Exercise the exception raised by the public operation.
 is_full | Enumerate expected periods at the index frequency. Compare gaps, duplicates, unsorted input and missing periods.
 is_normalized | Compare local time components with midnight. Include a timezone transition and missing timestamps.
 index_array window_size | Compare explicit and inferred window positions and check empty, short and irregularly spaced input.
+_HANDLED_TYPES | Compare declared operand types with ufunc dispatch for arrays, labeled containers and unsupported operands in both orders.
+_get_plot_converter | Register a converter for a nonnumeric extension dtype and check axis values, units, empty data and restoration of the converter registry.
+_from_scalars _cast_pointwise_result | Map extension values to compatible and incompatible scalars. Check result storage, nulls and fallback inference when the original dtype cannot represent the result.
 __from_arrow__ | Convert empty, sliced and chunked Arrow inputs with nulls. Check the resulting extension dtype and buffer lifetime.
 __dir__ __setattr__ | Inspect label and attribute collisions, assignment behavior and invalidation of cached metadata.
 __sizeof__ | Compare memory reporting across empty and shared buffers, including deep object storage.

@@ -8,7 +8,7 @@ Check a definition once for its local behavior. Check each calling contract sepa
 
 Python includes methods, local functions and lambdas. Cython entries point to declaration lines, including template origins. C and C++ entries include function definitions and function-like macros. The [release guide](../release/README.md) describes the boundaries.
 
-[pandas](#section-pandas) · [_config](#section-pandas-config) · [_libs](#section-pandas-libs) · [_testing](#section-pandas-testing) · [api](#section-pandas-api) · [arrays](#section-pandas-arrays) · [compat](#section-pandas-compat) · [core](#section-pandas-core) · [errors](#section-pandas-errors) · [io](#section-pandas-io) · [plotting](#section-pandas-plotting) · [tseries](#section-pandas-tseries) · [util](#section-pandas-util)
+[pandas](#section-pandas) · [_config](#section-pandas-config) · [_libs](#section-pandas-libs) · [_testing](#section-pandas-testing) · [api](#section-pandas-api) · [arrays](#section-pandas-arrays) · [compat](#section-pandas-compat) · [core](#section-pandas-core) · [errors](#section-pandas-errors) · [io](#section-pandas-io) · [plotting](#section-pandas-plotting) · [tests](#section-pandas-tests) · [tseries](#section-pandas-tseries) · [util](#section-pandas-util)
 
 <a id="section-pandas"></a>
 
@@ -128,6 +128,14 @@ Python includes methods, local functions and lambdas. Cython entries point to de
 
 - [`pandas.plotting`](pandas.plotting.md)
 - [`pandas.plotting._matplotlib`](pandas.plotting._matplotlib.md)
+
+<a id="section-pandas-tests"></a>
+
+## pandas.tests
+
+- [`pandas.tests`](pandas.tests.md)
+- [`pandas.tests.extension`](pandas.tests.extension.md)
+- [`pandas.tests.extension.base`](pandas.tests.extension.base.md)
 
 <a id="section-pandas-tseries"></a>
 

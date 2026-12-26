@@ -166,20 +166,69 @@ def options(c):
 
 
 def extension_hooks(c):
-    base = "pandas.api.extensions.ExtensionDtype"
-    key = base + ".__from_arrow__"
-    if key not in c.entries:
-        c.target(
-            key,
-            base,
-            "extension hook",
-            "extensions",
-            base,
+    array = "pandas.api.extensions.ExtensionArray"
+    dtype = "pandas.api.extensions.ExtensionDtype"
+    guide = DOCS + "development/extending.html"
+    release = DOCS + "whatsnew/v3.1.0.html#other-enhancements"
+    contracts = []
+    for base, hook, provider, reference, question in (
+        (
+            dtype,
+            "__from_arrow__",
+            "pandas.Int64Dtype.__from_arrow__",
+            guide,
             "Implement the optional hook on an extension dtype. Verify chunk order, empty chunks, validity and storage ownership during Arrow conversion.",
-            scope="protocol",
-            reference=DOCS + "development/extending.html",
-            evidence="extension guide",
-        )
+        ),
+        (
+            array,
+            "__arrow_array__",
+            "pandas.arrays.IntegerArray.__arrow_array__",
+            guide,
+            "Pass a nullable extension array to Arrow with and without a requested type. Check slices, null positions, unsafe casts and the lifetime of shared buffers.",
+        ),
+        (
+            array,
+            "__array_priority__",
+            "pandas.arrays.IntegerArray.__array_priority__",
+            guide,
+            "Combine a NumPy array and an extension array in both operand orders. Check which implementation handles the operation and whether the result preserves nulls and the extension dtype.",
+        ),
+        (
+            array,
+            "_HANDLED_TYPES",
+            "pandas.arrays.BooleanArray._HANDLED_TYPES",
+            c[array].reference,
+            "Compare the operand types declared by an extension array with its ufunc dispatch. Check mixed operands and deferral to a labeled container.",
+        ),
+    ):
+        key = base + "." + hook
+        if key not in c.entries:
+            c.target(
+                key,
+                base,
+                "extension hook",
+                "extensions",
+                base,
+                question,
+                scope="protocol",
+                reference=reference,
+                target=provider,
+                source=c[provider].source,
+                evidence="example implementation",
+            )
+        contracts.append((base, key, provider, reference, c[provider].source))
+    for base, hook, reference in (
+        (dtype, "_get_plot_converter", release),
+        (array, "_cast_pointwise_result", release),
+        (array, "_from_scalars", c[array].reference),
+    ):
+        key = base + "." + hook
+        contracts.append((base, key, key, reference, c[key].source))
+    c.csv(
+        "interfaces/extensions.csv",
+        "symbol contract provider reference source",
+        contracts,
+    )
     rows = []
     for e in c.entries.values():
         if e.scope == "protocol" and e.progress == e.symbol:

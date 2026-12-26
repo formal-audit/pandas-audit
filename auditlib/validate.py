@@ -181,7 +181,9 @@ def api_index(root, limits):
         require(e["progress"] in api, "Missing review owner " + name)
         main = api[e["progress"]]
         require(
-            main["progress"] == main["symbol"] and path(main) == path(e),
+            main["progress"] == main["symbol"]
+            and path(main) == path(e)
+            and (e["scope"] not in PUBLIC or main["scope"] in PUBLIC),
             "Inconsistent shared progress " + name,
         )
         if name == e["progress"]:
@@ -244,6 +246,75 @@ def check_coverage(root, api, targets):
     ):
         for row in records(root, table_name):
             require(row["symbol"] in owners, "Missing public path " + str(row))
+    modules = {row["module"] for row in table("modules")}
+    for row in table("exports"):
+        name = row["symbol"]
+        if api[name]["kind"] == "module":
+            require(name in modules, "Unvisited module export " + name)
+    singletons = set()
+    for row in table("singletons"):
+        name = row["symbol"]
+        require(
+            name == row["owner"] + "." + row["member"]
+            and name in owners
+            and row["progress"] == api[name]["progress"],
+            "Missing exported object member " + name,
+        )
+        singletons.add(name)
+    same(
+        singletons,
+        (name for name, row in api.items() if "singleton" in row["origin"].split()),
+        "Exported object members",
+    )
+    optional = set()
+    for row in table("extensions"):
+        name = row["contract"]
+        provider = row["provider"]
+        require(
+            row["symbol"] in owners
+            and (name in owners or name in targets)
+            and provider in owners
+            and row["source"] == api[provider]["source"]
+            and row["reference"].startswith(DOCS),
+            "Missing extension contract " + name,
+        )
+        if name in targets:
+            require(targets[name]["target"] == provider, "Extension provider " + name)
+            optional.add(name)
+    same(
+        optional,
+        (name for name, row in targets.items() if row["group"] == "extensions"),
+        "Optional extension hooks",
+    )
+    suite = unique(table("extension-tests"), "symbol")
+    same(
+        suite,
+        (name for name in owners if name.startswith("pandas.tests.extension")),
+        "Extension testing paths",
+    )
+    for name, row in suite.items():
+        fields = set(row["fixture_names"].split())
+        local = set(row["class_fixtures"].split())
+        direct = set(row["parametrized"].split())
+        require(
+            row["progress"] == api[name]["progress"]
+            and row["source"] == api[name]["source"]
+            and (fields | local | direct) <= set(row["parameters"].split())
+            and not (fields & local or direct & (fields | local)),
+            "Extension test binding " + name,
+        )
+        for arg in fields:
+            fixture = "pandas.tests.extension.conftest." + arg
+            require(
+                suite.get(fixture, {}).get("role") in {"fixture", "required fixture"},
+                "Unknown fixture " + fixture,
+            )
+        for arg in local:
+            fixture = api[name]["owner"] + "." + arg
+            require(
+                suite.get(fixture, {}).get("role") == "class fixture",
+                "Unknown class fixture " + fixture,
+            )
     for profile in ("baseline", "differences"):
         for row in records(root, "release/" + profile):
             name = row["symbol"]
@@ -259,9 +330,18 @@ def check_coverage(root, api, targets):
     for row in table("class-scan"):
         name = row["owner"] + "." + row["name"]
         require(row["symbol"] == name and name in api, "Missing class member " + name)
+        require(row["resolution"] == api[name]["scope"], "Class member scope " + name)
+        if name not in owners:
+            require(
+                row["name"] == "str"
+                and row["owner"].endswith("Index")
+                and api[name]["kind"] == "accessor"
+                and row["resolution"] == "exposed",
+                "Excluded class member " + name,
+            )
     for row in table("instance-members"):
         if not row["name"].startswith("_") and row["resolution"] != "dynamic":
-            require(row["symbol"] in api, "Missing instance field " + str(row))
+            require(row["symbol"] in owners, "Missing instance field " + str(row))
     assigned = set()
     for row in table("assignments"):
         name = row["symbol"]
@@ -302,6 +382,12 @@ def check_coverage(root, api, targets):
     for row in table("choices"):
         if row["contract"]:
             require(row["contract"] in targets, "Missing choice " + str(row))
+            target = targets[row["contract"]]
+            require(
+                target["owner"] == row["symbol"]
+                and target["scope"] == api[row["symbol"]]["scope"],
+                "Choice scope " + row["contract"],
+            )
         else:
             require(row["value"] == "None", "Unexpected unlinked choice " + str(row))
     for n in (
@@ -408,7 +494,13 @@ def validate(root=ROOT):
         expected[path(t)] = name
         source(t["source"], limits)
     check_coverage(root, api, targets)
-    for table in ("intermediates", "forwarded", "assignments", "docstrings"):
+    for table in (
+        "intermediates",
+        "forwarded",
+        "assignments",
+        "docstrings",
+        "extensions",
+    ):
         for row in records(root, "interfaces/" + table):
             source(row["source"], limits)
     for row in records(root, "implementation/definitions"):

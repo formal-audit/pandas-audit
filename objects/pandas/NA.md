@@ -8,6 +8,7 @@ Check identity, missing detection, truth conversion, scalar arithmetic, comparis
 
 ## Protocols and hooks
 
+- [`pandas.NA._HANDLED_TYPES`](../api.typing/NAType.md#api-typing-natype-handled-types) · [Shared review](../api.typing/NAType.md#api-typing-natype-handled-types)
 - [`pandas.NA.__abs__`](../api.typing/NAType.md#api-typing-natype-abs) · [Shared review](../api.typing/NAType.md#api-typing-natype-abs)
 - [`pandas.NA.__add__`](../api.typing/NAType.md#api-typing-natype-add) · [Shared review](../api.typing/NAType.md#api-typing-natype-add)
 - [`pandas.NA.__and__`](../api.typing/NAType.md#api-typing-natype-and) · [Shared review](../api.typing/NAType.md#api-typing-natype-and)

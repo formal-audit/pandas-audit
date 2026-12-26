@@ -18,11 +18,14 @@ Each row uses distinct spellings within that source. Indexed names include relat
 | [Reference tables](manual.csv) | 1683 | 1683 | 1683 | 1683 |
 | [Class tables](class-tables.csv) | 1017 | 1017 | 1017 | 1017 |
 | [API test expectations](../release/api-tests.csv) | 284 | 284 | 284 | 284 |
-| [Explicit exports](exports.csv) | 487 | 487 | 487 | 487 |
-| [Class directories and bases](class-scan.csv) | 5737 | 5737 | 5731 | 4450 |
+| [Explicit exports](exports.csv) | 533 | 533 | 533 | 533 |
+| [Class directories and bases](class-scan.csv) | 7287 | 7287 | 7281 | 4759 |
 | [Concrete fields and members](instance-members.csv) | 4493 | 4493 | 4493 | 4363 |
-| [Field assignments and annotations](assignments.csv) | 440 | 440 | 440 | 391 |
-| [Protocol hooks](hooks.csv) | 2720 | 2720 | 2720 | 2720 |
+| [Field assignments and annotations](assignments.csv) | 460 | 460 | 460 | 399 |
+| [Exported object members](singletons.csv) | 284 | 284 | 284 | 200 |
+| [Extension contracts](extensions.csv) | 7 | 7 | 7 | 7 |
+| [Extension tests and fixtures](extension-tests.csv) | 718 | 718 | 718 | 370 |
+| [Protocol hooks](hooks.csv) | 2811 | 2811 | 2811 | 2811 |
 | [Intermediate results](intermediates.csv) | 510 | 510 | 510 | 510 |
 | [Interchange objects](interchange.csv) | 22 | 22 | 22 | 22 |
 | [Settings](options.csv) | 75 | 75 | 75 | 75 |
@@ -30,7 +33,7 @@ Each row uses distinct spellings within that source. Indexed names include relat
 | [Frequency forms](frequencies.csv) | 420 | 420 | 420 | 420 |
 | [Expression forms](expressions.csv) | 67 | 67 | 67 | 67 |
 | [CSV missing tokens](missing.csv) | 19 | 19 | 19 | 19 |
-| [Parameter choices](choices.csv) | 9806 | 9806 | 8564 | 9806 |
+| [Parameter choices](choices.csv) | 9924 | 9924 | 8682 | 9924 |
 
 The Sphinx row uses resolved targets. The class scan includes inherited accessors that can reject the receiver. The instance row covers named nonprivate attributes with a static binding. Data labels and user registrations use the [selection](indexing.md) and [extension](../reference/extensions.md) contracts. The choice row uses explicit review targets. Blank choice links mark a nullable annotation without another finite alternative.
 
@@ -126,10 +129,15 @@ Visible combines the [namespace walk](namespaces.csv), declared exports and sele
 | [`pandas.offsets`](../modules/pandas.offsets.md) | 46 | 46 | 46 | 46 |
 | [`pandas.plotting`](../modules/pandas.plotting.md) | 17 | 17 | 17 | 17 |
 | [`pandas.testing`](../modules/pandas.testing.md) | 4 | 4 | 4 | 4 |
+| [`pandas.tests`](../modules/pandas.tests.md) | 2 | 0 | 2 | 1 |
+| [`pandas.tests.extension`](../modules/pandas.tests.extension.md) | 2 | 0 | 2 | 2 |
+| [`pandas.tests.extension.base`](../modules/pandas.tests.extension.base.md) | 41 | 0 | 41 | 23 |
+| [`pandas.tests.extension.conftest`](../modules/pandas.tests.extension.conftest.md) | 30 | 0 | 30 | 26 |
 | [`pandas.tseries`](../modules/pandas.tseries.md) | 3 | 0 | 3 | 3 |
 | [`pandas.tseries.api`](../modules/pandas.tseries.api.md) | 3 | 3 | 3 | 3 |
+| [`pandas.tseries.api.offsets`](../modules/pandas.tseries.api.offsets.md) | 46 | 46 | 46 | 46 |
 | [`pandas.tseries.frequencies`](../modules/pandas.tseries.frequencies.md) | 35 | 6 | 35 | 6 |
-| [`pandas.tseries.holiday`](../modules/pandas.tseries.holiday.md) | 49 | 20 | 49 | 25 |
+| [`pandas.tseries.holiday`](../modules/pandas.tseries.holiday.md) | 49 | 20 | 49 | 31 |
 | [`pandas.tseries.offsets`](../modules/pandas.tseries.offsets.md) | 46 | 46 | 46 | 46 |
 | [`pandas.util`](../modules/pandas.util.md) | 6 | 0 | 6 | 3 |
 | [`pandas.util.version`](../modules/pandas.util.version.md) | 20 | 4 | 20 | 4 |
@@ -142,45 +150,45 @@ The directory column combines nonprivate class and base names. The public column
 
 | Owner | Directory | Indexed from directory | Public members | Reviews |
 | --- | ---: | ---: | ---: | ---: |
-| [`pandas.ArrowDtype`](../objects/pandas/ArrowDtype.md) | 13 | 13 | 24 | 24 |
-| [`pandas.BooleanDtype`](../objects/pandas/BooleanDtype.md) | 14 | 14 | 24 | 24 |
-| [`pandas.Categorical`](../objects/pandas/Categorical.md) | 61 | 61 | 96 | 96 |
-| [`pandas.CategoricalDtype`](../objects/pandas/CategoricalDtype.md) | 24 | 24 | 35 | 35 |
-| [`pandas.CategoricalIndex`](../objects/pandas/CategoricalIndex.md) | 103 | 103 | 154 | 154 |
+| [`pandas.ArrowDtype`](../objects/pandas/ArrowDtype.md) | 13 | 13 | 25 | 25 |
+| [`pandas.BooleanDtype`](../objects/pandas/BooleanDtype.md) | 14 | 14 | 25 | 25 |
+| [`pandas.Categorical`](../objects/pandas/Categorical.md) | 61 | 61 | 99 | 99 |
+| [`pandas.CategoricalDtype`](../objects/pandas/CategoricalDtype.md) | 24 | 24 | 36 | 36 |
+| [`pandas.CategoricalIndex`](../objects/pandas/CategoricalIndex.md) | 103 | 103 | 155 | 155 |
 | [`pandas.CategoricalIndex.str`](../objects/pandas/CategoricalIndex.str.md) | 57 | 57 | 60 | 60 |
-| [`pandas.DataFrame`](../objects/pandas/DataFrame.md) | 204 | 204 | 282 | 282 |
+| [`pandas.DataFrame`](../objects/pandas/DataFrame.md) | 204 | 204 | 284 | 284 |
 | [`pandas.DataFrame.plot`](../objects/pandas/DataFrame.plot.md) | 11 | 11 | 16 | 16 |
 | [`pandas.DataFrame.sparse`](../objects/pandas/DataFrame.sparse.md) | 4 | 4 | 4 | 4 |
 | [`pandas.DateOffset`](../objects/pandas/DateOffset.md) | 18 | 18 | 38 | 38 |
-| [`pandas.DatetimeIndex`](../objects/pandas/DatetimeIndex.md) | 145 | 145 | 197 | 197 |
-| [`pandas.DatetimeTZDtype`](../objects/pandas/DatetimeTZDtype.md) | 21 | 21 | 33 | 33 |
+| [`pandas.DatetimeIndex`](../objects/pandas/DatetimeIndex.md) | 145 | 145 | 198 | 198 |
+| [`pandas.DatetimeTZDtype`](../objects/pandas/DatetimeTZDtype.md) | 21 | 21 | 34 | 34 |
 | [`pandas.ExcelFile`](../objects/pandas/ExcelFile.md) | 9 | 9 | 14 | 14 |
 | [`pandas.ExcelWriter`](../objects/pandas/ExcelWriter.md) | 9 | 9 | 12 | 12 |
-| [`pandas.Flags`](../objects/pandas/Flags.md) | 1 | 1 | 5 | 5 |
-| [`pandas.Float32Dtype`](../objects/pandas/Float32Dtype.md) | 16 | 16 | 26 | 26 |
-| [`pandas.Float64Dtype`](../objects/pandas/Float64Dtype.md) | 16 | 16 | 26 | 26 |
+| [`pandas.Flags`](../objects/pandas/Flags.md) | 1 | 1 | 6 | 6 |
+| [`pandas.Float32Dtype`](../objects/pandas/Float32Dtype.md) | 16 | 16 | 27 | 27 |
+| [`pandas.Float64Dtype`](../objects/pandas/Float64Dtype.md) | 16 | 16 | 27 | 27 |
 | [`pandas.Grouper`](../objects/pandas/Grouper.md) | 0 | 0 | 7 | 7 |
 | [`pandas.HDFStore`](../objects/pandas/HDFStore.md) | 24 | 24 | 35 | 35 |
-| [`pandas.Index`](../objects/pandas/Index.md) | 92 | 92 | 143 | 143 |
+| [`pandas.Index`](../objects/pandas/Index.md) | 92 | 92 | 144 | 144 |
 | [`pandas.Index.str`](../objects/pandas/Index.str.md) | 57 | 57 | 60 | 60 |
 | [`pandas.IndexSlice`](../objects/pandas/IndexSlice.md) | 0 | 0 | 1 | 1 |
-| [`pandas.Int16Dtype`](../objects/pandas/Int16Dtype.md) | 16 | 16 | 26 | 26 |
-| [`pandas.Int32Dtype`](../objects/pandas/Int32Dtype.md) | 16 | 16 | 26 | 26 |
-| [`pandas.Int64Dtype`](../objects/pandas/Int64Dtype.md) | 16 | 16 | 26 | 26 |
-| [`pandas.Int8Dtype`](../objects/pandas/Int8Dtype.md) | 16 | 16 | 26 | 26 |
+| [`pandas.Int16Dtype`](../objects/pandas/Int16Dtype.md) | 16 | 16 | 27 | 27 |
+| [`pandas.Int32Dtype`](../objects/pandas/Int32Dtype.md) | 16 | 16 | 27 | 27 |
+| [`pandas.Int64Dtype`](../objects/pandas/Int64Dtype.md) | 16 | 16 | 27 | 27 |
+| [`pandas.Int8Dtype`](../objects/pandas/Int8Dtype.md) | 16 | 16 | 27 | 27 |
 | [`pandas.Interval`](../objects/pandas/Interval.md) | 11 | 11 | 34 | 34 |
-| [`pandas.IntervalDtype`](../objects/pandas/IntervalDtype.md) | 21 | 21 | 33 | 33 |
-| [`pandas.IntervalIndex`](../objects/pandas/IntervalIndex.md) | 111 | 111 | 161 | 161 |
-| [`pandas.MultiIndex`](../objects/pandas/MultiIndex.md) | 109 | 109 | 161 | 161 |
-| [`pandas.NA`](../objects/pandas/NA.md) | 0 | 0 | 42 | 42 |
+| [`pandas.IntervalDtype`](../objects/pandas/IntervalDtype.md) | 21 | 21 | 34 | 34 |
+| [`pandas.IntervalIndex`](../objects/pandas/IntervalIndex.md) | 111 | 111 | 162 | 162 |
+| [`pandas.MultiIndex`](../objects/pandas/MultiIndex.md) | 109 | 109 | 162 | 162 |
+| [`pandas.NA`](../objects/pandas/NA.md) | 0 | 0 | 43 | 43 |
 | [`pandas.NaT`](../objects/pandas/NaT.md) | 0 | 0 | 104 | 104 |
-| [`pandas.NamedAgg`](../objects/pandas/NamedAgg.md) | 1 | 1 | 9 | 9 |
-| [`pandas.NamedFunc`](../objects/pandas/NamedFunc.md) | 1 | 1 | 9 | 9 |
+| [`pandas.NamedAgg`](../objects/pandas/NamedAgg.md) | 1 | 1 | 10 | 10 |
+| [`pandas.NamedFunc`](../objects/pandas/NamedFunc.md) | 1 | 1 | 10 | 10 |
 | [`pandas.Period`](../objects/pandas/Period.md) | 27 | 27 | 44 | 44 |
-| [`pandas.PeriodDtype`](../objects/pandas/PeriodDtype.md) | 20 | 20 | 37 | 37 |
-| [`pandas.PeriodIndex`](../objects/pandas/PeriodIndex.md) | 123 | 123 | 173 | 173 |
-| [`pandas.RangeIndex`](../objects/pandas/RangeIndex.md) | 96 | 96 | 146 | 146 |
-| [`pandas.Series`](../objects/pandas/Series.md) | 203 | 203 | 279 | 279 |
+| [`pandas.PeriodDtype`](../objects/pandas/PeriodDtype.md) | 20 | 20 | 38 | 38 |
+| [`pandas.PeriodIndex`](../objects/pandas/PeriodIndex.md) | 123 | 123 | 174 | 174 |
+| [`pandas.RangeIndex`](../objects/pandas/RangeIndex.md) | 96 | 96 | 147 | 147 |
+| [`pandas.Series`](../objects/pandas/Series.md) | 203 | 203 | 281 | 281 |
 | [`pandas.Series.cat`](../objects/pandas/Series.cat.md) | 11 | 11 | 16 | 16 |
 | [`pandas.Series.dt`](../objects/pandas/Series.dt.md) | 56 | 56 | 63 | 63 |
 | [`pandas.Series.list`](../objects/pandas/Series.list.md) | 2 | 2 | 4 | 4 |
@@ -188,37 +196,38 @@ The directory column combines nonprivate class and base names. The public column
 | [`pandas.Series.sparse`](../objects/pandas/Series.sparse.md) | 7 | 7 | 7 | 7 |
 | [`pandas.Series.str`](../objects/pandas/Series.str.md) | 57 | 57 | 60 | 60 |
 | [`pandas.Series.struct`](../objects/pandas/Series.struct.md) | 3 | 3 | 3 | 3 |
-| [`pandas.SparseDtype`](../objects/pandas/SparseDtype.md) | 13 | 13 | 22 | 22 |
-| [`pandas.StringDtype`](../objects/pandas/StringDtype.md) | 11 | 11 | 23 | 23 |
+| [`pandas.SparseDtype`](../objects/pandas/SparseDtype.md) | 13 | 13 | 23 | 23 |
+| [`pandas.StringDtype`](../objects/pandas/StringDtype.md) | 11 | 11 | 24 | 24 |
 | [`pandas.Timedelta`](../objects/pandas/Timedelta.md) | 22 | 22 | 52 | 52 |
-| [`pandas.TimedeltaIndex`](../objects/pandas/TimedeltaIndex.md) | 112 | 112 | 164 | 164 |
+| [`pandas.TimedeltaIndex`](../objects/pandas/TimedeltaIndex.md) | 112 | 112 | 165 | 165 |
 | [`pandas.Timestamp`](../objects/pandas/Timestamp.md) | 75 | 75 | 94 | 94 |
-| [`pandas.UInt16Dtype`](../objects/pandas/UInt16Dtype.md) | 16 | 16 | 26 | 26 |
-| [`pandas.UInt32Dtype`](../objects/pandas/UInt32Dtype.md) | 16 | 16 | 26 | 26 |
-| [`pandas.UInt64Dtype`](../objects/pandas/UInt64Dtype.md) | 16 | 16 | 26 | 26 |
-| [`pandas.UInt8Dtype`](../objects/pandas/UInt8Dtype.md) | 16 | 16 | 26 | 26 |
+| [`pandas.UInt16Dtype`](../objects/pandas/UInt16Dtype.md) | 16 | 16 | 27 | 27 |
+| [`pandas.UInt32Dtype`](../objects/pandas/UInt32Dtype.md) | 16 | 16 | 27 | 27 |
+| [`pandas.UInt64Dtype`](../objects/pandas/UInt64Dtype.md) | 16 | 16 | 27 | 27 |
+| [`pandas.UInt8Dtype`](../objects/pandas/UInt8Dtype.md) | 16 | 16 | 27 | 27 |
 | [`pandas.api.executors.BaseExecutionEngine`](../objects/api.executors/BaseExecutionEngine.md) | 2 | 2 | 2 | 2 |
-| [`pandas.api.extensions.ExtensionArray`](../objects/api.extensions/ExtensionArray.md) | 37 | 37 | 61 | 61 |
-| [`pandas.api.extensions.ExtensionDtype`](../objects/api.extensions/ExtensionDtype.md) | 10 | 10 | 18 | 18 |
+| [`pandas.api.extensions.ExtensionArray`](../objects/api.extensions/ExtensionArray.md) | 37 | 37 | 64 | 64 |
+| [`pandas.api.extensions.ExtensionDtype`](../objects/api.extensions/ExtensionDtype.md) | 10 | 10 | 19 | 19 |
 | [`pandas.api.extensions.ExtensionScalarOpsMixin`](../objects/api.extensions/ExtensionScalarOpsMixin.md) | 0 | 0 | 2 | 2 |
+| [`pandas.api.extensions.no_default`](../objects/api.extensions/no_default.md) | 0 | 0 | 2 | 2 |
 | [`pandas.api.indexers.BaseIndexer`](../objects/api.indexers/BaseIndexer.md) | 1 | 1 | 3 | 3 |
 | [`pandas.api.indexers.FixedForwardWindowIndexer`](../objects/api.indexers/FixedForwardWindowIndexer.md) | 1 | 1 | 3 | 3 |
 | [`pandas.api.indexers.VariableOffsetWindowIndexer`](../objects/api.indexers/VariableOffsetWindowIndexer.md) | 1 | 1 | 5 | 5 |
 | [`pandas.api.interchange.DataFrame`](../objects/api.interchange/DataFrame.md) | 12 | 12 | 13 | 13 |
-| [`pandas.api.types.CategoricalDtype`](../objects/api.types/CategoricalDtype.md) | 24 | 24 | 35 | 35 |
-| [`pandas.api.types.DatetimeTZDtype`](../objects/api.types/DatetimeTZDtype.md) | 21 | 21 | 33 | 33 |
-| [`pandas.api.types.IntervalDtype`](../objects/api.types/IntervalDtype.md) | 21 | 21 | 33 | 33 |
-| [`pandas.api.types.PeriodDtype`](../objects/api.types/PeriodDtype.md) | 20 | 20 | 37 | 37 |
+| [`pandas.api.types.CategoricalDtype`](../objects/api.types/CategoricalDtype.md) | 24 | 24 | 36 | 36 |
+| [`pandas.api.types.DatetimeTZDtype`](../objects/api.types/DatetimeTZDtype.md) | 21 | 21 | 34 | 34 |
+| [`pandas.api.types.IntervalDtype`](../objects/api.types/IntervalDtype.md) | 21 | 21 | 34 | 34 |
+| [`pandas.api.types.PeriodDtype`](../objects/api.types/PeriodDtype.md) | 20 | 20 | 38 | 38 |
 | [`pandas.api.typing.DataFrameGroupBy`](../objects/api.typing/DataFrameGroupBy.md) | 64 | 64 | 81 | 81 |
 | [`pandas.api.typing.DatetimeIndexResamplerGroupBy`](../objects/api.typing/DatetimeIndexResamplerGroupBy.md) | 34 | 34 | 58 | 58 |
 | [`pandas.api.typing.Expanding`](../objects/api.typing/Expanding.md) | 24 | 24 | 39 | 39 |
 | [`pandas.api.typing.ExpandingGroupBy`](../objects/api.typing/ExpandingGroupBy.md) | 24 | 24 | 39 | 39 |
 | [`pandas.api.typing.ExponentialMovingWindow`](../objects/api.typing/ExponentialMovingWindow.md) | 11 | 11 | 33 | 33 |
 | [`pandas.api.typing.ExponentialMovingWindowGroupBy`](../objects/api.typing/ExponentialMovingWindowGroupBy.md) | 11 | 11 | 33 | 33 |
-| [`pandas.api.typing.Expression`](../objects/api.typing/Expression.md) | 1 | 1 | 42 | 42 |
+| [`pandas.api.typing.Expression`](../objects/api.typing/Expression.md) | 1 | 1 | 43 | 43 |
 | [`pandas.api.typing.FrozenList`](../objects/api.typing/FrozenList.md) | 13 | 13 | 32 | 32 |
 | [`pandas.api.typing.JsonReader`](../objects/api.typing/JsonReader.md) | 2 | 2 | 26 | 26 |
-| [`pandas.api.typing.NAType`](../objects/api.typing/NAType.md) | 0 | 0 | 42 | 42 |
+| [`pandas.api.typing.NAType`](../objects/api.typing/NAType.md) | 0 | 0 | 43 | 43 |
 | [`pandas.api.typing.NaTType`](../objects/api.typing/NaTType.md) | 78 | 78 | 104 | 104 |
 | [`pandas.api.typing.PeriodIndexResamplerGroupBy`](../objects/api.typing/PeriodIndexResamplerGroupBy.md) | 34 | 34 | 58 | 58 |
 | [`pandas.api.typing.Resampler`](../objects/api.typing/Resampler.md) | 34 | 34 | 51 | 51 |
@@ -236,19 +245,19 @@ The directory column combines nonprivate class and base names. The public column
 | [`pandas.api.typing.aliases.SequenceNotStr`](../objects/api.typing.aliases/SequenceNotStr.md) | 2 | 2 | 7 | 7 |
 | [`pandas.api.typing.aliases.WriteBuffer`](../objects/api.typing.aliases/WriteBuffer.md) | 5 | 5 | 5 | 5 |
 | [`pandas.api.typing.aliases.WriteExcelBuffer`](../objects/api.typing.aliases/WriteExcelBuffer.md) | 6 | 6 | 6 | 6 |
-| [`pandas.arrays.ArrowExtensionArray`](../objects/arrays/ArrowExtensionArray.md) | 51 | 51 | 109 | 109 |
-| [`pandas.arrays.ArrowStringArray`](../objects/arrays/ArrowStringArray.md) | 51 | 51 | 109 | 109 |
-| [`pandas.arrays.BooleanArray`](../objects/arrays/BooleanArray.md) | 52 | 52 | 109 | 109 |
-| [`pandas.arrays.Categorical`](../objects/arrays/Categorical.md) | 61 | 61 | 96 | 96 |
-| [`pandas.arrays.DatetimeArray`](../objects/arrays/DatetimeArray.md) | 91 | 91 | 147 | 147 |
-| [`pandas.arrays.FloatingArray`](../objects/arrays/FloatingArray.md) | 52 | 52 | 109 | 109 |
-| [`pandas.arrays.IntegerArray`](../objects/arrays/IntegerArray.md) | 52 | 52 | 109 | 109 |
-| [`pandas.arrays.IntervalArray`](../objects/arrays/IntervalArray.md) | 58 | 58 | 90 | 90 |
-| [`pandas.arrays.NumpyExtensionArray`](../objects/arrays/NumpyExtensionArray.md) | 52 | 52 | 110 | 110 |
-| [`pandas.arrays.PeriodArray`](../objects/arrays/PeriodArray.md) | 70 | 70 | 127 | 127 |
-| [`pandas.arrays.SparseArray`](../objects/arrays/SparseArray.md) | 62 | 62 | 121 | 121 |
-| [`pandas.arrays.StringArray`](../objects/arrays/StringArray.md) | 53 | 53 | 112 | 112 |
-| [`pandas.arrays.TimedeltaArray`](../objects/arrays/TimedeltaArray.md) | 64 | 64 | 123 | 123 |
+| [`pandas.arrays.ArrowExtensionArray`](../objects/arrays/ArrowExtensionArray.md) | 51 | 51 | 112 | 112 |
+| [`pandas.arrays.ArrowStringArray`](../objects/arrays/ArrowStringArray.md) | 51 | 51 | 112 | 112 |
+| [`pandas.arrays.BooleanArray`](../objects/arrays/BooleanArray.md) | 52 | 52 | 113 | 113 |
+| [`pandas.arrays.Categorical`](../objects/arrays/Categorical.md) | 61 | 61 | 99 | 99 |
+| [`pandas.arrays.DatetimeArray`](../objects/arrays/DatetimeArray.md) | 91 | 91 | 150 | 150 |
+| [`pandas.arrays.FloatingArray`](../objects/arrays/FloatingArray.md) | 52 | 52 | 113 | 113 |
+| [`pandas.arrays.IntegerArray`](../objects/arrays/IntegerArray.md) | 52 | 52 | 113 | 113 |
+| [`pandas.arrays.IntervalArray`](../objects/arrays/IntervalArray.md) | 58 | 58 | 93 | 93 |
+| [`pandas.arrays.NumpyExtensionArray`](../objects/arrays/NumpyExtensionArray.md) | 52 | 52 | 113 | 113 |
+| [`pandas.arrays.PeriodArray`](../objects/arrays/PeriodArray.md) | 70 | 70 | 130 | 130 |
+| [`pandas.arrays.SparseArray`](../objects/arrays/SparseArray.md) | 62 | 62 | 125 | 125 |
+| [`pandas.arrays.StringArray`](../objects/arrays/StringArray.md) | 53 | 53 | 115 | 115 |
+| [`pandas.arrays.TimedeltaArray`](../objects/arrays/TimedeltaArray.md) | 64 | 64 | 126 | 126 |
 | [`pandas.errors.AbstractMethodError`](../objects/errors/AbstractMethodError.md) | 3 | 3 | 6 | 6 |
 | [`pandas.errors.AttributeConflictWarning`](../objects/errors/AttributeConflictWarning.md) | 3 | 3 | 3 | 3 |
 | [`pandas.errors.CSSWarning`](../objects/errors/CSSWarning.md) | 3 | 3 | 3 | 3 |
@@ -356,10 +365,94 @@ The directory column combines nonprivate class and base names. The public column
 | [`pandas.offsets.YearEnd`](../objects/offsets/YearEnd.md) | 19 | 19 | 38 | 38 |
 | [`pandas.plotting.PlotAccessor`](../objects/plotting/PlotAccessor.md) | 11 | 11 | 16 | 16 |
 | [`pandas.plotting.plot_params`](../objects/plotting/plot_params.md) | 0 | 0 | 17 | 17 |
+| [`pandas.tests.extension.base.BaseAccumulateTests`](../objects/tests.extension.base/BaseAccumulateTests.md) | 2 | 2 | 3 | 3 |
+| [`pandas.tests.extension.base.BaseArithmeticOpsTests`](../objects/tests.extension.base/BaseArithmeticOpsTests.md) | 13 | 13 | 15 | 15 |
+| [`pandas.tests.extension.base.BaseCastingTests`](../objects/tests.extension.base/BaseCastingTests.md) | 8 | 8 | 8 | 8 |
+| [`pandas.tests.extension.base.BaseComparisonOpsTests`](../objects/tests.extension.base/BaseComparisonOpsTests.md) | 8 | 8 | 11 | 11 |
+| [`pandas.tests.extension.base.BaseConstructorsTests`](../objects/tests.extension.base/BaseConstructorsTests.md) | 14 | 14 | 14 | 14 |
+| [`pandas.tests.extension.base.BaseDtypeTests`](../objects/tests.extension.base/BaseDtypeTests.md) | 21 | 21 | 21 | 21 |
+| [`pandas.tests.extension.base.BaseGetitemTests`](../objects/tests.extension.base/BaseGetitemTests.md) | 35 | 35 | 35 | 35 |
+| [`pandas.tests.extension.base.BaseGroupbyTests`](../objects/tests.extension.base/BaseGroupbyTests.md) | 8 | 8 | 8 | 8 |
+| [`pandas.tests.extension.base.BaseIndexTests`](../objects/tests.extension.base/BaseIndexTests.md) | 2 | 2 | 2 | 2 |
+| [`pandas.tests.extension.base.BaseInterfaceTests`](../objects/tests.extension.base/BaseInterfaceTests.md) | 16 | 16 | 16 | 16 |
+| [`pandas.tests.extension.base.BaseMethodsTests`](../objects/tests.extension.base/BaseMethodsTests.md) | 67 | 67 | 69 | 69 |
+| [`pandas.tests.extension.base.BaseMissingTests`](../objects/tests.extension.base/BaseMissingTests.md) | 17 | 17 | 18 | 18 |
+| [`pandas.tests.extension.base.BaseOpsUtil`](../objects/tests.extension.base/BaseOpsUtil.md) | 6 | 6 | 8 | 8 |
+| [`pandas.tests.extension.base.BaseParsingTests`](../objects/tests.extension.base/BaseParsingTests.md) | 1 | 1 | 1 | 1 |
+| [`pandas.tests.extension.base.BasePlottingTests`](../objects/tests.extension.base/BasePlottingTests.md) | 3 | 3 | 3 | 3 |
+| [`pandas.tests.extension.base.BasePrintingTests`](../objects/tests.extension.base/BasePrintingTests.md) | 5 | 5 | 5 | 5 |
+| [`pandas.tests.extension.base.BaseReduceTests`](../objects/tests.extension.base/BaseReduceTests.md) | 6 | 6 | 8 | 8 |
+| [`pandas.tests.extension.base.BaseReshapingTests`](../objects/tests.extension.base/BaseReshapingTests.md) | 20 | 20 | 20 | 20 |
+| [`pandas.tests.extension.base.BaseSetitemTests`](../objects/tests.extension.base/BaseSetitemTests.md) | 45 | 45 | 45 | 45 |
+| [`pandas.tests.extension.base.BaseUnaryOpsTests`](../objects/tests.extension.base/BaseUnaryOpsTests.md) | 8 | 8 | 10 | 10 |
+| [`pandas.tests.extension.base.Dim2CompatTests`](../objects/tests.extension.base/Dim2CompatTests.md) | 17 | 17 | 17 | 17 |
+| [`pandas.tests.extension.base.ExtensionTests`](../objects/tests.extension.base/ExtensionTests.md) | 302 | 302 | 311 | 311 |
+| [`pandas.tests.extension.base.NDArrayBacked2DTests`](../objects/tests.extension.base/NDArrayBacked2DTests.md) | 18 | 18 | 18 | 18 |
+| [`pandas.tseries.api.offsets.BDay`](../objects/tseries.api.offsets/BDay.md) | 22 | 22 | 41 | 41 |
+| [`pandas.tseries.api.offsets.BHalfYearBegin`](../objects/tseries.api.offsets/BHalfYearBegin.md) | 19 | 19 | 38 | 38 |
+| [`pandas.tseries.api.offsets.BHalfYearEnd`](../objects/tseries.api.offsets/BHalfYearEnd.md) | 19 | 19 | 38 | 38 |
+| [`pandas.tseries.api.offsets.BMonthBegin`](../objects/tseries.api.offsets/BMonthBegin.md) | 18 | 18 | 37 | 37 |
+| [`pandas.tseries.api.offsets.BMonthEnd`](../objects/tseries.api.offsets/BMonthEnd.md) | 18 | 18 | 37 | 37 |
+| [`pandas.tseries.api.offsets.BQuarterBegin`](../objects/tseries.api.offsets/BQuarterBegin.md) | 19 | 19 | 38 | 38 |
+| [`pandas.tseries.api.offsets.BQuarterEnd`](../objects/tseries.api.offsets/BQuarterEnd.md) | 19 | 19 | 38 | 38 |
+| [`pandas.tseries.api.offsets.BYearBegin`](../objects/tseries.api.offsets/BYearBegin.md) | 19 | 19 | 38 | 38 |
+| [`pandas.tseries.api.offsets.BYearEnd`](../objects/tseries.api.offsets/BYearEnd.md) | 19 | 19 | 38 | 38 |
+| [`pandas.tseries.api.offsets.BaseOffset`](../objects/tseries.api.offsets/BaseOffset.md) | 18 | 18 | 36 | 36 |
+| [`pandas.tseries.api.offsets.BusinessDay`](../objects/tseries.api.offsets/BusinessDay.md) | 22 | 22 | 41 | 41 |
+| [`pandas.tseries.api.offsets.BusinessHour`](../objects/tseries.api.offsets/BusinessHour.md) | 24 | 24 | 43 | 43 |
+| [`pandas.tseries.api.offsets.BusinessMonthBegin`](../objects/tseries.api.offsets/BusinessMonthBegin.md) | 18 | 18 | 37 | 37 |
+| [`pandas.tseries.api.offsets.BusinessMonthEnd`](../objects/tseries.api.offsets/BusinessMonthEnd.md) | 18 | 18 | 37 | 37 |
+| [`pandas.tseries.api.offsets.CBMonthBegin`](../objects/tseries.api.offsets/CBMonthBegin.md) | 23 | 23 | 42 | 42 |
+| [`pandas.tseries.api.offsets.CBMonthEnd`](../objects/tseries.api.offsets/CBMonthEnd.md) | 23 | 23 | 42 | 42 |
+| [`pandas.tseries.api.offsets.CDay`](../objects/tseries.api.offsets/CDay.md) | 22 | 22 | 41 | 41 |
+| [`pandas.tseries.api.offsets.CustomBusinessDay`](../objects/tseries.api.offsets/CustomBusinessDay.md) | 22 | 22 | 41 | 41 |
+| [`pandas.tseries.api.offsets.CustomBusinessHour`](../objects/tseries.api.offsets/CustomBusinessHour.md) | 24 | 24 | 43 | 43 |
+| [`pandas.tseries.api.offsets.CustomBusinessMonthBegin`](../objects/tseries.api.offsets/CustomBusinessMonthBegin.md) | 23 | 23 | 42 | 42 |
+| [`pandas.tseries.api.offsets.CustomBusinessMonthEnd`](../objects/tseries.api.offsets/CustomBusinessMonthEnd.md) | 23 | 23 | 42 | 42 |
+| [`pandas.tseries.api.offsets.DateOffset`](../objects/tseries.api.offsets/DateOffset.md) | 18 | 18 | 38 | 38 |
+| [`pandas.tseries.api.offsets.Day`](../objects/tseries.api.offsets/Day.md) | 18 | 18 | 37 | 37 |
+| [`pandas.tseries.api.offsets.Easter`](../objects/tseries.api.offsets/Easter.md) | 19 | 19 | 38 | 38 |
+| [`pandas.tseries.api.offsets.FY5253`](../objects/tseries.api.offsets/FY5253.md) | 23 | 23 | 42 | 42 |
+| [`pandas.tseries.api.offsets.FY5253Quarter`](../objects/tseries.api.offsets/FY5253Quarter.md) | 25 | 25 | 44 | 44 |
+| [`pandas.tseries.api.offsets.HalfYearBegin`](../objects/tseries.api.offsets/HalfYearBegin.md) | 19 | 19 | 38 | 38 |
+| [`pandas.tseries.api.offsets.HalfYearEnd`](../objects/tseries.api.offsets/HalfYearEnd.md) | 19 | 19 | 38 | 38 |
+| [`pandas.tseries.api.offsets.Hour`](../objects/tseries.api.offsets/Hour.md) | 18 | 18 | 39 | 39 |
+| [`pandas.tseries.api.offsets.LastWeekOfMonth`](../objects/tseries.api.offsets/LastWeekOfMonth.md) | 20 | 20 | 39 | 39 |
+| [`pandas.tseries.api.offsets.Micro`](../objects/tseries.api.offsets/Micro.md) | 18 | 18 | 39 | 39 |
+| [`pandas.tseries.api.offsets.Milli`](../objects/tseries.api.offsets/Milli.md) | 18 | 18 | 39 | 39 |
+| [`pandas.tseries.api.offsets.Minute`](../objects/tseries.api.offsets/Minute.md) | 18 | 18 | 39 | 39 |
+| [`pandas.tseries.api.offsets.MonthBegin`](../objects/tseries.api.offsets/MonthBegin.md) | 18 | 18 | 37 | 37 |
+| [`pandas.tseries.api.offsets.MonthEnd`](../objects/tseries.api.offsets/MonthEnd.md) | 18 | 18 | 37 | 37 |
+| [`pandas.tseries.api.offsets.Nano`](../objects/tseries.api.offsets/Nano.md) | 18 | 18 | 39 | 39 |
+| [`pandas.tseries.api.offsets.QuarterBegin`](../objects/tseries.api.offsets/QuarterBegin.md) | 19 | 19 | 38 | 38 |
+| [`pandas.tseries.api.offsets.QuarterEnd`](../objects/tseries.api.offsets/QuarterEnd.md) | 19 | 19 | 38 | 38 |
+| [`pandas.tseries.api.offsets.Second`](../objects/tseries.api.offsets/Second.md) | 18 | 18 | 39 | 39 |
+| [`pandas.tseries.api.offsets.SemiMonthBegin`](../objects/tseries.api.offsets/SemiMonthBegin.md) | 19 | 19 | 38 | 38 |
+| [`pandas.tseries.api.offsets.SemiMonthEnd`](../objects/tseries.api.offsets/SemiMonthEnd.md) | 19 | 19 | 38 | 38 |
+| [`pandas.tseries.api.offsets.Tick`](../objects/tseries.api.offsets/Tick.md) | 18 | 18 | 39 | 39 |
+| [`pandas.tseries.api.offsets.Week`](../objects/tseries.api.offsets/Week.md) | 19 | 19 | 38 | 38 |
+| [`pandas.tseries.api.offsets.WeekOfMonth`](../objects/tseries.api.offsets/WeekOfMonth.md) | 20 | 20 | 39 | 39 |
+| [`pandas.tseries.api.offsets.YearBegin`](../objects/tseries.api.offsets/YearBegin.md) | 19 | 19 | 38 | 38 |
+| [`pandas.tseries.api.offsets.YearEnd`](../objects/tseries.api.offsets/YearEnd.md) | 19 | 19 | 38 | 38 |
 | [`pandas.tseries.frequencies.Day`](../objects/tseries.frequencies/Day.md) | 18 | 18 | 37 | 37 |
 | [`pandas.tseries.holiday.AbstractHolidayCalendar`](../objects/tseries.holiday/AbstractHolidayCalendar.md) | 7 | 7 | 8 | 8 |
+| [`pandas.tseries.holiday.EasterMonday`](../objects/tseries.holiday/EasterMonday.md) | 0 | 0 | 12 | 12 |
+| [`pandas.tseries.holiday.FR`](../objects/tseries.holiday/FR.md) | 0 | 0 | 3 | 3 |
+| [`pandas.tseries.holiday.GoodFriday`](../objects/tseries.holiday/GoodFriday.md) | 0 | 0 | 12 | 12 |
 | [`pandas.tseries.holiday.Holiday`](../objects/tseries.holiday/Holiday.md) | 1 | 1 | 12 | 12 |
+| [`pandas.tseries.holiday.MO`](../objects/tseries.holiday/MO.md) | 0 | 0 | 3 | 3 |
+| [`pandas.tseries.holiday.SA`](../objects/tseries.holiday/SA.md) | 0 | 0 | 3 | 3 |
+| [`pandas.tseries.holiday.SU`](../objects/tseries.holiday/SU.md) | 0 | 0 | 3 | 3 |
+| [`pandas.tseries.holiday.TH`](../objects/tseries.holiday/TH.md) | 0 | 0 | 3 | 3 |
+| [`pandas.tseries.holiday.TU`](../objects/tseries.holiday/TU.md) | 0 | 0 | 3 | 3 |
+| [`pandas.tseries.holiday.USColumbusDay`](../objects/tseries.holiday/USColumbusDay.md) | 0 | 0 | 12 | 12 |
 | [`pandas.tseries.holiday.USFederalHolidayCalendar`](../objects/tseries.holiday/USFederalHolidayCalendar.md) | 7 | 7 | 8 | 8 |
+| [`pandas.tseries.holiday.USLaborDay`](../objects/tseries.holiday/USLaborDay.md) | 0 | 0 | 12 | 12 |
+| [`pandas.tseries.holiday.USMartinLutherKingJr`](../objects/tseries.holiday/USMartinLutherKingJr.md) | 0 | 0 | 12 | 12 |
+| [`pandas.tseries.holiday.USMemorialDay`](../objects/tseries.holiday/USMemorialDay.md) | 0 | 0 | 12 | 12 |
+| [`pandas.tseries.holiday.USPresidentsDay`](../objects/tseries.holiday/USPresidentsDay.md) | 0 | 0 | 12 | 12 |
+| [`pandas.tseries.holiday.USThanksgivingDay`](../objects/tseries.holiday/USThanksgivingDay.md) | 0 | 0 | 12 | 12 |
+| [`pandas.tseries.holiday.WE`](../objects/tseries.holiday/WE.md) | 0 | 0 | 3 | 3 |
 | [`pandas.tseries.offsets.BDay`](../objects/tseries.offsets/BDay.md) | 22 | 22 | 41 | 41 |
 | [`pandas.tseries.offsets.BHalfYearBegin`](../objects/tseries.offsets/BHalfYearBegin.md) | 19 | 19 | 38 | 38 |
 | [`pandas.tseries.offsets.BHalfYearEnd`](../objects/tseries.offsets/BHalfYearEnd.md) | 19 | 19 | 38 | 38 |

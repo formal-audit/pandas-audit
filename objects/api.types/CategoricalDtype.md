@@ -52,6 +52,7 @@ Reconstruct values from categories and codes. Check missing codes, duplicate cat
 - [`pandas.api.types.CategoricalDtype.__setstate__`](../pandas/CategoricalDtype.md#categoricaldtype-setstate) · [Shared review](../pandas/CategoricalDtype.md#categoricaldtype-setstate)
 - [`pandas.api.types.CategoricalDtype.__str__`](../pandas/CategoricalDtype.md#categoricaldtype-str) · [Shared review](../pandas/CategoricalDtype.md#categoricaldtype-str)
 - [`pandas.api.types.CategoricalDtype._get_common_dtype`](../pandas/CategoricalDtype.md#categoricaldtype-get-common-dtype) · [Shared review](../pandas/CategoricalDtype.md#categoricaldtype-get-common-dtype)
+- [`pandas.api.types.CategoricalDtype._get_plot_converter`](../pandas/CategoricalDtype.md#categoricaldtype-get-plot-converter) · [Shared review](../pandas/CategoricalDtype.md#categoricaldtype-get-plot-converter)
 - [`pandas.api.types.CategoricalDtype._is_boolean`](../pandas/CategoricalDtype.md#categoricaldtype-is-boolean) · [Shared review](../pandas/CategoricalDtype.md#categoricaldtype-is-boolean)
 - [`pandas.api.types.CategoricalDtype._is_numeric`](../pandas/CategoricalDtype.md#categoricaldtype-is-numeric) · [Shared review](../pandas/CategoricalDtype.md#categoricaldtype-is-numeric)
 - [`pandas.api.types.CategoricalDtype._metadata`](../pandas/CategoricalDtype.md#categoricaldtype-metadata) · [Shared review](../pandas/CategoricalDtype.md#categoricaldtype-metadata)

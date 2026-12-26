@@ -330,6 +330,67 @@ def rendering():
         plt.close(fig)
 
 
+@case(
+    "arrays.IntegerArray.__arrow_array__",
+    "Int64Dtype.__from_arrow__",
+    "arrays.ArrowExtensionArray._cast_pointwise_result",
+    "Series.map",
+    optional=True,
+)
+def extension_arrays():
+    """Preserve null positions through chunked Arrow conversion and scalar mapping."""
+    import pyarrow as pa
+
+    values = [1, None, 3]
+    data = pd.array(values, dtype="Int64")
+    check(pa.array(data).equals(pa.array(values, type=pa.int64())), data)
+    sliced = data[1:].__arrow_array__(type=pa.int32())
+    check(sliced.equals(pa.array(values[1:], type=pa.int32())), sliced)
+    chunks = pa.chunked_array([[1], [], [None, 3]], type=pa.int64())
+    restored = pd.Int64Dtype().__from_arrow__(chunks)
+    check(restored.equals(data), restored)
+    series = pd.Series(values, dtype="int64[pyarrow]")
+    mapped = series.map(lambda value: value + 1, na_action="ignore")
+    expected = pd.Series([2, None, 4], dtype=series.dtype)
+    pd.testing.assert_series_equal(mapped, expected)
+
+
+@case(
+    "tseries.api.offsets.MonthEnd.rollforward",
+    "tseries.holiday.USLaborDay.dates",
+    "tseries.holiday.USMemorialDay.dates",
+    "tseries.holiday.MO.__call__",
+)
+def calendar_rules():
+    """Check leap month ends and holiday rules for the first and last Monday."""
+    from pandas.tseries import api, holiday
+
+    month_end = api.offsets.MonthEnd
+    check(month_end is pd.offsets.MonthEnd, month_end)
+    actual = month_end().rollforward(pd.Timestamp("2024-02-01"))
+    check(actual == pd.Timestamp("2024-02-29"), actual)
+    for rule, occurrence, date in (
+        (holiday.USLaborDay, 1, "2024-09-02"),
+        (holiday.USMemorialDay, -1, "2024-05-27"),
+    ):
+        check(rule.offset.kwds["weekday"] == holiday.MO(occurrence), rule)
+        dates = rule.dates("2024-01-01", "2024-12-31")
+        check(list(dates) == [pd.Timestamp(date)], dates)
+
+
+@case("DataFrame.__hash__", "Series.__hash__", "Index.__hash__")
+def hashability():
+    """Distinguish hashable labels from the containers that hold them."""
+    frame = pd.DataFrame({"x": [2]}, index=["a"])
+    check(hash(frame.index[0]) == hash("a"), frame.index)
+    for obj in (frame, frame["x"], frame.index):
+        try:
+            hash(obj)
+        except TypeError:
+            continue
+        raise AssertionError(type(obj))
+
+
 def run(extended):
     for fn, optional, symbols in CASES:
         if optional and not extended:

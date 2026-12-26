@@ -80,6 +80,7 @@ Follow a linked name for its review. Import visibility alone does not establish 
 - [`pandas.offsets`](pandas.offsets.md#offsets)
 - [`pandas.plotting`](pandas.plotting.md#plotting)
 - [`pandas.testing`](pandas.testing.md#testing)
+- [`pandas.tests`](pandas.tests.md#tests)
 - [`pandas.tseries`](pandas.tseries.md#tseries)
 - [`pandas.util`](pandas.util.md#util)
 

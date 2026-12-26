@@ -9,6 +9,7 @@ from functools import lru_cache
 from pathlib import Path
 from typing import NamedTuple
 
+from . import extension_tests
 from .model import clean, sha256
 
 
@@ -22,7 +23,11 @@ class Body(NamedTuple):
 def package_files(src):
     for path in sorted((src / "pandas").rglob("*")):
         key = path.relative_to(src)
-        if not path.is_file() or "tests" in key.parts or path.name == "conftest.py":
+        if not path.is_file():
+            continue
+        if (
+            "tests" in key.parts or path.name == "conftest.py"
+        ) and not extension_tests.sources(key.as_posix()):
             continue
         if path.name.endswith(
             (".py", ".pyi", ".pyx", ".pxd", ".pxi.in", ".c", ".cpp", ".h", ".hpp")

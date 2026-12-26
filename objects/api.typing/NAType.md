@@ -8,6 +8,7 @@ Obtain the missing singleton through its public value. Check identity, hashing, 
 
 ## Protocols and hooks
 
+- [ ] <a id="api-typing-natype-handled-types"></a>[`pandas.api.typing.NAType._HANDLED_TYPES`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/_libs/missing.pyx#L569) Compare declared operand types with ufunc dispatch for arrays, labeled containers and unsupported operands in both orders.
 - [ ] <a id="api-typing-natype-abs"></a>[`pandas.api.typing.NAType.__abs__`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/_libs/missing.pyx#L393) Compare with elementwise arithmetic or comparison in operand order. Check promotion, missing data, reflected dispatch and mutation.
 - [ ] <a id="api-typing-natype-add"></a>[`pandas.api.typing.NAType.__add__`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/_libs/missing.pyx#L354) Compare with elementwise arithmetic or comparison in operand order. Check promotion, missing data, reflected dispatch and mutation.
 - [ ] <a id="api-typing-natype-and"></a>[`pandas.api.typing.NAType.__and__`](https://github.com/pandas-dev/pandas/blob/v3.1.2/pandas/_libs/missing.pyx#L535) Check nullable truth tables and bitwise results, including missing values and mixed operand types.
